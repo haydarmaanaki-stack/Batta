@@ -120,3 +120,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Collector configuration verified by the first scheduled test run.
