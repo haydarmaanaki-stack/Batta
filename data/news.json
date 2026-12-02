@@ -1,7 +1,106 @@
 {
-  "updated_at": "2026-12-02T20:00:27.818412+00:00",
+  "updated_at": "2026-12-02T22:03:16.601930+00:00",
   "feeds_ok": 7,
   "articles": [
+    {
+      "id": "56360953246feceec218",
+      "title": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season",
+      "summary": "Whether they're for you or someone you love, these gifts are going to be a hit with gamers.",
+      "url": "https://www.pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T21:50:56+00:00"
+    },
+    {
+      "id": "121a051ec507e3e1c28b",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T21:41:44+00:00"
+    },
+    {
+      "id": "3b43184c4232e2eb52e4",
+      "title": "Aalborg sikrer sig akkurat vigtig Champions League-sejr i vikartræners debut",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12964119#liveblog-embed",
+      "source": "DR",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T21:38:23+00:00"
+    },
+    {
+      "id": "e3d0afd4f4619a89346d",
+      "title": "Thomas Frank stadig uden Premier League-sejr efter absurd kollaps",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12964064#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T21:31:18+00:00"
+    },
+    {
+      "id": "6b20fa41b07dfdcee7ea",
+      "title": "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'",
+      "summary": "The former Rockstar head writer is developing his own satirical open world adventure.",
+      "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T21:13:12+00:00"
+    },
+    {
+      "id": "e8ed296c45737d4f629e",
+      "title": "Hugh Jackman 'on verge of Norwich City investment'",
+      "summary": "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy.",
+      "url": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T21:12:25+00:00"
+    },
+    {
+      "id": "2d7688c83c48d71fa534",
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T20:42:41+00:00"
+    },
+    {
+      "id": "de6a02d9e2f762f7db52",
+      "title": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
+      "summary": "Extraction will \"still be the fastest way to get rich\" in Marathon after Symbiosis update.",
+      "url": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T20:30:15+00:00"
+    },
+    {
+      "id": "1e5e1d8be475d80c35c3",
+      "title": "FC Midtjylland udnytter usikker FCK-keeper og tager først stik",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12963374#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T20:27:46+00:00"
+    },
+    {
+      "id": "9e8b3425c1b760213178",
+      "title": "Public inquiry call after toxic waste documentary",
+      "summary": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime.",
+      "url": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-02T20:27:07+00:00"
+    },
+    {
+      "id": "5e31236d29deec3f0acd",
+      "title": "The cozy game launches in December are sparse but there are several DLCs for games I already love",
+      "summary": "Honestly, I could stand to spend this month catching up on my backlog anyhow.",
+      "url": "https://www.pcgamer.com/games/new-cozy-games-december-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T20:19:40+00:00"
+    },
     {
       "id": "675289eb7a3665e747ff",
       "title": "Nobelkomitéens leder væltet på grund af tilknytning til kontroversielt selskab",
@@ -21,13 +120,13 @@
       "published": "2026-12-02T19:02:09+00:00"
     },
     {
-      "id": "121a051ec507e3e1c28b",
-      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-      "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T19:01:39+00:00"
+      "id": "fd693983e96cdd183f62",
+      "title": "Brit Awards spotlights next big stars with Critics' Choice nominees",
+      "summary": "Three artists have been shortlisted for the award which showcases up-and-coming talent.",
+      "url": "https://www.bbc.co.uk/news/articles/cvde164y7ypjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T18:51:26+00:00"
     },
     {
       "id": "f42e8362152d31f51fe7",
@@ -79,8 +178,8 @@
       "title": "Trump condemns decision to strip John Wayne's name from California airport",
       "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
       "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
       "published": "2026-12-02T17:59:24+00:00"
     },
     {
