@@ -1,6 +1,12 @@
 name: Update Batta news
 
 on:
+  push:
+    branches: ["main"]
+    paths:
+      - "scripts/fetch_news.py"
+      - "requirements.txt"
+      - ".github/workflows/update-news.yml"
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
