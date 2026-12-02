@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10141d">
+  <meta name="description" content="Batta – dit personlige nyhedsoverblik.">
+  <title>Batta – dit nyhedsoverblik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Batta forside"><span class="brand-mark">B</span><span>batta</span></a>
+      <div class="side-label">OVERBLIK</div>
+      <nav class="main-nav" aria-label="Hovedmenu">
+        <button class="nav-link active" data-view="all"><span>◫</span> Forside</button>
+        <button class="nav-link" data-view="latest"><span>◷</span> Seneste</button>
+        <button class="nav-link" data-view="saved"><span>☆</span> Gemte historier</button>
+      </nav>
+      <div class="side-label category-label">DINE KATEGORIER</div>
+      <nav class="category-nav" aria-label="Kategorier">
+        <button class="nav-link" data-category="International politik"><i class="dot purple"></i> International politik</button>
+        <button class="nav-link" data-category="Teknologi og AI"><i class="dot blue"></i> Teknologi og AI</button>
+        <button class="nav-link" data-category="Videnskab"><i class="dot green"></i> Videnskab</button>
+        <button class="nav-link" data-category="Gaming"><i class="dot orange"></i> Gaming</button>
+        <button class="nav-link" data-category="Danmark og samfund"><i class="dot red"></i> Danmark og samfund</button>
+        <button class="nav-link" data-category="Kultur og filosofi"><i class="dot pink"></i> Kultur og filosofi</button>
+        <button class="nav-link" data-category="Historie og arkæologi"><i class="dot gold"></i> Historie og arkæologi</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span>Nyhedsoversigt</span><span class="version">BETA</span></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Åbn menu">☰</button>
+        <div class="breadcrumb">BATTA <span>/</span> <strong id="crumb">Forside</strong></div>
+        <div class="top-actions">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Søg i nyheder..." aria-label="Søg i nyheder"></label>
+          <button class="icon-button" id="refreshButton" title="Opdater nyheder" aria-label="Opdater">↻</button>
+        </div>
+      </header>
+
+      <section class="welcome">
+        <div><div class="eyebrow"><span class="live-pulse"></span> DIT PERSONLIGE NYHEDSOVERBLIK</div><h1 id="pageTitle">Overblik over verden<span>.</span></h1><p id="pageSubtitle">De historier, der betyder noget for dig – samlet ét sted.</p></div>
+        <div class="date-card"><span class="date-label">I DAG</span><strong id="todayDate">—</strong><span class="updated" id="updatedAt">Afventer første opdatering</span></div>
+      </section>
+
+      <section class="stats-row" aria-label="Nyhedsstatistik">
+        <div class="stat-card"><span class="stat-icon">▤</span><div><strong id="storyCount">—</strong><span>Historier</span></div></div>
+        <div class="stat-card"><span class="stat-icon">◉</span><div><strong id="sourceCount">—</strong><span>Nyhedskilder</span></div></div>
+        <div class="stat-card"><span class="stat-icon">☆</span><div><strong id="savedCount">0</strong><span>Gemte historier</span></div></div>
+      </section>
+
+      <section class="section-heading"><div><div class="eyebrow">KURATERET TIL DIG</div><h2 id="sectionTitle">Seneste historier</h2></div><div class="feed-controls"><span id="resultCount"></span><select id="sortSelect" aria-label="Sortering"><option value="newest">Nyeste først</option><option value="oldest">Ældste først</option></select></div></section>
+      <div class="notice" id="notice"><strong>Velkommen til Batta.</strong> Nyhedsindsamlingen er ved at blive sat op. Når den første automatiske opdatering er kørt, vises historierne her.</div>
+      <section class="news-grid" id="newsGrid" aria-live="polite"></section>
+      <footer class="footer"><span>BATTA</span><span>Nyheder fra åbne RSS-kilder. Læs altid originalkilden.</span><a href="https://github.com/haydarmaanaki-stack/Batta" target="_blank" rel="noopener">Projekt på GitHub ↗</a></footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
