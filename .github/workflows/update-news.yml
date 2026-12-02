@@ -37,5 +37,6 @@ jobs:
             echo "No news changes to commit"
           else
             git commit -m "Update news feed"
+            git pull --rebase origin main
             git push
           fi
