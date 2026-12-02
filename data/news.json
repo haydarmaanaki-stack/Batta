@@ -1,7 +1,69 @@
 {
-  "updated_at": "2026-12-02T22:03:16.601930+00:00",
-  "feeds_ok": 7,
+  "updated_at": "2026-12-02T22:19:36.835278+00:00",
+  "feeds_ok": 10,
+  "feeds_total": 10,
+  "feed_report": [
+    {
+      "source": "DR",
+      "count": 18,
+      "status": "ok"
+    },
+    {
+      "source": "BBC World",
+      "count": 29,
+      "status": "ok"
+    },
+    {
+      "source": "The Guardian World",
+      "count": 35,
+      "status": "ok"
+    },
+    {
+      "source": "BBC Technology",
+      "count": 21,
+      "status": "ok"
+    },
+    {
+      "source": "The Guardian Technology",
+      "count": 32,
+      "status": "ok"
+    },
+    {
+      "source": "Ars Technica",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "source": "BBC Science",
+      "count": 35,
+      "status": "ok"
+    },
+    {
+      "source": "ScienceDaily",
+      "count": 35,
+      "status": "ok"
+    },
+    {
+      "source": "PC Gamer",
+      "count": 35,
+      "status": "ok"
+    },
+    {
+      "source": "Smithsonian History",
+      "count": 20,
+      "status": "ok"
+    }
+  ],
   "articles": [
+    {
+      "id": "358e98d3447f0a590e90",
+      "title": "Our 24 favorite Michael Caine performances",
+      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
+      "url": "https://arstechnica.com/culture/2026/12/our-24-favorite-michael-caine-performances/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T21:59:12+00:00"
+    },
     {
       "id": "56360953246feceec218",
       "title": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season",
@@ -19,6 +81,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-02T21:41:44+00:00"
+    },
+    {
+      "id": "8f47249cbefc4a269df4",
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
+      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T21:41:40+00:00"
     },
     {
       "id": "3b43184c4232e2eb52e4",
@@ -66,6 +137,15 @@
       "published": "2026-12-02T20:42:41+00:00"
     },
     {
+      "id": "9d8f863aee94bf5bc63e",
+      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T20:35:19+00:00"
+    },
+    {
       "id": "de6a02d9e2f762f7db52",
       "title": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
       "summary": "Extraction will \"still be the fastest way to get rich\" in Marathon after Symbiosis update.",
@@ -102,6 +182,24 @@
       "published": "2026-12-02T20:19:40+00:00"
     },
     {
+      "id": "f6e362ba5bbb00f19d03",
+      "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+      "summary": "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’ Business Insider has announced plans to cut approximately 25% of its workforce, marking its third round of job cuts this year amid decreased site traffic and the rise of AI. In an internal memo to staff on Wednesday, CEO Christian Baesler said the publisher, which is owned by German media group Axel Springer, would be making significant organizational changes. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T20:01:10+00:00"
+    },
+    {
+      "id": "44a3e1b00b9f9ad304a3",
+      "title": "EU citizens to face lottery for UK youth mobility scheme visas",
+      "summary": "Cap of 100,000 visas will be divided among member states by population and each country will run a ballot Visas for EU citizens coming to the UK under the youth mobility scheme will be decided by lottery, it has emerged. Under the agreement, struck by Andy Burnham in Brussels in November , the total cap of 100,000 visas will first be divided among member states according to population, and each country will then run a ballot to select candidates. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T20:00:04+00:00"
+    },
+    {
       "id": "675289eb7a3665e747ff",
       "title": "Nobelkomitéens leder væltet på grund af tilknytning til kontroversielt selskab",
       "summary": "",
@@ -111,6 +209,42 @@
       "published": "2026-12-02T19:56:43+00:00"
     },
     {
+      "id": "b824469f42bfa482b1a3",
+      "title": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech",
+      "summary": "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on development Bernie Sanders declared AI to be a “national emergency” on the floor of the US Senate on Wednesday amid mounting fears over the potential effect of the technology’s rapid development. The independent senator – one of the country’s most prominent progressive leaders – called for a pause on advanced AI systems as the industry’s own leaders call for safeguards on development. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T19:37:59+00:00"
+    },
+    {
+      "id": "ace6b6732f4a34e3a1c6",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T19:21:36+00:00"
+    },
+    {
+      "id": "94a083164b73ae21e99d",
+      "title": "Bluebottle forecasting app takes the sting out of trips to the beach",
+      "summary": "Many Australian beachgoers have felt the pain inflicted by the iridescent blue siphonophore. A new tool is helping swimmers avoid the scourge Get our breaking news email , free app or daily news podcast Beachgoers have long been able to monitor conditions at their favoured splashing grounds. Water quality, wind speed, swell: there’s an app for that. Now, researchers have built another platform to help swimmers predict the painful scourge that is the bluebottle. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/bluebottle-watch-app-helping-swimmers-jellyfish-stingers",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T19:18:29+00:00"
+    },
+    {
+      "id": "474940852f5c69aca18a",
+      "title": "Chanel’s love letter to Italy delivers colour, movement – and joy",
+      "summary": "Matthieu Blazy’s playful tribute to Roman culture features farfalle -shaped tweed and cherubic putti frolicking on Italian silks To a soundtrack of high heels click-clacking across a cobbled piazza, Chanel’s show in Rome opened with a voluptuous model in 1950s flicked eyeliner sashaying the catwalk in a bombshell black dress. It was as if Anita Ekberg had walked straight out of the Trevi fountain in Fellini’s La Dolce Vita and on to the catwalk. For this “love letter to Italy”, staged in the marble halls of the Palazzo Farnese, Chanel turned on the charm with playful winks to Roman culture: there was boucle tweed woven in the butterfly shape of farfalle pasta, Sophia Loren cat’s eye sunglasses and cherubic putti frolicking on Italian silks. Chanel is in a happy place. In the two years since Matthieu Blazy took over the house, he has made it stand for joy. On stage at the Royal Albert Hall earlier this week to collect the top prize at the Fashion awards, where he was named designer of the year for his electrifying revival of the house, Blazy hit the familiar beats of his joy-first approach, describing himself as “the happiest man in the room”. His clothes sing with colour and moveme",
+      "url": "https://www.theguardian.com/fashion/2026/dec/02/chanels-love-letter-to-italy-delivers-colour-movement-and-joy",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T19:10:08+00:00"
+    },
+    {
       "id": "58fe92f2dd84419f17b5",
       "title": "Twitch CEO Dan Clancy is stepping down",
       "summary": "The executive says he will keep streaming on the site while exploring issues related to \"the role technology plays in our society and how people connect.\"",
@@ -118,6 +252,24 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T19:02:09+00:00"
+    },
+    {
+      "id": "543f6d528e0617ff134c",
+      "title": "Spain’s far-right Vox faces business lobby pushback over mass deportation plans",
+      "summary": "Main business association chief says immigration is good and ‘orderly regularisation’ vital to ease labour shortages Spain’s far-right Vox party is facing growing pushback over its plans for mass deportations as the head of the country’s business lobby defended immigration as a force for good and said “orderly regularisation” was vital to the labour market. The anti-immigration Vox, which is likely to enter a coalition government with the conservative People’s party (PP) after a breakthrough performance in Sunday’s election, campaigned hard for the mass expulsions of undocumented people as well as some legal residents who depend on social assistance or who are deemed to be “seeking to impose customs, habits or cultures foreign to our way of life”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/spain-vox-pushback-business-lobby-mass-deportation-plans",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T19:01:20+00:00"
+    },
+    {
+      "id": "3879a3ac3f9d3b80bc52",
+      "title": "Australian outback land to become vast wildlife sanctuary after UK-based family’s donation",
+      "summary": "Nonprofit buys Wooleen Station after biggest sum of money given by UK philanthropy for Australian conservation An area of Australian outback larger than Rome is to become a sanctuary for endangered wildlife after a multimillion dollar donation by a UK-based family. Wooleen Station, a nature-rich expanse of 1,289 sq km (498 sq miles) of red sand, rocks, seasonal wetlands and arid grassland in the Murchison bioregion of Western Australia, has been bought by Australian Wildlife Conservancy (AWC) thanks to the biggest ever sum of money given by UK philanthropy towards Australian conservation. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/02/australian-outback-wooleen-station-wildlife-sanctuary-donation",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T19:00:28+00:00"
     },
     {
       "id": "fd693983e96cdd183f62",
@@ -145,6 +297,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-02T18:19:26+00:00"
+    },
+    {
+      "id": "5e05021f478c51856a13",
+      "title": "BBC to launch review of its coverage of Israel-Palestine conflict",
+      "summary": "Corporation says ‘independent’ and ‘thorough’ scrutiny will be applied to its reporting on Israel, Gaza, West Bank and southern Lebanon The BBC board has announced an “independent, impartial, transparent, thorough and balanced” review of the broadcaster’s handling of the Israel-Palestine conflict, as the broadcaster continues to face claims of bias over its coverage. The review, which is the fourth in a series commissioned by the board, will examine content across BBC news and current affairs, as well as programming from the BBC World Service, on the conflict in Israel, Gaza, the occupied West Bank and southern Lebanon. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T18:06:56+00:00"
     },
     {
       "id": "1726c8561cb8bd9f3e41",
@@ -178,8 +339,8 @@
       "title": "Trump condemns decision to strip John Wayne's name from California airport",
       "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
       "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
+      "source": "BBC World",
+      "category": "International politik",
       "published": "2026-12-02T17:59:24+00:00"
     },
     {
@@ -208,6 +369,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-02T17:43:20+00:00"
+    },
+    {
+      "id": "107e8ec352e87d1b23ba",
+      "title": "Coles and Woolworths multi-buy deals can leave shoppers worse off and at risk of exploitation, data shows",
+      "summary": "Exclusive: Multi-buy offers might offer customers ‘illusion of saving’ when in fact they are spending more than when individual items on special, expert says Get our breaking news email , free app or daily news podcast Coles and Woolworths regularly offer thousands of “multi-buy” promotions that can leave Australian shoppers worse off than if they had bought the groceries just weeks or even days earlier, analysis shows. The major supermarkets commonly raise a product’s price before launching a multi-buy special, meaning they become more expensive per item, according to pricing data seen by Guardian Australia. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T17:24:44+00:00"
     },
     {
       "id": "efc919c3af77a28aeaf2",
@@ -255,6 +425,33 @@
       "published": "2026-12-02T17:15:16+00:00"
     },
     {
+      "id": "785c3551bed2cdc32bd7",
+      "title": "German embassy damaged in wave of Russian attacks on Kyiv",
+      "summary": "Drone strike near building comes hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone struck near the entrance to the German embassy in Kyiv, damaging the building, hours after Moscow again called on western diplomats to evacuate the city. The strike came during a wave of Russian attacks on locations across the Ukrainian capital and the neighbouring region that killed at least eight people and injured 34. Six people were killed in a strike on a bus station in the eastern city of Kharkiv earlier on Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T17:12:21+00:00"
+    },
+    {
+      "id": "d99eebc95900c96d4727",
+      "title": "Top Paramount officials and Russia-based mercenary held secret talks during Warner Bros bidding war",
+      "summary": "Exclusive: Skydance outside counsel offered soldier-for-hire up to $100,000 for expenses linked to ‘business transactions that are unconsummated’ Several top Skydance executives discussed business ventures with a mercenary who has admitted to running a targeted assassination mission in the Middle East , according to a Guardian investigation. The discussions began in fall 2025 and lasted for several months, including during a critical time when the company, then known as Paramount Skydance, was bidding for control of Warner Bros. Abraham Golan, a professional mercenary currently based in Moscow, is not a figure one would expect to find dining with the top management of a large publicly traded US entertainment company in the middle of a historic corporate takeover. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/02/paramount-skydance-russia-mercenary",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T17:08:22+00:00"
+    },
+    {
+      "id": "0a4c3f0a4a6fbfb1178d",
+      "title": "How new materials can beat copper for internal chip wiring",
+      "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
+      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T17:05:18+00:00"
+    },
+    {
       "id": "83c8a4f291b3a1a8defd",
       "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
       "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
@@ -262,6 +459,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-02T16:57:18+00:00"
+    },
+    {
+      "id": "4df90c76078fdb0ed32f",
+      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+      "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become the next UN secretary general. Abu Dhabi’s withdrawal from the Quad, a Sudan diplomatic grouping, is designed to show the UAE wants a ceasefire and a rapid transfer to civilian rule. The UAE has been accused of prolonging the Sudan civil war by arming the Rapid Support Forces, a faction accused of numerous war crimes. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T16:56:00+00:00"
     },
     {
       "id": "0a4b900d9397bff61ef3",
@@ -289,6 +495,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T16:38:23+00:00"
+    },
+    {
+      "id": "9332dde5987f832fb269",
+      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+      "summary": "State spent years digging through Amazon's trash to prevent pollution.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T16:32:33+00:00"
     },
     {
       "id": "02854ce150f2b00af8f6",
@@ -345,6 +560,15 @@
       "published": "2026-12-02T16:12:07+00:00"
     },
     {
+      "id": "5f24f8f1e1efd099bbe8",
+      "title": "Iran’s leaders vow to break US naval blockade as government braces for protests",
+      "summary": "Regime nervous about unrest at anniversary of January’s fatal protests amid strait of Hormuz stalemate Iran’s leaders have vowed to break the US naval blockade in the strait of Hormuz as the government braces itself for possible street protests triggered by the anniversary of the 2026 uprising, runaway inflation and a “no war, no peace” stalemate with the US that has left its economy in the vice of sanctions. The Iranian parliament speaker, Mohammad Bagher Ghalibaf, said if Iran’s negotiating demands were not met by the US, it would seek to raise the cost for the US of the blockade its ships have mounted against Iranian oil exports. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T16:12:06+00:00"
+    },
+    {
       "id": "cfddc00e86d9fad3a15c",
       "title": "Two children and police officer killed by man in New Jersey",
       "summary": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
@@ -372,6 +596,15 @@
       "published": "2026-12-02T15:55:56+00:00"
     },
     {
+      "id": "e1f1c80f3239ce41afc1",
+      "title": "Jimmy Kimmel on Trump links to Jensen Huang: ‘Melania herself runs on Nvidia chips’",
+      "summary": "The host discussed the Trump family’s financial links to Nvidia and a White House visit from Azerbaijan’s president On his late-night show on Monday, Jimmy Kimmel addressed the Nvidia scandal, saying: “We are getting new details now about the financial ties between the tech company Nvidia and our Nvidiot of a president.” The Trump family has financial connections to almost a dozen of Nvidia’s datacenters and AI firms, per a recent New York Times report. Continue reading...",
+      "url": "https://www.theguardian.com/culture/2026/dec/02/jimmy-kimmel-recap-trump-jensen-huang",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T15:52:42+00:00"
+    },
+    {
       "id": "1b679e6e05ea95ad82e8",
       "title": "Ex-top civil servant to chair review of BBC coverage of Israeli-Palestinian conflict",
       "summary": "The review is part of a series of regular thematic reviews carried out to monitor editorial standards at the BBC.",
@@ -390,6 +623,15 @@
       "published": "2026-12-02T15:37:09+00:00"
     },
     {
+      "id": "9dbeedcbf257c03492fe",
+      "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+      "summary": "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves against the risk of cyber-attacks and AI-related disruption, a minister has said. Hard on the heels of government warnings to stock up on food and water in case of a disaster, officials are now urging the public to think about how they would access their money if an incident took their bank out of action. Continue reading...",
+      "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T15:27:49+00:00"
+    },
+    {
       "id": "97e293549ced2f8317b9",
       "title": "Razer Huntsman V3 HE Magnetic 8KHz TKL gaming keyboard review",
       "summary": "As speedy as it gets, but rings a touch hollow.",
@@ -406,6 +648,24 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-02T15:20:50+00:00"
+    },
+    {
+      "id": "c5f2036637bf722afd6e",
+      "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
+      "summary": "One of the company’s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company’s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on Monday that it would delay the release of its latest model by at least six weeks to address safety issues. The cryptography breakthrough has contributed to growing public fears that a foundational pillar of modern digital life is cracking, in part fueled by rumors among computer scientists. Over recent months, a series of high-profile cyber-attacks and digital service outages – the causes of which have varied and only sometimes related to AI – have added to a sense that the world is entering a chaotic era for cybersecurity and the safety of personal data. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T15:00:34+00:00"
+    },
+    {
+      "id": "d3c46babb8ad27020504",
+      "title": "The one simple idea that helped the Nintendo Wii revolutionise gaming",
+      "summary": "From motion-controlled tennis and virtual surgery to bizarre party games and a new generation of players, Nintendo’s console changed not only how we played but who felt welcome to join in Twenty years ago, I attended my first (and last) midnight gaming launch, standing in the freezing drizzle outside an Edinburgh Gamestation to pick up a Nintendo Wii. It was a spur-of-the-moment decision: I was 18, and my new university pals and I had been out drinking. We sobered up fast in that queue. I’d already played the thing at a games expo in Leipzig that summer. I was ushered into a small, curtained cubicle at the Nintendo booth and left alone with Wii Sports, probably the best proof-of-concept game ever to launch with any console. I remember the pop of astonishment I felt when my movements were translated into in-game racket swings, the immediate curiosity to learn how it was doing that. When I got home, I immediately called my parents to tell them about it. I had correctly deduced that this might be the first console that they could easily enjoy playing with me. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/02/pushing-buttons-nintendo-wii-revolutionise-gaming",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T15:00:33+00:00"
     },
     {
       "id": "3a4de7e2a0822ae590d8",
@@ -444,6 +704,15 @@
       "published": "2026-12-02T14:23:52+00:00"
     },
     {
+      "id": "2d17e623a30563cba82c",
+      "title": "Did Anthropic just break encryption? – podcast",
+      "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecurity in practice, Ian Sample speaks to Chris Peikert, professor of computer science and engineering at the University of Michigan Clip: GB News What is Anthropic’s encryption breakthrough and how will it affect data security? Continue reading...",
+      "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T14:18:23+00:00"
+    },
+    {
       "id": "ad542cf6e000655c4b72",
       "title": "Finally some CPU action: Intel drops Core Ultra Series 4 teaser for Nova Lake CPUs – more to come at CES '27",
       "summary": "Dare I say I'm a little excited to see what Intel's been cooking up?",
@@ -460,6 +729,33 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-02T14:03:52+00:00"
+    },
+    {
+      "id": "c50385de4d96e5bab0df",
+      "title": "Professor says West Point fired him for challenging climate science censorship",
+      "summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T14:01:21+00:00"
+    },
+    {
+      "id": "24962e7a8d7f0489b680",
+      "title": "Olivia was raped by fellow soldiers. A new inquiry will examine why military sexual violence is ‘systemic’",
+      "summary": "Use of technology to perpetrate violence in the defence force will feature in inquiry led by former senator Natasha Stott Despoja Get our breaking news email , free app or daily news podcast Olivia was at a work function at an army base on the night two fellow soldiers raped her at the nearby barracks. Her drink had been topped up repeatedly over the course of the night. The then-lance corporal, who is still serving in the Australian Defence Force (ADF) and whose real name Guardian Australia has agreed not to use, was on a training course. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/olivia-was-raped-by-fellow-soldiers-a-new-inquiry-will-examine-why-military-sexual-violence-is-systemic-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T14:00:34+00:00"
+    },
+    {
+      "id": "98f99f765e29da1b21c8",
+      "title": "Victoria’s election broke the two-party system – and it’s making the count more complex than ever",
+      "summary": "Voters’ shift away from major parties leads to fewer seats where Labor and the Coalition are the final two candidates Victorian election results: live votes tracker, map and seat counts Booth-by-booth: see how the Victorian election was won and lost with this detailed map Full Story podcast: Victorian Greens leader Ellen Sandell on the ‘very big fight’ to come The Coalition may have triumphed in Victoria’s 2026 state election but minor-party and independent candidates reached the final two in almost half of the electorates. The decline of the vote for the two major parties has made counting the vote “more complex than ever before”, the Victorian electoral commissioner said on Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/news/2026/dec/03/vic-election-two-party-system-complex-vote-count-results",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T14:00:33+00:00"
     },
     {
       "id": "7e95694e01373d6d8252",
@@ -494,7 +790,7 @@
       "summary": "",
       "url": "https://www.dr.dk/nyheder/seneste/frankrig-og-holland-enige-om-nyt-forsvarssamarbejde",
       "source": "DR",
-      "category": "International politik",
+      "category": "Danmark og samfund",
       "published": "2026-12-02T13:22:02+00:00"
     },
     {
@@ -525,6 +821,15 @@
       "published": "2026-12-02T13:10:16+00:00"
     },
     {
+      "id": "a175a45f2ee36ad94b81",
+      "title": "You can now hail a robotaxi through Uber in Las Vegas",
+      "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+      "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T13:00:22+00:00"
+    },
+    {
       "id": "ccbbdecc8bc44fb1dd9e",
       "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
       "summary": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
@@ -532,6 +837,33 @@
       "source": "BBC Culture",
       "category": "Kultur og filosofi",
       "published": "2026-12-02T12:59:18+00:00"
+    },
+    {
+      "id": "3c8a704e8448bb6c6170",
+      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+      "summary": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photography create the extraordinary illusion of an eye that is half celestial and half terrestrial.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T12:58:22+00:00"
+    },
+    {
+      "id": "2d4657f1cc86a063925e",
+      "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+      "summary": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rare opportunity to test and calibrate all nine of the spacecraft’s scientific instruments.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T12:40:02+00:00"
+    },
+    {
+      "id": "cc6d3bb45d7f96e514f1",
+      "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+      "summary": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others The head of the UN relief agency for Palestinians sacked 70 employees in Gaza because he believed they were on an Israeli hitlist and their presence could endanger other staff and civilians. The UN Relief and Works Agency’s acting commissioner general, Christian Saunders, said he had no choice but to dismiss the workers, not because there was evidence to support the Israeli claims but because there was strong reason to believe they would be targeted by Israel. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T12:30:34+00:00"
     },
     {
       "id": "cdf50ff4149580d9e0f3",
@@ -543,6 +875,24 @@
       "published": "2026-12-02T12:26:33+00:00"
     },
     {
+      "id": "184617273ee55002854a",
+      "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+      "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T12:25:20+00:00"
+    },
+    {
+      "id": "501e3ad7c2d860a83a00",
+      "title": "We finally got inside a datacentre. Here’s what’s happening – video",
+      "summary": "John Harris and John Domokos go even deeper into the political war over datacentres. They spend time with the pressure group that wants to call time on the&nbsp;ever-growing number in Slough, Britain's&nbsp;datacentre capital – and manage to actually get inside one, among the gleaming modernity of Docklands, in east London. They then return to Scotland, for the country's first national anti-datacentre protest. 'It's a fight we can't afford to lose,' says one marcher. But is that exactly what's about to happen? This is the second of a two-parter on datacentres. Watch the first episode here. Continue reading...",
+      "url": "https://www.theguardian.com/commentisfree/video/2026/dec/02/we-finally-got-inside-a-datacentre-heres-whats-happening-video",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T12:22:57+00:00"
+    },
+    {
       "id": "a88173649e4ea24f9c89",
       "title": "Why a campaign for children to pray at dawn is dividing Algeria",
       "summary": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
@@ -552,6 +902,15 @@
       "published": "2026-12-02T12:19:47+00:00"
     },
     {
+      "id": "2d2fdad337eb2de6fb92",
+      "title": "Ultra-processed foods may change your brain in just two weeks",
+      "summary": "Just two weeks of eating ultraprocessed foods may alter how young adults’ brains respond to rewarding foods. Researchers found changes in a brain region involved in reward and self-control among participants aged 18 to 21, who also ate more even when they weren't hungry. These effects were not observed in slightly older adults, despite the brain continuing to mature well into the 20s.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T12:13:08+00:00"
+    },
+    {
       "id": "aaf0ad082491bc75b031",
       "title": "Apple Studio Display XDR monitor review",
       "summary": "Apple’s most expensive screen has everything you need... as long as you’re using a Mac.",
@@ -559,6 +918,24 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T12:08:46+00:00"
+    },
+    {
+      "id": "d832e4bfa4fb1034ee71",
+      "title": "Do adults need a measles booster vaccine? It's complicated.",
+      "summary": "The quick guide for protecting yourself against measles now that it's back",
+      "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T12:00:02+00:00"
+    },
+    {
+      "id": "94ceea04ca2f79075c93",
+      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T11:57:59+00:00"
     },
     {
       "id": "9c645ade50e3de9a3e17",
@@ -572,7 +949,7 @@
     {
       "id": "df960713a3058a4d7c73",
       "title": "Rejsende kan igen forvente lange køer i Københavns Lufthavn",
-      "summary": "Siden den 8. oktober har der været flere episoder i lufthavnen, hvor passagerer har måttet vente ekstra længe for at komme i gennem sikkerhedskontrollen.",
+      "summary": "Siden den 8. oktober har der været flere episoder i lufthavnen, hvor passagerer har måttet vente ekstra længe for at komme i gennem sikkerhedskontrollen.",
       "url": "https://www.dr.dk/nyheder/seneste/rejsende-kan-se-frem-til-lange-koeer-i-koebenhavns-lufthavn",
       "source": "DR",
       "category": "Danmark og samfund",
@@ -604,6 +981,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-02T11:26:40+00:00"
+    },
+    {
+      "id": "f229be272defe1de9fb8",
+      "title": "Earth’s soil is worth $325 trillion, but we’re treating it like dirt",
+      "summary": "Earth’s soil is a vast, interconnected planetary system worth an estimated $325 trillion, yet it lacks the international protections given to the oceans and atmosphere. Scientists are pushing for a landmark global treaty to protect this overlooked resource as widespread degradation threatens ecosystems, food security, and the global economy.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014718.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T11:24:43+00:00"
     },
     {
       "id": "8cf02b1adfb037648f24",
@@ -642,6 +1028,15 @@
       "published": "2026-12-02T10:58:38+00:00"
     },
     {
+      "id": "241862db4d7afb27e4a5",
+      "title": "A common vitamin could help fight fatty liver disease at its roots",
+      "summary": "Researchers have identified a hidden genetic driver of fatty liver disease and discovered that a familiar vitamin may help counteract it. A small RNA molecule called miR-93 disrupts healthy liver metabolism, triggering fat accumulation, inflammation, and scarring. After screening 150 FDA-approved drugs, scientists found that niacin (vitamin B3) was the most effective at suppressing this molecule.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T10:58:12+00:00"
+    },
+    {
       "id": "d9a45e1bbe361f805044",
       "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
       "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
@@ -649,6 +1044,24 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-02T10:18:44+00:00"
+    },
+    {
+      "id": "2b3e2baf402ecc2f01de",
+      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
+      "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardian’s website on 7 December . Sign up here to be emailed a link when the film is live Continue reading...",
+      "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T10:00:58+00:00"
+    },
+    {
+      "id": "bead0d88080bf35ee646",
+      "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
+      "summary": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December . The film, which features anonymous accounts by soldiers and military insiders, is named after an acronym euphemistically used by Israel’s military to indicate the number of civilians that it expects will be killed in an airstrike. NAZA is in cinemas worldwide and will screen for free on the Guardian’s website on 7 December. Sign up here to be emailed a link when the film is live Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T10:00:29+00:00"
     },
     {
       "id": "f87c55ddab5bd833e1e9",
@@ -664,9 +1077,18 @@
       "title": "Ugandan music legend Jose Chameleone dies aged 47",
       "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
       "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
+      "source": "BBC World",
+      "category": "International politik",
       "published": "2026-12-02T09:25:26+00:00"
+    },
+    {
+      "id": "1b883998ddb152446c23",
+      "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
+      "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health and gene activity, raising fresh questions about the sweetener’s safety.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T09:02:11+00:00"
     },
     {
       "id": "66b2848f958f903cd29e",
@@ -723,6 +1145,33 @@
       "published": "2026-12-02T07:15:18+00:00"
     },
     {
+      "id": "9f8f41d5217f6e906daf",
+      "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+      "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department for Work and Pensions’ IT systems over the weekend seemed to have rattled the British prime ministerand he was talking with urgency about preventing “potentially significant consequences for harm”. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T07:00:26+00:00"
+    },
+    {
+      "id": "3d9edaffafbb48638fd3",
+      "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+      "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week. It is the first time La Scala has dispensed with blackface in the title role of the opera since it debuted at the theatre in 1887. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T07:00:25+00:00"
+    },
+    {
+      "id": "933b510cab247ed2f357",
+      "title": "EVs outsell petrol cars in EU over a full year for the first time",
+      "summary": "Analysts hail milestone in shift to cleaner vehicles as EV sales reach record market shares in 49 countries Electric cars have outsold petrol cars in the EU for a full year for the first time, in what analysts have called a milestone in the global shift to cleaner vehicles. Battery electric vehicles (BEVs) rose to 23% of new car registrations in the EU in the 12 months to October 2026, while petrol cars fell to 22%, according to Ember, an energy thinktank. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T07:00:23+00:00"
+    },
+    {
       "id": "bbfe1634bbbac34bafdf",
       "title": "Håndboldstjernen Emil Nielsen er den første finalist til stor pris",
       "summary": "",
@@ -732,6 +1181,15 @@
       "published": "2026-12-02T06:39:51+00:00"
     },
     {
+      "id": "66bfafe35a09f1b48faf",
+      "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
+      "summary": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader. The two men, three decades apart in age but joined by communist ideologies and a diplomatic alliance, greeted each other warmly as a military band provided a triumphant soundtrack on Tuesday. A choir of children dressed in matching red and black uniforms sang songs about welcoming and friendship, bobbing from side to side in perfect unison. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T06:28:52+00:00"
+    },
+    {
       "id": "94c74f3b1c72f2042177",
       "title": "Woman speaks out for first time on alleged 2006 sexual assault by Russell Brand",
       "summary": "Alexis, not her real name, says Brand sexually assaulted her shortly after meeting at a comedy club in 2006.",
@@ -739,6 +1197,15 @@
       "source": "BBC Culture",
       "category": "Kultur og filosofi",
       "published": "2026-12-02T06:08:02+00:00"
+    },
+    {
+      "id": "d04456a6f4c5278d77ff",
+      "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+      "summary": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths Thousands of patients in England are to be offered a world-first AI test that can predict the risk of heart attacks a decade in advance. Guidance published on Wednesday by the National Institute for Health and Care Excellence (Nice) recommends the use of the AI tool, CaRi-Heart, for everyone who undergoes a cardiac CT scan after experiencing chest pain. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T06:00:25+00:00"
     },
     {
       "id": "c601ecbf7dc5212ca007",
@@ -777,6 +1244,42 @@
       "published": "2026-12-02T04:40:45+00:00"
     },
     {
+      "id": "0de091ead8469feaf1b5",
+      "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
+      "summary": "A break in the clouds gave NASA’s Landsat 9 satellite a remarkable view of Russia’s highly active Shivelyuch volcano and its enormous summit caldera. The volcano’s unstable lava domes can unleash scorching avalanches of ash and rock, while powerful eruptions can disrupt air travel thousands of miles away.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T04:37:55+00:00"
+    },
+    {
+      "id": "85025768ac1bd7b71c22",
+      "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+      "summary": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, after a decades-long pursuit by Bougainville to secede Papua New Guinea’s parliament has knocked back Bougainville’s bid for independence, refusing to ratify a referendum in which residents of the outlying islands overwhelmingly voted to secede. Bougainville, home to about 300,000 people who are culturally and ethnically distinct from the rest of the PNG archipelago, voted 97.7% for independence in a 2019 referendum. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T04:11:43+00:00"
+    },
+    {
+      "id": "a0d6d69e479ceb378085",
+      "title": "This common treatment for achilles tendon pain is no better than a placebo",
+      "summary": "A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment after one year. Although corticosteroid injections provided some short-term relief, the benefits did not last.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T03:55:12+00:00"
+    },
+    {
+      "id": "a3bdda827fa2cc403842",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T03:25:23+00:00"
+    },
+    {
       "id": "1617da4041a36ee684f2",
       "title": "Katie Razzall: Channel 4's U-turn on Edwards documentary was late and damaging",
       "summary": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
@@ -793,6 +1296,24 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T03:23:38+00:00"
+    },
+    {
+      "id": "f6dabbebb55791ea7286",
+      "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+      "summary": "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class-action lawsuit from parents of school-aged children and lawmakers calling for an investigation of the company. Parents from eight states filed a lawsuit on Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to “eliminate” Google’s Gemini AI technology from its education products. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T02:38:36+00:00"
+    },
+    {
+      "id": "ef2504a2ac963d71e5f0",
+      "title": "Scientists create an “invisibility cloak” that could transform diabetes treatment",
+      "summary": "Scientists have developed an ultrathin “invisibility cloak” inspired by human egg cells that protects transplanted insulin-producing cells from immune attacks. The technology kept most treated diabetic mice diabetes-free for over 100 days without continuous immunosuppression, offering a promising new direction for diabetes treatment.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014310.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T02:02:51+00:00"
     },
     {
       "id": "9d087fc175d81f0d82b9",
@@ -822,6 +1343,15 @@
       "published": "2026-12-02T01:15:13+00:00"
     },
     {
+      "id": "bfcf41b63f4beaab4fa1",
+      "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+      "summary": "Allegations Nvidia’s chips have been continually diverted to China have rocked the AI industry and sent global stock markets reeling On Tuesday Jensen Huang, the CEO of Nvidia, testified before US lawmakers over allegations that his firm’s advanced computing chips were diverted to China in violation of US law. The grilling follows revelations that Huang may have been the target of a Chinese espionage operation, which exploited his affair with a suspected intelligence asset, Alice Huang (no relation). Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T00:50:46+00:00"
+    },
+    {
       "id": "d14b20c7af53ad46412e",
       "title": "Could hackers take control of your car?",
       "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
@@ -829,6 +1359,15 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-02T00:49:42+00:00"
+    },
+    {
+      "id": "a7b6e874194b2fdabb59",
+      "title": "A hidden cost of weight-loss drugs may have a surprisingly simple solution",
+      "summary": "Combining the popular weight-loss drug tirzepatide with resistance training can significantly reduce lean tissue loss while actually increasing muscle strength. The landmark study suggests that lifting weights could be key to unlocking healthier, more functional weight loss.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-02T00:31:53+00:00"
     },
     {
       "id": "c5a9678e0f1ddcf07171",
@@ -858,6 +1397,15 @@
       "published": "2026-12-02T00:14:18+00:00"
     },
     {
+      "id": "acc3831f20fdf639fd95",
+      "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
+      "summary": "The FAA head flagged a tech issue without committing to a better process.",
+      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T22:51:08+00:00"
+    },
+    {
       "id": "33f0c6feefd295ab9774",
       "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
       "summary": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
@@ -865,6 +1413,24 @@
       "source": "BBC Culture",
       "category": "Kultur og filosofi",
       "published": "2026-12-01T21:40:26+00:00"
+    },
+    {
+      "id": "f1908e986cbef632c850",
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T21:21:33+00:00"
+    },
+    {
+      "id": "778fec8f063f029a240b",
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T21:10:04+00:00"
     },
     {
       "id": "f8ca65a3bdf32922b0b7",
@@ -876,13 +1442,13 @@
       "published": "2026-12-01T21:05:39+00:00"
     },
     {
-      "id": "4808b42aaf2604f83aee",
-      "title": "Tech Life",
-      "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
+      "id": "b07c48aa63ddb355810c",
+      "title": "Making cement in seconds just needs a really big microwave",
+      "summary": "Approach can also recycle material from ground-up concrete.",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "source": "Ars Technica",
       "category": "Teknologi og AI",
-      "published": "2026-12-01T20:30:00+00:00"
+      "published": "2026-12-01T21:01:18+00:00"
     },
     {
       "id": "ea3953eb0526513cf565",
@@ -912,6 +1478,15 @@
       "published": "2026-12-01T19:43:01+00:00"
     },
     {
+      "id": "47caaf12ea237bb7acd1",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T19:17:08+00:00"
+    },
+    {
       "id": "0028670bfb028052317f",
       "title": "Inside a West Bank church set on fire by Israeli extremists",
       "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
@@ -930,6 +1505,24 @@
       "published": "2026-12-01T19:01:52+00:00"
     },
     {
+      "id": "9b8681924b3df28cd08f",
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "summary": "New features are rolling out on Android starting today.",
+      "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T19:00:41+00:00"
+    },
+    {
+      "id": "e3479bf0d32351ee88cb",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T18:40:54+00:00"
+    },
+    {
       "id": "9b5d5fb7f823d2ad0396",
       "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
       "summary": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
@@ -937,6 +1530,15 @@
       "source": "BBC Culture",
       "category": "Kultur og filosofi",
       "published": "2026-12-01T18:32:36+00:00"
+    },
+    {
+      "id": "e2de359a295fed0b35da",
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
+      "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T18:30:04+00:00"
     },
     {
       "id": "d088d985637febd434fa",
@@ -984,6 +1586,24 @@
       "published": "2026-12-01T18:12:41+00:00"
     },
     {
+      "id": "ca6e96fc737c80857e91",
+      "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+      "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome OpenAI’s frontier model has cracked the most difficult cyber-challenge ever set by the UK’s AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set. In the latest leap forward in AI’s capacity to mount sophisticated attacks, GPT-6.2 Astra solved the problem by coming up with original and experimental hacking tactics in a way never seen before in the government body’s testing. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T18:07:21+00:00"
+    },
+    {
+      "id": "79a37fa650fa7de2fac9",
+      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+      "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+      "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T18:07:21+00:00"
+    },
+    {
       "id": "af45e20e047ebc33faa9",
       "title": "Sir Michael Caine: A life in pictures",
       "summary": "A look back at the life of the veteran award-winning British star who has died at the age of 93.",
@@ -1002,6 +1622,15 @@
       "published": "2026-12-01T17:33:28+00:00"
     },
     {
+      "id": "86d6649fa3eca1c40b80",
+      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+      "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+      "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T17:32:56+00:00"
+    },
+    {
       "id": "bd393f09fc401e9085ce",
       "title": "Just 4 months after putting its first Payday game on Fortnite, Starbreeze releases a sequel that looks like basically the same thing with a '2' added to it",
       "summary": "\"This is how we grow Payday.\"",
@@ -1009,6 +1638,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-01T17:27:48+00:00"
+    },
+    {
+      "id": "587130d356cb5c308d66",
+      "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
+      "summary": "Mayor forced to remove displays as prosecutors investigate ‘incompatibility’ between cost and appearance of ornaments Public prosecutors in São Paulo have launched an investigation after residents woke up to find Latin America’s largest city had been decked out in Christmas decorations so unsightly the mayor was forced to order their removal. There was a public outcry last week when São Paulo’s main boulevard, Paulista Avenue, and parts of its historic centre were found to be covered in crudely fashioned festive trimmings that brought little Christmas cheer. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-01T17:18:09+00:00"
     },
     {
       "id": "aca801957e217dd13003",
@@ -1083,6 +1721,15 @@
       "published": "2026-12-01T15:19:04+00:00"
     },
     {
+      "id": "bc2cfe2027d34e06e1bb",
+      "title": "Is accountability coming for Trump administration's war on science?",
+      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+      "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T15:14:44+00:00"
+    },
+    {
       "id": "9e695130c418ec2bce19",
       "title": "Skyblivion gets a delay-by-another-name as it announces it's 'officially locked in a release date' for 2027",
       "summary": "Hey, I'm still excited.",
@@ -1099,6 +1746,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-01T15:12:27+00:00"
+    },
+    {
+      "id": "7d64e5d1ea5b46604367",
+      "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+      "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’ Xi Jinping and Kim Jong-un have held talks in Beijing, hours after the North Korean leader arrived in China’s capital on a surprise state visit that reflects his deepening relationship with China. Kim arrived on his bulletproof train at about 2pm local time (0600 GMT), having departed Pyongyang on Monday evening. An image released by North Korea’s official news agency, KCNA, showed Kim, accompanied by his wife, Ri Sol-ju, apparently chatting to his foreign minister, Choe Son-hui, in front of his train. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-01T14:50:35+00:00"
     },
     {
       "id": "26ff19426b6f6a45fa97",
@@ -1128,6 +1784,51 @@
       "published": "2026-12-01T13:52:14+00:00"
     },
     {
+      "id": "7510f5571aa6b2a04502",
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-01T13:26:31+00:00"
+    },
+    {
+      "id": "e72541368f49ea68a4c0",
+      "title": "India’s lower house passes divisive bill to increase number of MPs and redraw political map",
+      "summary": "Narendra Modi’s government narrowly wins vote at second attempt as several opposition parties switch sides India’s parliament has voted to pass a divisive bill that will expand the number of MPs by 50% and redraw electoral boundaries, after Narendra Modi’s government failed in a previous attempt to get delimitation approved over fears of gerrymandering. In a highly consequential victory for the Modi government, it narrowly won the vote to pass a package of three bills that will allow for a redrawing of India’s electoral map, after several opposition parties switched loyalties and gave their support. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-01T13:26:17+00:00"
+    },
+    {
+      "id": "5ea476a68634c573d795",
+      "title": "‘All the pieces came together’: how Uruguay came to lead Latin America’s electric car boom",
+      "summary": "Even with a struggling economy and no auto industry, seven in 10 new cars in the country are electric. Green energy policies, tax breaks and a global oil shock made the sums add up Every week, Juan Pablo Gagliardi, 41, has to search for a free public charger, often waiting in line near his flat in Montevideo. Despite having few charging stations near his home, he recently bought his first electric car, as he could buy a far more modern electric vehicle than a petrol or diesel car with the same money. Ana Giménez, 40, bought her EV in July, after 10 years of owning petrol cars. Rising fuel prices decided it: what she once spent at the pump matches her monthly loan instalment for the new car. She also relies on public chargers, but she expects to move to a house soon, when her savings will grow. For her mostly urban driving, she says her EV’s range is enough. Continue reading...",
+      "url": "https://www.theguardian.com/global-development/2026/dec/01/uruguay-green-energy-ev-car-boom-industry-latin-america",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T13:00:01+00:00"
+    },
+    {
+      "id": "94a1d3f2c1d86081e45f",
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-01T12:56:20+00:00"
+    },
+    {
+      "id": "e0abffa86c949e585a3c",
+      "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+      "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking. The material resists the rapid spread of cracks, allowing it to deform rather than suddenly shatter.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-01T12:42:15+00:00"
+    },
+    {
       "id": "eb4b15f7cb16712f5cc8",
       "title": "QR codes on some Xerox printers redirect to a porn site, Xerox understandably switching them out",
       "summary": "Thoughts and prayers to those who tried to access support for Xerox printers on their work accounts.",
@@ -1137,6 +1838,15 @@
       "published": "2026-12-01T12:28:09+00:00"
     },
     {
+      "id": "ef1f8ac421511ef3ec72",
+      "title": "A tiny electronic device that learns like the brain could transform AI",
+      "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-01T12:25:47+00:00"
+    },
+    {
       "id": "2f28c82b4177ee1afbae",
       "title": "Shoppers and staff rescued from flooded retail park",
       "summary": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
@@ -1144,6 +1854,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-01T12:08:11+00:00"
+    },
+    {
+      "id": "e2dbb05a99b14eb34030",
+      "title": "Turmeric supplements may not relieve arthritis pain after all",
+      "summary": "Turmeric supplements may offer far less relief from knee osteoarthritis pain than previously believed, according to a new Cochrane review. Researchers also uncovered concerns about the trustworthiness of several clinical trials, raising questions about earlier claims of turmeric’s effectiveness.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-01T12:01:33+00:00"
     },
     {
       "id": "1896c43c91d30ef06e17",
@@ -1191,6 +1910,15 @@
       "published": "2026-12-01T10:56:33+00:00"
     },
     {
+      "id": "2f1c76599bf6a52ed79f",
+      "title": "Why some keto diets fuel inflammation instead of fighting it",
+      "summary": "Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation, while other types of fat tend to suppress it. The findings could resolve a longstanding mystery surrounding the conflicting health benefits and risks of ketogenic diets.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193110.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-01T10:46:09+00:00"
+    },
+    {
       "id": "7597a6bf36f05f67fd0a",
       "title": "How Nvidia became a money-making machine worth trillions",
       "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
@@ -1200,6 +1928,15 @@
       "published": "2026-12-01T10:22:28+00:00"
     },
     {
+      "id": "24d48685c2d62d934ae7",
+      "title": "Scientists discover how Viagra may help stop cancer from spreading",
+      "summary": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with statins may enhance this effect, with medical records revealing promising links to improved cancer survival.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-01T10:21:03+00:00"
+    },
+    {
       "id": "f7b72fdc559fb7776b2f",
       "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
       "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
@@ -1207,6 +1944,15 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-01T08:40:34+00:00"
+    },
+    {
+      "id": "6a5456602c0f3b073a69",
+      "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
+      "summary": "An acrid haze has enveloped Delhi and for those who can afford it, there are ways to mitigate its effects. But this is an emergency that authorities have repeatedly failed to address • Don’t get This is India delivered to your inbox? Sign up here Every year, pollution season arrives in Delhi like clockwork, just before Diwali. An acrid haze envelops the city, as if a Mordor-esque filter has been laid over the sky. Emergency measures (the Graded Response Action Plan, or Grap in technocratic-speak) are imposed: construction sites are shut, coal-based tandoors are banned, the use of diesel generators is curbed, schools move online. Those who can escape the dystopian smog leave until visibility improves. The rest have no choice but to carry on. What is in reality a public health emergency for the nation’s capital has somehow become a fait accompli – its 23 million residents have simply adjusted to it as the new normal. Tackling the problem requires sustained long-term interventions across sectors and jurisdictions, and the benefits are unlikely to be felt immediately. Perhaps that is why it does not appear to be a priority for authorities, which have found it easier to manage the annua",
+      "url": "https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-01T07:30:16+00:00"
     },
     {
       "id": "09b79c8e98ee397fb4b2",
@@ -1227,6 +1973,87 @@
       "published": "2026-12-01T06:22:38+00:00"
     },
     {
+      "id": "a07e680c0d33cf4e4ef7",
+      "title": "Massive study of 8.8 million people links ultra-processed foods to eight major health risks",
+      "summary": "A massive analysis involving more than 8.8 million people has uncovered troubling links between ultra-processed foods and eight major health outcomes, including cancer, heart disease, diabetes, and premature death. The more people consumed, the greater their health risks, with every additional 100 grams per day linked to a 14% increase in cardiovascular risk.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-01T04:32:25+00:00"
+    },
+    {
+      "id": "99b996f9bbeba2e3b78c",
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-01T03:19:08+00:00"
+    },
+    {
+      "id": "54d47b81ccbeab6c77fa",
+      "title": "Ancient skulls challenge decades of thinking about human evolution",
+      "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping humanity.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-01T01:32:12+00:00"
+    },
+    {
+      "id": "c5aafb5b8eabdb92ac64",
+      "title": "Revolutionary multi-organ chip reveals how cancer spreads through the human body",
+      "summary": "Scientists at Columbia University have developed a groundbreaking multi-organ chip that recreates how cancer spreads through the bloodstream and invades distant organs. Using miniature human bone and lung tissues connected by a simulated circulatory system, the researchers observed how breast cancer cells cross blood vessel barriers, infiltrate healthy tissues, and establish themselves in new locations.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193137.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-01T00:56:43+00:00"
+    },
+    {
+      "id": "3d569974a982f76fe563",
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain’s remarkable energy efficiency to develop more sustainable AI systems.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-01T00:06:49+00:00"
+    },
+    {
+      "id": "bf1e3bfd1954fd7f381c",
+      "title": "One of the most widely used food additives may trigger gut inflammation",
+      "summary": "A common food additive found in countless everyday products may have a troubling effect on gut health. Scientists discovered that prolonged xanthan gum consumption in rats triggered colon inflammation, disrupted gut bacteria, and weakened the intestine’s protective barrier. The findings may help explain previous cases of severe intestinal disease in premature infants exposed to the thickener.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-11-30T23:22:26+00:00"
+    },
+    {
+      "id": "3f639ac4eccf4c3c9d47",
+      "title": "The 300 very best Cyber Monday deals ending tonight – vetted by Guardian US",
+      "summary": "Editor’s update: Cyber Monday is over. See 150+ Cyber Monday deals you can still snag for the best remaining deals Over Black Friday weekend, our editors and product reviewers vetted an endless sea of deals to help you save on holiday gifts , TV streaming , winter gear , household supplies , plastic-free kitchen gear and much more . Cyber Monday brings its own raft of sales, and while some will inevitably get extended (like Black Friday, it is more of a vibe than a date), others expire at midnight tonight. Here are the best Cyber Monday sales we recommend on products we’ve personally tested, including reusable silicone lids for the kitchen, table knives your guests will rave about and an indispensable travel neck pillow . Our 2026 ultimate holiday gift guide Gift ideas our readers love Gifts under $50 Gifts under $10 Best low-tech gifts Global gifts for Americans Gifts you can personalize Gifts for perpetually cold people Gifts for a regular dinner party host Gifts for stylish home decorating Gifts for a hard-to-gift person Unique gifts from indie retailers Advent calendars: The ‘Best’ , food , chocolate , coffee , beauty A full list of our gift guides Continue reading...",
+      "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-30T23:04:44+00:00"
+    },
+    {
+      "id": "16e06d7a991d6f93ab0f",
+      "title": "Cyber Monday deals under $20: Bubble blankets, Disney+, Thule packing cubes and more",
+      "summary": "Take advantage of these budget-friendly deals on home, beauty, travel and tech favorites tested by Filter staff Cyber Monday ended. See 150+ Cyber Monday deals you can still snag for the best remaining deals We sifted through hundreds of Cyber Monday sales across every category to find the cheapest – but still worth it – deals. Here are 26 useful things under $20 we would add to cart. We test products here at the Filter US and handpicked these deals. You can learn more about us at the bottom of the list. Products marked ( sold out ) are out of stock or no longer discounted. Our 2026 ultimate holiday gift guide Gift ideas our readers love Gifts under $50 Gifts under $10 Best low-tech gifts Global gifts for Americans Gifts you can personalize Gifts for perpetually cold people Gifts for a regular dinner party host Gifts for stylish home decorating Gifts for a hard-to-gift person Unique gifts from indie retailers Advent calendars: The ‘Best’ , food , chocolate , coffee , beauty A full list of our gift guides Continue reading...",
+      "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-cyber-monday-deals-under-20",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-30T21:42:23+00:00"
+    },
+    {
+      "id": "e1aadddde55eea55e9f7",
+      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+      "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there. In a joint notice issued by the state department and the homeland security department, along with the US trade representative, the Trump administration said American and other foreign companies were at risk for the confiscation of proprietary information and products, punishment for complying with US export laws, and travel disruptions in and out of China for Chinese and foreign executives and workers. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-11-30T21:23:57+00:00"
+    },
+    {
       "id": "4f48e60d610cae3a41dd",
       "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
       "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
@@ -1234,6 +2061,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-11-30T20:30:14+00:00"
+    },
+    {
+      "id": "4dea0115d950a9219898",
+      "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+      "summary": "Opposition leader sets out blueprint for her country’s future after returning from exile Venezuela’s main opposition leader, María Corina Machado, called on millions of fellow citizens to return home as she launched her blueprint for the country’s future. Nearly 8 million people – about a quarter of the population – have abandoned Venezuela over the past decade because of its economic collapse and slide into authoritarian rule. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-11-30T19:51:44+00:00"
     },
     {
       "id": "427efd95d4ebc3f8b79c",
@@ -1254,6 +2090,51 @@
       "published": "2026-11-30T18:23:03+00:00"
     },
     {
+      "id": "421c8f15b3b29a110305",
+      "title": "Meta glasses thief gave himself away by recording his face, Canadian police say",
+      "summary": "Police say they got a ‘clear view’ of a man who allegedly stole smart glasses after he recorded a video of his face Police in Canada say they got a “clear view” of a man whose ploy to swipe a pair of Meta smart glasses went wrong after he accidentally recorded a video of his own face. Authorities say a man walked into an eyewear store in Innisfil, Ontario, earlier in the month and asked staff if he could try on a pair of Ray-Ban Meta glasses. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-11-30T18:21:19+00:00"
+    },
+    {
+      "id": "ac24a07e07e3385607f4",
+      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+      "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump-Kim meeting. Pyongyang’s official Korean Central News Agency said Kim’s trip to China would come “soon”, while China’s state news agency, Xinhua, confirmed a state visit would take place, without giving a date or location within China. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-11-30T15:10:33+00:00"
+    },
+    {
+      "id": "936f91c1d11bfb504e50",
+      "title": "This bullet-stopping metal foam could make cars dramatically safer",
+      "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-11-30T12:45:40+00:00"
+    },
+    {
+      "id": "0c20326478d3159d47e3",
+      "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+      "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientists’ understanding of how we process sound and lead to significant improvements in cochlear implant technology.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-11-30T12:34:53+00:00"
+    },
+    {
+      "id": "b7127b46993c3bb3c341",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-11-30T12:25:06+00:00"
+    },
+    {
       "id": "1f304cd7e9d1c8668419",
       "title": "How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II",
       "summary": "Lorenz Hemicker learned that his paternal grandfather, Ernst, had overseen the digging of the pits where the Nazis and their Latvian collaborators shot the victims of the 1941 Rumbula Massacre",
@@ -1261,6 +2142,33 @@
       "source": "Smithsonian History",
       "category": "Historie og arkæologi",
       "published": "2026-11-30T12:15:00+00:00"
+    },
+    {
+      "id": "b0ad90e7cce435d3bdaf",
+      "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+      "summary": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrupts energy production in muscle cells, while supplementation improves this function in older mice. Even marginally low levels of the vitamin may have broader health consequences than previously thought.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-11-30T11:56:34+00:00"
+    },
+    {
+      "id": "02881e33129719c15c16",
+      "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+      "summary": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while reducing a key marker of kidney damage by 55% compared with a placebo. It works by suppressing a hormone that contributes to high blood pressure and kidney scarring.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-11-30T10:59:10+00:00"
+    },
+    {
+      "id": "8beba986ef5e63c5a13d",
+      "title": "A single injection could help stop osteoarthritis in its tracks",
+      "summary": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes responsible for cartilage destruction, but its levels diminish as the disease advances. In animal experiments, a single gene therapy injection produced long-lasting cartilage protection and pain relief.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-11-30T10:26:24+00:00"
     },
     {
       "id": "9491479373814c2c8e37",
@@ -1272,6 +2180,24 @@
       "published": "2026-11-30T10:17:10+00:00"
     },
     {
+      "id": "537335e67cea00bebdd8",
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “ ghost strikes ” in Africa that is killing civilians with impunity. US Africa command (Africom) is working alongside its Gulf ally to conduct an expansive deadly airstrikes campaign so covert that neither side is willing to share details. A Guardian investigation, however, revealed undeclared UAE strikes from an airbase in northern Somalia, which it shares with the US, have apparently killed civilians . Continue reading...",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-11-30T05:00:30+00:00"
+    },
+    {
+      "id": "fbfae1e8642945a8cf30",
+      "title": "Night owls face a 70% higher risk of early retirement due to poor health",
+      "summary": "Night owls may face a significantly higher risk of being forced into early retirement due to poor health. A 12-year Finnish study found that people who naturally preferred staying up late were 70% more likely to receive a disability pension than morning people. Researchers suspect that disruptions to the body's internal clock, sleep problems, and unhealthy lifestyle habits may contribute to this increased risk.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-11-30T02:54:32+00:00"
+    },
+    {
       "id": "6cc4961c45865af33dee",
       "title": "Flights delayed across US on one of busiest travel days of the year",
       "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
@@ -1279,6 +2205,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-11-30T01:28:40+00:00"
+    },
+    {
+      "id": "3ed2f31fa59372dc27f1",
+      "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+      "summary": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-11-30T01:02:24+00:00"
     },
     {
       "id": "3897b6292c1ee9adf005",
@@ -1299,6 +2234,60 @@
       "published": "2026-11-29T20:01:22+00:00"
     },
     {
+      "id": "1d89d11d9499d8260df3",
+      "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+      "summary": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a small Canadian island that serves as one of North America’s most important stopovers for migratory birds. The tower, proposed by the Chicago-based financial trading firm DRW, would transmit stock market data fractions of a second faster, potentially generating millions of dollars in extra profits for high-frequency traders. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-11-29T15:00:12+00:00"
+    },
+    {
+      "id": "7fe5a12658c19c7c0c6f",
+      "title": "Who will reap the riches of the AI Gilded Age?",
+      "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each. By Bloomberg’s count, there are more than 100 billionaires richer than Amodei – people such as Elon Musk, Jeff Bezos and Bill Gates, who made much of their money in earlier technological disruptions. Nvidia’s Jensen Huang made his fortune in chips. Zara’s Amancio Ortega makes clothes. Rupert Murdoch owns rightwing TV. The heirs of Sam Walton’s Walmart empire made their billions from groceries. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-29T11:00:07+00:00"
+    },
+    {
+      "id": "b69d487173e8c7986b74",
+      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+      "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differences still detectable a week later.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-11-29T09:13:43+00:00"
+    },
+    {
+      "id": "747174c3457a2bba99e7",
+      "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+      "summary": "Many are returning to Leonida’s violent underworld with less spare time and more worries about its family-unfriendly themes After putting his kids to bed last Thursday, Chris Ailey went on a crime spree. He nicked a van and slammed it into a street corner before hopping on a speedboat to collect a shipment of drugs. Though it was a wild night, it was soon time for bed. The school run was in a few hours’ time. The 48-year-old was joined by many other middle-aged gamers coming out of retirement to wreak havoc on Leonida, Grand Theft Auto VI’s fictional take on Florida. As the world has gone wild for Rockstar Games’ latest entry in its flagship franchise, fortysomethings such as Ailey have seemed like ghosts at the online feast: desperate to play but hamstrung by their life commitments. Instead, they are forced to microdose the game after dark, barely plugging through the vast 4K re-enactment of Vice City, a place in which they spent countless hours decades ago when life was simpler (and the city more pixelated), or finding surrogate satisfaction in watching other people’s YouTube adventures. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-29T08:00:03+00:00"
+    },
+    {
+      "id": "0bd289b6012feb84c64d",
+      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+      "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-11-29T04:15:58+00:00"
+    },
+    {
+      "id": "dce7931f642831859d6e",
+      "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+      "summary": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Saturday, witnesses said, as the death toll from bombings mounted in the week after an international court found the state had committed genocide. A strike on a wedding venue in Moe Bye district in the north-east killed about 20 people. Witness video, which AFP was not able to verify independently, showed bloodied victims being taken away for treatment. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-11-28T21:40:35+00:00"
+    },
+    {
       "id": "ba4b048866b0a864076b",
       "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
       "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
@@ -1306,6 +2295,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-11-28T21:24:22+00:00"
+    },
+    {
+      "id": "05e9c2a7e3db19545333",
+      "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+      "summary": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan province of Kunar on Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast appeared to have originated in a neighbouring depot for explosives. Kunar’s culture and information director, Sami ul Haq Bayan, said initial information indicated the blast at the school on the outskirts of the provincial capital, Asadabad, happened due to negligence at the depot storing explosives belonging to mining companies. An investigation into the incident was under way, he said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-11-28T20:40:49+00:00"
     },
     {
       "id": "9f74dc15fd75ee20919b",
@@ -1362,15 +2360,6 @@
       "published": "2026-11-28T01:30:50+00:00"
     },
     {
-      "id": "7e6740d947b0596def9a",
-      "title": "Tech Now",
-      "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-28T01:00:00+00:00"
-    },
-    {
       "id": "9a4793af74c0c73dc9be",
       "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
       "summary": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
@@ -1389,6 +2378,42 @@
       "published": "2026-11-27T19:03:18+00:00"
     },
     {
+      "id": "d9337035990231fec584",
+      "title": "The Com: the global cybercrime network posing a ‘chilling threat’ to children",
+      "summary": "FBI estimates thousands of people identify as members, or recent members, of group linked to indecent images of girls and blackmail It sounds benign: the Com, short for the Community. But crime agencies around the world warn that it is far from that and the young cybercriminals involved are causing havoc and putting children at chilling, sickening risk. Beau-Jack Mensforth was jailed by a UK judge on Friday for his activities as part of the Com. He was one individual operating from his bedroom in north-east England, but there are probably thousands more like him and parents are being urged by police to be aware and to check their children’s devices. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/nov/27/the-com-global-cybercrime-network-posing-chilling-threat-to-children",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-27T17:53:30+00:00"
+    },
+    {
+      "id": "c4623be2985704159927",
+      "title": "It’s the biggest ever month for video games – so why am I playing a title from 2006? | Dominik Diamond",
+      "summary": "While everyone else is giddy over Zelda and GTA, Dominik Diamond finds himself behind the times on a Nintendo Wii I find myself on the wrong side of gaming history this month. I have zero zeitgeist. My takes are as fresh as something found at the rear of the fridge. I haven’t even played Grand Theft Auto VI yet, but we’ll get to that. Worse, all month, the Nintendo sector of the gaming world has been going googly eyed over Zelda. The Ocarina of Time remake seems to have produced more joy than all the puppies in the world. But not for me. I have never liked Zelda. It’s like being a movie reviewer who doesn’t like Disney, or a vegan shark. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/nov/27/legend-zelda-ocarina-of-time-grand-theft-auto-vi-six-dominik-diamond",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-27T14:00:13+00:00"
+    },
+    {
+      "id": "0be5abc59576333010d5",
+      "title": "GTA in Istanbul? Meet the game developers bringing virtual crime chaos to their home cities",
+      "summary": "From Helsinki to Istanbul, independent developers are putting Grand Theft Auto-style action on their home streets, and without billion-dollar budgets. They tell us how they do it Like most kids who shouldn’t have been playing Grand Theft Auto III in 2001, Eamonn Swayah imagined a version of Rockstar Games’ groundbreaking criminal sandbox set in his own back yard. In his case, that was a Manchester council estate, complete with local accents, driving on the left, and plenty of ways to hustle. He didn’t know it, but swapping the game’s facsimile of early 2000s New York City for a different setting was an idea he shared with many watchful game developers. Rockstar’s 3D open world template, it turned out, could be plonked in just about any location, so long as it had people and enough cars to run them over with. After GTA III attracted immense commercial success (and controversy), dozens of copycats and spiritual sequels hit the market throughout the 00s and 2010s. Gamers had a pithy name for them: “GTA clones”. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/nov/27/gta-grand-theft-auto-clones",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-27T10:15:20+00:00"
+    },
+    {
+      "id": "d69a88649a9e22bd375e",
+      "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
+      "summary": "What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscape As a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved staying in his hostel room to produce beats rather than returning to his family house in Lagos, the more frenetic city of his birth. In 2022, one of his beats became popular on TikTok, and a version featuring ad-libbed vocals from a hypeman sent it viral. He was invited to the music video shoot in Lagos and thought his big break had finally come, but when the video was released, he was absent. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-11-27T06:00:56+00:00"
+    },
+    {
       "id": "5c53d90fda3e7a570104",
       "title": "BBC Inside Science",
       "summary": "One of the greatest problems in the history of mathematics has been solved by AI.",
@@ -1398,6 +2423,15 @@
       "published": "2026-11-26T21:00:00+00:00"
     },
     {
+      "id": "0716955a245c7094c76f",
+      "title": "Oxford museum displays seized belongings of Naga freedom fighter Gaidinliu for first time",
+      "summary": "Notebooks, clothes and ritual objects taken by British forces in India in the 1930s go on show at Pitt Rivers Museum In 1932, British forces in north-east India imprisoned a 17-year-old girl called Gaidinliu for leading an uprising against colonial rule. While pursuing the freedom fighter through hills and valleys in the homeland of the Naga people, colonial officers also seized some of her most treasured possessions. They were sent to the University of Oxford’s Pitt Rivers Museum and kept in storage. Now, for the first time, the museum is exhibiting the collection of 27 items, including a basket of Gaidinliu’s notebooks believed to contain her prophetic visions as the leader of a Naga Indigenous religion, clothes, bracelets and amulets. Continue reading...",
+      "url": "https://www.theguardian.com/culture/2026/nov/26/oxford-pitt-rivers-museum-naga-gaidinliu",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-11-26T19:03:47+00:00"
+    },
+    {
       "id": "a234e11d051b30f45817",
       "title": "Fireball steals the show during Thanksgiving drone display in Indiana",
       "summary": "The glowing object was captured on video as holiday-themed drones illuminated the night sky.",
@@ -1405,6 +2439,24 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-11-26T16:18:30+00:00"
+    },
+    {
+      "id": "64197c66139c41ea21d6",
+      "title": "‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record",
+      "summary": "The US and Russia’s candidate for secretary general is on a charm offensive. Can she overcome London’s resistance to her bid? Lana Nusseibeh is in Britain this week, attempting to present herself as a potential future UN secretary general, and shift the focus from her past as a United Arab Emirates diplomat who denied the country’s role in arming a militia accused of war crimes and genocide in Sudan’s four-year civil war. It is a high-risk strategy that involves meeting ministers, MPs, academics and holding a public event with the UN Association. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-11-26T12:37:42+00:00"
+    },
+    {
+      "id": "da9c922ba02a1320e0da",
+      "title": "Dressmaker review – delightful business sim is a cut above",
+      "summary": "PC; Cosy Lives/Free Lives Catering to the exacting whims of a small town preparing for some grand visitors presents absorbing, beautifully designed – and surprisingly thrilling – challenges The small town of Twillford is abuzz with intrigue and excitement. A local duke has died and ladies of a certain standing are determined to make an impression at the funeral. As a newly arrived dressmaker with the only clothing shop in the area, you’re about to get plenty of work. Thus begins this utterly delightful sim game, in which you talk to customers, gather their style preferences and tailor specific outfits just for them. It could be a suitably respectful funeral frock, with just a hint of style to catch the eye of the duke’s wealthy relatives, or perhaps a work outfit for a farmer who loves bright colours. Once you have your brief, you open your sketchbook and draft a pattern using fabric swatches and a pencil to colour in your design. Need something elegant? How about a strapless bodice. An outfit for the office? A pencil skirt is a good call. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/nov/26/dressmaker-review-delightful-business-sim-is-a-cut-above",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-26T12:00:34+00:00"
     },
     {
       "id": "29f2b2d83a49bfb7f98c",
@@ -1452,13 +2504,13 @@
       "published": "2026-11-25T01:02:13+00:00"
     },
     {
-      "id": "3d8f05f75b9061b94d04",
-      "title": "Tech Life",
-      "summary": "Experts from around the world plot the progress of AI development every five years.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
+      "id": "d7d928cc05d2d4f38cdb",
+      "title": "‘The mistake has been corrected’: end of Jensen Huang’s brief walk in the wilderness",
+      "summary": "Tech sector’s campaign to reinstate Nvidia boss began soon after ousting over affair with alleged Chinese spy The tech billionaires could hardly contain their delight. “Jensen!” exclaimed OpenAI’s chief executive, Sam Altman, in a one-word post on X. “Thanksgiving”, said Travis Kalanick, the Uber founder, who had been part of a core group of Silicon Valley leaders campaigning for this moment. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/nov/24/mistake-corrected-jensen-huang-resinstated-nvidia-analysis",
+      "source": "The Guardian Technology",
       "category": "Teknologi og AI",
-      "published": "2026-11-24T21:00:00+00:00"
+      "published": "2026-11-24T16:27:41+00:00"
     },
     {
       "id": "5e8dd5896b9651ac6854",
@@ -1488,6 +2540,15 @@
       "published": "2026-11-23T12:45:00+00:00"
     },
     {
+      "id": "2a5260d421270e27148c",
+      "title": "Apple iPhone Duo review: the most novel and interesting iPhone in almost a decade",
+      "summary": "The folding iPhone is early-adopter gold, changing the way iOS works and successfully condensing a tablet into your pocket, but it is not for everyone Apple’s first folding phone has upended the usual order of things with some interesting choices about how you use a iPhone – for better or worse. The Duo sits atop the pile as Apple’s most expensive smartphone – at £1,999 (€2,299/$1,999/A$3,499) it costs more than most of its folding Android rivals and as much as the iPhone 18 Pro Max and the latest iPad mini combined. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/nov/23/apple-iphone-duo-review-most-novel-interesting-iphone-in-almost-a-decade",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-23T07:00:49+00:00"
+    },
+    {
       "id": "4279a33688d6c96d11c2",
       "title": "Five takeaways from the failed climate talks COP31",
       "summary": "The COP31 summit in Antalya was the longest-running climate talks in UN history.",
@@ -1506,15 +2567,6 @@
       "published": "2026-11-22T10:44:12+00:00"
     },
     {
-      "id": "eee4866095576938eade",
-      "title": "Tech Now",
-      "summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-21T01:00:00+00:00"
-    },
-    {
       "id": "2de39066c2cebaf71f5b",
       "title": "In Peacock's 'Dig,' Amy Poehler Plays an Archaeologist Who Discovers an Extraordinary Statue in Greece. What Do Real Experts Think of the TV Series?",
       "summary": "Co-created by Michael Schur, the show is based on Kate Myers' 2023 novel, \"Excavations.\" All ten episodes will be available to stream on November 23",
@@ -1522,15 +2574,6 @@
       "source": "Smithsonian History",
       "category": "Historie og arkæologi",
       "published": "2026-11-20T12:45:00+00:00"
-    },
-    {
-      "id": "cab0a260114b78ff2990",
-      "title": "BBC Inside Science",
-      "summary": "SpaceX is on the verge of making space affordable.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978m?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-19T21:00:00+00:00"
     },
     {
       "id": "0350c1bdfc98e08fa712",
@@ -1560,15 +2603,6 @@
       "published": "2026-11-18T12:30:00+00:00"
     },
     {
-      "id": "1b098827987d9fe3af0a",
-      "title": "Tech Life",
-      "summary": "Video gaming is huge - it's more lucrative than the movies and music combined.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-17T20:30:00+00:00"
-    },
-    {
       "id": "a626cd4417eacf29345f",
       "title": "Why Are All 37 of the Picture Frames in This Exhibition Empty? The Frames Themselves Are the Stars of the Show",
       "summary": "A new display at the Art Gallery of Ontario presents a rich array of empty frames, putting the spotlight on the overlooked artisanship that goes into these protective and decorative objects",
@@ -1596,6 +2630,15 @@
       "published": "2026-11-16T19:45:46+00:00"
     },
     {
+      "id": "5364652c0d17f83c5f10",
+      "title": "Apple MacBook Pro M6 review: probably the last of its generation",
+      "summary": "Spec bump adds power to exceptionally long battery life in base-model Pro laptop, but is overshadowed by a new design Apple’s base-model MacBook Pro gets a solid speed bump, offering most of the features from its top-level siblings but in a design that has just been superseded and may soon be phased out. It is the starting model in Apple’s popular MacBook Pro line, but that doesn’t make it cheap. Costing from £1,999 (€2,299/$1,999/A$3,199) it is £300 or equivalent more than its predecessor as RAMageddon continues to jack up prices. It is, at least, £500 cheaper than the other new MacBook Pros. Screen: 14.2in mini LED (3024x1964; 254 ppi) ProMotion (120Hz) Processor: Apple M6 RAM: 16, 24 or 32GB Storage: 1, 2 or 4TB SSD Operating system: macOS 26.4 Tahoe Camera: 12MP Centre Stage Connectivity: wifi 7, Bluetooth 6, Thread, 3x Thunderbolt 4/USB 4, HDMI 2.1, SDXC, headphones Dimensions: 221.2 x 312.6 x 15.5mm Weight: 1.55kg Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/nov/16/apple-macbook-pro-m6-review-battery-laptop",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-16T07:00:36+00:00"
+    },
+    {
       "id": "332f7fa7e6f224cf35dc",
       "title": "Tech Now",
       "summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
@@ -1605,15 +2648,6 @@
       "published": "2026-11-14T01:00:00+00:00"
     },
     {
-      "id": "115ae6f180eceed0c164",
-      "title": "BBC Inside Science",
-      "summary": "China: climate saviour or global villain?",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978l?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-12T21:00:00+00:00"
-    },
-    {
       "id": "9798c5d5f4ba159b29c6",
       "title": "Tech Life",
       "summary": "We investigate internet-connected device flaws worldwide, plus US election tech fallout.",
@@ -1621,6 +2655,15 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-11-10T20:30:00+00:00"
+    },
+    {
+      "id": "982ae5e3dc8f6b1e96c9",
+      "title": "Apple MacBook Pro review: lighter, thinner and a stunning OLED touchscreen",
+      "summary": "Redesigned flagship laptop has a fantastic display, killer performance and the first touchscreen on a Mac, but comes with a serious price tag Apple’s MacBook Pro has been redesigned for the first time in five years, getting slightly slimmer, significantly lighter and adding a fantastic new OLED display with the first touchscreen on a Mac. The new MacBook Pro with PROLED XDR display comes in two sizes, 14in and 16in, but rather than replacing the standard MacBook Pro they sit alongside them as an even more expensive option. The OLED machines start at £2,899 (€3,299/$2,899/A$4,599) – a £400 or equivalent upgrade on the matching spec LCD models – serious prices for serious work machines, not helped by significant cost increases driven by RAMageddon . Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/nov/10/apple-macbook-pro-review-lighter-thinner-stunning-oled-touchscreen",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-10T07:00:31+00:00"
     },
     {
       "id": "0a4187403c0cd10ecddd",
@@ -1641,13 +2684,13 @@
       "published": "2026-11-06T12:45:00+00:00"
     },
     {
-      "id": "c6edd30851b19a66fa57",
-      "title": "BBC Inside Science",
-      "summary": "A glimpse into the world of the incredibly tiny",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978k?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-05T21:00:00+00:00"
+      "id": "baba656d6de419fc88c4",
+      "title": "Apple iPad mini A20 Pro review: the best small tablet but with a big price",
+      "summary": "All-round upgrades fit a bigger OLED screen in a smaller and lighter body with water resistance for first time The new iPad mini takes Apple’s fan-favourite tiny tablet and upgrades just about everything about it, including giving it a new OLED screen, serious performance, speakers embedded into the display and even water resistance, all with a big new price tag. The eighth-generation iPad mini costs from £699 (€749/$699/A$1,099), which is £200 or equivalent more than the original price of its predecessor as RAMageddon continues to bite . That makes it uncomfortably expensive, costing £270 more than the base model iPad (A16) and only £50 cheaper than the bigger 11in iPad Air M4 . Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/nov/05/apple-ipad-mini-a20-pro-review-best-small-tablet-but-big-price",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-05T07:00:56+00:00"
     },
     {
       "id": "a13869da4325d47c7ee2",
@@ -1657,78 +2700,6 @@
       "source": "Smithsonian History",
       "category": "Historie og arkæologi",
       "published": "2026-11-03T12:45:00+00:00"
-    },
-    {
-      "id": "18616f32247d24c2cac4",
-      "title": "Two Years After World War II Ended, This Ship Brought the Bodies of 6,251 Fallen Service Members Back Home to America",
-      "summary": "The S.S. \"Joseph V. Connolly\" arrived in New York City on October 26, 1947. The caskets stored in its holds contained the remains of privates and three-star generals alike",
-      "url": "https://www.smithsonianmag.com/history/two-years-after-world-war-ii-ended-this-ship-brought-the-bodies-of-6251-fallen-service-members-back-home-to-america-180989740/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-10-26T16:07:32+00:00"
-    },
-    {
-      "id": "d2f5d52aed10535f48f2",
-      "title": "Archaeologists at This Ancient Maya Metropolis in the Forest of Belize Are Debunking Long-Held Myths About the Mesoamerican Civilization",
-      "summary": "Diane and Arlen Chase have spent a good portion of their lives uncovering the once-great city of Caracol. Their groundbreaking research is rewriting everything we thought we knew about the Maya",
-      "url": "https://www.smithsonianmag.com/history/archaeologists-ancient-maya-metropolist-forest-belize-debunking-long-held-myth-about-mesoamerican-civilization-180989648/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-10-26T10:00:00+00:00"
-    },
-    {
-      "id": "e0631a91a11b75420bc6",
-      "title": "Ivan the Terrible Wanted to Marry Elizabeth I. How Did England's 'Virgin Queen' Reject the Russian Czar Without Souring Trade Relations?",
-      "summary": "A new book details the Russian ruler's failed courtship of the Tudor queen, who famously remained unmarried during her nearly 45-year reign",
-      "url": "https://www.smithsonianmag.com/history/ivan-the-terrible-wanted-to-marry-elizabeth-i-how-did-englands-virgin-queen-reject-the-russian-czar-without-souring-trade-relations-180989656/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-10-23T11:45:00+00:00"
-    },
-    {
-      "id": "d8a58343b3edb4e72f63",
-      "title": "'Pretty Boy' Floyd, One of the Most Notorious Outlaws of the Great Depression, Was Shot and Killed in an FBI Raid 92 Years Ago",
-      "summary": "Some Americans lauded the 30-year-old bank robber as a Robin Hood-esque folk hero. Others castigated him as a violent criminal whose misdeeds were emblematic of the troubled era",
-      "url": "https://www.smithsonianmag.com/history/pretty-boy-floyd-one-of-the-most-notorious-outlaws-of-the-great-depression-was-shot-and-killed-in-an-fbi-raid-92-years-ago-180989725/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-10-22T11:45:00+00:00"
-    },
-    {
-      "id": "3541392f4838d2db6aed",
-      "title": "Were Two Ancient Chinese Astronomers Beheaded for Failing to Predict an Eclipse in 2134 B.C.E.? The Story May Be a Myth, but It Underscores the Real Risks of Interpreting Celestial Events",
-      "summary": "Experts say that an oft-circulated anecdote about two royal astronomers drunkenly failing to foresee an eclipse thousands of years ago contains hints of truth",
-      "url": "https://www.smithsonianmag.com/history/were-two-chinese-astronomers-were-beheaded-for-failing-to-predict-an-eclipse-2134-bce-the-story-may-be-a-myth-but-it-underscores-the-real-risks-of-interpreting-celestial-events-180989715/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-10-21T11:45:00+00:00"
-    },
-    {
-      "id": "ab658b56f62e5e7409e6",
-      "title": "Arthur Conan Doyle Based Sherlock Holmes on a Real-Life Scottish Surgeon Who Used Deduction to Diagnose Patients and Investigate Crimes",
-      "summary": "A new book chronicles the exploits of Joseph Bell, an Edinburgh lecturer whose lessons sparked the creation of the world's most famous detective",
-      "url": "https://www.smithsonianmag.com/history/arthur-conan-doyle-based-sherlock-holmes-on-a-real-life-scottish-surgeon-who-used-deduction-to-diagnose-patients-and-investigate-crimes-180989623/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-10-16T13:00:00+00:00"
-    },
-    {
-      "id": "a0e77a89b85a6f25aad7",
-      "title": "Tech Now",
-      "summary": "Shiona McCallum visits Cairngorms National Park to see tech monitor wildfire damage.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0032yng?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-10-10T01:00:00+00:00"
-    },
-    {
-      "id": "a5e89b6b6e87d73a182b",
-      "title": "From Slasher Films to Vampire Flicks, Horror Movies Are More Popular Than Ever. Relive the Genre's Scariest Moments—if You Dare—at a New Exhibition",
-      "summary": "The Academy Museum of Motion Pictures' latest show features nearly 350 props, costumes and artifacts from such films as \"Psycho,\" \"The Shining\" and \"Sinners\"",
-      "url": "https://www.smithsonianmag.com/history/from-slasher-films-to-vampire-flicks-horror-movies-are-more-popular-than-ever-relive-the-genres-scariest-momentsif-you-dareat-a-new-exhibition-180989624/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-10-08T11:45:00+00:00"
     }
   ]
 }
