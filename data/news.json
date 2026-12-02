@@ -1,4 +1,1599 @@
 {
-  "updated_at": null,
-  "articles": []
+  "updated_at": "2026-12-02T18:11:21.234065+00:00",
+  "feeds_ok": 7,
+  "articles": [
+    {
+      "id": "1726c8561cb8bd9f3e41",
+      "title": "Efter 100 år lukker og slukker nordjysk avis",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/efter-100-aar-lukker-og-slukker-nordjysk-avis",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T18:04:03+00:00"
+    },
+    {
+      "id": "871679cead2efdb3d178",
+      "title": "Michael Sheen to play King Henry VIII in new drama series",
+      "summary": "Sheen is known for playing real-life roles, from Andrew Mountbatten-Windsor to ex-PM Tony Blair.",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5990k5w5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T18:01:27+00:00"
+    },
+    {
+      "id": "bd1a12d953ed11ebd1d7",
+      "title": "How Sir Michael Caine had the last laugh with his film flops",
+      "summary": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+      "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T17:59:37+00:00"
+    },
+    {
+      "id": "b51943554021ca599ec6",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T17:59:24+00:00"
+    },
+    {
+      "id": "b893943fd589faaec45e",
+      "title": "Nato dropper topmøde, for første gang siden Ukraine-krigen startede",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/nato-dropper-topmoede-foerste-gang-siden-ukraine-krigen-startede",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-02T17:47:02+00:00"
+    },
+    {
+      "id": "c22b5edc73af7b428427",
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T17:43:28+00:00"
+    },
+    {
+      "id": "3b355d446a3a1bc5ca42",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T17:43:20+00:00"
+    },
+    {
+      "id": "efc919c3af77a28aeaf2",
+      "title": "Hit songwriter Kamille to represent UK at Eurovision 2027",
+      "summary": "The musician has previously written number one hits for Little Mix, Clean Bandit, and Jess Glynne.",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxzjyvlq7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T17:23:59+00:00"
+    },
+    {
+      "id": "91af33cd0acb3b250416",
+      "title": "If you can read this text, you aren’t an AI",
+      "summary": "A team has developed a font that makes it harder for AI to scrape your text.",
+      "url": "https://www.pcgamer.com/hardware/if-you-can-read-this-text-you-arent-an-ai/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T17:22:11+00:00"
+    },
+    {
+      "id": "140b49210fd9ddc70e14",
+      "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+      "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
+      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T17:17:36+00:00"
+    },
+    {
+      "id": "a6780da2faf5b92b08fa",
+      "title": "Stigning i antallet med covid-19 eller influenza",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/stigning-i-antallet-med-covid-19-eller-influenza",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T17:16:57+00:00"
+    },
+    {
+      "id": "d786424dc6d4879a5770",
+      "title": "Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade",
+      "summary": "The dhampir ain't dead yet.",
+      "url": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T17:15:16+00:00"
+    },
+    {
+      "id": "83c8a4f291b3a1a8defd",
+      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+      "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T16:57:18+00:00"
+    },
+    {
+      "id": "0a4b900d9397bff61ef3",
+      "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+      "summary": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
+      "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T16:49:54+00:00"
+    },
+    {
+      "id": "deb35b6c15942321e302",
+      "title": "Swimming spots 'not meeting minimum standards'",
+      "summary": "Swimming spots 'not meeting minimum standards', figures show",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r29l337o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-02T16:38:35+00:00"
+    },
+    {
+      "id": "2e04a063d353f22c3d45",
+      "title": "Call of Duty: Modern Warfare 4 has added a PvE option to DMZ, but it'll have fewer incentives than its PvP counterpart",
+      "summary": "First Arc Raiders and now this.",
+      "url": "https://www.pcgamer.com/games/call-of-duty/call-of-duty-modern-warfare-4-has-added-a-pve-option-to-dmz-but-itll-have-fewer-incentives-than-its-pvp-counterpart/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T16:38:23+00:00"
+    },
+    {
+      "id": "121a051ec507e3e1c28b",
+      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+      "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T16:31:39+00:00"
+    },
+    {
+      "id": "02854ce150f2b00af8f6",
+      "title": "Thief: The Dark Project Remastered review: A new standard for remasters, and what this classic deserved",
+      "summary": "Nightdive's finest work to date.",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T16:28:38+00:00"
+    },
+    {
+      "id": "f0dc1e80f744ec7d1d12",
+      "title": "Surfers, sinkholes and rescue missions - California battered by storms",
+      "summary": "A slow-moving winter storm brought life-threatening flash flooding to parts of southern California.",
+      "url": "https://www.bbc.co.uk/news/videos/c61wr92rdpnjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-02T16:27:36+00:00"
+    },
+    {
+      "id": "4d2eff23b3454bc54ede",
+      "title": "SteelSeries Sensei Pro review",
+      "summary": "SteelSeries is most definitely back.",
+      "url": "https://www.pcgamer.com/hardware/gaming-mice/steelseries-sensei-pro-review/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T16:20:55+00:00"
+    },
+    {
+      "id": "f1ed54f5e5b2ed598d39",
+      "title": "Historic pond to be restored after protest",
+      "summary": "The pond has relied on rainwater in recent years, causing it to dry out during hot summers.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d79484y4go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-02T16:19:14+00:00"
+    },
+    {
+      "id": "14d802b0882c0052af5a",
+      "title": "Centerleder i Lemvig Kommune brugte 45 gange kommunens penge på sig selv",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/centerleder-i-lemvig-kommune-brugte-45-gange-kommunens-penge-paa-sig-selv",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T16:16:23+00:00"
+    },
+    {
+      "id": "3e405e1fa12376f45d73",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T16:12:07+00:00"
+    },
+    {
+      "id": "cfddc00e86d9fad3a15c",
+      "title": "Two children and police officer killed by man in New Jersey",
+      "summary": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T16:11:27+00:00"
+    },
+    {
+      "id": "eb6e724ecd66b44164f9",
+      "title": "Epic gets Fortnite’s anti-cheat working on Linux, but gets passive aggressive with Valve over SteamOS",
+      "summary": "You can't yet enter tournaments on Linux, though, which I'm sure is devastating.",
+      "url": "https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T16:08:12+00:00"
+    },
+    {
+      "id": "a4cbe0fef47b2ed3745f",
+      "title": "6 years and 1 Xbox divorce later, State of Decay 3 has an early access release date",
+      "summary": "We've all been through a lot.",
+      "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T15:55:56+00:00"
+    },
+    {
+      "id": "1b679e6e05ea95ad82e8",
+      "title": "Ex-top civil servant to chair review of BBC coverage of Israeli-Palestinian conflict",
+      "summary": "The review is part of a series of regular thematic reviews carried out to monitor editorial standards at the BBC.",
+      "url": "https://www.bbc.co.uk/news/articles/cj20qg3n0y72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T15:46:46+00:00"
+    },
+    {
+      "id": "1df0656fb5c673f017a2",
+      "title": "New Steam Frame OS update packs in 48 improvements as Valve's VR headset just keep getting better and better",
+      "summary": "Yes, I counted them.",
+      "url": "https://www.pcgamer.com/hardware/vr-hardware/new-steam-frame-os-update-packs-in-48-improvements-as-valves-vr-headset-just-keep-getting-better-and-better/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T15:37:09+00:00"
+    },
+    {
+      "id": "97e293549ced2f8317b9",
+      "title": "Razer Huntsman V3 HE Magnetic 8KHz TKL gaming keyboard review",
+      "summary": "As speedy as it gets, but rings a touch hollow.",
+      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/razer-huntsman-v3-he-magnetic-8-khz-tenkeyless-review/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T15:26:31+00:00"
+    },
+    {
+      "id": "42ed8ad49a551ab2590b",
+      "title": "DBU nedsætter arbejdsgruppe, der skal løfte dommerstanden",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12960562#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T15:20:50+00:00"
+    },
+    {
+      "id": "3a4de7e2a0822ae590d8",
+      "title": "Final Fantasy 14 has brought Americans and Europeans together, and it's off to a surprisingly great start",
+      "summary": "The Eorzea Exchange Programme.",
+      "url": "https://www.pcgamer.com/games/final-fantasy/final-fantasy-14-has-brought-americans-and-europeans-together-and-its-off-to-a-surprisingly-great-start/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T14:54:35+00:00"
+    },
+    {
+      "id": "c6b7270b3c34250ba824",
+      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T14:53:53+00:00"
+    },
+    {
+      "id": "a0fbea122064b24fa5b1",
+      "title": "Upcoming OLED gaming monitors look to be cheaper, brighter, and just generally more awesome, so roll on 2027",
+      "summary": "I'm digging the new esports panels, myself.",
+      "url": "https://www.pcgamer.com/hardware/gaming-monitors/upcoming-oled-gaming-monitors-look-to-be-cheaper-brighter-and-just-generally-more-awesome-so-roll-on-2027/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T14:31:55+00:00"
+    },
+    {
+      "id": "634f94e260aae28d6042",
+      "title": "Pokalsensationen Brabrand leverer ny overraskelse mod AGF",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12960361#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T14:23:52+00:00"
+    },
+    {
+      "id": "ad542cf6e000655c4b72",
+      "title": "Finally some CPU action: Intel drops Core Ultra Series 4 teaser for Nova Lake CPUs – more to come at CES '27",
+      "summary": "Dare I say I'm a little excited to see what Intel's been cooking up?",
+      "url": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T14:07:14+00:00"
+    },
+    {
+      "id": "80b1b6162864dac38615",
+      "title": "Manglende klokker ved jernbaneoverskæring var ikke skyld i dødsulykke, konkluderer bilinspektør",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/manglende-klokker-ved-jernbaneoverskaering-var-ikke-skyld-i-doedsulykke-konkluderer-bilinspektoer",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T14:03:52+00:00"
+    },
+    {
+      "id": "7e95694e01373d6d8252",
+      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T13:50:57+00:00"
+    },
+    {
+      "id": "786897585bfe76932101",
+      "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
+      "summary": "Andy Burnham believes Channel 4 made the \"right decision\" to pull its documentary about the ex-BBC newsreader.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T13:41:56+00:00"
+    },
+    {
+      "id": "11abfa036c6f70639581",
+      "title": "Phoebe Bridgers' fans criticise huge delays to enter London's O2 concert",
+      "summary": "The US singer kicked off the UK leg of her tour last week and is due to play a second show at the O2 later.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ew4vl5n1yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T13:32:46+00:00"
+    },
+    {
+      "id": "0ea7999ac81c5d68a112",
+      "title": "Frankrig og Holland enige om nyt forsvarssamarbejde",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/frankrig-og-holland-enige-om-nyt-forsvarssamarbejde",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-02T13:22:02+00:00"
+    },
+    {
+      "id": "d072f90ec43f558a961f",
+      "title": "Salg af brændstof er steget med over 50 procent hos flere tankstationer",
+      "summary": "Bilister strømmede tirsdag til landets tankstationer, efter at priserne på benzin og diesel faldt med to kroner literen.",
+      "url": "https://www.dr.dk/nyheder/seneste/salg-af-braendstof-er-steget-med-over-50-procent-hos-flere-tankstationer",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T13:18:44+00:00"
+    },
+    {
+      "id": "866c0e108fe17e9235fe",
+      "title": "Where will Warren Buffett's billions go?",
+      "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T13:11:25+00:00"
+    },
+    {
+      "id": "71df8e4117f593a7bbfa",
+      "title": "Universal Credit back online six days after cyber attack hit DWP",
+      "summary": "Millions of people lost access to online services following the cyber attack.",
+      "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T13:10:16+00:00"
+    },
+    {
+      "id": "ccbbdecc8bc44fb1dd9e",
+      "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+      "summary": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T12:59:18+00:00"
+    },
+    {
+      "id": "cdf50ff4149580d9e0f3",
+      "title": "California officials vote to strip John Wayne's name from airport",
+      "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T12:26:33+00:00"
+    },
+    {
+      "id": "a88173649e4ea24f9c89",
+      "title": "Why a campaign for children to pray at dawn is dividing Algeria",
+      "summary": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T12:19:47+00:00"
+    },
+    {
+      "id": "aaf0ad082491bc75b031",
+      "title": "Apple Studio Display XDR monitor review",
+      "summary": "Apple’s most expensive screen has everything you need... as long as you’re using a Mac.",
+      "url": "https://www.pcgamer.com/hardware/gaming-monitors/apple-studio-display-xdr-review/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T12:08:46+00:00"
+    },
+    {
+      "id": "9c645ade50e3de9a3e17",
+      "title": "Dressmaker is getting a huge update this week—it's so good that it makes me want to finish the game",
+      "summary": "That's my weekend plans sorted.",
+      "url": "https://www.pcgamer.com/games/sim/dressmaker-is-getting-a-huge-update-this-week-its-so-good-that-it-makes-me-want-to-finish-the-game/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T11:54:43+00:00"
+    },
+    {
+      "id": "df960713a3058a4d7c73",
+      "title": "Rejsende kan igen forvente lange køer i Københavns Lufthavn",
+      "summary": "Siden den 8. oktober har der været flere episoder i lufthavnen, hvor passagerer har måttet vente ekstra længe for at komme i gennem sikkerhedskontrollen.",
+      "url": "https://www.dr.dk/nyheder/seneste/rejsende-kan-se-frem-til-lange-koeer-i-koebenhavns-lufthavn",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T11:37:28+00:00"
+    },
+    {
+      "id": "38aa8ae0c0ed62ef3dd3",
+      "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
+      "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-02T11:31:35+00:00"
+    },
+    {
+      "id": "1ee909970d5d1b09cef8",
+      "title": "Jensen Huang 'very naive about the challenge we face from China' says US congressman – democrats target Nvidia CEO's relationship with White House",
+      "summary": "Huang perceived to not be tough enough on China.",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-very-naive-about-the-challenge-we-face-from-china-says-us-congressman-ranking-democrats-target-nvidia-ceos-relationship-with-white-house/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T11:27:31+00:00"
+    },
+    {
+      "id": "92e15fd78c9c1ce610e2",
+      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+      "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T11:26:40+00:00"
+    },
+    {
+      "id": "8cf02b1adfb037648f24",
+      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+      "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T11:20:30+00:00"
+    },
+    {
+      "id": "a07a4c4afbcd7f516609",
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T11:10:28+00:00"
+    },
+    {
+      "id": "eb3321f8059827539bc3",
+      "title": "Keychron might give us a real competitor to Logitech's Superstrike mouse this month – analog clicks with adjustable haptic feedback",
+      "summary": "This seems better than the company's MagOptic solution.",
+      "url": "https://www.pcgamer.com/hardware/gaming-mice/keychron-might-give-us-a-real-competitor-to-logitechs-superstrike-mouse-this-month-analog-clicks-with-adjustable-haptic-feedback/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T11:09:34+00:00"
+    },
+    {
+      "id": "ff0b6b5c954d9b9bad49",
+      "title": "Endnu en person er anholdt i sag om røveri af Pokémon-kort",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/endnu-en-person-er-anholdt-i-sag-om-roeveri-af-pokemon-kort",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T10:58:38+00:00"
+    },
+    {
+      "id": "d9a45e1bbe361f805044",
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T10:18:44+00:00"
+    },
+    {
+      "id": "f87c55ddab5bd833e1e9",
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T09:37:40+00:00"
+    },
+    {
+      "id": "4cbecb657d7b63d77c44",
+      "title": "Ugandan music legend Jose Chameleone dies aged 47",
+      "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T09:25:26+00:00"
+    },
+    {
+      "id": "66b2848f958f903cd29e",
+      "title": "National Trust launches 'radical' river restoration",
+      "summary": "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate.",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-02T08:29:02+00:00"
+    },
+    {
+      "id": "31ae7a34a40fae12194b",
+      "title": "Chinese cuisine gains Unesco cultural heritage status",
+      "summary": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T08:23:26+00:00"
+    },
+    {
+      "id": "f0443aa7578e4393f166",
+      "title": "Jacqueline Wilson among Radio 4's festive Today editors",
+      "summary": "Other hosts include astronaut Dr Rosemary Coogan and fashion magazine editor Edward Enninful.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8l3dwz4do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T07:48:55+00:00"
+    },
+    {
+      "id": "8e5068214b284de3f3bc",
+      "title": "MLB lockout begins after failure to agree deal",
+      "summary": "The start of the 2027 Major League Baseball season is in doubt after owners and the players' union fail to agree on a collective bargaining agreement.",
+      "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T07:26:22+00:00"
+    },
+    {
+      "id": "f12cb09b8f9e00e885a7",
+      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+      "summary": "The man said he targeted the woman so that he would receive the death penalty.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T07:19:41+00:00"
+    },
+    {
+      "id": "e3dc8018b805f07f2cd5",
+      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+      "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T07:15:18+00:00"
+    },
+    {
+      "id": "bbfe1634bbbac34bafdf",
+      "title": "Håndboldstjernen Emil Nielsen er den første finalist til stor pris",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/seneste-sport/haandboldstjernen-emil-nielsen-er-den-foerst-finalist-til-stor-pris",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T06:39:51+00:00"
+    },
+    {
+      "id": "94c74f3b1c72f2042177",
+      "title": "Woman speaks out for first time on alleged 2006 sexual assault by Russell Brand",
+      "summary": "Alexis, not her real name, says Brand sexually assaulted her shortly after meeting at a comedy club in 2006.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gn9py2g42o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T06:08:02+00:00"
+    },
+    {
+      "id": "c601ecbf7dc5212ca007",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T05:04:02+00:00"
+    },
+    {
+      "id": "ac386000b141decc901f",
+      "title": "Westernskuespillers navn fjernes fra californisk lufthavn",
+      "summary": "Den legendariske westernskuespiller John Wayne kommer ikke længere til at have en lufthavn opkaldt efter sig.",
+      "url": "https://www.dr.dk/nyheder/seneste/westernskuespillers-navn-fjernes-fra-californisk-lufthavn",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-02T04:56:23+00:00"
+    },
+    {
+      "id": "ace7d919b81e740ee47b",
+      "title": "Watch: How Warren Buffett became a billionaire through investing",
+      "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
+      "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T04:49:26+00:00"
+    },
+    {
+      "id": "ad347817a1433584deb9",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T04:40:45+00:00"
+    },
+    {
+      "id": "1617da4041a36ee684f2",
+      "title": "Katie Razzall: Channel 4's U-turn on Edwards documentary was late and damaging",
+      "summary": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-02T03:24:20+00:00"
+    },
+    {
+      "id": "7e89384ae917a56b780e",
+      "title": "December is a surprisingly good month for updates and expansions to PC games you already own",
+      "summary": "It's time to bust out old toys as Silksong, Subnautica 2, and Path of Exile 2 drop new updates and expansions.",
+      "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T03:23:38+00:00"
+    },
+    {
+      "id": "9d087fc175d81f0d82b9",
+      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+      "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+      "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T01:54:24+00:00"
+    },
+    {
+      "id": "dfa3997d012487be57df",
+      "title": "England's waste mountains are growing. Why are they so hard to stop?",
+      "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-02T01:19:35+00:00"
+    },
+    {
+      "id": "10a36919241548240c8b",
+      "title": "India wants a bigger parliament – but who wins, who loses?",
+      "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T01:15:13+00:00"
+    },
+    {
+      "id": "d14b20c7af53ad46412e",
+      "title": "Could hackers take control of your car?",
+      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T00:49:42+00:00"
+    },
+    {
+      "id": "c5a9678e0f1ddcf07171",
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T00:23:36+00:00"
+    },
+    {
+      "id": "b5e0d2a3513f1aaa8e1d",
+      "title": "GTA 6 Legendary Animals: How to find the unique buck",
+      "summary": "Where to find the first Snapmatic animal for Bret Vogel's hunting missions.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T00:19:07+00:00"
+    },
+    {
+      "id": "715808048075d427acff",
+      "title": "GTA 6 Legendary Animals: How to find the unique black bear",
+      "summary": "Where to find the second Snapmatic animal for Bret Vogel's hunting missions.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-02T00:14:18+00:00"
+    },
+    {
+      "id": "33f0c6feefd295ab9774",
+      "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+      "summary": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
+      "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-01T21:40:26+00:00"
+    },
+    {
+      "id": "f8ca65a3bdf32922b0b7",
+      "title": "MindsEye studio reportedly sues YouTuber for nearly $200 million over sabotage allegations",
+      "summary": "Cyber Boi says defending himself could cost him \"hundreds of thousands\" of pounds, regardless of the outcome.",
+      "url": "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T21:05:39+00:00"
+    },
+    {
+      "id": "4808b42aaf2604f83aee",
+      "title": "Tech Life",
+      "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T20:30:00+00:00"
+    },
+    {
+      "id": "ea3953eb0526513cf565",
+      "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
+      "summary": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours.",
+      "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-01T20:00:58+00:00"
+    },
+    {
+      "id": "fd40bb92ce2a07ae3984",
+      "title": "Real Housewives star on her mews house 'for guests' and going viral",
+      "summary": "TV personality Karen Loderick-Peace says she wasn't aware she had become a social media hit until her daughter told her.",
+      "url": "https://www.bbc.co.uk/news/videos/cq1j690kr7reo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-01T19:44:55+00:00"
+    },
+    {
+      "id": "d72ed0120fd853906970",
+      "title": "Trump given ‘magnificent’ rug with his face on it",
+      "summary": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-01T19:43:01+00:00"
+    },
+    {
+      "id": "0028670bfb028052317f",
+      "title": "Inside a West Bank church set on fire by Israeli extremists",
+      "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+      "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-01T19:05:05+00:00"
+    },
+    {
+      "id": "f8c9ef156b873fa3e2aa",
+      "title": "'We are getting more deranged': Caves of Qud's upcoming DLC is letting its devs get even weirder",
+      "summary": "\"We're in our inadvisable era.\"",
+      "url": "https://www.pcgamer.com/games/roguelike/we-are-getting-more-deranged-caves-of-quds-upcoming-dlc-is-letting-its-devs-get-even-weirder/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T19:01:52+00:00"
+    },
+    {
+      "id": "9b5d5fb7f823d2ad0396",
+      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
+      "summary": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
+      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-01T18:32:36+00:00"
+    },
+    {
+      "id": "d088d985637febd434fa",
+      "title": "How to get Tar Graphene in Subnautica 2",
+      "summary": "You'll need this mineral for the new Tadpole module.",
+      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-tar-graphene-location/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T18:25:32+00:00"
+    },
+    {
+      "id": "e35e80019a3ff424bd7f",
+      "title": "How to get the Tadpole Depth Module MK.2 in Subnautica 2",
+      "summary": "Improve your depth rating so you can explore the new Tar Delta.",
+      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-tadpole-depth-module-mk-2-location/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T18:25:28+00:00"
+    },
+    {
+      "id": "08ea079123d241079fe9",
+      "title": "28-årig mand idømt forvaring",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/28-aarig-mand-idoemt-forvaring",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-01T18:17:36+00:00"
+    },
+    {
+      "id": "6b6cedb46fc9ff5ef3ef",
+      "title": "To mindreårige for retten tiltalt for voldtægt og overgreb",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mindreaarige-retten-tiltalt-voldtaegt-og-overgreb",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-01T18:14:05+00:00"
+    },
+    {
+      "id": "875ff02811e8e31a2e28",
+      "title": "Veje opkaldes efter omsorgsfag",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/veje-opkaldes-efter-omsorgsfag",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-01T18:12:41+00:00"
+    },
+    {
+      "id": "af45e20e047ebc33faa9",
+      "title": "Sir Michael Caine: A life in pictures",
+      "summary": "A look back at the life of the veteran award-winning British star who has died at the age of 93.",
+      "url": "https://www.bbc.co.uk/news/articles/c6p2elxqp2xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-01T18:04:14+00:00"
+    },
+    {
+      "id": "a65af4d6db9344429529",
+      "title": "Sir Michael Caine: A life on the big screen",
+      "summary": "Caine's films - from The Italian Job to Alfie and Batman - helped cement him as one of Britain's greatest actors.",
+      "url": "https://www.bbc.co.uk/news/videos/cmde1697xx0lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-01T17:33:28+00:00"
+    },
+    {
+      "id": "bd393f09fc401e9085ce",
+      "title": "Just 4 months after putting its first Payday game on Fortnite, Starbreeze releases a sequel that looks like basically the same thing with a '2' added to it",
+      "summary": "\"This is how we grow Payday.\"",
+      "url": "https://www.pcgamer.com/games/fps/just-4-months-after-putting-its-first-payday-game-on-fortnite-starbreeze-releases-a-sequel-that-looks-like-basically-the-same-thing-with-a-2-added-to-it/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T17:27:48+00:00"
+    },
+    {
+      "id": "aca801957e217dd13003",
+      "title": "Someone completed an Ironman race in GTA 6 in just over 12 hours, but laments 'there were few supporters and the roads were not blocked'",
+      "summary": "Unrealistic videogame—it'd take me at least 20 hours, and I still probably wouldn't finish.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/someone-completed-an-ironman-race-in-gta-6-in-just-over-12-hours-but-laments-there-were-few-supporters-and-the-roads-were-not-blocked/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "id": "d494aed08ae6e12f7120",
+      "title": "Fagforenings-demonstration førte til flere sigtelser",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fagforenings-demonstration-foerte-til-flere-sigtelser",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-01T16:48:50+00:00"
+    },
+    {
+      "id": "42f157c52a8b6c414042",
+      "title": "19-årig kenyaner idømmes fængsel for brandstiftelse i København",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/19-aarig-kenyaner-idoemmes-faengsel-brandstiftelse-i-koebenhavn",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-01T16:20:19+00:00"
+    },
+    {
+      "id": "4150ee1413aedf0e043c",
+      "title": "Gambisk eks-minister idømt livstid for forbrydelser mod menneskeheden",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/gambisk-eks-minister-idoemt-livstid-forbrydelser-mod-menneskeheden",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-01T15:59:18+00:00"
+    },
+    {
+      "id": "af437ddbeb7e687fab4f",
+      "title": "Endnu en dreng er død efter trafikulykke på Sjælland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/endnu-en-dreng-er-doed-efter-trafikulykke-paa-sjaelland",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-01T15:41:45+00:00"
+    },
+    {
+      "id": "7a105e5f0965092195aa",
+      "title": "I was rescued by boat but heavy rain ruined my car",
+      "summary": "Ryan Nimmo was one of nearly 200 people who had to be rescued on Monday afternoon when water levels rose to about 6ft (1.8m) at Queen's Drive Retail Park in Kilmarnock.",
+      "url": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-01T15:28:54+00:00"
+    },
+    {
+      "id": "c401667e2de61d35c8ef",
+      "title": "Megaspeed reportedly had over $13 billion in Nvidia contracts for export-restricted AI hardware, with some linked to a subsidiary of Chinese firm Alibaba",
+      "summary": "Based on reported review of 110 internal contract approvals in 2024 and 2025.",
+      "url": "https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T15:24:26+00:00"
+    },
+    {
+      "id": "0c9443e73e2f5ee024fb",
+      "title": "How to steal the Grotti Itali RSX in GTA 6",
+      "summary": "Snatch this fancy vehicle for Randy's list.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T15:19:04+00:00"
+    },
+    {
+      "id": "9e695130c418ec2bce19",
+      "title": "Skyblivion gets a delay-by-another-name as it announces it's 'officially locked in a release date' for 2027",
+      "summary": "Hey, I'm still excited.",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/skyblivion-gets-a-delay-by-another-name-as-it-announces-its-officially-locked-in-a-release-date-for-2027/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T15:14:31+00:00"
+    },
+    {
+      "id": "0fb98d58be92d167799d",
+      "title": "Jensen Huang lays out argument as he arrives at US Congress: 'I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang'",
+      "summary": "We are due a closed-door Congress hearing today, then a public one on December 3.",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-lays-out-argument-as-he-arrives-at-us-congress-i-do-not-believe-that-i-ever-provided-sensitive-or-confidential-information-about-nvidia-or-anything-else-to-alice-huang/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T15:12:27+00:00"
+    },
+    {
+      "id": "26ff19426b6f6a45fa97",
+      "title": "The making of Infinite Warfare, Call of Duty's most daring and downvoted campaign: 'I think that the folks at Infinity Ward probably thought I was a little crazy when I came in'",
+      "summary": "Behind the scenes of the underappreciated COD classic that was dead-on-arrival.",
+      "url": "https://www.pcgamer.com/games/call-of-duty/the-making-of-infinite-warfare-call-of-dutys-most-daring-and-downvoted-campaign-i-think-that-the-folks-at-infinity-ward-probably-thought-i-was-a-little-crazy-when-i-came-in/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T14:48:22+00:00"
+    },
+    {
+      "id": "d61498ee787bee157abc",
+      "title": "How to watch the PC Gaming Show: Most Wanted 2026",
+      "summary": "Want to see our most anticipated game? Sure you do. Here's how.",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/how-to-watch-the-pc-gaming-show-most-wanted-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T14:00:32+00:00"
+    },
+    {
+      "id": "7c34187d817f452fc642",
+      "title": "Manor Lords developer reveals that he doesn't use AI voice actors because there's a better option, and 'it turned out really well'",
+      "summary": "Where there's a will, and a voice recorder app, there's a way.",
+      "url": "https://www.pcgamer.com/games/city-builder/manor-lords-developer-reveals-that-he-doesnt-use-ai-voice-actors-because-theres-a-better-option-and-it-turned-out-really-well/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T13:52:14+00:00"
+    },
+    {
+      "id": "eb4b15f7cb16712f5cc8",
+      "title": "QR codes on some Xerox printers redirect to a porn site, Xerox understandably switching them out",
+      "summary": "Thoughts and prayers to those who tried to access support for Xerox printers on their work accounts.",
+      "url": "https://www.pcgamer.com/hardware/qr-codes-on-some-xerox-printers-redirect-to-a-porn-site-xerox-understandably-switching-them-out/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T12:28:09+00:00"
+    },
+    {
+      "id": "2f28c82b4177ee1afbae",
+      "title": "Shoppers and staff rescued from flooded retail park",
+      "summary": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
+      "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-01T12:08:11+00:00"
+    },
+    {
+      "id": "1896c43c91d30ef06e17",
+      "title": "Former WoW lead who pulled the MMO out of its dark age now in charge of 'a dedicated team' for Blizzard's legacy games",
+      "summary": "Holly Longdale took over as executive producer for World of Warcraft in 2022.",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/former-wow-lead-who-pulled-the-mmo-out-of-its-dark-age-now-in-charge-of-a-dedicated-team-for-blizzards-legacy-games/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T11:38:11+00:00"
+    },
+    {
+      "id": "be51ef5dcbfe708a9b4f",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-01T11:19:10+00:00"
+    },
+    {
+      "id": "990c5eeafe2ec9d905eb",
+      "title": "Next-gen GeForce cards flicker into view – leaker suggests plans are afoot for RTX Rubin",
+      "summary": "It's not much, but it's all we've got.",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/next-gen-geforce-cards-flicker-into-view-leaker-suggests-plans-are-afoot-for-rtx-rubin/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-01T11:11:26+00:00"
+    },
+    {
+      "id": "7625311658a45de64372",
+      "title": "£1m appeal to address 'critical moment' for nature",
+      "summary": "Trust says \"a wilder Essex is a better place for all of us\" as it launches the Great Nature Appeal.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2kkm0rxyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-01T10:56:40+00:00"
+    },
+    {
+      "id": "9ca69284c1b4a39d8d62",
+      "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
+      "summary": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-01T10:56:33+00:00"
+    },
+    {
+      "id": "7597a6bf36f05f67fd0a",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T10:22:28+00:00"
+    },
+    {
+      "id": "f7b72fdc559fb7776b2f",
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-01T08:40:34+00:00"
+    },
+    {
+      "id": "09b79c8e98ee397fb4b2",
+      "title": "Who won and what stars wore to the Fashion Awards 2026",
+      "summary": "Paloma Faith, Louis Partridge, Winnie Harlow and others show off their looks at London's Royal Albert Hall.",
+      "url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-01T07:11:28+00:00"
+    },
+    {
+      "id": "e94de0f36df6603d93d9",
+      "title": "Chalk streams set to be restored as part of project",
+      "summary": "More than £150,000 is being spent by a city council.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-01T06:22:38+00:00"
+    },
+    {
+      "id": "4f48e60d610cae3a41dd",
+      "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+      "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
+      "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-11-30T20:30:14+00:00"
+    },
+    {
+      "id": "427efd95d4ebc3f8b79c",
+      "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
+      "summary": "No one was injured in the crash, and the lorry driver was cited for careless driving after state troopers said speed was a factor.",
+      "url": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-30T19:38:01+00:00"
+    },
+    {
+      "id": "c9140ea065c2ad0ab40a",
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-30T18:23:03+00:00"
+    },
+    {
+      "id": "1f304cd7e9d1c8668419",
+      "title": "How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II",
+      "summary": "Lorenz Hemicker learned that his paternal grandfather, Ernst, had overseen the digging of the pits where the Nazis and their Latvian collaborators shot the victims of the 1941 Rumbula Massacre",
+      "url": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-30T12:15:00+00:00"
+    },
+    {
+      "id": "9491479373814c2c8e37",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-30T10:17:10+00:00"
+    },
+    {
+      "id": "6cc4961c45865af33dee",
+      "title": "Flights delayed across US on one of busiest travel days of the year",
+      "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-30T01:28:40+00:00"
+    },
+    {
+      "id": "3897b6292c1ee9adf005",
+      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+      "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-30T00:20:52+00:00"
+    },
+    {
+      "id": "25cf0d5af39ca40e1ad2",
+      "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+      "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-11-29T20:01:22+00:00"
+    },
+    {
+      "id": "ba4b048866b0a864076b",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-28T21:24:22+00:00"
+    },
+    {
+      "id": "9f74dc15fd75ee20919b",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-28T19:54:16+00:00"
+    },
+    {
+      "id": "e977f372b81bc67086ce",
+      "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+      "summary": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics.",
+      "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-28T17:30:49+00:00"
+    },
+    {
+      "id": "6811ba22810e73a48586",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-28T16:01:09+00:00"
+    },
+    {
+      "id": "3953d8b93f75f4995324",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-28T11:35:34+00:00"
+    },
+    {
+      "id": "bcce95d0a6925ae858cc",
+      "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
+      "summary": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-11-28T03:03:36+00:00"
+    },
+    {
+      "id": "bb0be17c4eefba012431",
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "summary": "With an official PC version potentially still months away, fans are getting impatient.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-28T01:30:50+00:00"
+    },
+    {
+      "id": "7e6740d947b0596def9a",
+      "title": "Tech Now",
+      "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-28T01:00:00+00:00"
+    },
+    {
+      "id": "9a4793af74c0c73dc9be",
+      "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
+      "summary": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Culture",
+      "category": "Kultur og filosofi",
+      "published": "2026-11-27T22:03:22+00:00"
+    },
+    {
+      "id": "a84f71235d1a87c82efe",
+      "title": "New satellite data shows how fast some African cities are sinking",
+      "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
+      "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-27T19:03:18+00:00"
+    },
+    {
+      "id": "5c53d90fda3e7a570104",
+      "title": "BBC Inside Science",
+      "summary": "One of the greatest problems in the history of mathematics has been solved by AI.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978n?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-26T21:00:00+00:00"
+    },
+    {
+      "id": "a234e11d051b30f45817",
+      "title": "Fireball steals the show during Thanksgiving drone display in Indiana",
+      "summary": "The glowing object was captured on video as holiday-themed drones illuminated the night sky.",
+      "url": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-26T16:18:30+00:00"
+    },
+    {
+      "id": "29f2b2d83a49bfb7f98c",
+      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-26T09:27:44+00:00"
+    },
+    {
+      "id": "1b5c200d0220b0026cc9",
+      "title": "Images from Earth's asteroid defence test reveal new crater",
+      "summary": "The crash was 'like something out of a disaster movie,' the BBC's science editor Rebecca Morelle says.",
+      "url": "https://www.bbc.co.uk/news/videos/cmjwjnxp2jgno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-25T23:20:43+00:00"
+    },
+    {
+      "id": "a60791c866814e25b9ec",
+      "title": "Moment Nasa spacecraft hit asteroid - and what happened next",
+      "summary": "The crash was \"like something out of a disaster movie\", the BBC's science editor Rebecca Morelle says.",
+      "url": "https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-25T20:11:46+00:00"
+    },
+    {
+      "id": "6cd45e2d2b78eb32e04a",
+      "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
+      "summary": "The asteroid's surface was transformed after a spacecraft was deliberately crashed into it four years ago",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-25T17:30:16+00:00"
+    },
+    {
+      "id": "04d7a75d17591af0239d",
+      "title": "The rising cost of putting food on the table in India",
+      "summary": "India's food inflation is broadening, squeezing household budgets.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-25T01:02:13+00:00"
+    },
+    {
+      "id": "3d8f05f75b9061b94d04",
+      "title": "Tech Life",
+      "summary": "Experts from around the world plot the progress of AI development every five years.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-24T21:00:00+00:00"
+    },
+    {
+      "id": "5e8dd5896b9651ac6854",
+      "title": "The Ten Best History Books of 2026",
+      "summary": "Our favorite titles of the year resurrect overlooked histories and examine how the United States ended up where it is today",
+      "url": "https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-24T12:45:00+00:00"
+    },
+    {
+      "id": "df8cf82ed3b7a0b06840",
+      "title": "What failure of COP31 reveals about a divided world",
+      "summary": "Interests of oil-producing countries, a US boycott and a dispute over finance may have torpedoed climate talks.",
+      "url": "https://www.bbc.co.uk/news/articles/cky970n83rvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-23T17:24:25+00:00"
+    },
+    {
+      "id": "079d02fe9885c6a7c87f",
+      "title": "Why Thanksgiving Football Emerged as an American Tradition in the Aftermath of the Civil War",
+      "summary": "In 1863, Abraham Lincoln declared Thanksgiving a national holiday in a bid to promote unity. The first Thanksgiving football game took place six years later, and the NFL is still finding ways to expand its role in the annual celebration today",
+      "url": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-23T12:45:00+00:00"
+    },
+    {
+      "id": "4279a33688d6c96d11c2",
+      "title": "Five takeaways from the failed climate talks COP31",
+      "summary": "The COP31 summit in Antalya was the longest-running climate talks in UN history.",
+      "url": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-23T06:33:50+00:00"
+    },
+    {
+      "id": "95e1b8e14af6b170386a",
+      "title": "Mysterious Mercury gets a visitor - after spacecraft's eight-year epic voyage",
+      "summary": "The mission is set to give us our best ever view of Mercury - the closest planet to the Sun.",
+      "url": "https://www.bbc.co.uk/news/articles/c39w9l4v1p9ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-22T10:44:12+00:00"
+    },
+    {
+      "id": "eee4866095576938eade",
+      "title": "Tech Now",
+      "summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-21T01:00:00+00:00"
+    },
+    {
+      "id": "2de39066c2cebaf71f5b",
+      "title": "In Peacock's 'Dig,' Amy Poehler Plays an Archaeologist Who Discovers an Extraordinary Statue in Greece. What Do Real Experts Think of the TV Series?",
+      "summary": "Co-created by Michael Schur, the show is based on Kate Myers' 2023 novel, \"Excavations.\" All ten episodes will be available to stream on November 23",
+      "url": "https://www.smithsonianmag.com/history/in-peacocks-dig-amy-poehler-plays-an-archaeologist-who-discovers-an-extraordinary-statue-in-greece-what-do-real-experts-think-of-the-tv-series-180989869/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-20T12:45:00+00:00"
+    },
+    {
+      "id": "cab0a260114b78ff2990",
+      "title": "BBC Inside Science",
+      "summary": "SpaceX is on the verge of making space affordable.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978m?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-19T21:00:00+00:00"
+    },
+    {
+      "id": "0350c1bdfc98e08fa712",
+      "title": "As Scandinavian Countries Slowly Converted to Christianity, Crusades Often Took on the Form of Viking Raids",
+      "summary": "A new book by historian Thomas Williams closes the gap between the two cultures and brings some otherwise unfamiliar medieval figures and events to life",
+      "url": "https://www.smithsonianmag.com/history/scandinavian-countries-slowly-converted-christianity-crusades-took-form-viking-raids-180989836/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-19T12:00:00+00:00"
+    },
+    {
+      "id": "58b0760f790a61c011cd",
+      "title": "A New Breed of Homesteader Is Turning the Abandoned Shacks of a Previous Era Into a Community in the Desolation of California's Wonder Valley",
+      "summary": "The state once sold tracts of this arid landscape dirt cheap, but living there proved too hard without modern conveniences. It isn't as inexpensive anymore, but people are giving the region another go",
+      "url": "https://www.smithsonianmag.com/history/new-breed-homsteader-turning-abandoned-shacks-previous-era-conmunity-desolation-california-180989840/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-18T13:00:00+00:00"
+    },
+    {
+      "id": "e1516a713d6982f8853c",
+      "title": "The Country's Oldest Operating Lighthouse Predates the American Revolution and Still Shines on New York Harbor After More Than 260 Years",
+      "summary": "While technology has diminished the need for lighthouses, no one romanticizes radar or GPS like they do with the beacon that sits on New Jersey's Sandy Hook peninsula",
+      "url": "https://www.smithsonianmag.com/history/countrys-oldest-operating-lightouse-predates-american-revolution-still-shines-new-york-harbor-after-260-years-180989832/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-18T12:30:00+00:00"
+    },
+    {
+      "id": "1b098827987d9fe3af0a",
+      "title": "Tech Life",
+      "summary": "Video gaming is huge - it's more lucrative than the movies and music combined.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-17T20:30:00+00:00"
+    },
+    {
+      "id": "a626cd4417eacf29345f",
+      "title": "Why Are All 37 of the Picture Frames in This Exhibition Empty? The Frames Themselves Are the Stars of the Show",
+      "summary": "A new display at the Art Gallery of Ontario presents a rich array of empty frames, putting the spotlight on the overlooked artisanship that goes into these protective and decorative objects",
+      "url": "https://www.smithsonianmag.com/history/why-are-all-37-of-the-picture-frames-in-this-exhibition-empty-the-frames-themselves-are-the-stars-of-the-show-180989860/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-17T12:45:00+00:00"
+    },
+    {
+      "id": "682b28cb5b09cb819d71",
+      "title": "Winston Churchill Desperately Wanted a Wartime Meeting With FDR. He Got It, and Their Three-Week Christmas Summit Changed the Trajectory of WWII",
+      "summary": "Facing mounting losses, the prime minister was worried the U.S. would concentrate its war efforts on the Pacific. But he never ceased to persevere in forging an alliance",
+      "url": "https://www.smithsonianmag.com/history/winston-churchill-desperately-wanted-wartime-meeting-FDR-got-their-three-week-christmas-summit-changed-trajectory-war-180989842/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-17T12:00:00+00:00"
+    },
+    {
+      "id": "206b6f84928f77ff6289",
+      "title": "A 16th-Century Castle in England Is Falling Into the Ocean, Sparking a Debate Over Whether It Should Be Saved or Allowed to Disintegrate With Dignity",
+      "summary": "Hurst Castle was erected to stave off threats from armies foreign and domestic, but it may be facing a fatal blow from forces of nature itself",
+      "url": "https://www.smithsonianmag.com/history/a-16th-castle-in-england-is-falling-into-the-ocean-sparking-a-debate-over-whether-it-should-be-saved-or-allowed-to-disintegrate-with-dignity-180989879/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-16T19:45:46+00:00"
+    },
+    {
+      "id": "332f7fa7e6f224cf35dc",
+      "title": "Tech Now",
+      "summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-14T01:00:00+00:00"
+    },
+    {
+      "id": "115ae6f180eceed0c164",
+      "title": "BBC Inside Science",
+      "summary": "China: climate saviour or global villain?",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978l?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-12T21:00:00+00:00"
+    },
+    {
+      "id": "9798c5d5f4ba159b29c6",
+      "title": "Tech Life",
+      "summary": "We investigate internet-connected device flaws worldwide, plus US election tech fallout.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyv?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-11-10T20:30:00+00:00"
+    },
+    {
+      "id": "0a4187403c0cd10ecddd",
+      "title": "This African Prophet Was Burned at the Stake 320 Years Ago. Today, Kimpa Vita Is Celebrated as the 'Kongolese Joan of Arc'",
+      "summary": "Dona Beatriz Kimpa Vita believed herself to be possessed by the spirit of St. Anthony. The movement she led in the early 1700s promoted an Indigenous African form of the Christian faith",
+      "url": "https://www.smithsonianmag.com/history/this-african-prophet-was-burned-at-the-stake-320-years-ago-today-kimpa-vita-is-celebrated-as-the-kongolese-joan-of-arc-180989820/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-09T12:45:00+00:00"
+    },
+    {
+      "id": "68f78e70331f9d7c77e3",
+      "title": "The Real Story Behind the 504 Sit-In for Disability Rights, the Longest Peaceful Occupation of a Federal Building in American History",
+      "summary": "Organizers like Judy Heumann pressured officials to implement the first federal legislation protecting disabled Americans from civil rights violations. \"Being Heumann,\" a new film by director Siân Heder, dramatizes the 26-day demonstration",
+      "url": "https://www.smithsonianmag.com/history/the-real-story-behind-the-504-sit-in-for-disability-rights-the-longest-peaceful-occupation-of-a-federal-building-in-american-history-180989814/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-06T12:45:00+00:00"
+    },
+    {
+      "id": "c6edd30851b19a66fa57",
+      "title": "BBC Inside Science",
+      "summary": "A glimpse into the world of the incredibly tiny",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978k?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-11-05T21:00:00+00:00"
+    },
+    {
+      "id": "a13869da4325d47c7ee2",
+      "title": "Greece Has Its Own Pompeii, and the Ruins Tell a Captivating Story of a Sophisticated, Seafaring Bronze Age Society",
+      "summary": "The Thera volcano, on modern-day Santorini, buried Akrotiri in ash in the 17th or 16th century B.C.E. The eruption was one of the largest in recorded history",
+      "url": "https://www.smithsonianmag.com/history/greece-has-its-own-pompeii-and-the-ruins-tell-a-captivating-story-of-a-sophisticated-seafaring-bronze-age-society-180989747/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-11-03T12:45:00+00:00"
+    },
+    {
+      "id": "18616f32247d24c2cac4",
+      "title": "Two Years After World War II Ended, This Ship Brought the Bodies of 6,251 Fallen Service Members Back Home to America",
+      "summary": "The S.S. \"Joseph V. Connolly\" arrived in New York City on October 26, 1947. The caskets stored in its holds contained the remains of privates and three-star generals alike",
+      "url": "https://www.smithsonianmag.com/history/two-years-after-world-war-ii-ended-this-ship-brought-the-bodies-of-6251-fallen-service-members-back-home-to-america-180989740/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-10-26T16:07:32+00:00"
+    },
+    {
+      "id": "d2f5d52aed10535f48f2",
+      "title": "Archaeologists at This Ancient Maya Metropolis in the Forest of Belize Are Debunking Long-Held Myths About the Mesoamerican Civilization",
+      "summary": "Diane and Arlen Chase have spent a good portion of their lives uncovering the once-great city of Caracol. Their groundbreaking research is rewriting everything we thought we knew about the Maya",
+      "url": "https://www.smithsonianmag.com/history/archaeologists-ancient-maya-metropolist-forest-belize-debunking-long-held-myth-about-mesoamerican-civilization-180989648/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-10-26T10:00:00+00:00"
+    },
+    {
+      "id": "e0631a91a11b75420bc6",
+      "title": "Ivan the Terrible Wanted to Marry Elizabeth I. How Did England's 'Virgin Queen' Reject the Russian Czar Without Souring Trade Relations?",
+      "summary": "A new book details the Russian ruler's failed courtship of the Tudor queen, who famously remained unmarried during her nearly 45-year reign",
+      "url": "https://www.smithsonianmag.com/history/ivan-the-terrible-wanted-to-marry-elizabeth-i-how-did-englands-virgin-queen-reject-the-russian-czar-without-souring-trade-relations-180989656/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-10-23T11:45:00+00:00"
+    },
+    {
+      "id": "d8a58343b3edb4e72f63",
+      "title": "'Pretty Boy' Floyd, One of the Most Notorious Outlaws of the Great Depression, Was Shot and Killed in an FBI Raid 92 Years Ago",
+      "summary": "Some Americans lauded the 30-year-old bank robber as a Robin Hood-esque folk hero. Others castigated him as a violent criminal whose misdeeds were emblematic of the troubled era",
+      "url": "https://www.smithsonianmag.com/history/pretty-boy-floyd-one-of-the-most-notorious-outlaws-of-the-great-depression-was-shot-and-killed-in-an-fbi-raid-92-years-ago-180989725/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-10-22T11:45:00+00:00"
+    },
+    {
+      "id": "3541392f4838d2db6aed",
+      "title": "Were Two Ancient Chinese Astronomers Beheaded for Failing to Predict an Eclipse in 2134 B.C.E.? The Story May Be a Myth, but It Underscores the Real Risks of Interpreting Celestial Events",
+      "summary": "Experts say that an oft-circulated anecdote about two royal astronomers drunkenly failing to foresee an eclipse thousands of years ago contains hints of truth",
+      "url": "https://www.smithsonianmag.com/history/were-two-chinese-astronomers-were-beheaded-for-failing-to-predict-an-eclipse-2134-bce-the-story-may-be-a-myth-but-it-underscores-the-real-risks-of-interpreting-celestial-events-180989715/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-10-21T11:45:00+00:00"
+    },
+    {
+      "id": "ab658b56f62e5e7409e6",
+      "title": "Arthur Conan Doyle Based Sherlock Holmes on a Real-Life Scottish Surgeon Who Used Deduction to Diagnose Patients and Investigate Crimes",
+      "summary": "A new book chronicles the exploits of Joseph Bell, an Edinburgh lecturer whose lessons sparked the creation of the world's most famous detective",
+      "url": "https://www.smithsonianmag.com/history/arthur-conan-doyle-based-sherlock-holmes-on-a-real-life-scottish-surgeon-who-used-deduction-to-diagnose-patients-and-investigate-crimes-180989623/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-10-16T13:00:00+00:00"
+    },
+    {
+      "id": "a0e77a89b85a6f25aad7",
+      "title": "Tech Now",
+      "summary": "Shiona McCallum visits Cairngorms National Park to see tech monitor wildfire damage.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0032yng?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-10-10T01:00:00+00:00"
+    },
+    {
+      "id": "a5e89b6b6e87d73a182b",
+      "title": "From Slasher Films to Vampire Flicks, Horror Movies Are More Popular Than Ever. Relive the Genre's Scariest Moments—if You Dare—at a New Exhibition",
+      "summary": "The Academy Museum of Motion Pictures' latest show features nearly 350 props, costumes and artifacts from such films as \"Psycho,\" \"The Shining\" and \"Sinners\"",
+      "url": "https://www.smithsonianmag.com/history/from-slasher-films-to-vampire-flicks-horror-movies-are-more-popular-than-ever-relive-the-genres-scariest-momentsif-you-dareat-a-new-exhibition-180989624/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-10-08T11:45:00+00:00"
+    }
+  ]
 }
