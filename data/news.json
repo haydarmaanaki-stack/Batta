@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:19:36.835278+00:00",
+  "updated_at": "2026-12-03T00:02:31.911752+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -56,6 +56,123 @@
   ],
   "articles": [
     {
+      "id": "875f386c87f746b3d1a8",
+      "title": "Meet the people working to save NI's coastline from climate change",
+      "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T00:01:49+00:00"
+    },
+    {
+      "id": "482ba5973853006486a0",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T00:00:54+00:00"
+    },
+    {
+      "id": "785c3551bed2cdc32bd7",
+      "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
+      "summary": "Orchestra member killed hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone damaged the German embassy in Kyiv and the Ukrainian National Opera building, killing a member of the orchestra, hours after Moscow again called on western diplomats to evacuate the city. The Ukrainian National Opera ⁠suspended ⁠the ​troupe’s activities after the strike, which came during a wave of Russian attacks on locations across the Ukrainian capital and the neighbouring region that killed at least eight people and injured 34. Six people were killed in a strike on a bus station in the eastern city of Kharkiv earlier on Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T23:48:51+00:00"
+    },
+    {
+      "id": "3b355d446a3a1bc5ca42",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T23:41:16+00:00"
+    },
+    {
+      "id": "329c785268b882d37585",
+      "title": "David Hore awarded Victoria Cross for entering ‘intense enemy fire’ in Afghanistan to reach wounded soldier",
+      "summary": "Just six people have received the Victoria Cross for Australia since the award was created in 1991 Get our breaking news email , free app or daily news podcast David Hore has been named the latest recipient of the Victoria Cross, Australia’s highest military honour, for “the most conspicuous acts of gallantry in action in Afghanistan” in 2010, when he helped a fellow soldier during an enemy ambush. In a ceremony at the Australian War Memorial in Canberra, the governor general, Sam Mostyn, said King Charles had approved the Victoria Cross. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T23:30:57+00:00"
+    },
+    {
+      "id": "00cc098c19f8858db153",
+      "title": "What video is real and what's fake from California storm?",
+      "summary": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
+      "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-02T23:24:12+00:00"
+    },
+    {
+      "id": "ac44013212b38bf34470",
+      "title": "What footage is real and what's fake from the California floods?",
+      "summary": "AI-generated footage has been circulating online as parts of California experience heavy rain and flooding.",
+      "url": "https://www.bbc.co.uk/news/videos/c63rg757lgpxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-02T23:02:26+00:00"
+    },
+    {
+      "id": "7a66fb271fcde1f93006",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T23:01:50+00:00"
+    },
+    {
+      "id": "98d2eabf3e2a1a9e5fc7",
+      "title": "Syrian ex-general accused over chemical weapons use held in France",
+      "summary": "Bassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say Syrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from Lebanon, French anti-terror prosecutors said. Al-Hassan was arrested in Beirut on 18 November after an international arrest warrant was issued by France and circulated by Interpol. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T22:56:58+00:00"
+    },
+    {
+      "id": "2c4798977be8ff9d6324",
+      "title": "Domstol i USA tillader alligevel henrettelse af manden bag Fort Hood-massakren",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/domstol-i-usa-tillader-alligevel-henrettelse-af-manden-bag-fort-hood-massakren",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-02T22:50:43+00:00"
+    },
+    {
+      "id": "17e941c30c6145208730",
+      "title": "Ministers announce CCTV camera trial in nurseries in England",
+      "summary": "Exclusive: Pilot surveillance scheme comes as early years sector has been under scrutiny over child safety Ministers have announced a trial of CCTV cameras in nurseries in England after a series of high-profile abuse scandals. The pilot will see video surveillance in up to 90 early years settings after an expert review found compelling evidence they made nurseries safer. Continue reading...",
+      "url": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T22:30:33+00:00"
+    },
+    {
+      "id": "121a051ec507e3e1c28b",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-02T22:23:32+00:00"
+    },
+    {
+      "id": "148606bb3b4ddb33cefc",
+      "title": "Pedro Sánchez denies role in alleged plot targeting corruption investigations",
+      "summary": "Outgoing PM says accusations ‘absolutely false’ after Spanish police ask judge to open investigation into him Pedro Sánchez has denied claims he was involved in an alleged plot to sabotage investigations into government corruption after Spanish police asked a national court judge to open an investigation into him. The Guardia Civil’s report claims Sánchez, the outgoing prime minister of Spain, had a “relevant role and responsibility” in the alleged plot by a suspected criminal network that sought compromising material on judges, prosecutors and police to “erode” their credibility. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/pedro-sanchez-denies-role-in-alleged-plot-targeting-corruption-investigations",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-02T22:17:33+00:00"
+    },
+    {
       "id": "358e98d3447f0a590e90",
       "title": "Our 24 favorite Michael Caine performances",
       "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
@@ -72,15 +189,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T21:50:56+00:00"
-    },
-    {
-      "id": "121a051ec507e3e1c28b",
-      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T21:41:44+00:00"
     },
     {
       "id": "8f47249cbefc4a269df4",
@@ -198,6 +306,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-02T20:00:04+00:00"
+    },
+    {
+      "id": "cc7a901ec145dab43c98",
+      "title": "'Sorry about that': Jensen Huang speaks at Nvidia conference after company scandal – video",
+      "summary": "Nvidia’s embattled CEO made a surprise appearance at his company’s conference in Washington DC on Wednesday, the day after he was on Capitol Hill for interviews with US lawmakers over his relationship with an alleged Chinese intelligence asset Continue reading...",
+      "url": "https://www.theguardian.com/technology/video/2026/dec/02/jensen-huang-speaks-at-nvidia-conference-after-company-scandal-video",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T19:57:07+00:00"
     },
     {
       "id": "675289eb7a3665e747ff",
@@ -362,18 +479,9 @@
       "published": "2026-12-02T17:43:28+00:00"
     },
     {
-      "id": "3b355d446a3a1bc5ca42",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T17:43:20+00:00"
-    },
-    {
       "id": "107e8ec352e87d1b23ba",
       "title": "Coles and Woolworths multi-buy deals can leave shoppers worse off and at risk of exploitation, data shows",
-      "summary": "Exclusive: Multi-buy offers might offer customers ‘illusion of saving’ when in fact they are spending more than when individual items on special, expert says Get our breaking news email , free app or daily news podcast Coles and Woolworths regularly offer thousands of “multi-buy” promotions that can leave Australian shoppers worse off than if they had bought the groceries just weeks or even days earlier, analysis shows. The major supermarkets commonly raise a product’s price before launching a multi-buy special, meaning they become more expensive per item, according to pricing data seen by Guardian Australia. Continue reading...",
+      "summary": "Exclusive: Multi-buy offers might offer customers ‘illusion of saving’ when in fact they are spending more than when individual items on ‘special’, expert says Get our breaking news email , free app or daily news podcast Coles and Woolworths regularly offer thousands of “multi-buy” promotions that can leave Australian shoppers worse off than if they had bought the groceries just weeks or even days earlier, analysis shows. The major supermarkets commonly raise a product’s price before launching a multi-buy special, meaning they become more expensive per item, according to pricing data seen by Guardian Australia. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off",
       "source": "The Guardian World",
       "category": "International politik",
@@ -423,15 +531,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T17:15:16+00:00"
-    },
-    {
-      "id": "785c3551bed2cdc32bd7",
-      "title": "German embassy damaged in wave of Russian attacks on Kyiv",
-      "summary": "Drone strike near building comes hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone struck near the entrance to the German embassy in Kyiv, damaging the building, hours after Moscow again called on western diplomats to evacuate the city. The strike came during a wave of Russian attacks on locations across the Ukrainian capital and the neighbouring region that killed at least eight people and injured 34. Six people were killed in a strike on a bus station in the eastern city of Kharkiv earlier on Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T17:12:21+00:00"
     },
     {
       "id": "d99eebc95900c96d4727",
