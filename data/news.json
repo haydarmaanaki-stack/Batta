@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:20:57.640754+00:00",
+  "updated_at": "2026-12-03T17:09:02.456228+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 34,
+      "count": 35,
       "status": "ok"
     },
     {
@@ -56,17 +56,215 @@
   ],
   "articles": [
     {
+      "id": "678a2b9c875901b87841",
+      "title": "Activision's Halo will be made by newly-acquired Methodical Games, led by Call of Duty and Epic vets",
+      "summary": "\"We're excited to work with them to make a Halo game for all the longtime fans and for a new generation of gamers,\" said studio head Frank Gigliotti.",
+      "url": "https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T17:05:00+00:00"
+    },
+    {
+      "id": "d25a232ecb57e26e9566",
+      "title": "BBC Inside Science",
+      "summary": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "id": "6e0381512b3d40d632b8",
+      "title": "Itch.io steps up after Steam steps back, announces a games festival of its own coming in February",
+      "summary": "The announcement of Itch.io's new, as-yet-unnamed fest comes just days after Valve pulled the plug on the Steam Next Fest planned for Febuary.",
+      "url": "https://www.pcgamer.com/software/platforms/itch-io-steps-up-after-steam-steps-back-announces-a-games-festival-of-its-own-coming-in-february/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T16:55:13+00:00"
+    },
+    {
       "id": "c1f83cc14a11e5aecbe6",
-      "title": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
-      "summary": "Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime minister, Pedro Sánchez. PP’s leader and most likely future prime minister Alberto Núñez Feijóo and Vox’s Santiago Abascal agreed on establishing “a small negotiating team … to look into the policy details that are to guide the new administration.” Continue reading...",
+      "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – Europe live",
+      "summary": "Ed Miliband holds press conference with German counterpart Johann Wadephul following recent damage to their diplomatic buildings in Kyiv Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime minister, Pedro Sánchez. PP’s leader and most likely future prime minister Alberto Núñez Feijóo and Vox’s Santiago Abascal agreed on establishing “a small negotiating team … to look into the policy details that are to guide the new administration.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-03T14:08:19+00:00"
+      "published": "2026-12-03T16:52:34+00:00"
+    },
+    {
+      "id": "8bc605da2301a014406f",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T16:49:43+00:00"
+    },
+    {
+      "id": "91c15e17662fcbd6dd26",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T16:46:35+00:00"
+    },
+    {
+      "id": "f6ce0a0facef2c7901b9",
+      "title": "What we know about the Senegal migrant boat tragedy",
+      "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+      "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T16:26:47+00:00"
+    },
+    {
+      "id": "8f29d373edd0ab4108ea",
+      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+      "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: “Do not ignore this.” The statement followed a notice from the US National Security Agency (NSA) that unspecified discoveries by leading AI companies posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T16:23:58+00:00"
+    },
+    {
+      "id": "b00eadb35450e179f20a",
+      "title": "Norway ousts Nobel peace prize head, handing Donald Trump ‘political bias’ ammunition",
+      "summary": "Ruling Labour politicians decline to nominate Jørgen Watne Frydnes for customary second term and offer zero explanation The head of the Nobel peace prize committee has been ousted by politicians from Noway’s governing Labour party in an unprecedented move that was leapt upon by Donald Trump as “proof” the award was “politically controlled”. The politicians declined to nominate Jørgen Watne Frydnes for a second term after his appointment expires on 31 December, instead putting forward the theologian Sturla Stålsett. The usual practice has been that members who wished to serve a second ‌term could do so. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T16:14:00+00:00"
+    },
+    {
+      "id": "57159d273d102035899c",
+      "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+      "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January. Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief Fisayo Soyombo were this week remanded in custody over charges related to cyberstalking and defamation. Both men pleaded not guilty. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T16:13:15+00:00"
+    },
+    {
+      "id": "f7a951e0e253ece511f7",
+      "title": "Extreme weather this summer cost EU €112bn, double last year’s damages, study says",
+      "summary": "Experts expect damages from heat, drought and floods to rise as the costs accumulate Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the European Central Bank has found, more than double the amount in 2025. Heat , drought and floods hit the EU’s overall economic output by an estimated 0.66%, according to the study published on Thursday. Because the costs of extreme weather accumulate, the annual loss is projected to reach €304bn by 2030, or 1.8% of the EU’s gross value added (GVA). Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T16:00:19+00:00"
+    },
+    {
+      "id": "e36c7e1ac800b4b6b38c",
+      "title": "Is the UK government prepared for an AI attack? – podcast",
+      "summary": "Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee, he said AI was reaching a dangerous tipping point. Now, a further warning has emerged from firms including OpenAI and Anthropic that stronger safeguards are needed urgently to protect our data. Is the UK government behind the curve on AI threats, and what can it do? You can read about senior Labour MP’s concerns about AI safety here Tell us what you think of Guardian podcasts with our survey here Send questions for Pippa and Kiran to politicsweeklyuk@theguardian.com Watch episodes of Politics Weekly on our YouTube channel here Continue reading...",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T15:39:50+00:00"
+    },
+    {
+      "id": "132609de1187f3b55cc2",
+      "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
+      "summary": "European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’ EU authorities have accused the owner of Facebook and Instagram of failing to crack down on scam ads that were said to have left users on its sites exposed to “a risk of severe financial losses”. The European Commission said Meta was in breach of the EU’s Digital Services Act (DSA) over alleged failings to protect users from scammers. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T15:39:28+00:00"
+    },
+    {
+      "id": "f987f5fb7b3d9e7371c5",
+      "title": "China proposes ‘emotions kill switch’ for robot companions",
+      "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a potential solution to its looming demographic crisis, a vision in which robots replace the dwindling workforce and take care of ageing citizens. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T15:37:09+00:00"
+    },
+    {
+      "id": "ddb4a3cc0bc4c01316b2",
+      "title": "Russian embassy demands release of journalist allegedly detained by ICE",
+      "summary": "Embassy says DHS agents detained Mikhail Akinchenko, a journalist for Russian state broadcaster Channel One The Russian embassy in Washington has demanded the “immediate release” of a correspondent for one of its state television broadcasters, who it claimed was detained by US Department of Homeland Security (DHS) agents on Wednesday. In a statement , the Russian embassy said DHS agents had detained Mikhail Akinchenko, a journalist for the Russian broadcaster Channel One, adding that it was “investigating” the “circumstances of the incident and is in contact with the journalist’s relatives”. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T15:33:38+00:00"
+    },
+    {
+      "id": "1e3afc64e0fd7fd4c341",
+      "title": "The project mapping out NI's coastlines for future generations",
+      "summary": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
+      "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T15:32:30+00:00"
+    },
+    {
+      "id": "66a82598908536d99965",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T15:17:53+00:00"
+    },
+    {
+      "id": "0176a0fa0afed424b0eb",
+      "title": "Ford issues massive recall after exhaust leaks kill two",
+      "summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
+      "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T15:00:02+00:00"
+    },
+    {
+      "id": "1d1aec768f84b47b5460",
+      "title": "British police fly to Grenada to investigate suspicious death of UK national",
+      "summary": "Met officers to spend a week on Caribbean island after campaign by family of Andrew Frederick, whose body was found in January Metropolitan police officers have flown to the Caribbean to investigate the suspicious death of a British man in Grenada after an almost year-long campaign by his family. Andrew Frederick’s body was found in a ransacked property in Grenada on 4 January. The 47-year-old British national was last known to be safe and well when he spoke to his girlfriend on the phone at about 11pm two days earlier, police said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T14:57:17+00:00"
+    },
+    {
+      "id": "af55a975da928b2d4419",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T14:55:41+00:00"
+    },
+    {
+      "id": "b69e19a7e36715c63feb",
+      "title": "GOG wants photos of your big box PC games",
+      "summary": "For a thing it's doing.",
+      "url": "https://www.pcgamer.com/software/platforms/gog-wants-photos-of-your-big-box-pc-games/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T14:53:55+00:00"
+    },
+    {
+      "id": "b03f646fdeb69c798e11",
+      "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
+      "summary": "Flock is realizing that mass surveillance has a PR problem.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T14:50:20+00:00"
+    },
+    {
+      "id": "44550e8e1e6f24430aa9",
+      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+      "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
+      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T14:20:47+00:00"
     },
     {
       "id": "3e8464f3a27605655cb7",
-      "title": "Live: Jensen Huang's public committee hearing is today",
+      "title": "Live: Jensen Huang is under question at US Congress right now",
       "summary": "Huang is the only witness in the committee hearing, \"Protecting America's AI Advantage: Oversight of US Export Controls\".",
       "url": "https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/",
       "source": "PC Gamer",
@@ -96,8 +294,8 @@
       "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
       "summary": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian copyright law, with resistance firming to Labor’s looming legislation threatening to shatter hopes of bipartisan cooperation. Guardian Australia understands the draft laws – covering datacentres, copyright, and privacy and safety issues – will not be released this year, as Anthony Albanese had pledged in September. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-03T14:00:18+00:00"
     },
     {
@@ -110,13 +308,13 @@
       "published": "2026-12-03T14:00:16+00:00"
     },
     {
-      "id": "af55a975da928b2d4419",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T13:58:02+00:00"
+      "id": "e2f9e0b34f2c09d46f9f",
+      "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+      "summary": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
+      "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T13:58:20+00:00"
     },
     {
       "id": "95f6ff56eb4cd44560dc",
@@ -166,7 +364,7 @@
     {
       "id": "bd53345458a3ca59676b",
       "title": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
-      "summary": "Months out from state election, New South Wales follows Victoria and Western Australia in banning state hardwood forest harvesting Get our breaking news email , free app or daily news podcast Native forest logging will cease in New South Wales by 2030, the Minns government said, which campaigners say would bring an end to decades of advocacy. The state government announced on Friday that the logging of state hardwood forests would be progressively phased out from 2027 as existing timber supply agreements expire. Continue reading...",
+      "summary": "Months out from state poll, NSW government pledges to follow Victoria and Western Australia in banning state hardwood forest harvesting Get our breaking news email , free app or daily news podcast Native forest logging will cease in New South Wales by 2030, the Minns government has announced, which campaigners say would bring an end to decades of advocacy. The state government said on Friday that the logging of state hardwood forests would be progressively phased out from 2027 as existing timber supply agreements expire. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
       "source": "The Guardian World",
       "category": "International politik",
@@ -183,7 +381,7 @@
     },
     {
       "id": "4dfaa953d317f11cb9e8",
-      "title": "Cyber security and quantum warning - how worried should we be?",
+      "title": "What is the threat to online security and how worried should we be?",
       "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
@@ -200,6 +398,15 @@
       "published": "2026-12-03T12:45:00+00:00"
     },
     {
+      "id": "bc6c0d0b10571e06010a",
+      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+      "summary": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T12:44:57+00:00"
+    },
+    {
       "id": "4dccaa4cee074be08299",
       "title": "Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
       "summary": "App capitalises on popularity of pre-loved clothes shopping as it takes on eBay and Facebook Marketplace ‘Give every item a long life’: Vinted boss on how the site is moving beyond fashion Business live – latest updates Vinted, the secondhand sales app beloved by bargain hunters, is reportedly seeking a far from thrifty price tag of its own – with investors in fundraising talks that would value the company at €16bn (£13.4bn). The resale platform was founded in 2008 and has become a popular alternative to eBay and Facebook Marketplace in Europe, having expanded into books, electronics and homeware in recent years. Continue reading...",
@@ -207,15 +414,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T12:43:21+00:00"
-    },
-    {
-      "id": "8bc605da2301a014406f",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T12:24:39+00:00"
     },
     {
       "id": "e62d9e7b3b3d8dacbe21",
@@ -353,15 +551,6 @@
       "published": "2026-12-03T10:41:17+00:00"
     },
     {
-      "id": "66a82598908536d99965",
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T10:37:57+00:00"
-    },
-    {
       "id": "83f8bd6ee971b31cc6a6",
       "title": "How to steal the Piccia Furia in GTA 6",
       "summary": "Collect this fancy car for Randy's list.",
@@ -450,15 +639,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T10:06:02+00:00"
-    },
-    {
-      "id": "8f29d373edd0ab4108ea",
-      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-      "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of major US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems “as soon as possible”, with one leading industry figure warning: “Do not ignore this.” The statement followed a notice from the US National Security Agency (NSA) that unspecified discoveries by leading AI companies posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T09:59:37+00:00"
     },
     {
       "id": "2ed7e371f3141212e164",
@@ -585,15 +765,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T07:17:04+00:00"
-    },
-    {
-      "id": "91c15e17662fcbd6dd26",
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T07:16:28+00:00"
     },
     {
       "id": "b1ba4eeb3d33a6148022",
@@ -873,6 +1044,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T00:36:28+00:00"
+    },
+    {
+      "id": "927a504edd9bb20f8148",
+      "title": "Malawi motorists spend days in queues as shortages drive up prices",
+      "summary": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T00:31:39+00:00"
     },
     {
       "id": "cd47c0b504039c9d6b22",
@@ -3312,15 +3492,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-11-27T06:00:56+00:00"
-    },
-    {
-      "id": "5c53d90fda3e7a570104",
-      "title": "BBC Inside Science",
-      "summary": "One of the greatest problems in the history of mathematics has been solved by AI.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978n?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-26T21:00:00+00:00"
     },
     {
       "id": "0716955a245c7094c76f",
