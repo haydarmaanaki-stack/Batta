@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:09:02.456228+00:00",
+  "updated_at": "2026-12-03T19:08:28.378121+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,159 @@
   ],
   "articles": [
     {
+      "id": "3e132c1ef0fc036039ff",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T18:53:03+00:00"
+    },
+    {
+      "id": "72e5338ba763452b8703",
+      "title": "Varsel om tåge og rimtåge over dele af landet",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/varsel-om-taage-og-rimtaage-over-dele-af-landet",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-03T18:49:47+00:00"
+    },
+    {
+      "id": "eed8407b787e79da6bae",
+      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+      "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T18:48:17+00:00"
+    },
+    {
+      "id": "929d89aec883fe093be0",
+      "title": "Fem anholdt og stort lager af ulovligt fyrværkeri beslaglagt",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fem-anholdt-og-stort-lager-af-ulovligt-fyrvaerkeri-beslaglagt",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-03T18:48:10+00:00"
+    },
+    {
+      "id": "bd01c9b5d5707b7ce7bd",
+      "title": "I just found my favorite car yet in GTA 6, and it's this Cuban Hermes throwback from GTA: Vice City",
+      "summary": "It's a real blast from the past.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T18:44:34+00:00"
+    },
+    {
+      "id": "094d5cb14035e559752f",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T18:39:06+00:00"
+    },
+    {
+      "id": "ce448666ebe4e0a6e465",
+      "title": "Unusual yellow warning for fog could cause longer journey times",
+      "summary": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
+      "url": "https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T18:34:15+00:00"
+    },
+    {
+      "id": "73e93abd9c0a9185c25d",
+      "title": "Geoff Keighley teases a Witcher appearance at The Game Awards",
+      "summary": "But which?",
+      "url": "https://www.pcgamer.com/games/the-witcher/geoff-keighley-teases-a-witcher-appearance-at-the-game-awards/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T18:28:59+00:00"
+    },
+    {
+      "id": "e65024ab68853c8bd2b0",
+      "title": "How is El Niño impacting global weather?",
+      "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+      "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T18:02:08+00:00"
+    },
+    {
+      "id": "7dfdc1f1b23d61563f42",
+      "title": "EA gives its first look at Iron Man gameplay, but I'm not exactly feeling superheroic hype",
+      "summary": "Motive's armored Avenger game is launching in 2027.",
+      "url": "https://www.pcgamer.com/games/action/ea-gives-its-first-look-at-iron-man-gameplay-but-im-not-exactly-feeling-superheroic-hype/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T18:01:54+00:00"
+    },
+    {
+      "id": "87ed7b34f5b282e445fa",
+      "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+      "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks that killed five and led to 19 being taken to hospital for treatment. The roof of the Oasis mall above a central lobby in the Obolon district was hit before 9am, killing four and injuring 26, according to the city’s police, in a Russian strike that was not preceded by an air-raid warning. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T17:39:08+00:00"
+    },
+    {
+      "id": "4dfaa953d317f11cb9e8",
+      "title": "What is the threat to online security and how worried should we be?",
+      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T17:33:59+00:00"
+    },
+    {
+      "id": "6b4ffe8ec68fddab6614",
+      "title": "SAS' kommende ejer vil skifte navn",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/sas-kommende-ejer-vil-skifte-navn",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-03T17:31:54+00:00"
+    },
+    {
+      "id": "5996779c57f43276eecc",
+      "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
+      "summary": "Factions now in 423 of 773 municipalities, researchers say, with 56% of Amazon’s economy exposed to organised crime Drug factions are strengthening their stranglehold on the Brazilian Amazon and are now present in more than half of the rainforest region’s municipalities, a study has revealed. The report by the Brazilian Forum on Public Safety (FBSP) found that crime groups had advanced into 423 of the Amazon’s 773 municipalities, up from 178 in 2023. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T17:27:47+00:00"
+    },
+    {
+      "id": "b00eadb35450e179f20a",
+      "title": "Norway’s ruling party ousts Nobel peace prize chief in unprecedented move",
+      "summary": "Labour politicians decline to nominate Jørgen Watne Frydnes for customary second term, prompting Donald Trump to claim decision ‘proves’ political bias The head of the Nobel peace prize committee has been ousted by politicians from Norway’s governing Labour party in an unprecedented move that was leapt upon by Donald Trump as “proof” that the award was “politically controlled”. The politicians declined to nominate Jørgen Watne Frydnes for a second term after his appointment expires on 31 December, instead putting forward the theologian Sturla Stålsett. The usual practice has been that members who wished to serve a second ‌term could do so. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T17:18:12+00:00"
+    },
+    {
+      "id": "cfca6cb6de9dac77d7bf",
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
+      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T17:17:29+00:00"
+    },
+    {
+      "id": "53d5619e2849e936bd0c",
+      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T17:14:10+00:00"
+    },
+    {
       "id": "678a2b9c875901b87841",
       "title": "Activision's Halo will be made by newly-acquired Methodical Games, led by Call of Duty and Epic vets",
       "summary": "\"We're excited to work with them to make a Halo game for all the longtime fans and for a new generation of gamers,\" said studio head Frank Gigliotti.",
@@ -74,6 +227,15 @@
       "published": "2026-12-03T17:00:00+00:00"
     },
     {
+      "id": "c1f83cc14a11e5aecbe6",
+      "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
+      "summary": "Ed Miliband holds press conference with German counterpart Johann Wadephul following recent damage to their diplomatic buildings in Kyiv Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime minister, Pedro Sánchez. PP’s leader and most likely future prime minister Alberto Núñez Feijóo and Vox’s Santiago Abascal agreed on establishing “a small negotiating team … to look into the policy details that are to guide the new administration.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T16:57:33+00:00"
+    },
+    {
       "id": "6e0381512b3d40d632b8",
       "title": "Itch.io steps up after Steam steps back, announces a games festival of its own coming in February",
       "summary": "The announcement of Itch.io's new, as-yet-unnamed fest comes just days after Valve pulled the plug on the Steam Next Fest planned for Febuary.",
@@ -81,15 +243,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T16:55:13+00:00"
-    },
-    {
-      "id": "c1f83cc14a11e5aecbe6",
-      "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – Europe live",
-      "summary": "Ed Miliband holds press conference with German counterpart Johann Wadephul following recent damage to their diplomatic buildings in Kyiv Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime minister, Pedro Sánchez. PP’s leader and most likely future prime minister Alberto Núñez Feijóo and Vox’s Santiago Abascal agreed on establishing “a small negotiating team … to look into the policy details that are to guide the new administration.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T16:52:34+00:00"
     },
     {
       "id": "8bc605da2301a014406f",
@@ -128,27 +281,27 @@
       "published": "2026-12-03T16:23:58+00:00"
     },
     {
-      "id": "b00eadb35450e179f20a",
-      "title": "Norway ousts Nobel peace prize head, handing Donald Trump ‘political bias’ ammunition",
-      "summary": "Ruling Labour politicians decline to nominate Jørgen Watne Frydnes for customary second term and offer zero explanation The head of the Nobel peace prize committee has been ousted by politicians from Noway’s governing Labour party in an unprecedented move that was leapt upon by Donald Trump as “proof” the award was “politically controlled”. The politicians declined to nominate Jørgen Watne Frydnes for a second term after his appointment expires on 31 December, instead putting forward the theologian Sturla Stålsett. The usual practice has been that members who wished to serve a second ‌term could do so. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T16:14:00+00:00"
-    },
-    {
       "id": "57159d273d102035899c",
       "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-      "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January. Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief Fisayo Soyombo were this week remanded in custody over charges related to cyberstalking and defamation. Both men pleaded not guilty. Continue reading...",
+      "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January. Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief, Fisayo Soyombo, were this week remanded in custody over charges related to cyberstalking and defamation. Both men pleaded not guilty. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T16:13:15+00:00"
     },
     {
+      "id": "a9e293c8237201d7d77f",
+      "title": "What are the concerns about encryption and what secrets are at stake?",
+      "summary": "AI advances are said to be weakening protections for sensitive information. Here is what you need to know US tech companies and security agencies on both sides of the Atlantic have urged organisations to adopt stronger standards of encryption amid concerns that AI advances are weakening protections for sensitive information. “Do not ignore this,” said one leading cybersecurity figure. Here we answer some key questions about the latest AI advances and what they mean for the security of the digital systems that underpin much of society. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T16:05:57+00:00"
+    },
+    {
       "id": "f7a951e0e253ece511f7",
-      "title": "Extreme weather this summer cost EU €112bn, double last year’s damages, study says",
-      "summary": "Experts expect damages from heat, drought and floods to rise as the costs accumulate Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the European Central Bank has found, more than double the amount in 2025. Heat , drought and floods hit the EU’s overall economic output by an estimated 0.66%, according to the study published on Thursday. Because the costs of extreme weather accumulate, the annual loss is projected to reach €304bn by 2030, or 1.8% of the EU’s gross value added (GVA). Continue reading...",
+      "title": "Extreme weather this summer cost EU €112bn, double last year’s total, experts say",
+      "summary": "Annual loss from heat, drought and floods – made worse by climate breakdown – is expected to rise as damage accumulates Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the European Central Bank has found, more than double the amount in 2025. Heat , drought and floods hit the EU’s overall economic output by an estimated 0.66%, according to the study published on Thursday. Because the costs of extreme weather accumulate, the annual loss is projected to reach €304bn by 2030, or 1.8% of the EU’s gross value added (GVA). Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods",
       "source": "The Guardian World",
       "category": "International politik",
@@ -264,8 +417,8 @@
     },
     {
       "id": "3e8464f3a27605655cb7",
-      "title": "Live: Jensen Huang is under question at US Congress right now",
-      "summary": "Huang is the only witness in the committee hearing, \"Protecting America's AI Advantage: Oversight of US Export Controls\".",
+      "title": "As it happened: Nvidia CEO Jensen Huang's hearing at US Congress",
+      "summary": "Huang just spent a couple of hours in front of US senators. Here's what was said.",
       "url": "https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/",
       "source": "PC Gamer",
       "category": "Gaming",
@@ -380,15 +533,6 @@
       "published": "2026-12-03T13:00:52+00:00"
     },
     {
-      "id": "4dfaa953d317f11cb9e8",
-      "title": "What is the threat to online security and how worried should we be?",
-      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T12:48:28+00:00"
-    },
-    {
       "id": "7df37ea1bb4b90349719",
       "title": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?",
       "summary": "The best-selling fiction author of all time vanished on this day 100 years ago. The simplest explanation may be the correct one: Christie herself maintained that she'd suffered from memory loss at a time of great emotional stress",
@@ -441,15 +585,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T11:57:51+00:00"
-    },
-    {
-      "id": "53d5619e2849e936bd0c",
-      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
-      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T11:53:08+00:00"
     },
     {
       "id": "4ac7670dfa67888c6b33",
@@ -933,8 +1068,8 @@
       "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
       "summary": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. Microdramas – soap opera-like series with episodes that can last less than a minute – have become inescapable on Chinese social media and streaming apps. Their storylines are often highly dramatic and sensationalist, full of tropes and cliffhangers written to keep viewers hooked. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
+      "source": "The Guardian World",
+      "category": "International politik",
       "published": "2026-12-03T03:00:38+00:00"
     },
     {
