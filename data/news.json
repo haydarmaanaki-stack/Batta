@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:11:23.425025+00:00",
+  "updated_at": "2026-12-03T22:50:21.235476+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,400 @@
   ],
   "articles": [
     {
+      "id": "06ce48c0daf7cfd6c129",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T22:46:16+00:00"
+    },
+    {
+      "id": "b72f5d039e372dcd379d",
+      "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+      "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+      "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T22:41:31+00:00"
+    },
+    {
+      "id": "ba036a3bd41ce014f5a3",
+      "title": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
+      "summary": "Stephen Gillett says he'll step down from his roles at Discord and Verily Health when he takes over Twitch in January.",
+      "url": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T22:38:07+00:00"
+    },
+    {
+      "id": "25f1459e28030d3be339",
+      "title": "Kim Jong-un er hjemme igen efter historisk statsbesøg i Kina",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/kim-jong-un-er-hjemme-igen-efter-historisk-statsbesoeg-i-kina",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-03T22:31:58+00:00"
+    },
+    {
+      "id": "3c957b4b80ed4b88dd49",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T22:27:30+00:00"
+    },
+    {
+      "id": "8bc605da2301a014406f",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T22:21:29+00:00"
+    },
+    {
+      "id": "b64ed1ce907bf71d4a8e",
+      "title": "Divinity makes an intoxicating character creation promise: 'If you want to customise your lizard genitals, be my guest'",
+      "summary": "And I know you will.",
+      "url": "https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T22:11:36+00:00"
+    },
+    {
+      "id": "7aeef82996c4de3a9475",
+      "title": "Larian design lead on Divinity combat: 'The big thing that is coming back is the elemental interactions'",
+      "summary": "One of the biggest hallmarks of Original Sin sounds like it's back with a vengeance.",
+      "url": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T22:11:17+00:00"
+    },
+    {
+      "id": "beb36be4f192ebc242f6",
+      "title": "Everything announced at the PC Gaming Show: Most Wanted 2026",
+      "summary": "All the games, DLC, and lizard genital customisation you asked for.",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T22:11:09+00:00"
+    },
+    {
+      "id": "580139846ba8fb6362e5",
+      "title": "Divinity's story 'touches on a lot of dark fantasy' and will take 'big influence' from folk horror films like The Wicker Man and Witchfinder General",
+      "summary": "Folk horror inspirations, you say? Sign me up.",
+      "url": "https://www.pcgamer.com/games/rpg/divinitys-story-touches-on-a-lot-of-dark-fantasy-and-will-take-big-influence-from-folk-horror-films-like-the-wicker-man-and-witchfinder-general/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T22:08:44+00:00"
+    },
+    {
+      "id": "e5cd295888229c785394",
+      "title": "Larian's making big improvements to Divinity's mocap, lighting and crowd tech: 'It's night and day from what we had on Baldur's Gate'",
+      "summary": "Let there be light.",
+      "url": "https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T22:07:08+00:00"
+    },
+    {
+      "id": "69156a2623da94d10652",
+      "title": "Larian is pulling out all the stops to finally wrangle Divinity's worldbuilding 'because lore is in service of stories'",
+      "summary": "The Divinity timeline has always been a bit nuts.",
+      "url": "https://www.pcgamer.com/games/rpg/larian-is-pulling-out-all-the-stops-to-finally-wrangle-divinitys-worldbuilding-because-lore-is-in-service-of-stories/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T22:05:46+00:00"
+    },
+    {
+      "id": "9b0c0989cfa51083b6c0",
+      "title": "Divinity has more lines of dialogue than Baldur's Gate 3 and will let you customise your lizard character's genitals, so it's no surprise it's topped the PC Gaming Show: Most Wanted list for 2026",
+      "summary": "The gold medal goes to Larian's upcoming RPG.",
+      "url": "https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T22:05:25+00:00"
+    },
+    {
+      "id": "7bd5dfbe9a7de7355904",
+      "title": "Larian says Divinity will go hard on 'world changes', and it sounds to me like: What if you could see BG3's Shadow-Cursed Lands after you uncurse them",
+      "summary": "Sign me up. Now. Please.",
+      "url": "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T22:04:04+00:00"
+    },
+    {
+      "id": "347223b1b8c135e01869",
+      "title": "Divinity's choices make Baldur's Gate 3 'look like it was a linear game', says Larian boss Swen Vincke",
+      "summary": "Route and branches.",
+      "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T22:01:49+00:00"
+    },
+    {
+      "id": "9432b5d458c1ec376184",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T22:01:10+00:00"
+    },
+    {
+      "id": "400597ed15116e40ba31",
+      "title": "Months after massive Xbox layoffs, ZeniMax Online Studios is closing the official Elder Scrolls Online forums",
+      "summary": "\"This is the natural evolution of online communities, and we're committed to focusing our efforts, time, and resources where the majority of our players are.\"",
+      "url": "https://www.pcgamer.com/games/mmo/months-after-massive-xbox-layoffs-zenimax-online-studios-is-closing-the-official-elder-scrolls-online-forums/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:58:08+00:00"
+    },
+    {
+      "id": "e896544f8641546eb113",
+      "title": "Survive a sunken wreck full of surreal visions in unique new horror game Breathless",
+      "summary": "Is that a talking jellyfish?",
+      "url": "https://www.pcgamer.com/games/horror/survive-a-sunken-wreck-full-of-surreal-visions-in-unique-new-horror-game-breathless/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:57:46+00:00"
+    },
+    {
+      "id": "7cda740eb849e734c66a",
+      "title": "Train a team of warriors to become the champions of ancient Rome in Gladiatoria, a blood-soaked strategy autobattler",
+      "summary": "Finally, a game where I can teach criminals to beat each other to death.",
+      "url": "https://www.pcgamer.com/games/strategy/train-a-team-of-warriors-to-become-the-champions-of-ancient-rome-in-gladiatoria-a-blood-soaked-strategy-autobattler/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:55:23+00:00"
+    },
+    {
+      "id": "428438d977475498f876",
+      "title": "Roguelike shoot 'em up Maximum Thunderness looks like a playable Saturday morning cartoon, and it's out in January",
+      "summary": "Take control of one of three heroes as you battle an alien menace.",
+      "url": "https://www.pcgamer.com/games/roguelike/roguelike-shoot-em-up-maximum-thunderness-looks-like-a-playable-saturday-morning-cartoon-and-its-out-in-january/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:49:59+00:00"
+    },
+    {
+      "id": "84b3735c93ccc9427b4a",
+      "title": "The creator of Roadwarden is back with an 'open world text RPG': Roadless",
+      "summary": "I'm here to ward roads and chew bubblegum, and I'm all out of roads.",
+      "url": "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:49:01+00:00"
+    },
+    {
+      "id": "37f3d210cab052fc0f7d",
+      "title": "This new PvE survival game is basically like Valheim if you were six inches tall, and you can try it for free now",
+      "summary": "Trollheim: Gnomes launches in early access on December 7.",
+      "url": "https://www.pcgamer.com/games/survival-crafting/this-new-pve-survival-game-is-basically-like-valheim-if-you-were-six-inches-tall-and-you-can-try-it-for-free-now/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:47:51+00:00"
+    },
+    {
+      "id": "b1d20119d7e6d35d6a91",
+      "title": "Drill for resources to upgrade your armoured train and fend off the apocalypse in The Steam Guardian",
+      "summary": "Ratbit Games’ follow-up to The Ember Guardian sees you turning a locomotive into a mobile artillery platform to combat an endless swarm of bat monsters.",
+      "url": "https://www.pcgamer.com/games/strategy/drill-for-resources-to-upgrade-your-armoured-train-and-fend-off-the-apocalypse-in-the-steam-guardian/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:44:17+00:00"
+    },
+    {
+      "id": "6bc1a80af09cc20f7ded",
+      "title": "It's worms versus birds in Pecking Order, an asymmetric multiplayer game that puts a big twist in the food chain",
+      "summary": "Captured worms turn into birds in Talent Digital's chaotic team game, and there's a free demo available now.",
+      "url": "https://www.pcgamer.com/games/action/its-worms-versus-birds-in-pecking-order-an-asymmetric-multiplayer-game-that-puts-a-big-twist-in-the-food-chain/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:43:16+00:00"
+    },
+    {
+      "id": "21f015829202aca5f2de",
+      "title": "Echoranch dares to ask the question: 'What if Arc Raiders was a survival game that let you grow massive pumpkins?'",
+      "summary": "Take back Earth's surface from a race of hostile robots, one squash at a time.",
+      "url": "https://www.pcgamer.com/games/survival-crafting/echoranch-dares-to-ask-the-question-what-if-arc-raiders-was-a-survival-game-that-let-you-grow-massive-pumpkins/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:41:39+00:00"
+    },
+    {
+      "id": "744896e1d42ed2d7999d",
+      "title": "Thanks to this new gameplay trailer we now know that upcoming Warhammer Skaven stealth game Deathmaster is basically like if Mark of the Ninja let you control ravenous swarms of rats",
+      "summary": "Vermin hide.",
+      "url": "https://www.pcgamer.com/games/action/thanks-to-this-new-gameplay-trailer-we-now-know-that-upcoming-warhammer-skaven-stealth-game-deathmaster-is-basically-like-if-mark-of-the-ninja-let-you-control-ravenous-swarms-of-rats/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:40:37+00:00"
+    },
+    {
+      "id": "f7683833372fd2a75a7c",
+      "title": "Classless progression lets you freely mix melee and magic in this flashy Arthurian action-RPG",
+      "summary": "Battle monsters and rebuild a kingdom in Wardens of Avalon, coming February 9.",
+      "url": "https://www.pcgamer.com/games/rpg/classless-progression-lets-you-freely-mix-melee-and-magic-in-this-flashy-arthurian-action-rpg/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:40:21+00:00"
+    },
+    {
+      "id": "a644c4e08a673cd6018e",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T21:38:30+00:00"
+    },
+    {
+      "id": "f0aee5d8a9027e6991f3",
+      "title": "Take on horrifying undead monsters with musket and saber in Napoleonic extraction RPG Hunger, out now in early access",
+      "summary": "It’s like Arc Raiders but with more melee combat, build-crafting, and big, silly hats.",
+      "url": "https://www.pcgamer.com/games/fps/take-on-horrifying-undead-monsters-with-musket-and-saber-in-napoleonic-extraction-rpg-hunger-out-now-in-early-access/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:36:11+00:00"
+    },
+    {
       "id": "45661b8941e1b12706b6",
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-03T21:11:03+00:00"
+      "published": "2026-12-03T21:35:35+00:00"
+    },
+    {
+      "id": "d69f8c772535d4042b78",
+      "title": "Elta: Defy all Gods is like Banjo-Kazooie with uppercuts, and you can try the demo right now",
+      "summary": "Massive punches, MetroidVania exploration, and a cute dragon companion. What's not to like?",
+      "url": "https://www.pcgamer.com/games/action/elta-defy-all-gods-is-like-banjo-kazooie-with-uppercuts-and-you-can-try-the-demo-right-now/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:34:58+00:00"
+    },
+    {
+      "id": "b29898c8b80f954c06d1",
+      "title": "Thief: Reign of Ash is a tactical, deckbuilding spin on the classic stealth series from some of its original creators",
+      "summary": "Leave your calling card.",
+      "url": "https://www.pcgamer.com/games/strategy/thief-reign-of-ash-is-a-tactical-deckbuilding-spin-on-the-classic-stealth-series-from-some-of-its-original-creators/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:33:53+00:00"
+    },
+    {
+      "id": "a1aa8649ae8f2f938c82",
+      "title": "Cassette Beasts 2002 finally gets a launch date",
+      "summary": "You've got a few months to prepare.",
+      "url": "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:29:31+00:00"
+    },
+    {
+      "id": "888bf8ade287c8d52461",
+      "title": "Street Witch is a pill-popping, spell-slinging, door-kicking boomer shooter where you hunt down the goblins that kidnapped your cat, and it is literally '90s to its bones",
+      "summary": "Less John Wick, more Jane Witch.",
+      "url": "https://www.pcgamer.com/games/fps/street-witch-is-a-pill-popping-spell-slinging-door-kicking-boomer-shooter-where-you-hunt-down-the-goblins-that-kidnapped-your-cat-and-it-is-literally-90s-to-its-bones/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:27:35+00:00"
+    },
+    {
+      "id": "11a02d99c9539dfaf377",
+      "title": "Tuck into the delicious new trailer for Arcane Eats, a roguelike deckbuilder with a culinary twist",
+      "summary": "You’ll want to save some room for this one.",
+      "url": "https://www.pcgamer.com/games/roguelike/tuck-into-the-delicious-new-trailer-for-arcane-eats-a-roguelike-deckbuilder-with-a-culinary-twist/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:27:02+00:00"
+    },
+    {
+      "id": "667d7d78020db097a3fa",
+      "title": "Upcoming RTS Sword & Banner tickles all the Mount & Blade-loving parts of my brain, and you can try the demo right now",
+      "summary": "Gamers only want one thing: to smash several thousand armed dudes into one another.",
+      "url": "https://www.pcgamer.com/games/strategy/upcoming-rts-sword-and-banner-tickles-all-the-mount-and-blade-loving-parts-of-my-brain-and-you-can-try-the-demo-right-now/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:25:59+00:00"
+    },
+    {
+      "id": "76c9d3400a0170a5acb6",
+      "title": "MindsEye quietly removes the mission that promised 'evidence of the sabotage' against it",
+      "summary": "Blacklisted, which had players hunt down a masked DJ who was widely believed to be a stand-in for the YouTuber Cyber Boi, appears to have been removed last night.",
+      "url": "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:24:18+00:00"
+    },
+    {
+      "id": "9b1c7e4089b05b0c8624",
+      "title": "Become a croissant-spitting squirrel in Acornia: Mirror Worlds, a baking sim dungeon crawler where pastries are your weapons",
+      "summary": "The latest adventure from the creators of Tinykin blends shop management with dessert-based destruction.",
+      "url": "https://www.pcgamer.com/games/sim/become-a-croissant-spitting-squirrel-in-acornia-mirror-worlds-a-baking-sim-dungeon-crawler-where-pastries-are-your-weapons/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:23:20+00:00"
+    },
+    {
+      "id": "d51939bb57ea31ad0cb5",
+      "title": "‘Escape the nonsense’ and enjoy the most relaxing wilderness survival I’ve ever seen in Wild n Chill",
+      "summary": "The kind of life I want to live. (I would get eaten by a bear.)",
+      "url": "https://www.pcgamer.com/games/survival-crafting/escape-the-nonsense-and-enjoy-the-most-relaxing-wilderness-survival-ive-ever-seen-in-wild-n-chill/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:22:04+00:00"
+    },
+    {
+      "id": "4891abaf883b4cf2a516",
+      "title": "Thief: The Dark Project Remastered sneaks onto Steam with a brand new campaign featuring Garrett's original voice actor",
+      "summary": "Nightdive gives Thief four new missions, a tweaked campaign, a visual refresh, and much more.",
+      "url": "https://www.pcgamer.com/games/action/thief-the-dark-project-remastered-sneaks-onto-steam-with-a-brand-new-campaign-featuring-garretts-original-voice-actor/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:20:57+00:00"
+    },
+    {
+      "id": "1c65e22dba94e8899a7e",
+      "title": "Left 4 Dead meets REPO in Hazard Suits, a chaotic co-op FPS where you blast hordes of robot zombies across procedurally generated maps",
+      "summary": "It’s coming to Steam early access in April.",
+      "url": "https://www.pcgamer.com/games/fps/left-4-dead-meets-repo-in-hazard-suits-a-chaotic-co-op-fps-where-you-blast-hordes-of-robot-zombies-across-procedurally-generated-maps/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:19:17+00:00"
+    },
+    {
+      "id": "9d74dfbeff4a3d9a24e7",
+      "title": "Try powerful new gadgets and take on the deadliest monster yet in the new Lazarus DLC for Cronos: The New Dawn",
+      "summary": "It’s available now.",
+      "url": "https://www.pcgamer.com/games/horror/try-powerful-new-gadgets-and-take-on-the-deadliest-monster-yet-in-the-new-lazarus-dlc-for-cronos-the-new-dawn/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:18:16+00:00"
+    },
+    {
+      "id": "60f64e6f79eb734ed15e",
+      "title": "Bizar afslutning på Lyngbys ydmygelse af lokalrivaler",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12971311#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-03T21:17:56+00:00"
+    },
+    {
+      "id": "111fb31bd8eff171e658",
+      "title": "Every death costs you a decade in this brilliantly unique time-travel roguelike",
+      "summary": "See the world change around you as you quest for revenge in Erosion.",
+      "url": "https://www.pcgamer.com/games/roguelike/every-death-costs-you-a-decade-in-this-brilliantly-unique-time-travel-roguelike/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T21:17:07+00:00"
     },
     {
       "id": "a20c90c6d11af174e893",
@@ -380,15 +767,6 @@
       "published": "2026-12-03T20:12:17+00:00"
     },
     {
-      "id": "8bc605da2301a014406f",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T20:08:37+00:00"
-    },
-    {
       "id": "42ca9182cfb1bce7c004",
       "title": "Frantic co-op FPS Far Far West’s new Christmas update adds exploding presents, killer Christmas trees, and of course a fishing system",
       "summary": "Merry Fishmas to all and to all a good fight.",
@@ -462,8 +840,8 @@
     },
     {
       "id": "d8fca874950ce55c106c",
-      "title": "Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine",
-      "summary": "The Kremlin’s embrace of the transcript seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy Burnham and Emmanuel Macron supposedly plotted to aid Ukraine in order to seize Kaliningrad and drive Russia “back into the steppes”. A purported Japanese-language transcript of their phone call, which the UK and France have both called fake, was first posted by an anonymous blogger and then widely reported in Russian state media, before being endorsed by Vladimir Putin ’s personal spokesman on Thursday. Continue reading...",
+      "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
+      "summary": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy Burnham and Emmanuel Macron supposedly plotted to aid Ukraine in order to seize Kaliningrad and drive Russia “back into the steppes”. A purported Japanese-language transcript of their phone call, which the UK and France have both called fake, was first posted by an anonymous blogger and then widely reported in Russian state media, before being endorsed by Vladimir Putin ’s personal spokesperson on Thursday. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
       "source": "The Guardian World",
       "category": "International politik",
@@ -1129,7 +1507,7 @@
     {
       "id": "58a5d46319292c0a8d1b",
       "title": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
-      "summary": "Rene Haas affirmed ‘long-term commitment’ to chip designer hours before Jensen Huang’s reinstatement Business live – latest updates Arm’s chief executive has reportedly negotiated a pay package worth hundreds of millions of dollars as the UK-headquartered chip designer fought off an approach from Nvidia. Rene Haas will become one of the highest-paid executives in the world if the pay deal is approved by shareholders, according to the Financial Times. Continue reading...",
+      "summary": "Rene Haas affirmed ‘long-term commitment’ to chip designer hours before Jensen Huang’s reinstatement Arm’s chief executive has reportedly negotiated a pay package worth hundreds of millions of dollars as the UK-headquartered chip designer fought off an approach from Nvidia. Rene Haas will become one of the highest-paid executives in the world if the pay deal is approved by shareholders, according to the Financial Times. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4176,195 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-11-25T01:02:13+00:00"
-    },
-    {
-      "id": "d7d928cc05d2d4f38cdb",
-      "title": "‘The mistake has been corrected’: end of Jensen Huang’s brief walk in the wilderness",
-      "summary": "Tech sector’s campaign to reinstate Nvidia boss began soon after ousting over affair with alleged Chinese spy The tech billionaires could hardly contain their delight. “Jensen!” exclaimed OpenAI’s chief executive, Sam Altman, in a one-word post on X. “Thanksgiving”, said Travis Kalanick, the Uber founder, who had been part of a core group of Silicon Valley leaders campaigning for this moment. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/nov/24/mistake-corrected-jensen-huang-resinstated-nvidia-analysis",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-24T16:27:41+00:00"
-    },
-    {
-      "id": "5e8dd5896b9651ac6854",
-      "title": "The Ten Best History Books of 2026",
-      "summary": "Our favorite titles of the year resurrect overlooked histories and examine how the United States ended up where it is today",
-      "url": "https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-24T12:45:00+00:00"
-    },
-    {
-      "id": "df8cf82ed3b7a0b06840",
-      "title": "What failure of COP31 reveals about a divided world",
-      "summary": "Interests of oil-producing countries, a US boycott and a dispute over finance may have torpedoed climate talks.",
-      "url": "https://www.bbc.co.uk/news/articles/cky970n83rvjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-23T17:24:25+00:00"
-    },
-    {
-      "id": "079d02fe9885c6a7c87f",
-      "title": "Why Thanksgiving Football Emerged as an American Tradition in the Aftermath of the Civil War",
-      "summary": "In 1863, Abraham Lincoln declared Thanksgiving a national holiday in a bid to promote unity. The first Thanksgiving football game took place six years later, and the NFL is still finding ways to expand its role in the annual celebration today",
-      "url": "https://www.smithsonianmag.com/history/why-thanksgiving-football-emerged-as-an-american-tradition-in-the-aftermath-of-the-civil-war-180989897/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-23T12:45:00+00:00"
-    },
-    {
-      "id": "2a5260d421270e27148c",
-      "title": "Apple iPhone Duo review: the most novel and interesting iPhone in almost a decade",
-      "summary": "The folding iPhone is early-adopter gold, changing the way iOS works and successfully condensing a tablet into your pocket, but it is not for everyone Apple’s first folding phone has upended the usual order of things with some interesting choices about how you use a iPhone – for better or worse. The Duo sits atop the pile as Apple’s most expensive smartphone – at £1,999 (€2,299/$1,999/A$3,499) it costs more than most of its folding Android rivals and as much as the iPhone 18 Pro Max and the latest iPad mini combined. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/nov/23/apple-iphone-duo-review-most-novel-interesting-iphone-in-almost-a-decade",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-23T07:00:49+00:00"
-    },
-    {
-      "id": "4279a33688d6c96d11c2",
-      "title": "Five takeaways from the failed climate talks COP31",
-      "summary": "The COP31 summit in Antalya was the longest-running climate talks in UN history.",
-      "url": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-23T06:33:50+00:00"
-    },
-    {
-      "id": "95e1b8e14af6b170386a",
-      "title": "Mysterious Mercury gets a visitor - after spacecraft's eight-year epic voyage",
-      "summary": "The mission is set to give us our best ever view of Mercury - the closest planet to the Sun.",
-      "url": "https://www.bbc.co.uk/news/articles/c39w9l4v1p9ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-22T10:44:12+00:00"
-    },
-    {
-      "id": "2de39066c2cebaf71f5b",
-      "title": "In Peacock's 'Dig,' Amy Poehler Plays an Archaeologist Who Discovers an Extraordinary Statue in Greece. What Do Real Experts Think of the TV Series?",
-      "summary": "Co-created by Michael Schur, the show is based on Kate Myers' 2023 novel, \"Excavations.\" All ten episodes will be available to stream on November 23",
-      "url": "https://www.smithsonianmag.com/history/in-peacocks-dig-amy-poehler-plays-an-archaeologist-who-discovers-an-extraordinary-statue-in-greece-what-do-real-experts-think-of-the-tv-series-180989869/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-20T12:45:00+00:00"
-    },
-    {
-      "id": "0350c1bdfc98e08fa712",
-      "title": "As Scandinavian Countries Slowly Converted to Christianity, Crusades Often Took on the Form of Viking Raids",
-      "summary": "A new book by historian Thomas Williams closes the gap between the two cultures and brings some otherwise unfamiliar medieval figures and events to life",
-      "url": "https://www.smithsonianmag.com/history/scandinavian-countries-slowly-converted-christianity-crusades-took-form-viking-raids-180989836/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-19T12:00:00+00:00"
-    },
-    {
-      "id": "58b0760f790a61c011cd",
-      "title": "A New Breed of Homesteader Is Turning the Abandoned Shacks of a Previous Era Into a Community in the Desolation of California's Wonder Valley",
-      "summary": "The state once sold tracts of this arid landscape dirt cheap, but living there proved too hard without modern conveniences. It isn't as inexpensive anymore, but people are giving the region another go",
-      "url": "https://www.smithsonianmag.com/history/new-breed-homsteader-turning-abandoned-shacks-previous-era-conmunity-desolation-california-180989840/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-18T13:00:00+00:00"
-    },
-    {
-      "id": "e1516a713d6982f8853c",
-      "title": "The Country's Oldest Operating Lighthouse Predates the American Revolution and Still Shines on New York Harbor After More Than 260 Years",
-      "summary": "While technology has diminished the need for lighthouses, no one romanticizes radar or GPS like they do with the beacon that sits on New Jersey's Sandy Hook peninsula",
-      "url": "https://www.smithsonianmag.com/history/countrys-oldest-operating-lightouse-predates-american-revolution-still-shines-new-york-harbor-after-260-years-180989832/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-18T12:30:00+00:00"
-    },
-    {
-      "id": "a626cd4417eacf29345f",
-      "title": "Why Are All 37 of the Picture Frames in This Exhibition Empty? The Frames Themselves Are the Stars of the Show",
-      "summary": "A new display at the Art Gallery of Ontario presents a rich array of empty frames, putting the spotlight on the overlooked artisanship that goes into these protective and decorative objects",
-      "url": "https://www.smithsonianmag.com/history/why-are-all-37-of-the-picture-frames-in-this-exhibition-empty-the-frames-themselves-are-the-stars-of-the-show-180989860/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-17T12:45:00+00:00"
-    },
-    {
-      "id": "682b28cb5b09cb819d71",
-      "title": "Winston Churchill Desperately Wanted a Wartime Meeting With FDR. He Got It, and Their Three-Week Christmas Summit Changed the Trajectory of WWII",
-      "summary": "Facing mounting losses, the prime minister was worried the U.S. would concentrate its war efforts on the Pacific. But he never ceased to persevere in forging an alliance",
-      "url": "https://www.smithsonianmag.com/history/winston-churchill-desperately-wanted-wartime-meeting-FDR-got-their-three-week-christmas-summit-changed-trajectory-war-180989842/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-17T12:00:00+00:00"
-    },
-    {
-      "id": "206b6f84928f77ff6289",
-      "title": "A 16th-Century Castle in England Is Falling Into the Ocean, Sparking a Debate Over Whether It Should Be Saved or Allowed to Disintegrate With Dignity",
-      "summary": "Hurst Castle was erected to stave off threats from armies foreign and domestic, but it may be facing a fatal blow from forces of nature itself",
-      "url": "https://www.smithsonianmag.com/history/a-16th-castle-in-england-is-falling-into-the-ocean-sparking-a-debate-over-whether-it-should-be-saved-or-allowed-to-disintegrate-with-dignity-180989879/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-16T19:45:46+00:00"
-    },
-    {
-      "id": "5364652c0d17f83c5f10",
-      "title": "Apple MacBook Pro M6 review: probably the last of its generation",
-      "summary": "Spec bump adds power to exceptionally long battery life in base-model Pro laptop, but is overshadowed by a new design Apple’s base-model MacBook Pro gets a solid speed bump, offering most of the features from its top-level siblings but in a design that has just been superseded and may soon be phased out. It is the starting model in Apple’s popular MacBook Pro line, but that doesn’t make it cheap. Costing from £1,999 (€2,299/$1,999/A$3,199) it is £300 or equivalent more than its predecessor as RAMageddon continues to jack up prices. It is, at least, £500 cheaper than the other new MacBook Pros. Screen: 14.2in mini LED (3024x1964; 254 ppi) ProMotion (120Hz) Processor: Apple M6 RAM: 16, 24 or 32GB Storage: 1, 2 or 4TB SSD Operating system: macOS 26.4 Tahoe Camera: 12MP Centre Stage Connectivity: wifi 7, Bluetooth 6, Thread, 3x Thunderbolt 4/USB 4, HDMI 2.1, SDXC, headphones Dimensions: 221.2 x 312.6 x 15.5mm Weight: 1.55kg Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/nov/16/apple-macbook-pro-m6-review-battery-laptop",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-16T07:00:36+00:00"
-    },
-    {
-      "id": "332f7fa7e6f224cf35dc",
-      "title": "Tech Now",
-      "summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-14T01:00:00+00:00"
-    },
-    {
-      "id": "9798c5d5f4ba159b29c6",
-      "title": "Tech Life",
-      "summary": "We investigate internet-connected device flaws worldwide, plus US election tech fallout.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyv?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-10T20:30:00+00:00"
-    },
-    {
-      "id": "982ae5e3dc8f6b1e96c9",
-      "title": "Apple MacBook Pro review: lighter, thinner and a stunning OLED touchscreen",
-      "summary": "Redesigned flagship laptop has a fantastic display, killer performance and the first touchscreen on a Mac, but comes with a serious price tag Apple’s MacBook Pro has been redesigned for the first time in five years, getting slightly slimmer, significantly lighter and adding a fantastic new OLED display with the first touchscreen on a Mac. The new MacBook Pro with PROLED XDR display comes in two sizes, 14in and 16in, but rather than replacing the standard MacBook Pro they sit alongside them as an even more expensive option. The OLED machines start at £2,899 (€3,299/$2,899/A$4,599) – a £400 or equivalent upgrade on the matching spec LCD models – serious prices for serious work machines, not helped by significant cost increases driven by RAMageddon . Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/nov/10/apple-macbook-pro-review-lighter-thinner-stunning-oled-touchscreen",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-10T07:00:31+00:00"
-    },
-    {
-      "id": "0a4187403c0cd10ecddd",
-      "title": "This African Prophet Was Burned at the Stake 320 Years Ago. Today, Kimpa Vita Is Celebrated as the 'Kongolese Joan of Arc'",
-      "summary": "Dona Beatriz Kimpa Vita believed herself to be possessed by the spirit of St. Anthony. The movement she led in the early 1700s promoted an Indigenous African form of the Christian faith",
-      "url": "https://www.smithsonianmag.com/history/this-african-prophet-was-burned-at-the-stake-320-years-ago-today-kimpa-vita-is-celebrated-as-the-kongolese-joan-of-arc-180989820/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-09T12:45:00+00:00"
-    },
-    {
-      "id": "68f78e70331f9d7c77e3",
-      "title": "The Real Story Behind the 504 Sit-In for Disability Rights, the Longest Peaceful Occupation of a Federal Building in American History",
-      "summary": "Organizers like Judy Heumann pressured officials to implement the first federal legislation protecting disabled Americans from civil rights violations. \"Being Heumann,\" a new film by director Siân Heder, dramatizes the 26-day demonstration",
-      "url": "https://www.smithsonianmag.com/history/the-real-story-behind-the-504-sit-in-for-disability-rights-the-longest-peaceful-occupation-of-a-federal-building-in-american-history-180989814/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-06T12:45:00+00:00"
-    },
-    {
-      "id": "baba656d6de419fc88c4",
-      "title": "Apple iPad mini A20 Pro review: the best small tablet but with a big price",
-      "summary": "All-round upgrades fit a bigger OLED screen in a smaller and lighter body with water resistance for first time The new iPad mini takes Apple’s fan-favourite tiny tablet and upgrades just about everything about it, including giving it a new OLED screen, serious performance, speakers embedded into the display and even water resistance, all with a big new price tag. The eighth-generation iPad mini costs from £699 (€749/$699/A$1,099), which is £200 or equivalent more than the original price of its predecessor as RAMageddon continues to bite . That makes it uncomfortably expensive, costing £270 more than the base model iPad (A16) and only £50 cheaper than the bigger 11in iPad Air M4 . Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/nov/05/apple-ipad-mini-a20-pro-review-best-small-tablet-but-big-price",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-05T07:00:56+00:00"
     }
   ]
 }
