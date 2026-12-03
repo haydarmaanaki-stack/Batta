@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T00:02:31.911752+00:00",
+  "updated_at": "2026-12-03T02:29:50.545988+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,132 @@
   ],
   "articles": [
     {
+      "id": "6e8e08462ecde70f65db",
+      "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
+      "summary": "Female adult hedgehog named HH7 covered a huge distance, but scientist fear its sizeable range puts threatened native species in peril On a spring night in New Zealand’s north, a hedgehog set out on a mammoth journey in search of food, snuffling across farmland and picking its way through hedges until it reached a sweep of grassy dunes along the eastern coast. Its incredible four-kilometre (2.5-mile) journey set a world record for a hedgehog travelling the longest distance in one night, but its feat has scientists alarmed at how many threatened native species could be eaten by hedgehogs – which were introduced in the 19th century – across such distances. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T02:19:42+00:00"
+    },
+    {
+      "id": "0758d3a1fe7ed1295b48",
+      "title": "Swiss police appeal for help to solve mystery of body trapped in glacier for 70 years",
+      "summary": "Coins found on the body show the man died between 1925 and the 1950s but police are yet to identify him Swiss police have appealed for help to identify the body of a man that had been trapped in a glacier for more than 70 years. A climber first saw the body in August on the Hufi glacier, which has steadily shrunk in recent years because of global warming. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/swiss-body-found-hufi-glacier-switzerland-police-appeal",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T01:46:03+00:00"
+    },
+    {
+      "id": "482ba5973853006486a0",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T01:39:46+00:00"
+    },
+    {
+      "id": "9eb067062ef8e55a2b07",
+      "title": "Albanese government approves largest coalmine expansion in NSW history",
+      "summary": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 Get our daily political email , free app or daily news podcast The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley project that would create more than 800m tonnes of climate pollution. The National Environmental Protection Agency on Wednesday approved the Hunter Valley Operations (HVO) Continuation Project, which had been greenlit by NSW’s Independent Planning Commission in September. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T01:24:16+00:00"
+    },
+    {
+      "id": "6138a80cef32b54f2618",
+      "title": "Australians urged to limit time outside as all mainland states swelter through first summer heatwave",
+      "summary": "Temperatures in the 40s forecast for parts of Western Australia, South Australia, Northern Territory, Queensland and New South Wales Get our breaking news email , free app or daily news podcast Millions of Australians have been urged to limit time outside, stay hydrated and monitor vulnerable community members this week as much of the country swelters through summer’s first heatwave, with parts of all mainland states forecast to hit maximum temperatures above 40C. Large parts of the country, stretching across northern and inland Western Australia, northern South Australia, the Northern Territory, western Queensland and eastern New South Wales, should brace for maximum temperatures in the 40s, according to the Bureau of Meteorology. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T01:14:47+00:00"
+    },
+    {
+      "id": "cbdaa846eacec0e3bced",
+      "title": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging",
+      "summary": "A number of other factors led to the vote failing, including the timing and concerns over expected GTA 6 bonuses.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T01:06:17+00:00"
+    },
+    {
+      "id": "451f748c1bd74bdbde08",
+      "title": "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can'",
+      "summary": "This belongs in a museum.",
+      "url": "https://www.pcgamer.com/gaming-industry/gamestop-is-auctioning-off-a-game-informer-vault-with-14-889-items-of-videogame-memorabilia-hardware-and-games-collected-by-the-long-running-magazine-and-former-staff-arent-happy-donate-it-or-give-it-back-to-us-so-we-can/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T00:59:41+00:00"
+    },
+    {
+      "id": "1538b60c307e334b9ab7",
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "summary": "The test unfolded several hundred miles above Earth in late October.",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T00:54:35+00:00"
+    },
+    {
+      "id": "07b45413380ff5bf05d9",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T00:52:38+00:00"
+    },
+    {
+      "id": "830900582f1e02fd3b6e",
+      "title": "Victorian upper house MP touted as potential Labor leader sends missive to supporters on party’s ‘darkest hour’",
+      "summary": "Ryan Batchelor blames ‘policy mistakes, delivery failures’ for Labor’s crushing defeat in email Get our daily political email , free app or daily news podcast Ryan Batchelor, a Victorian Labor upper house MP touted as a potential party leader in a major break with tradition, has blamed policy mistakes and a failure to deliver for workers for its devastating election defeat. In an email to supporters on Thursday, Batchelor apologised for Saturday’s election result, which he described as the party’s “darkest hour”. With 80% of the vote counted, Labor has secured just two seats in the lower house – losing its status as the state’s main opposition party to the Greens – and six seats in the upper house. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/ryan-batchelor-email-to-supporters-victorian-labor-election-defeat",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T00:52:04+00:00"
+    },
+    {
+      "id": "329c785268b882d37585",
+      "title": "David Hore awarded Victoria Cross for entering ‘intense enemy fire’ in Afghanistan to reach wounded soldier",
+      "summary": "Just six people have received the Victoria Cross for Australia since the award was created in 1991 Get our breaking news email , free app or daily news podcast David Hore has been named the latest recipient of the Victoria Cross, Australia’s highest military honour, for “the most conspicuous acts of gallantry in action in Afghanistan” in 2010, when he helped a fellow soldier during an enemy ambush. In a ceremony at the Australian War Memorial in Canberra, the governor general, Sam Mostyn, said King Charles had approved the Victoria Cross. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T00:36:28+00:00"
+    },
+    {
+      "id": "cd47c0b504039c9d6b22",
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T00:31:07+00:00"
+    },
+    {
+      "id": "121a051ec507e3e1c28b",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T00:15:42+00:00"
+    },
+    {
+      "id": "e8e679ef89a883b32474",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T00:08:05+00:00"
+    },
+    {
       "id": "875f386c87f746b3d1a8",
       "title": "Meet the people working to save NI's coastline from climate change",
       "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
@@ -65,13 +191,13 @@
       "published": "2026-12-03T00:01:49+00:00"
     },
     {
-      "id": "482ba5973853006486a0",
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T00:00:54+00:00"
+      "id": "b8951c73b24af3643890",
+      "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
+      "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power list – becoming the first artist to top the list in consecutive years. Mahama, whose work often uses found materials including textile remnants, became the first African person to top the annual ranking of people who have shaped the art world last year. Continue reading...",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T00:01:35+00:00"
     },
     {
       "id": "785c3551bed2cdc32bd7",
@@ -90,15 +216,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-02T23:41:16+00:00"
-    },
-    {
-      "id": "329c785268b882d37585",
-      "title": "David Hore awarded Victoria Cross for entering ‘intense enemy fire’ in Afghanistan to reach wounded soldier",
-      "summary": "Just six people have received the Victoria Cross for Australia since the award was created in 1991 Get our breaking news email , free app or daily news podcast David Hore has been named the latest recipient of the Victoria Cross, Australia’s highest military honour, for “the most conspicuous acts of gallantry in action in Afghanistan” in 2010, when he helped a fellow soldier during an enemy ambush. In a ceremony at the Australian War Memorial in Canberra, the governor general, Sam Mostyn, said King Charles had approved the Victoria Cross. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T23:30:57+00:00"
     },
     {
       "id": "00cc098c19f8858db153",
@@ -153,15 +270,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-02T22:30:33+00:00"
-    },
-    {
-      "id": "121a051ec507e3e1c28b",
-      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T22:23:32+00:00"
     },
     {
       "id": "148606bb3b4ddb33cefc",
@@ -225,6 +333,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T21:13:12+00:00"
+    },
+    {
+      "id": "64ad98fce7661929c712",
+      "title": "'Better safer than sorry': Bernie Sanders declares AI a ‘national emergency’ – video",
+      "summary": "Independent senator from Vermont declares AI to be a 'national emergency' on the US Senate floor on Wednesday amid mounting fears over the potential effect of the technology’s rapid development Continue reading...",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-02T21:12:38+00:00"
     },
     {
       "id": "e8ed296c45737d4f629e",
