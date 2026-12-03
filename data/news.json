@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T05:19:22.138223+00:00",
+  "updated_at": "2026-12-03T08:38:51.998225+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -56,6 +56,159 @@
   ],
   "articles": [
     {
+      "id": "bd8f4747412170b88649",
+      "title": "Dansk aktieindeks sætter rekord",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/dansk-aktieindeks-saetter-rekord",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-03T08:28:58+00:00"
+    },
+    {
+      "id": "dee8712af80e960f3952",
+      "title": "Podimo investerer i chat-funktion",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/podimo-investerer-i-chat-funktion",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-03T08:27:06+00:00"
+    },
+    {
+      "id": "eeb6e98e4415644d1ecd",
+      "title": "Lab-grown human embryo models have a surprising problem",
+      "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnancy, and the earliest stages of human life.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-03T08:18:01+00:00"
+    },
+    {
+      "id": "af55a975da928b2d4419",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T08:15:21+00:00"
+    },
+    {
+      "id": "efb5fef32b970a195340",
+      "title": "Queensland to limit public service workers’ compensation claims for psychological injury under new laws",
+      "summary": "Bill passed by parliament on Thursday also gives minister powers to halt industrial action by public sector workers Get our daily political email , free app or daily news podcast Queensland will limit public sector workers’ ability to get compensation for psychological injury, and hand the state’s industrial relations minister the power to halt any industrial action they undertake. The Crisafulli government has also repealed a ban on unregistered so-called “red unions” – which emerged during the pandemic to oppose vaccine mandates – allowing them to represent workers at the industrial relations commission. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/queensland-workers-compensation-psychological-injury-ptsd-public-service-proposed-laws",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T07:50:22+00:00"
+    },
+    {
+      "id": "41ea3c39671b54c0224e",
+      "title": "ABC ombudsman to investigate Victorian election night coverage after Greens leader makes complaint",
+      "summary": "David Shoebridge claimed public broadcaster showed ‘clear bias’ in Saturday night coverage Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The ABC’s ombudsman will investigate the broadcaster’s Saturday night coverage of the Victorian election after receiving a complaint from the federal Greens leader, David Shoebridge, over alleged bias. On Saturday evening, the ABC did not cover the speech by the Victorian Greens leader, Ellen Sandell, despite the party now becoming the state’s opposition . All other party leaders’ election night speeches were played in full. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/abc-ombudsman-to-investigate-victorian-election-night-coverage-greens-complaint",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T07:17:04+00:00"
+    },
+    {
+      "id": "91c15e17662fcbd6dd26",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T07:16:28+00:00"
+    },
+    {
+      "id": "b1ba4eeb3d33a6148022",
+      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+      "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
+      "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T07:15:29+00:00"
+    },
+    {
+      "id": "2ed7e371f3141212e164",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T07:01:13+00:00"
+    },
+    {
+      "id": "0db061eb8efa16989600",
+      "title": "Dansk svømmer scorer VM-finaleplads på yderste mandat",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-scorer-vm-finaleplads-paa-yderste-mandat",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-03T06:51:38+00:00"
+    },
+    {
+      "id": "7c904c900b514a80b27d",
+      "title": "How to get the Benefactor Dubsta in GTA 6",
+      "summary": "Randy won't even give you a phone call for this one. Rude.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T06:22:40+00:00"
+    },
+    {
+      "id": "1ad4ccc42bd8026c7d5d",
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "summary": "The 4,000 victims were previously listed as missing, meaning grieving families will no longer be stuck in legal limbo.",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T06:21:46+00:00"
+    },
+    {
+      "id": "53d5619e2849e936bd0c",
+      "title": "Call for water pollution plan to be approved",
+      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T06:19:53+00:00"
+    },
+    {
+      "id": "a051502d0944da807e7e",
+      "title": "Major tree and hedgerow planting drive to begin",
+      "summary": "More than 6,000 trees will be planted as well as a kilometre of new hedgerow and an orchard.",
+      "url": "https://www.bbc.co.uk/news/articles/cmr4ge1zl6w3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T06:05:09+00:00"
+    },
+    {
+      "id": "7efa6428b02740ea8f0d",
+      "title": "Can Danish prison with Airbnb-style conjugal units offer blueprint for prison reform in England?",
+      "summary": "A far cry from prisons plagued by drones and drugs, jails like Storstrøm are inspiring initiatives such as ‘Scandi wings’ At first glance, the two-bedroom flat looks like any mid-range Airbnb. There is Ikea furniture in the living room and a framed print saying “peaceful mind, grateful heart” above the sofa; a double bedroom and another with a bunkbed. But the knives in the kitchen are all on wires, securely attached to the wall, and there are CCTV cameras watching every move of those inside. Welcome to the besøgslejligheder , one of three “guest apartments” at Storstrøm maximum-security jail in Denmark. They facilitate conjugal visits – an alien concept in countries such as the UK, but common in Scandinavia – part of a philosophy that aims to make prison life as similar as possible to the outside world. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/03/danish-prison-storstrom-blueprint-prison-reform-england",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T06:00:43+00:00"
+    },
+    {
+      "id": "2de6c7625d7f0d6f49f1",
+      "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
+      "summary": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-03T05:41:43+00:00"
+    },
+    {
+      "id": "454307b225a355994436",
+      "title": "Grace Tame calls resignations of ex-Murdoch media executive a ‘vindication’ after ‘looking to be raped’ comment",
+      "summary": "Matt Handbury, nephew of Rupert Murdoch, resigns from Blueshyft and The Sydney Retreat after admitting comment was in ‘highly objectionable taste’ Get our breaking news email , free app or daily news podcast Grace Tame says “victim-survivors everywhere” have been vindicated after a former Murdoch media executive resigned as chair from an Australian tech company and from the board of a Sydney rehab centre after he said Tame “must be looking to be raped again”. Tame, a child sexual assault victim survivor who was Australian of the year in 2021 for her advocacy work, revealed in an opinion piece for Crikey that she heard Matt Handbury make the comment to another man at a function last week. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/grace-tame-says-resignations-of-ex-murdoch-media-executive-a-vindication-after-looking-to-be-raped-comments-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T05:37:16+00:00"
+    },
+    {
       "id": "482ba5973853006486a0",
       "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
       "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
@@ -65,9 +218,18 @@
       "published": "2026-12-03T05:14:35+00:00"
     },
     {
+      "id": "2b189eab73f032cbd713",
+      "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+      "summary": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
+      "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T05:11:47+00:00"
+    },
+    {
       "id": "96b93c41e1f06ba12711",
       "title": "AI boom in Europe could create as much annual pollution as Belgium",
-      "summary": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution by 2035 Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found. Carbon pollution from datacentres could increase eightfold if developers realise plans to build almost 800 chip-filled facilities, a first-of-its-kind analysis shows, with an increase in energy demand pumping out an extra 116m tonnes of pollution each year by 2035. Continue reading...",
+      "summary": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution a year Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found. Carbon pollution from datacentres could increase eightfold if developers realise plans to build almost 800 chip-filled facilities, a first-of-its-kind analysis shows, with an increase in energy demand pumping out an extra 116m tonnes of pollution each year. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
       "source": "The Guardian World",
       "category": "International politik",
@@ -94,7 +256,7 @@
     {
       "id": "6d8cb0a93f5baa9ba2fe",
       "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
-      "summary": "Former opposition leader John Pesutto to become lower house speaker as new Victorian premier says he will bring ‘gravitas’ to role Get our daily political email , free app or daily news podcast The Victorian premier, Jess Wilson, has announced her cabinet after the Coalition’s historic victory at the Victorian election, rewarding loyal MPs and elevating three former Liberal leaders. Wilson unveiled her cabinet on Thursday afternoon, alongside the deputy premier and Nationals leader, Danny O’Brien, after the Coalition swept to power on Saturday, securing a record 71 seats in the lower house with 80% of the vote counted. Continue reading...",
+      "summary": "Former opposition leader John Pesutto nominated to become lower house speaker as new Victorian premier says he will bring ‘gravitas’ to role Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The Victorian premier, Jess Wilson, has announced her cabinet after the Coalition’s historic victory at the Victorian election, rewarding loyal MPs and elevating three former Liberal leaders. Wilson unveiled her cabinet on Thursday afternoon, alongside the deputy premier and Nationals leader, Danny O’Brien, after the Coalition swept to power on Saturday, securing a record 71 seats in the lower house with 80% of the vote counted. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -102,12 +264,21 @@
     },
     {
       "id": "30fb3ea0d0a91b2713fa",
-      "title": "Woman accused of helping Dezi Freeman says she answers to Empress and asks magistrate to pass on regards to Trump",
-      "summary": "Donna Markwell refused bail after Melbourne court told she allegedly coached Freeman on how to prevent authorities from removing a child from his care Get our daily political email , free app or daily news podcast A woman who allegedly helped police killer and accused pedophile Dezi Freeman during the seven months he was on the run had earlier coached him in how to prevent child protection authorities from removing a child from his care, a Victorian court has heard. Donna Lee Markwell, 56, faced the Melbourne magistrates court on Thursday when she applied to be released on bail to Umina beach on the New South Wales central coast. Continue reading...",
+      "title": "Woman accused of helping Dezi Freeman says she answers to the name Empress and asks magistrate to pass on regards to Trump",
+      "summary": "Donna Markwell refused bail after Melbourne court told she allegedly coached Freeman on how to prevent authorities from removing a child from his care Get our breaking news email , free app or daily news podcast A woman who allegedly helped police killer and accused pedophile Dezi Freeman during the seven months he was on the run had earlier coached him in how to prevent child protection authorities from removing a child from his care, a Victorian court has heard. Donna Lee Markwell, 56, faced the Melbourne magistrates court on Thursday when she applied to be released on bail to Umina beach on the New South Wales central coast. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/03/donna-markwell-accused-of-helping-dezi-freeman-answers-to-empress-refused-bail-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T04:46:29+00:00"
+    },
+    {
+      "id": "66a82598908536d99965",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T04:17:36+00:00"
     },
     {
       "id": "6138a80cef32b54f2618",
@@ -137,12 +308,30 @@
       "published": "2026-12-03T03:39:44+00:00"
     },
     {
+      "id": "8ee8b4734e95f35f319a",
+      "title": "Afghans face deportation from US despite fears for their safety",
+      "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T03:32:31+00:00"
+    },
+    {
+      "id": "523d6107de7191d35878",
+      "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+      "summary": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new generation of more efficient solar panels.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-03T03:23:42+00:00"
+    },
+    {
       "id": "15dfde2dc9ac7f702ead",
       "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
       "summary": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. Microdramas – soap opera-like series with episodes that can last less than a minute – have become inescapable on Chinese social media and streaming apps. Their storylines are often highly dramatic and sensationalist, full of tropes and cliffhangers written to keep viewers hooked. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-03T03:00:38+00:00"
     },
     {
@@ -171,6 +360,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T02:19:42+00:00"
+    },
+    {
+      "id": "d4cf4ac09786d2b22ad9",
+      "title": "Galileo may have built a remarkable telescope that history forgot",
+      "summary": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of four-lens telescopes by more than a decade. It could also provide unprecedented insight into Galileo’s experiments with optical technology.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-03T01:50:52+00:00"
     },
     {
       "id": "0758d3a1fe7ed1295b48",
@@ -225,6 +423,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T00:52:04+00:00"
+    },
+    {
+      "id": "a9d6d901f17d63908883",
+      "title": "Low vitamin D levels may be costing you sleep every night",
+      "summary": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was associated with about 23 minutes less sleep.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-03T00:43:46+00:00"
     },
     {
       "id": "329c785268b882d37585",
