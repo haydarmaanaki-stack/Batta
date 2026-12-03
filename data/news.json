@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:29:25.898245+00:00",
+  "updated_at": "2026-12-03T14:20:57.640754+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 33,
+      "count": 34,
       "status": "ok"
     },
     {
@@ -50,11 +50,209 @@
     },
     {
       "source": "Smithsonian History",
-      "count": 20,
+      "count": 21,
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "c1f83cc14a11e5aecbe6",
+      "title": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
+      "summary": "Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime minister, Pedro Sánchez. PP’s leader and most likely future prime minister Alberto Núñez Feijóo and Vox’s Santiago Abascal agreed on establishing “a small negotiating team … to look into the policy details that are to guide the new administration.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T14:08:19+00:00"
+    },
+    {
+      "id": "3e8464f3a27605655cb7",
+      "title": "Live: Jensen Huang's public committee hearing is today",
+      "summary": "Huang is the only witness in the committee hearing, \"Protecting America's AI Advantage: Oversight of US Export Controls\".",
+      "url": "https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T14:01:46+00:00"
+    },
+    {
+      "id": "2be5c4ceb001788278cc",
+      "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
+      "summary": "Australia declines to make statement at first review conference of Treaty on the Prohibition of Nuclear Weapons at United Nations in New York Get our daily political email , free app or daily news podcast The Australian government is continuing to stall on a global treaty to outlaw nuclear weapons despite Anthony Albanese promising eight years ago that Labor would sign and ratify the agreement once in power. It has been party policy since 2018 that Labor would “sign and ratify the ban treaty” once in government. Speaking while in opposition, Albanese said ratifying the treaty was not simple or easy, but it was “just” . Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T14:00:19+00:00"
+    },
+    {
+      "id": "73b5540fadc2d286a25f",
+      "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+      "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
+      "url": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T14:00:19+00:00"
+    },
+    {
+      "id": "bd209599b279ad0eaa6e",
+      "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
+      "summary": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian copyright law, with resistance firming to Labor’s looming legislation threatening to shatter hopes of bipartisan cooperation. Guardian Australia understands the draft laws – covering datacentres, copyright, and privacy and safety issues – will not be released this year, as Anthony Albanese had pledged in September. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T14:00:18+00:00"
+    },
+    {
+      "id": "ab69b744036df0adaa5c",
+      "title": "Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women along for the joyride",
+      "summary": "While voices on Fox have been hitting the moral panic button about its amorality, alt-right gamers complain it’s gone woke – but both sides are showing how outdated they remain united in their sexual politics When Grand Theft Auto VI was finally launched in November, the game drew unanimous praise from critics all over the world and hundreds of hours of fervid media coverage. It was always likely, after such an onslaught, that the game would be drawn into the perpetual culture wars. While political reaction in the UK has been muted across the board ( when asked about the game, Kemi Badenoch could only muster a slight concern about screen time and instead reminisced about playing Mortal Kombat as a child), the American right has – to use the parlance of the game – completely lost its shit. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/03/grand-theft-auto-vi-has-divided-the-american-right-but-not-on-reactionary-sexual-politics",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T14:00:16+00:00"
+    },
+    {
+      "id": "af55a975da928b2d4419",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T13:58:02+00:00"
+    },
+    {
+      "id": "95f6ff56eb4cd44560dc",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T13:56:25+00:00"
+    },
+    {
+      "id": "bb00577d384d109e8955",
+      "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+      "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence. Violence has swept across Indonesia’s Papua region, with angry mobs burning homes, shops and vehicles and killing at least 38 people amid heightened tensions surrounding the anniversary of Papua’s independence declaration. Unidentified attackers set fire to buildings and vehicles in Jayapura, the capital of Papua province, shortly after midnight on Wednesday, killing six people, including civilians trapped in the flames and a police officer who died while helping evacuate residents and contain the fire, Papua police spokesperson Cahyo Sukarnito said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T13:55:56+00:00"
+    },
+    {
+      "id": "e7b5089f466e3084058a",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T13:51:18+00:00"
+    },
+    {
+      "id": "10bb14c1038c7e4b497f",
+      "title": "Dansk svømmer ender langt fra medaljerne i VM-finale",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-ender-langt-fra-medaljerne-i-vm-finale",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-03T13:47:01+00:00"
+    },
+    {
+      "id": "aba4d538916dbae3613e",
+      "title": "Fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, eSafety finds",
+      "summary": "Online safety commissioner says abusive behaviour is disturbing and has no place in Australian workplaces – yet only 15% of incidents are reported Get our breaking news email , free app or daily news podcast Workers who have been spied on by their bosses via cameras, or harassed by co-workers using group chats, are among the one-in-three Australians who say they have experienced technology-facilitated abuse in the past three years, the eSafety commissioner has found. The national survey of 2,127 Australian workers found bullying and harassment was the most common form of abuse (23%), followed by monitoring/surveillance (15%), tech-facilitated sexual harassment (15%) and online hate (8%). Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T13:01:51+00:00"
+    },
+    {
+      "id": "bd53345458a3ca59676b",
+      "title": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
+      "summary": "Months out from state election, New South Wales follows Victoria and Western Australia in banning state hardwood forest harvesting Get our breaking news email , free app or daily news podcast Native forest logging will cease in New South Wales by 2030, the Minns government said, which campaigners say would bring an end to decades of advocacy. The state government announced on Friday that the logging of state hardwood forests would be progressively phased out from 2027 as existing timber supply agreements expire. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T13:01:50+00:00"
+    },
+    {
+      "id": "10f43f261bafadbb1b07",
+      "title": "New York put a moratorium on datacenters. A huge project may get built beside an Indigenous community anyway",
+      "summary": "The state passed one of the most aggressive moratoriums in the US, yet hasn’t ruled on its impact on a major project When Grandell Logan was growing up, his dad would take him into the Big Woods, a 400-hectare (1,000 acre) forest on the Tonawanda reservation near Buffalo, New York , to teach him about plant medicines and the spirituality behind them. “It’s something that I cherish: the fact that he had taken the time to do that with me,” said Logan, who is a member of the Tonawanda Seneca Nation and its language resource coordinator. His father, Scott Logan, is one of the Nation’s chiefs. The Big Woods are a special place for tribal members, who hunt, fish and gather plants there. But the tribe is facing a looming threat: a developer wants to build a hyperscale datacenter nextdoor. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T13:00:52+00:00"
+    },
+    {
+      "id": "4dfaa953d317f11cb9e8",
+      "title": "Cyber security and quantum warning - how worried should we be?",
+      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T12:48:28+00:00"
+    },
+    {
+      "id": "7df37ea1bb4b90349719",
+      "title": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?",
+      "summary": "The best-selling fiction author of all time vanished on this day 100 years ago. The simplest explanation may be the correct one: Christie herself maintained that she'd suffered from memory loss at a time of great emotional stress",
+      "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-12-03T12:45:00+00:00"
+    },
+    {
+      "id": "4dccaa4cee074be08299",
+      "title": "Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
+      "summary": "App capitalises on popularity of pre-loved clothes shopping as it takes on eBay and Facebook Marketplace ‘Give every item a long life’: Vinted boss on how the site is moving beyond fashion Business live – latest updates Vinted, the secondhand sales app beloved by bargain hunters, is reportedly seeking a far from thrifty price tag of its own – with investors in fundraising talks that would value the company at €16bn (£13.4bn). The resale platform was founded in 2008 and has become a popular alternative to eBay and Facebook Marketplace in Europe, having expanded into books, electronics and homeware in recent years. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T12:43:21+00:00"
+    },
+    {
+      "id": "8bc605da2301a014406f",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T12:24:39+00:00"
+    },
+    {
+      "id": "e62d9e7b3b3d8dacbe21",
+      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T12:15:38+00:00"
+    },
+    {
+      "id": "762ae9c7c33de98044eb",
+      "title": "Where to spot Geminid meteor shower in the West",
+      "summary": "This year's Geminid meteor shower will be visible from from Friday and will peak on 14 December.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T12:07:15+00:00"
+    },
+    {
+      "id": "66d5b50a427bbdb3830e",
+      "title": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'",
+      "summary": "Rockstar had to learn \"how to find satire in a post-satire world\".",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T11:57:51+00:00"
+    },
+    {
+      "id": "53d5619e2849e936bd0c",
+      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-03T11:53:08+00:00"
+    },
     {
       "id": "4ac7670dfa67888c6b33",
       "title": "Microsoft Danmark ansætter ny chef",
@@ -72,15 +270,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-03T11:26:27+00:00"
-    },
-    {
-      "id": "c1f83cc14a11e5aecbe6",
-      "title": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live",
-      "summary": "Germany confirmed damage to the building’s facade and windows in Ukraine’s capital Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime minister, Pedro Sánchez. PP’s leader and most likely future prime minister Alberto Núñez Feijóo and Vox’s Santiago Abascal agreed on establishing “a small negotiating team … to look into the policy details that are to guide the new administration.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T11:24:07+00:00"
     },
     {
       "id": "57fd92a5375601dcbe9a",
@@ -128,13 +317,22 @@
       "published": "2026-12-03T11:00:49+00:00"
     },
     {
-      "id": "af55a975da928b2d4419",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
+      "id": "9139c0d5975194193373",
+      "title": "Art Basel Miami 2026: artists confront onset of AI and advanced technology",
+      "summary": "At this year’s assembly, artists from across the world will showcase work, many of which grapples with and makes the most of our brave new tech-first world “It’s nice to have it be AI without it having to be words,” mixed media artist Sarah Meyohas said while discussing her contribution to this year’s Art Basel Miami Beach. “We’re used to AI just being words, words, words, but that’s only the format that marketers decided would sell the most. It’s not the format most native to AI. It’s nice to have something that’s artificially intelligent, but not existing as a chatbot.” Represented by Boesky Gallery as a part of Art Basel Miami Beach’s Zero 10 section showcasing “art of the digital era” – inaugurated by the art fair last year – Meyohas’s installation piece Phase Transition requires some explanation. Upon first blush visitors will see seal-like forms lounging all over the gallery space – a closer examination reveals small glass chambers that are set into the seals, bearing a curious black liquid that seems to move of its own volition. Continue reading...",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
+      "source": "The Guardian Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-03T10:52:23+00:00"
+      "published": "2026-12-03T11:00:49+00:00"
+    },
+    {
+      "id": "58a5d46319292c0a8d1b",
+      "title": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
+      "summary": "Rene Haas affirmed ‘long-term commitment’ to chip designer hours before Jensen Huang’s reinstatement Business live – latest updates Arm’s chief executive has reportedly negotiated a pay package worth hundreds of millions of dollars as the UK-headquartered chip designer fought off an approach from Nvidia. Rene Haas will become one of the highest-paid executives in the world if the pay deal is approved by shareholders, according to the Financial Times. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T10:54:15+00:00"
     },
     {
       "id": "69d51bab5a57fea8b421",
@@ -209,15 +407,6 @@
       "published": "2026-12-03T10:22:30+00:00"
     },
     {
-      "id": "53d5619e2849e936bd0c",
-      "title": "Farmers face 'acute implications' unless new regulations approved",
-      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T10:22:26+00:00"
-    },
-    {
       "id": "1dff0333c380764a4857",
       "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
       "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
@@ -265,7 +454,7 @@
     {
       "id": "8f29d373edd0ab4108ea",
       "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-      "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of major US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems “as soon as possible”, with one leading cybersecurity figure warning “do not ignore this”. The statement follows a notice from the US National Security Agency that unspecified discoveries by leading AI companies posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...",
+      "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of major US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems “as soon as possible”, with one leading industry figure warning: “Do not ignore this.” The statement followed a notice from the US National Security Agency (NSA) that unspecified discoveries by leading AI companies posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -326,15 +515,6 @@
       "published": "2026-12-03T09:28:18+00:00"
     },
     {
-      "id": "95f6ff56eb4cd44560dc",
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T09:25:15+00:00"
-    },
-    {
       "id": "9b9166cf6cbd34359258",
       "title": "This tiny Italian village may hold the secrets to living to 100",
       "summary": "A picturesque Sardinian village could be home to one of the longest-lived female populations on Earth. Researchers estimate that 13.8% of women in Bolotana who reach age 70 will live to 100, compared with just 3.6% in the United States. Extensive historical records provide strong evidence of the community’s exceptional longevity.",
@@ -351,15 +531,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T08:59:58+00:00"
-    },
-    {
-      "id": "8bc605da2301a014406f",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T08:42:30+00:00"
     },
     {
       "id": "bd8f4747412170b88649",
@@ -596,15 +767,6 @@
       "published": "2026-12-03T03:00:38+00:00"
     },
     {
-      "id": "bb00577d384d109e8955",
-      "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-      "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence Violence swept across Indonesia’s Papua region on Wednesday, with angry mobs burning homes, shops and vehicles and killing at least 17 people amid heightened tensions surrounding the anniversary of Papua’s independence declaration , police said. Unidentified attackers set fire to buildings and vehicles in Jayapura, the capital of Papua province, shortly after midnight on Wednesday, killing six people, including civilians trapped in the flames and a police officer who died while helping evacuate residents and contain the fire, Papua police spokesperson Cahyo Sukarnito said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T02:48:06+00:00"
-    },
-    {
       "id": "9eb067062ef8e55a2b07",
       "title": "Albanese government approves largest coalmine expansion in NSW history",
       "summary": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley project that is expected to lead to more than 800m tonnes of climate pollution. The national Environmental Protection Agency (EPA) on Wednesday approved the Hunter Valley Operations (HVO) Continuation Project, which had been greenlit by NSW’s Independent Planning Commission in September. Sign up to get climate and environment editor Adam Morton’s Clear Air column as a free newsletter Continue reading...",
@@ -643,7 +805,7 @@
     {
       "id": "f7efd87c3ea6cd15e8f2",
       "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
-      "summary": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlier US lawmakers said Wednesday that Nvidia’s top lawyer, ⁠Tim Teter, was forthright ⁠in ​answering their questions and at some points contradicted his boss Jensen Huang’s answers from a day earlier. Teter appeared in a closed-door hearing about how Nvidia’s coveted ⁠AI chips ended up in China. Brian Mast, a Republican congressman from Florida and chair of the House foreign affairs committee, told reporters that after hearing about nine hours of Teter’s testimony, the Nvidia lawyer “absolutely” contradicted Huang. Continue reading...",
+      "summary": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlier US lawmakers said on Wednesday that Nvidia’s top lawyer, ⁠Tim Teter, was forthright ⁠in ​answering their questions and at some points contradicted his boss Jensen Huang’s answers from a day earlier. Teter appeared in a closed-door hearing about how Nvidia’s coveted ⁠AI chips ended up in China. Brian Mast, a Republican congressman from Florida and chair of the House foreign affairs committee, told reporters that after hearing about nine hours of Teter’s testimony, the Nvidia lawyer “absolutely” contradicted Huang. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -1416,8 +1578,8 @@
     },
     {
       "id": "d3c46babb8ad27020504",
-      "title": "The one simple idea that helped the Nintendo Wii revolutionise gaming",
-      "summary": "From motion-controlled tennis and virtual surgery to bizarre party games and a new generation of players, Nintendo’s console changed not only how we played but who felt welcome to join in Twenty years ago, I attended my first (and last) midnight gaming launch, standing in the freezing drizzle outside an Edinburgh Gamestation to pick up a Nintendo Wii. It was a spur-of-the-moment decision: I was 18, and my new university pals and I had been out drinking. We sobered up fast in that queue. I’d already played the thing at a games expo in Leipzig that summer. I was ushered into a small, curtained cubicle at the Nintendo booth and left alone with Wii Sports, probably the best proof-of-concept game ever to launch with any console. I remember the pop of astonishment I felt when my movements were translated into in-game racket swings, the immediate curiosity to learn how it was doing that. When I got home, I immediately called my parents to tell them about it. I had correctly deduced that this might be the first console that they could easily enjoy playing with me. Continue reading...",
+      "title": "The Wii was much more than virtual bowling - who could forget the spanking game?",
+      "summary": "From motion-controlled tennis and to bizarre party games, 20 years on it’s clear how Nintendo’s console ushered in a new generation of players Twenty years ago, I attended my first (and last) midnight gaming launch, standing in the freezing drizzle outside an Edinburgh Gamestation to pick up a Nintendo Wii. It was a spur-of-the-moment decision: I was 18, and my new university pals and I had been out drinking. We sobered up fast in that queue. I’d already played the thing at a games expo in Leipzig that summer. I was ushered into a small, curtained cubicle at the Nintendo booth and left alone with Wii Sports, probably the best proof-of-concept game ever to launch with any console. I remember the pop of astonishment I felt when my movements were translated into in-game racket swings, the immediate curiosity to learn how it was doing that. When I got home, I immediately called my parents to tell them about it. I had correctly deduced that this might be the first console that they could easily enjoy playing with me. Continue reading...",
       "url": "https://www.theguardian.com/games/2026/dec/02/pushing-buttons-nintendo-wii-revolutionise-gaming",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -3429,15 +3591,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-11-05T07:00:56+00:00"
-    },
-    {
-      "id": "a13869da4325d47c7ee2",
-      "title": "Greece Has Its Own Pompeii, and the Ruins Tell a Captivating Story of a Sophisticated, Seafaring Bronze Age Society",
-      "summary": "The Thera volcano, on modern-day Santorini, buried Akrotiri in ash in the 17th or 16th century B.C.E. The eruption was one of the largest in recorded history",
-      "url": "https://www.smithsonianmag.com/history/greece-has-its-own-pompeii-and-the-ruins-tell-a-captivating-story-of-a-sophisticated-seafaring-bronze-age-society-180989747/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-03T12:45:00+00:00"
     }
   ]
 }
