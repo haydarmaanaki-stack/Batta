@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:29:50.545988+00:00",
+  "updated_at": "2026-12-03T05:19:22.138223+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,114 @@
   ],
   "articles": [
     {
+      "id": "482ba5973853006486a0",
+      "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T05:14:35+00:00"
+    },
+    {
+      "id": "96b93c41e1f06ba12711",
+      "title": "AI boom in Europe could create as much annual pollution as Belgium",
+      "summary": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution by 2035 Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found. Carbon pollution from datacentres could increase eightfold if developers realise plans to build almost 800 chip-filled facilities, a first-of-its-kind analysis shows, with an increase in energy demand pumping out an extra 116m tonnes of pollution each year by 2035. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T05:00:44+00:00"
+    },
+    {
+      "id": "0ef9ccc5ed7318a8eed4",
+      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+      "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamentary elections. It was instituted to solve two practical problems: low literacy rates of about 5-10%, and logistical difficulties stemming from the division of the country into two – a coastal colony centred on Bathurst (now Banjul) that extended about 10 miles inland, and the protectorate, a hinterland stretching 180 to 250 miles along both sides of the Gambia River into rural provinces. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T05:00:42+00:00"
+    },
+    {
+      "id": "434f7bebf08057d863e1",
+      "title": "Czech MPs urged to pull the plug on ‘cruel’ Christmas bathtub carp tradition",
+      "summary": "Animal welfare activists want to ban the sale of live fish to the public, a festive staple in much of central Europe It is a longstanding tradition that for many Czechs goes hand in hand with the festive season: buying a live carp from a street stall and keeping it in the bathtub at home, to be killed and eaten on Christmas Eve. But, after years of campaigning by animal welfare activists who say the practice is unnecessarily cruel, MPs will soon be asked to vote on legislation to ban the sale of live fish intended for consumption to the public. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/czech-christmas-carp-tradition-risk-politicians-consider-banning-sale-of-live-fish-to-public",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T05:00:41+00:00"
+    },
+    {
+      "id": "6d8cb0a93f5baa9ba2fe",
+      "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
+      "summary": "Former opposition leader John Pesutto to become lower house speaker as new Victorian premier says he will bring ‘gravitas’ to role Get our daily political email , free app or daily news podcast The Victorian premier, Jess Wilson, has announced her cabinet after the Coalition’s historic victory at the Victorian election, rewarding loyal MPs and elevating three former Liberal leaders. Wilson unveiled her cabinet on Thursday afternoon, alongside the deputy premier and Nationals leader, Danny O’Brien, after the Coalition swept to power on Saturday, securing a record 71 seats in the lower house with 80% of the vote counted. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T04:58:52+00:00"
+    },
+    {
+      "id": "30fb3ea0d0a91b2713fa",
+      "title": "Woman accused of helping Dezi Freeman says she answers to Empress and asks magistrate to pass on regards to Trump",
+      "summary": "Donna Markwell refused bail after Melbourne court told she allegedly coached Freeman on how to prevent authorities from removing a child from his care Get our daily political email , free app or daily news podcast A woman who allegedly helped police killer and accused pedophile Dezi Freeman during the seven months he was on the run had earlier coached him in how to prevent child protection authorities from removing a child from his care, a Victorian court has heard. Donna Lee Markwell, 56, faced the Melbourne magistrates court on Thursday when she applied to be released on bail to Umina beach on the New South Wales central coast. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/donna-markwell-accused-of-helping-dezi-freeman-answers-to-empress-refused-bail-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T04:46:29+00:00"
+    },
+    {
+      "id": "6138a80cef32b54f2618",
+      "title": "‘Hottest it’s ever been for me’: Australia’s heatwave has emergency services on alert",
+      "summary": "Temperatures in the 40s forecast for parts of Western Australia, South Australia, Northern Territory, Queensland and New South Wales Get our breaking news email , free app or daily news podcast Millions of Australians have been urged to limit time outside, stay hydrated and monitor vulnerable community members this week as much of the country swelters through summer’s first heatwave, with parts of all mainland states forecast to hit maximum temperatures above 40C. Large parts of the country, stretching across northern and inland Western Australia, northern South Australia, the Northern Territory, western Queensland and eastern New South Wales, should brace for maximum temperatures in the 40s, according to the Bureau of Meteorology. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T04:02:27+00:00"
+    },
+    {
+      "id": "b51943554021ca599ec6",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T03:46:06+00:00"
+    },
+    {
+      "id": "78ef4c5075168fc38156",
+      "title": "Coroner may hold public inquest into death of Kumanjayi Little Baby",
+      "summary": "Five-year-old’s death has already triggered a review of the NT’s child protection system, but man accused of killing her is yet to stand trial Warning: this story contains references to Indigenous Australians who have died Get our breaking news email , free app or daily news podcast The Northern Territory coroner is considering holding a public inquest into the death of Warlpiri child Kumanjayi Little Baby, The five-year-old’s body was found in thick buffel grass about 5km south of Alice Springs on 30 April, five days after she was last seen alive. Jefferson Lewis, a 47-year-old man who is not connected to the girl or her family, has been charged with her alleged murder and has not yet entered a plea. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/coroner-may-hold-public-inquest-into-death-of-kumanjayi-little-baby-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T03:39:44+00:00"
+    },
+    {
+      "id": "15dfde2dc9ac7f702ead",
+      "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+      "summary": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. Microdramas – soap opera-like series with episodes that can last less than a minute – have become inescapable on Chinese social media and streaming apps. Their storylines are often highly dramatic and sensationalist, full of tropes and cliffhangers written to keep viewers hooked. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T03:00:38+00:00"
+    },
+    {
+      "id": "bb00577d384d109e8955",
+      "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+      "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence Violence swept across Indonesia’s Papua region on Wednesday, with angry mobs burning homes, shops and vehicles and killing at least 17 people amid heightened tensions surrounding the anniversary of Papua’s independence declaration , police said. Unidentified attackers set fire to buildings and vehicles in Jayapura, the capital of Papua province, shortly after midnight on Wednesday, killing six people, including civilians trapped in the flames and a police officer who died while helping evacuate residents and contain the fire, Papua police spokesperson Cahyo Sukarnito said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T02:48:06+00:00"
+    },
+    {
+      "id": "9eb067062ef8e55a2b07",
+      "title": "Albanese government approves largest coalmine expansion in NSW history",
+      "summary": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley project that is expected to lead to more than 800m tonnes of climate pollution. The national Environmental Protection Agency (EPA) on Wednesday approved the Hunter Valley Operations (HVO) Continuation Project, which had been greenlit by NSW’s Independent Planning Commission in September. Sign up to get climate and environment editor Adam Morton’s Clear Air column as a free newsletter Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T02:29:51+00:00"
+    },
+    {
       "id": "6e8e08462ecde70f65db",
       "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
       "summary": "Female adult hedgehog named HH7 covered a huge distance, but scientist fear its sizeable range puts threatened native species in peril On a spring night in New Zealand’s north, a hedgehog set out on a mammoth journey in search of food, snuffling across farmland and picking its way through hedges until it reached a sweep of grassy dunes along the eastern coast. Its incredible four-kilometre (2.5-mile) journey set a world record for a hedgehog travelling the longest distance in one night, but its feat has scientists alarmed at how many threatened native species could be eaten by hedgehogs – which were introduced in the 19th century – across such distances. Continue reading...",
@@ -72,33 +180,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T01:46:03+00:00"
-    },
-    {
-      "id": "482ba5973853006486a0",
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T01:39:46+00:00"
-    },
-    {
-      "id": "9eb067062ef8e55a2b07",
-      "title": "Albanese government approves largest coalmine expansion in NSW history",
-      "summary": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 Get our daily political email , free app or daily news podcast The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley project that would create more than 800m tonnes of climate pollution. The National Environmental Protection Agency on Wednesday approved the Hunter Valley Operations (HVO) Continuation Project, which had been greenlit by NSW’s Independent Planning Commission in September. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T01:24:16+00:00"
-    },
-    {
-      "id": "6138a80cef32b54f2618",
-      "title": "Australians urged to limit time outside as all mainland states swelter through first summer heatwave",
-      "summary": "Temperatures in the 40s forecast for parts of Western Australia, South Australia, Northern Territory, Queensland and New South Wales Get our breaking news email , free app or daily news podcast Millions of Australians have been urged to limit time outside, stay hydrated and monitor vulnerable community members this week as much of the country swelters through summer’s first heatwave, with parts of all mainland states forecast to hit maximum temperatures above 40C. Large parts of the country, stretching across northern and inland Western Australia, northern South Australia, the Northern Territory, western Queensland and eastern New South Wales, should brace for maximum temperatures in the 40s, according to the Bureau of Meteorology. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T01:14:47+00:00"
     },
     {
       "id": "cbdaa846eacec0e3bced",
@@ -567,15 +648,6 @@
       "source": "BBC Culture",
       "category": "Kultur og filosofi",
       "published": "2026-12-02T17:59:37+00:00"
-    },
-    {
-      "id": "b51943554021ca599ec6",
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T17:59:24+00:00"
     },
     {
       "id": "b893943fd589faaec45e",
