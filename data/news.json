@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:15:47.738496+00:00",
+  "updated_at": "2026-12-04T20:17:48.467145+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "766a1e9ebccb6c7d8174",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T20:13:49+00:00"
+    },
+    {
+      "id": "633a73f73a90c09653c8",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T20:09:20+00:00"
+    },
+    {
+      "id": "a473d58a766380186cab",
+      "title": "Højesteret afviser at udskyde henrettelsen af manden bag Fort Hood-massakren",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/hoejesteret-afviser-udskyde-henrettelsen-af-manden-bag-fort-hood-massakren",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T19:50:38+00:00"
+    },
+    {
+      "id": "f2210d108895ddbade99",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T19:48:39+00:00"
+    },
+    {
+      "id": "0d803c11fdaf33dd0f82",
+      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T19:39:23+00:00"
+    },
+    {
+      "id": "e4307d1391e05a3f3994",
+      "title": "Trumps tidligere nationale sikkerhedsrådgiver idømt seks måneders fængsel",
+      "summary": "John Bolton har delt over 1.000 sider med personlige noter med sin familie. Nu er der faldet dom.",
+      "url": "https://www.dr.dk/nyheder/seneste/trumps-tidligere-nationale-sikkerhedsraadgiver-idoemt-seks-maaneders-faengsel",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T19:33:56+00:00"
+    },
+    {
+      "id": "7a7c95a3e5122c3b3ef8",
+      "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
+      "summary": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland On Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in Ireland has become the hottest selfie-spot in town. As Trinity College’s Old Library was being transformed into a catwalk venue with seating for 200, the Pygmalion bar and restaurant a few streets away was preparing to host a watch party for the show, while outside the Shelbourne hotel a crowd had gathered hoping for a glimpse of the front-row guest Sabrina Carpenter. Continue reading...",
+      "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T19:14:04+00:00"
+    },
+    {
       "id": "e72d38cd80364e8e39f3",
       "title": "Putin deltager ikke i G20-topmøde i USA",
       "summary": "",
@@ -63,15 +126,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-04T19:09:39+00:00"
-    },
-    {
-      "id": "766a1e9ebccb6c7d8174",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "Trump's former national security adviser is sentenced to six months in prison.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T19:07:37+00:00"
     },
     {
       "id": "d058b364ea31b1225367",
@@ -93,8 +147,8 @@
     },
     {
       "id": "cbf1dfb2cea05e89e325",
-      "title": "Burnham and Macron rebuke Russia for ‘crude disinformation’ over supposed Kaliningrad plot",
-      "summary": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supposed leaked phone call that it claimed showed them plotting to seize Kaliningrad. Downing Street and the Élysée Palace published a joint statement saying they vehemently deny the existence of any such call. They described it as a “new low for the Kremlin and clearly a tactic to distract from our efforts to secure a just and lasting peace in Ukraine and Russia’s ongoing attacks on Ukrainian civilians”. Continue reading...",
+      "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+      "summary": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supposed leaked phone call it claimed showed them plotting to seize Kaliningrad. Downing Street and the Élysée Palace published a joint statement saying they vehemently deny the existence of any such call. They described it as a “new low for the Kremlin and clearly a tactic to distract from our efforts to secure a just and lasting peace in Ukraine and Russia’s ongoing attacks on Ukrainian civilians”. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
       "source": "The Guardian World",
       "category": "International politik",
@@ -175,7 +229,7 @@
     {
       "id": "ab32c7124ee061a4cf6d",
       "title": "Girl dies after incident on small boat trying to cross Channel",
-      "summary": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police were notified at 9.15am on Friday that a child was receiving medical treatment onboard the vessel. The girl, believed to be of primary school age, was airlifted to hospital shortly afterwards but was later pronounced dead. Continue reading...",
+      "summary": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police were notified at 9.15am on Friday that a child was receiving medical treatment on board the vessel. The girl, believed to be of primary school age, was airlifted to hospital shortly afterwards but was later pronounced dead. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4500,60 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-02T01:19:35+00:00"
-    },
-    {
-      "id": "10a36919241548240c8b",
-      "title": "India wants a bigger parliament – but who wins, who loses?",
-      "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T01:15:13+00:00"
-    },
-    {
-      "id": "bfcf41b63f4beaab4fa1",
-      "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
-      "summary": "Allegations Nvidia’s chips have been continually diverted to China have rocked the AI industry and sent global stock markets reeling On Tuesday Jensen Huang, the CEO of Nvidia, testified before US lawmakers over allegations that his firm’s advanced computing chips were diverted to China in violation of US law. The grilling follows revelations that Huang may have been the target of a Chinese espionage operation, which exploited his affair with a suspected intelligence asset, Alice Huang (no relation). Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T00:50:46+00:00"
-    },
-    {
-      "id": "d14b20c7af53ad46412e",
-      "title": "Could hackers take control of your car?",
-      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T00:49:42+00:00"
-    },
-    {
-      "id": "a7b6e874194b2fdabb59",
-      "title": "A hidden cost of weight-loss drugs may have a surprisingly simple solution",
-      "summary": "Combining the popular weight-loss drug tirzepatide with resistance training can significantly reduce lean tissue loss while actually increasing muscle strength. The landmark study suggests that lifting weights could be key to unlocking healthier, more functional weight loss.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T00:31:53+00:00"
-    },
-    {
-      "id": "c5a9678e0f1ddcf07171",
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
-      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T00:23:36+00:00"
-    },
-    {
-      "id": "b5e0d2a3513f1aaa8e1d",
-      "title": "GTA 6 Legendary Animals: How to find the unique buck",
-      "summary": "Where to find the first Snapmatic animal for Bret Vogel's hunting missions.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T00:19:07+00:00"
     }
   ]
 }
