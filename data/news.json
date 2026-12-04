@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:44:38.673373+00:00",
+  "updated_at": "2026-12-04T05:22:02.701924+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,114 @@
   ],
   "articles": [
     {
+      "id": "0ac5084823f82723144d",
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T05:10:30+00:00"
+    },
+    {
+      "id": "c70246af811db9a3d099",
+      "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
+      "summary": "Gathering in Rome allows Italian PM to position herself as a unifying figure of various political factions ahead of series of key elections All roads lead to Rome for European far-right leaders – including France’s Marine Le Pen and Spain’s Santiago Abascal – as they gather in the Italian capital from Friday for Atreju, the annual political festival organised by Giorgia Meloni’s Brothers of Italy. Entitled Il futuro ci chiama ancora (The future still calls us), this year’s 10-day event will take place at Circo Massimo, the ancient Roman chariot-racing track, where between debates, guests will be able to ice-skate, drink mulled wine and browse stalls selling Nativity figurines. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T05:00:37+00:00"
+    },
+    {
+      "id": "e94165cc6dad398b82ff",
+      "title": "Irish trivia game Boreen goes global as players take a trip down memory lane",
+      "summary": "Free daily quiz, originally designed for a group of friends, has spawned versions in England, Scotland and US It’s named after an Irish word for a small rural road. But the online game Boreen now stretches around the world, paved with nostalgia. Oisín McKnight created the trivia game in October for a handful of Irish friends and just over six weeks later it has hundreds of thousands of adherents and has spawned versions in England, Scotland and the US. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T05:00:37+00:00"
+    },
+    {
+      "id": "764c263d454a8acb9a8f",
+      "title": "All active Petit Planet codes for December 2026 at launch",
+      "summary": "Here are all the current codes you can redeem right when you land on your new planet.",
+      "url": "https://www.pcgamer.com/games/life-sim/petit-planet-codes/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T04:38:58+00:00"
+    },
+    {
+      "id": "c5d260915a64877309eb",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T04:38:48+00:00"
+    },
+    {
+      "id": "19a37080d0c1540a1110",
+      "title": "Man shot dead at suburban Sydney pub",
+      "summary": "Paramedics pronounce man found with gunshot wounds at Canley hotel in Sydney’s south-west dead at the scene Get our breaking news email , free app or daily news podcast A man has been shot dead at a suburban Sydney pub at lunchtime. Emergency services received reports of gunshots in south-west Sydney’s Canley hotel about noon on Friday. A man was discovered with gunshot wounds before paramedics pronounced him dead at the scene. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T04:36:55+00:00"
+    },
+    {
+      "id": "832660188153288c1efe",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T04:33:50+00:00"
+    },
+    {
+      "id": "eecec51205fb75d6b93c",
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T04:22:31+00:00"
+    },
+    {
+      "id": "bd53345458a3ca59676b",
+      "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
+      "summary": "NSW government move welcomed as ‘momentous win for trees, koalas, and people’ despite accusations decision motivated by Greens threat Get our breaking news email , free app or daily news podcast Chris Minns has said his government’s commitment to end native forest logging by 2030 is a “pragmatic” decision amid spiralling subsidies, after accusations Labor is trying to salvage progressive votes following the Greens’ success at the Victorian election. The Minns government said on Friday that the logging of state hardwood forests would be progressively phased out from 2027 as existing timber supply agreements expire. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T04:11:09+00:00"
+    },
+    {
+      "id": "6b90ed87a6dbc74828e5",
+      "title": "How to get the Ascot Paragon in GTA 6",
+      "summary": "Randy's request sends you to the cultish grounds of Chateau Cellerica.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T04:09:36+00:00"
+    },
+    {
+      "id": "770293a5244f3e166258",
+      "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
+      "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 Get our breaking news email , free app or daily news podcast A former union adviser to ex-Victorian premier Daniel Andrews has faced questions over his dealings with senior CFMEU organisers. Matthew Toner faced questioning by the royal commission into alleged corruption in Victoria’s construction sector on Friday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T04:00:22+00:00"
+    },
+    {
+      "id": "c898fbbaef292e48c432",
+      "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+      "summary": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T03:39:36+00:00"
+    },
+    {
       "id": "f14bf1541f64a552d338",
       "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
       "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector. Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Australia’s largest supermarket chain, which had argued that the discounts represented genuine savings during a period of high costs. Continue reading...",
@@ -67,7 +175,7 @@
     {
       "id": "888e69ec7c6bbeb1c5fa",
       "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
-      "summary": "Jervis Bay broke its December heat record as the sweltering temperatures continued in nearly all mainland states Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email , free app or daily news podcast The temperature has climbed to 41C in Sydney and to 42C in Birdsville as nearly all mainland states swelter through a heatwave, with some places breaking their December heat records. Forecasters issued a heatwave warning for all mainland states – excluding Victoria – with conditions to ease across the weekend. Continue reading...",
+      "summary": "Birdsville temperature over 43C as parts of coastal NSW register eight to 12 degrees above December average Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email , free app or daily news podcast The temperature has climbed higher than 41C in Sydney and above 43C in Birdsville as nearly all mainland states swelter through a heatwave, with some places breaking their December heat record. Forecasters issued a heatwave warning for all mainland states on Friday – excluding Victoria – with conditions to ease across the weekend. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
       "source": "The Guardian World",
       "category": "International politik",
@@ -117,15 +225,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-04T00:56:00+00:00"
-    },
-    {
-      "id": "0ac5084823f82723144d",
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T00:22:08+00:00"
     },
     {
       "id": "875743a342808f42c977",
@@ -1503,15 +1602,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T13:01:51+00:00"
-    },
-    {
-      "id": "bd53345458a3ca59676b",
-      "title": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
-      "summary": "Months out from state poll, NSW government pledges to follow Victoria and Western Australia in ending state hardwood forest harvesting Get our breaking news email , free app or daily news podcast Native forest logging will cease in New South Wales by 2030, the Minns government has announced, which campaigners say would bring an end to decades of advocacy. The state government said on Friday that the logging of state hardwood forests would be progressively phased out from 2027 as existing timber supply agreements expire. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T13:01:50+00:00"
     },
     {
       "id": "10f43f261bafadbb1b07",
@@ -4464,96 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-11-29T04:15:58+00:00"
-    },
-    {
-      "id": "dce7931f642831859d6e",
-      "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-      "summary": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Saturday, witnesses said, as the death toll from bombings mounted in the week after an international court found the state had committed genocide. A strike on a wedding venue in Moe Bye district in the north-east killed about 20 people. Witness video, which AFP was not able to verify independently, showed bloodied victims being taken away for treatment. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-11-28T21:40:35+00:00"
-    },
-    {
-      "id": "ba4b048866b0a864076b",
-      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-28T21:24:22+00:00"
-    },
-    {
-      "id": "05e9c2a7e3db19545333",
-      "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-      "summary": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan province of Kunar on Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast appeared to have originated in a neighbouring depot for explosives. Kunar’s culture and information director, Sami ul Haq Bayan, said initial information indicated the blast at the school on the outskirts of the provincial capital, Asadabad, happened due to negligence at the depot storing explosives belonging to mining companies. An investigation into the incident was under way, he said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-11-28T20:40:49+00:00"
-    },
-    {
-      "id": "9f74dc15fd75ee20919b",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-28T19:54:16+00:00"
-    },
-    {
-      "id": "e977f372b81bc67086ce",
-      "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
-      "summary": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics.",
-      "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-28T17:30:49+00:00"
-    },
-    {
-      "id": "6811ba22810e73a48586",
-      "title": "Pensions and benefits services still down after 'cyber incident'",
-      "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-28T16:01:09+00:00"
-    },
-    {
-      "id": "3953d8b93f75f4995324",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-28T11:35:34+00:00"
-    },
-    {
-      "id": "bcce95d0a6925ae858cc",
-      "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
-      "summary": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-11-28T03:03:36+00:00"
-    },
-    {
-      "id": "bb0be17c4eefba012431",
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "summary": "With an official PC version potentially still months away, fans are getting impatient.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-28T01:30:50+00:00"
-    },
-    {
-      "id": "9a4793af74c0c73dc9be",
-      "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-      "summary": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-11-27T22:03:22+00:00"
     }
   ]
 }
