@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:12:51.665192+00:00",
+  "updated_at": "2026-12-04T13:29:57.972701+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "eed61d06ca0882ed1737",
+      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+      "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T13:27:11+00:00"
+    },
+    {
+      "id": "cc7f860d4f430a89796e",
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T13:17:20+00:00"
+    },
+    {
+      "id": "63c2a6ab36bf6746ad90",
+      "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+      "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot again in the next hour as they will be holding a press conference in Paris. We will bring you that when it happens. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T12:56:09+00:00"
+    },
+    {
+      "id": "bee597fd75e74ad5b68d",
+      "title": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
+      "summary": "Microsoft says it is working on a resolution for this problem that will be coming in the near future.",
+      "url": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T12:53:18+00:00"
+    },
+    {
+      "id": "829736efbbbddf21bf34",
+      "title": "Bonhams withdraws ancient Greek object from London auction after looting claims",
+      "summary": "Exclusive: Auction house originally refused to cancel sale of marble grave stele, estimated to fetch between £25,000 and £30,000 Bonhams has withdrawn an ancient Greek antiquity from its London auction amid claims that it had been looted. The auction house had initially refused to cancel the sale of lot 54, a 4th-century BC marble grave stele , which had been estimated to fetch between £25,000 and £30,000. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/04/bonhams-withdraws-ancient-greek-object-london-auction-looting-claims",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T12:48:12+00:00"
+    },
+    {
+      "id": "02b035ffe16f658908c4",
+      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+      "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain. The 77-year-old former diplomat fled to Europe in September that year as Maduro launched a draconian crackdown to quell street protests demanding he accept defeat and step down. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T12:43:24+00:00"
+    },
+    {
+      "id": "318a1a201e8854b91cc1",
+      "title": "Tre personer varetægtsfængslet efter fund af stoffer for flere millioner",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tre-personer-varetaegtsfaengslet-efter-fund-af-stoffer-flere-millioner",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T12:43:07+00:00"
+    },
+    {
+      "id": "45661b8941e1b12706b6",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T12:41:08+00:00"
+    },
+    {
+      "id": "47080dc1184bd5b0f19b",
+      "title": "One of Thief's most beloved fan-expansions is all spruced up and ready to go for Nightdive's remaster",
+      "summary": "Don't mind if I do.",
+      "url": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T12:19:34+00:00"
+    },
+    {
       "id": "faa39ce51bbbca90d4b7",
       "title": "All Genshin Impact 7.3 livestream codes",
       "summary": "Grab the latest Primogems from the special program.",
@@ -90,15 +171,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-04T12:00:10+00:00"
-    },
-    {
-      "id": "63c2a6ab36bf6746ad90",
-      "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
-      "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot again in the next hour as they will be holding a press conference in Paris. We will bring you that when it happens. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T11:59:49+00:00"
     },
     {
       "id": "5e9e2481e63897aa2acd",
@@ -245,15 +317,6 @@
       "published": "2026-12-04T09:32:55+00:00"
     },
     {
-      "id": "eed61d06ca0882ed1737",
-      "title": "Five dead in explosives accident at Russian nuclear centre, officials say",
-      "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T09:21:24+00:00"
-    },
-    {
       "id": "7b2c04727db65869d0f2",
       "title": "Number of youth mobility scheme places in UK for each EU country revealed",
       "summary": "Exclusive: Only 15,000 young people from France to come to Britain under the agreement – and just 1,400 from Bulgaria UK politics live – latest updates Europe live – latest updates Fewer than 20,000 young people each from France or Germany and just 1,400 from Bulgaria will be able to come to the UK under the new youth mobility scheme between the UK and the EU. A similar formula will apply to Britons going the other way, according to a leaked draft text detailing how the quota, which the UK insisted on having, would work. Continue reading...",
@@ -342,15 +405,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-04T07:23:09+00:00"
-    },
-    {
-      "id": "45661b8941e1b12706b6",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T07:16:32+00:00"
     },
     {
       "id": "19a37080d0c1540a1110",
@@ -742,7 +796,7 @@
     {
       "id": "3c957b4b80ed4b88dd49",
       "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "summary": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
       "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
       "source": "Ars Technica",
       "category": "Teknologi og AI",
@@ -1533,8 +1587,8 @@
     },
     {
       "id": "e7ee780927685c5b7b94",
-      "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
-      "summary": "Seizure of explosives destined for militants has sparked country’s sharpest civil confrontation in almost 20 years In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldiers at the checkpoint, noticing that the minivan was overloaded, waved it to the side for a routine inspection. What they found inside was anything but ordinary: the vehicle was packed full of hundreds of pounds of explosives. Its two drivers were arrested. Three months later, what was supposed to be a routine traffic stop has turned into a case that has rocked Lebanon. The explosives were destined for Hezbollah militants in the south of the country and, according to the group, were essential to the group’s ability to protect Lebanon from Israel. The Lebanese government disagreed, saying the state should be the sole owner of arms and the only party that could take the decision to go to war with Israel. Continue reading...",
+      "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+      "summary": "Fallout from seizure of explosives destined for Hezbollah militants is first real test of government’s vow to restore monopoly on violence In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldiers at the checkpoint, noticing that the minivan was overloaded, waved it to the side for a routine inspection. What they found inside was anything but ordinary: the vehicle was packed full of hundreds of pounds of explosives. Its two drivers were arrested. Three months later, what was supposed to be a routine traffic stop has turned into a case that has rocked Lebanon. The explosives were destined for Hezbollah militants in the south of the country and, according to the group, were essential to the group’s ability to protect Lebanon from Israel. The Lebanese government disagreed, saying the state should be the sole owner of arms and the only party that could take the decision to go to war with Israel. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4500,60 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-01T13:26:31+00:00"
-    },
-    {
-      "id": "e72541368f49ea68a4c0",
-      "title": "India’s lower house passes divisive bill to increase number of MPs and redraw political map",
-      "summary": "Narendra Modi’s government narrowly wins vote at second attempt as several opposition parties switch sides India’s parliament has voted to pass a divisive bill that will expand the number of MPs by 50% and redraw electoral boundaries, after Narendra Modi’s government failed in a previous attempt to get delimitation approved over fears of gerrymandering. In a highly consequential victory for the Modi government, it narrowly won the vote to pass a package of three bills that will allow for a redrawing of India’s electoral map, after several opposition parties switched loyalties and gave their support. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-01T13:26:17+00:00"
-    },
-    {
-      "id": "5ea476a68634c573d795",
-      "title": "‘All the pieces came together’: how Uruguay came to lead Latin America’s electric car boom",
-      "summary": "Even with a struggling economy and no auto industry, seven in 10 new cars in the country are electric. Green energy policies, tax breaks and a global oil shock made the sums add up Every week, Juan Pablo Gagliardi, 41, has to search for a free public charger, often waiting in line near his flat in Montevideo. Despite having few charging stations near his home, he recently bought his first electric car, as he could buy a far more modern electric vehicle than a petrol or diesel car with the same money. Ana Giménez, 40, bought her EV in July, after 10 years of owning petrol cars. Rising fuel prices decided it: what she once spent at the pump matches her monthly loan instalment for the new car. She also relies on public chargers, but she expects to move to a house soon, when her savings will grow. For her mostly urban driving, she says her EV’s range is enough. Continue reading...",
-      "url": "https://www.theguardian.com/global-development/2026/dec/01/uruguay-green-energy-ev-car-boom-industry-latin-america",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-01T13:00:01+00:00"
-    },
-    {
-      "id": "94a1d3f2c1d86081e45f",
-      "title": "New drug burns fat even on a diet packed with fat and sugar",
-      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-01T12:56:20+00:00"
-    },
-    {
-      "id": "e0abffa86c949e585a3c",
-      "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
-      "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking. The material resists the rapid spread of cracks, allowing it to deform rather than suddenly shatter.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-01T12:42:15+00:00"
-    },
-    {
-      "id": "eb4b15f7cb16712f5cc8",
-      "title": "QR codes on some Xerox printers redirect to a porn site, Xerox understandably switching them out",
-      "summary": "Thoughts and prayers to those who tried to access support for Xerox printers on their work accounts.",
-      "url": "https://www.pcgamer.com/hardware/qr-codes-on-some-xerox-printers-redirect-to-a-porn-site-xerox-understandably-switching-them-out/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T12:28:09+00:00"
-    },
-    {
-      "id": "ef1f8ac421511ef3ec72",
-      "title": "A tiny electronic device that learns like the brain could transform AI",
-      "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-01T12:25:47+00:00"
     }
   ]
 }
