@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:29:57.972701+00:00",
+  "updated_at": "2026-12-04T15:17:51.341837+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 35,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,6 +56,159 @@
   ],
   "articles": [
     {
+      "id": "a0c200bd362face4f732",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T15:08:12+00:00"
+    },
+    {
+      "id": "63c2a6ab36bf6746ad90",
+      "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+      "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot again in the next hour as they will be holding a press conference in Paris. We will bring you that when it happens. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T15:05:18+00:00"
+    },
+    {
+      "id": "7899b99b9d383e210d79",
+      "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+      "summary": "Yashar leader has made deals with Arab and ultra-Orthodox parties in unlikely coalition needed to unseat Netanyahu Israel’s prime ministerial hopeful Gadi Eisenkot met Israel’s president as he raced to shore up political alliances before a Sunday deadline to form a coalition government. Eisenkot, whose party Yashar was endorsed by a majority of 67 lawmakers, was tasked by the Israeli president, Isaac Herzog , with forming a governing coalition. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T15:04:53+00:00"
+    },
+    {
+      "id": "a96dc7cd6ecaeb80a602",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "summary": "Economists had expected the economy to add 90,000 in the month.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T14:59:42+00:00"
+    },
+    {
+      "id": "08d8e5f8e69a683d189a",
+      "title": "An unprecedented El Niño is making a bad climate situation worse",
+      "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
+      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T14:59:01+00:00"
+    },
+    {
+      "id": "884aa0fc0e07d291e530",
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T14:55:25+00:00"
+    },
+    {
+      "id": "f09beb440b8053d01d25",
+      "title": "Politiet skal sætte bøder for håndholdt mobil under kørsel på pause",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/politiet-skal-saette-boeder-haandholdt-mobil-under-koersel-paa-pause",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T14:53:04+00:00"
+    },
+    {
+      "id": "5edfae8738ebfa0fea1b",
+      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+      "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the vehicles occupants escaped through the sunroof.",
+      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-04T14:52:51+00:00"
+    },
+    {
+      "id": "bae5a26810f5d9195d72",
+      "title": "Ekspertgruppes anbefalinger om nye bilafgifter udskudt",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ekspertgruppes-anbefalinger-om-nye-bilafgifter-udskudt",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T14:47:11+00:00"
+    },
+    {
+      "id": "883bc8043adc23870bc4",
+      "title": "Riots linked to Papua independence movement kill at least 64 in Indonesia",
+      "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua island killed 64 people and displaced thousands across multiple cities, police have said. Violence erupted in Papua and elsewhere in the country on Tuesday and Wednesday after an attack on a university residence for Papuan students in Kendari on Sulawesi island that left one student dead and several injured. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T14:46:45+00:00"
+    },
+    {
+      "id": "e0d9110ab9e5458e43ad",
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T14:19:25+00:00"
+    },
+    {
+      "id": "02b035ffe16f658908c4",
+      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+      "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain. The 77-year-old former diplomat fled to Europe in September that year as Maduro launched a draconian crackdown to quell street protests demanding he accept defeat and step down. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T14:14:50+00:00"
+    },
+    {
+      "id": "70ced0257285185d1dfe",
+      "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
+      "summary": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten. But this was no ordinary funeral. Prime ministers from across the region, Ghana’s president, John Dramani Mahama, and the Barbados national hero Rihanna had gathered for the opening of the 60-hectare (147-acre) ancestral memorial . The identities of the enslaved African men, women and children buried there had been lost, but centuries after their deaths they were finally being recognised and honoured. Continue reading...",
+      "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T14:00:55+00:00"
+    },
+    {
+      "id": "65dd4adee4714f180881",
+      "title": "Amerikansk kongetal falder",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/amerikansk-kongetal-falder",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T13:58:36+00:00"
+    },
+    {
+      "id": "19f8bac901b97d2c70ef",
+      "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+      "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”. After 134 years in France, the remains of the four men and two women were handed over at a ceremony at Paris’s Musée de l’Homme. The president described the handover as an “act of truth” aimed at recognising the “crimes that were committed”. Agence France-Presse and Associated Press contributed reporting Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T13:55:17+00:00"
+    },
+    {
+      "id": "1d117f868597a633b869",
+      "title": "Remains of another 21 infants found at former mother-and-baby home",
+      "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T13:37:02+00:00"
+    },
+    {
+      "id": "f4b8767f25677a7b697c",
+      "title": "Five killed in fire at Russian nuclear research centre",
+      "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s central Nizhny ⁠Novgorod region, emergency services have said. The emergency situations ‌ministry said there was no threat to the public or environment from the incident. The Russian ​Federal Nuclear Centre said investigators had attributed the fire to ​a powder charge at a manufacturing facility for conventional ammunition that had spontaneously detonated and that the incident had been contained. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T13:27:38+00:00"
+    },
+    {
       "id": "eed61d06ca0882ed1737",
       "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
       "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
@@ -74,13 +227,22 @@
       "published": "2026-12-04T13:17:20+00:00"
     },
     {
-      "id": "63c2a6ab36bf6746ad90",
-      "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
-      "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot again in the next hour as they will be holding a press conference in Paris. We will bring you that when it happens. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T12:56:09+00:00"
+      "id": "7472de3c4dda27616864",
+      "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
+      "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled Nvidia CEO Jensen Huang for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China. By the end of the hearing, the senators indicated this inquiry was just the beginning. It was clear the lawmakers’ scrutiny of Nvidia’s chip diversion to China and Huang’s embarrassing affairs with the alleged spy Alice Huang, along with at least two company employees, would continue to be problems for the Silicon Valley titan. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T13:15:27+00:00"
+    },
+    {
+      "id": "0fe5c81da22d2359201b",
+      "title": "As Trump fails to regulate AI, states are jumping in to lead the fight",
+      "summary": "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda Even as some AI safety researchers call unrestricted artificial intelligence development an existential threat to humanity, the posture of the Trump administration has been to fight regulation. In the name of AI development, Donald Trump scuttled the firing of Jensen Huang, Nvidia’s CEO, despite open questions about whether he had given an alleged Chinese spy access to restricted technology. Congress has not passed a single piece of legislation to mitigate the risks of AI development by American firms. And even if it did, given Trump’s views, that legislation would be vetoed. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T13:06:12+00:00"
     },
     {
       "id": "bee597fd75e74ad5b68d",
@@ -94,20 +256,11 @@
     {
       "id": "829736efbbbddf21bf34",
       "title": "Bonhams withdraws ancient Greek object from London auction after looting claims",
-      "summary": "Exclusive: Auction house originally refused to cancel sale of marble grave stele, estimated to fetch between £25,000 and £30,000 Bonhams has withdrawn an ancient Greek antiquity from its London auction amid claims that it had been looted. The auction house had initially refused to cancel the sale of lot 54, a 4th-century BC marble grave stele , which had been estimated to fetch between £25,000 and £30,000. Continue reading...",
+      "summary": "Exclusive: Auction house originally refused to cancel sale of marble grave stele estimated at between £25,000 and £30,000 Bonhams has withdrawn an ancient Greek antiquity from a London auction amid claims that it was looted. The auction house had initially refused to cancel the sale of lot 54, a fourth-century BC marble grave stele , which had been estimated at between £25,000 and £30,000. Continue reading...",
       "url": "https://www.theguardian.com/science/2026/dec/04/bonhams-withdraws-ancient-greek-object-london-auction-looting-claims",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-04T12:48:12+00:00"
-    },
-    {
-      "id": "02b035ffe16f658908c4",
-      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-      "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain. The 77-year-old former diplomat fled to Europe in September that year as Maduro launched a draconian crackdown to quell street protests demanding he accept defeat and step down. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T12:43:24+00:00"
     },
     {
       "id": "318a1a201e8854b91cc1",
@@ -189,15 +342,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-04T11:56:19+00:00"
-    },
-    {
-      "id": "f4b8767f25677a7b697c",
-      "title": "Five killed in fire at Russian nuclear research centre",
-      "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in the Nizhny ⁠Novgorod region of Russia, but there is no threat to the public or environment, ⁠the emergencies ministry has said. The Russian ​Federal Nuclear Centre, ‌located near Sarov, ‌300 miles (480km) south-east of Moscow, said the incident, reportedly at an industrial site housing non-nuclear production facilities, had been contained. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T11:51:52+00:00"
     },
     {
       "id": "46d0d0f8b122dc3a5c86",
@@ -369,15 +513,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-04T07:59:53+00:00"
-    },
-    {
-      "id": "883bc8043adc23870bc4",
-      "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
-      "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said. “A total of 62 people died, and then 69 people were injured – 54 civilians, two military personnel and 13 police personnel,” a police spokesperson, Johnny Isir, said at a news conference in Jayapura on Friday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T07:38:20+00:00"
     },
     {
       "id": "09deec568ebcd9595d6f",
@@ -4419,141 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-01T17:08:42+00:00"
-    },
-    {
-      "id": "d494aed08ae6e12f7120",
-      "title": "Fagforenings-demonstration førte til flere sigtelser",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/fagforenings-demonstration-foerte-til-flere-sigtelser",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-01T16:48:50+00:00"
-    },
-    {
-      "id": "42f157c52a8b6c414042",
-      "title": "19-årig kenyaner idømmes fængsel for brandstiftelse i København",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/19-aarig-kenyaner-idoemmes-faengsel-brandstiftelse-i-koebenhavn",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-01T16:20:19+00:00"
-    },
-    {
-      "id": "4150ee1413aedf0e043c",
-      "title": "Gambisk eks-minister idømt livstid for forbrydelser mod menneskeheden",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/gambisk-eks-minister-idoemt-livstid-forbrydelser-mod-menneskeheden",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-01T15:59:18+00:00"
-    },
-    {
-      "id": "af437ddbeb7e687fab4f",
-      "title": "Endnu en dreng er død efter trafikulykke på Sjælland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/endnu-en-dreng-er-doed-efter-trafikulykke-paa-sjaelland",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-01T15:41:45+00:00"
-    },
-    {
-      "id": "7a105e5f0965092195aa",
-      "title": "I was rescued by boat but heavy rain ruined my car",
-      "summary": "Ryan Nimmo was one of nearly 200 people who had to be rescued on Monday afternoon when water levels rose to about 6ft (1.8m) at Queen's Drive Retail Park in Kilmarnock.",
-      "url": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-01T15:28:54+00:00"
-    },
-    {
-      "id": "c401667e2de61d35c8ef",
-      "title": "Megaspeed reportedly had over $13 billion in Nvidia contracts for export-restricted AI hardware, with some linked to a subsidiary of Chinese firm Alibaba",
-      "summary": "Based on reported review of 110 internal contract approvals in 2024 and 2025.",
-      "url": "https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T15:24:26+00:00"
-    },
-    {
-      "id": "0c9443e73e2f5ee024fb",
-      "title": "How to steal the Grotti Itali RSX in GTA 6",
-      "summary": "Snatch this fancy vehicle for Randy's list.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T15:19:04+00:00"
-    },
-    {
-      "id": "bc2cfe2027d34e06e1bb",
-      "title": "Is accountability coming for Trump administration's war on science?",
-      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
-      "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-01T15:14:44+00:00"
-    },
-    {
-      "id": "9e695130c418ec2bce19",
-      "title": "Skyblivion gets a delay-by-another-name as it announces it's 'officially locked in a release date' for 2027",
-      "summary": "Hey, I'm still excited.",
-      "url": "https://www.pcgamer.com/games/the-elder-scrolls/skyblivion-gets-a-delay-by-another-name-as-it-announces-its-officially-locked-in-a-release-date-for-2027/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T15:14:31+00:00"
-    },
-    {
-      "id": "0fb98d58be92d167799d",
-      "title": "Jensen Huang lays out argument as he arrives at US Congress: 'I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang'",
-      "summary": "We are due a closed-door Congress hearing today, then a public one on December 3.",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-lays-out-argument-as-he-arrives-at-us-congress-i-do-not-believe-that-i-ever-provided-sensitive-or-confidential-information-about-nvidia-or-anything-else-to-alice-huang/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T15:12:27+00:00"
-    },
-    {
-      "id": "7d64e5d1ea5b46604367",
-      "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-      "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’ Xi Jinping and Kim Jong-un have held talks in Beijing, hours after the North Korean leader arrived in China’s capital on a surprise state visit that reflects his deepening relationship with China. Kim arrived on his bulletproof train at about 2pm local time (0600 GMT), having departed Pyongyang on Monday evening. An image released by North Korea’s official news agency, KCNA, showed Kim, accompanied by his wife, Ri Sol-ju, apparently chatting to his foreign minister, Choe Son-hui, in front of his train. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-01T14:50:35+00:00"
-    },
-    {
-      "id": "26ff19426b6f6a45fa97",
-      "title": "The making of Infinite Warfare, Call of Duty's most daring and downvoted campaign: 'I think that the folks at Infinity Ward probably thought I was a little crazy when I came in'",
-      "summary": "Behind the scenes of the underappreciated COD classic that was dead-on-arrival.",
-      "url": "https://www.pcgamer.com/games/call-of-duty/the-making-of-infinite-warfare-call-of-dutys-most-daring-and-downvoted-campaign-i-think-that-the-folks-at-infinity-ward-probably-thought-i-was-a-little-crazy-when-i-came-in/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T14:48:22+00:00"
-    },
-    {
-      "id": "d61498ee787bee157abc",
-      "title": "How to watch the PC Gaming Show: Most Wanted 2026",
-      "summary": "Want to see our most anticipated game? Sure you do. Here's how.",
-      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/how-to-watch-the-pc-gaming-show-most-wanted-2026/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T14:00:32+00:00"
-    },
-    {
-      "id": "7c34187d817f452fc642",
-      "title": "Manor Lords developer reveals that he doesn't use AI voice actors because there's a better option, and 'it turned out really well'",
-      "summary": "Where there's a will, and a voice recorder app, there's a way.",
-      "url": "https://www.pcgamer.com/games/city-builder/manor-lords-developer-reveals-that-he-doesnt-use-ai-voice-actors-because-theres-a-better-option-and-it-turned-out-really-well/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T13:52:14+00:00"
-    },
-    {
-      "id": "7510f5571aa6b2a04502",
-      "title": "A star exploded nearly 850 years ago but somehow survived",
-      "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-01T13:26:31+00:00"
     }
   ]
 }
