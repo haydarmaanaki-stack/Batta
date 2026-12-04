@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T18:08:20.600266+00:00",
+  "updated_at": "2026-12-04T19:15:47.738496+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,132 @@
   ],
   "articles": [
     {
+      "id": "e72d38cd80364e8e39f3",
+      "title": "Putin deltager ikke i G20-topmøde i USA",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/putin-deltager-ikke-i-g20-topmoede-i-usa",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-04T19:09:39+00:00"
+    },
+    {
+      "id": "766a1e9ebccb6c7d8174",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months in prison.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T19:07:37+00:00"
+    },
+    {
+      "id": "d058b364ea31b1225367",
+      "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
+      "summary": "\"There's a lot of responsibility to making a really good Meltagun.\"",
+      "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T19:00:00+00:00"
+    },
+    {
+      "id": "69d5da762c1430f9843b",
+      "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
+      "summary": "\"Allies hit by your Neural Whip are gently encouraged.\"",
+      "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T19:00:00+00:00"
+    },
+    {
+      "id": "cbf1dfb2cea05e89e325",
+      "title": "Burnham and Macron rebuke Russia for ‘crude disinformation’ over supposed Kaliningrad plot",
+      "summary": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supposed leaked phone call that it claimed showed them plotting to seize Kaliningrad. Downing Street and the Élysée Palace published a joint statement saying they vehemently deny the existence of any such call. They described it as a “new low for the Kremlin and clearly a tactic to distract from our efforts to secure a just and lasting peace in Ukraine and Russia’s ongoing attacks on Ukrainian civilians”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T18:49:14+00:00"
+    },
+    {
+      "id": "323921e51bd25cbab2f4",
+      "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+      "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and rechargeable fans ⁠after a container ship sank 3 miles (4.8km) off Cuba’s north coast. The Cuban government announced on Thursday last week that Halima, carrying 208 containers and 16 crew members from Egypt and Indonesia, had been wrecked in a storm west of Mariel, the country’s largest container port ⁠and a hub for ⁠cargo entering Cuba. Two crew members are known to have died and one is missing. The cause of the wreck is under investigation. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T18:38:47+00:00"
+    },
+    {
+      "id": "70e043270dd2b4587a26",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T18:34:47+00:00"
+    },
+    {
+      "id": "dccf6232dcdc58fa50bd",
+      "title": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
+      "summary": "Revealed at the Devolver Direct 2026 showcase, North Shore promises \"authentic\" skating mechanics and a world filled with beauty, wonder, and danger.",
+      "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T18:34:37+00:00"
+    },
+    {
+      "id": "4e61f0147b23a2a06fb8",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T18:33:59+00:00"
+    },
+    {
+      "id": "857d78fd387b4d7be601",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T18:27:06+00:00"
+    },
+    {
+      "id": "cc7f860d4f430a89796e",
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T18:26:00+00:00"
+    },
+    {
+      "id": "a0c200bd362face4f732",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T18:24:10+00:00"
+    },
+    {
+      "id": "eed61d06ca0882ed1737",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T18:19:52+00:00"
+    },
+    {
+      "id": "ab32c7124ee061a4cf6d",
+      "title": "Girl dies after incident on small boat trying to cross Channel",
+      "summary": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police were notified at 9.15am on Friday that a child was receiving medical treatment onboard the vessel. The girl, believed to be of primary school age, was airlifted to hospital shortly afterwards but was later pronounced dead. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T18:08:58+00:00"
+    },
+    {
       "id": "82177ef5a4b731183645",
       "title": "Robot dogs and drones win DARPA's disaster triage challenge",
       "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
@@ -83,15 +209,6 @@
       "published": "2026-12-04T17:33:32+00:00"
     },
     {
-      "id": "70e043270dd2b4587a26",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T17:30:48+00:00"
-    },
-    {
       "id": "4ef6f31e3d23cde56026",
       "title": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
       "summary": "Adjustable actuation on a mechanical keyboard...",
@@ -110,6 +227,15 @@
       "published": "2026-12-04T17:22:08+00:00"
     },
     {
+      "id": "5519b25f94c18aed344b",
+      "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
+      "summary": "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-year plan to include more policy on artificial intelligence after a week in which the prime minister warned the world was at a “tipping point” on AI safety and King Charles said we had “little time to lose”. Sources have told the Guardian that those close to the drafting process have been adding in last-minute changes to boost the government’s policies, particularly when it comes to building domestic AI capability in the UK. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T17:12:59+00:00"
+    },
+    {
       "id": "e490825f35ba207f21cd",
       "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
       "summary": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London Nan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at the Hayward Gallery as “outrageous and unnecessary”. The 73-year-old American photographer and activist said she was “upset” that the disclaimer was prominently displayed while her own statement about the work had been placed inside the screening room. Continue reading...",
@@ -126,15 +252,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-04T17:10:18+00:00"
-    },
-    {
-      "id": "4e61f0147b23a2a06fb8",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T17:01:21+00:00"
     },
     {
       "id": "ff8fec88636ee0d5982d",
@@ -162,15 +279,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-04T16:10:04+00:00"
-    },
-    {
-      "id": "a0c200bd362face4f732",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T16:09:39+00:00"
     },
     {
       "id": "f4b8767f25677a7b697c",
@@ -216,15 +324,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-04T15:44:22+00:00"
-    },
-    {
-      "id": "eed61d06ca0882ed1737",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T15:41:38+00:00"
     },
     {
       "id": "7c71aad8c7c3fca882fc",
@@ -405,15 +504,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-04T13:26:00+00:00"
-    },
-    {
-      "id": "cc7f860d4f430a89796e",
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T13:17:20+00:00"
     },
     {
       "id": "7472de3c4dda27616864",
@@ -2202,8 +2292,8 @@
       "title": "China proposes ‘emotions kill switch’ for robot companions",
       "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a potential solution to its looming demographic crisis, a vision in which robots replace the dwindling workforce and take care of ageing citizens. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
+      "source": "The Guardian World",
+      "category": "International politik",
       "published": "2026-12-03T15:37:09+00:00"
     },
     {
@@ -4464,96 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T00:19:07+00:00"
-    },
-    {
-      "id": "715808048075d427acff",
-      "title": "GTA 6 Legendary Animals: How to find the unique black bear",
-      "summary": "Where to find the second Snapmatic animal for Bret Vogel's hunting missions.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T00:14:18+00:00"
-    },
-    {
-      "id": "acc3831f20fdf639fd95",
-      "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
-      "summary": "The FAA head flagged a tech issue without committing to a better process.",
-      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-01T22:51:08+00:00"
-    },
-    {
-      "id": "33f0c6feefd295ab9774",
-      "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
-      "summary": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
-      "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-01T21:40:26+00:00"
-    },
-    {
-      "id": "f1908e986cbef632c850",
-      "title": "German company sets its sights on super heavy rocket after historic launch",
-      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
-      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-01T21:21:33+00:00"
-    },
-    {
-      "id": "778fec8f063f029a240b",
-      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
-      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-01T21:10:04+00:00"
-    },
-    {
-      "id": "f8ca65a3bdf32922b0b7",
-      "title": "MindsEye studio reportedly sues YouTuber for nearly $200 million over sabotage allegations",
-      "summary": "Cyber Boi says defending himself could cost him \"hundreds of thousands\" of pounds, regardless of the outcome.",
-      "url": "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T21:05:39+00:00"
-    },
-    {
-      "id": "b07c48aa63ddb355810c",
-      "title": "Making cement in seconds just needs a really big microwave",
-      "summary": "Approach can also recycle material from ground-up concrete.",
-      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-01T21:01:18+00:00"
-    },
-    {
-      "id": "ea3953eb0526513cf565",
-      "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-      "summary": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours.",
-      "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-01T20:00:58+00:00"
-    },
-    {
-      "id": "fd40bb92ce2a07ae3984",
-      "title": "Real Housewives star on her mews house 'for guests' and going viral",
-      "summary": "TV personality Karen Loderick-Peace says she wasn't aware she had become a social media hit until her daughter told her.",
-      "url": "https://www.bbc.co.uk/news/videos/cq1j690kr7reo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-01T19:44:55+00:00"
-    },
-    {
-      "id": "d72ed0120fd853906970",
-      "title": "Trump given ‘magnificent’ rug with his face on it",
-      "summary": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
-      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-01T19:43:01+00:00"
     }
   ]
 }
