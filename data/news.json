@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:12:19.416169+00:00",
+  "updated_at": "2026-12-04T18:08:20.600266+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 33,
+      "count": 35,
       "status": "ok"
     },
     {
@@ -55,6 +55,69 @@
     }
   ],
   "articles": [
+    {
+      "id": "82177ef5a4b731183645",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T17:37:42+00:00"
+    },
+    {
+      "id": "7983912b8eb5ae9d6d1c",
+      "title": "Reform deputy calls for transparency after zoo award",
+      "summary": "He is calling for information on the grant approval process and a potential conflict of interest.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-04T17:37:23+00:00"
+    },
+    {
+      "id": "bfa6fdc03faaa1201035",
+      "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
+      "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been expelled from France after being detained overnight by authorities in Paris. The French interior minister, Laurent Nuñez, said Malm, who was due to speak at an academic conference on Friday, had been banned from entering the country because he was “likely to pose a threat to public order or … harm France’s interests”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T17:33:32+00:00"
+    },
+    {
+      "id": "70e043270dd2b4587a26",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T17:30:48+00:00"
+    },
+    {
+      "id": "4ef6f31e3d23cde56026",
+      "title": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
+      "summary": "Adjustable actuation on a mechanical keyboard...",
+      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T17:29:48+00:00"
+    },
+    {
+      "id": "452835227a4bd20ec11f",
+      "title": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else",
+      "summary": "Earth's done. We need a new planet to click.",
+      "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T17:22:08+00:00"
+    },
+    {
+      "id": "e490825f35ba207f21cd",
+      "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
+      "summary": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London Nan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at the Hayward Gallery as “outrageous and unnecessary”. The 73-year-old American photographer and activist said she was “upset” that the disclaimer was prominently displayed while her own statement about the work had been placed inside the screening room. Continue reading...",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T17:11:00+00:00"
+    },
     {
       "id": "acd8f455efb8717f9b4d",
       "title": "Research roundup: 6 cool science stories we almost missed",
@@ -146,15 +209,6 @@
       "published": "2026-12-04T15:53:09+00:00"
     },
     {
-      "id": "bfa6fdc03faaa1201035",
-      "title": "French police arrest climate academic Andreas Malm",
-      "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been detained by French authorities in Paris, local media have reported. A source close to the case told Agence France-Presse on Friday that Malm, an associate lecturer in human ecology at Lund University, had been arrested by plainclothes police after a meeting with fellow activists on Thursday night. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T15:49:29+00:00"
-    },
-    {
       "id": "28620c9836fd41a54e5d",
       "title": "Hungary’s prime minister says spying on critics was rife during Orbán’s tenure",
       "summary": "Péter Magyar says intelligence agency must be rebuilt after review finds it illegally gathered information on public figures Hungary’s prime minister, Péter Magyar, has said the country’s intelligence agency will need to be rebuilt after an internal review found it had been used to spy on government critics and political opponents during Viktor Orbán’s time in power. Magyar and his Tisza party are scrambling to dismantle the legacy of Orbán’s 16 years as prime minister, with one official warning that a failure to do so could allow Hungary to slide back into “autocracy”. Continue reading...",
@@ -238,7 +292,7 @@
     {
       "id": "5edfae8738ebfa0fea1b",
       "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-      "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the vehicles occupants escaped through the sunroof.",
+      "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
       "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "Videnskab",
@@ -288,6 +342,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-04T14:14:50+00:00"
+    },
+    {
+      "id": "2823225c57f0c1d70ac6",
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T14:05:34+00:00"
     },
     {
       "id": "bb4353d5017f59d5ff9b",
@@ -4491,69 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-01T19:43:01+00:00"
-    },
-    {
-      "id": "47caaf12ea237bb7acd1",
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-01T19:17:08+00:00"
-    },
-    {
-      "id": "0028670bfb028052317f",
-      "title": "Inside a West Bank church set on fire by Israeli extremists",
-      "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
-      "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-01T19:05:05+00:00"
-    },
-    {
-      "id": "f8c9ef156b873fa3e2aa",
-      "title": "'We are getting more deranged': Caves of Qud's upcoming DLC is letting its devs get even weirder",
-      "summary": "\"We're in our inadvisable era.\"",
-      "url": "https://www.pcgamer.com/games/roguelike/we-are-getting-more-deranged-caves-of-quds-upcoming-dlc-is-letting-its-devs-get-even-weirder/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T19:01:52+00:00"
-    },
-    {
-      "id": "9b8681924b3df28cd08f",
-      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
-      "summary": "New features are rolling out on Android starting today.",
-      "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-01T19:00:41+00:00"
-    },
-    {
-      "id": "e3479bf0d32351ee88cb",
-      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-01T18:40:54+00:00"
-    },
-    {
-      "id": "9b5d5fb7f823d2ad0396",
-      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
-      "summary": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
-      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-01T18:32:36+00:00"
-    },
-    {
-      "id": "e2de359a295fed0b35da",
-      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-      "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
-      "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-01T18:30:04+00:00"
     }
   ]
 }
