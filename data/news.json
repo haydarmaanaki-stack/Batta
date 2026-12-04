@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T07:31:44.633531+00:00",
+  "updated_at": "2026-12-04T09:19:51.736169+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 19,
+      "count": 20,
       "status": "ok"
     },
     {
@@ -55,6 +55,114 @@
     }
   ],
   "articles": [
+    {
+      "id": "48d2503b45d483991c86",
+      "title": "Ældre kvinde forsøgt svindlet til at købe guld for seks millioner kroner",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/aeldre-dame-forsoegt-svindlet-til-koebe-guld-seks-millioner-kroner",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T09:09:39+00:00"
+    },
+    {
+      "id": "63c2a6ab36bf6746ad90",
+      "title": "Top UK, French diplomats to Moscow summoned over ‘fake’ transcript – Europe live",
+      "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Britain’s foreign secretary Ed Miliband goes further in his comments, criticising the Kremlin’s “absurd” attempt to focus attention on “a fake phone call.” “These are not just desperate tactics, they are the failing tactics of a losing side in this conflict , because people can see this claim of the phone call is transparent nonsense, transparent and ridiculous nonsense, they can see it a mile off.” “He will not deter us from standing with the people of Ukraine until they prevailed in this conflict.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T09:04:11+00:00"
+    },
+    {
+      "id": "eed61d06ca0882ed1737",
+      "title": "Five reported dead in serious incident at Russian nuclear centre",
+      "summary": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T09:00:43+00:00"
+    },
+    {
+      "id": "63128daefdbf999d2ba5",
+      "title": "Fem personer mister livet i hændelse på russisk atomforskningscenter",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fem-personer-mister-livet-i-haendelse-paa-russisk-atomforskningscenter",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T08:57:02+00:00"
+    },
+    {
+      "id": "832660188153288c1efe",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T08:48:49+00:00"
+    },
+    {
+      "id": "f4b8767f25677a7b697c",
+      "title": "Russian nuclear research centre reports incident with ‘serious consequences’",
+      "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public A serious emergency incident occurred on Thursday evening ⁠at Russia’s ⁠nuclear ​research centre in the Nizhny Novgorod region during routine ⁠work, the facility said. It added, however, that there was ⁠no danger to the public ​or to ‌the environment. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T08:46:49+00:00"
+    },
+    {
+      "id": "cdfa97a455b7043f0a9d",
+      "title": "Flere søger om ret til Arne-pension efter regeringsløfte om højere ydelse",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/flere-soeger-om-ret-til-arne-pension-efter-regeringsloefte-om-hoejere-ydelse",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T08:44:44+00:00"
+    },
+    {
+      "id": "982559b0b862a74a22e3",
+      "title": "Flex-trafik også ramt af datalæk",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/flex-trafik-ogsaa-ramt-af-datalaek",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T08:43:44+00:00"
+    },
+    {
+      "id": "770293a5244f3e166258",
+      "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
+      "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 Get our breaking news email , free app or daily news podcast A former union adviser to ex-Victorian premier Daniel Andrews left a lunch with the CFMEU feeling he had been used to demonstrate the union’s reach within government, a royal commission has been told. Matthew Toner faced questioning by the royal commission into alleged corruption in Victoria’s construction sector on Friday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T07:59:53+00:00"
+    },
+    {
+      "id": "883bc8043adc23870bc4",
+      "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+      "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said. “A total of 62 people died, and then 69 people were injured – 54 civilians, two military personnel and 13 police personnel,” police spokesperson Johnny Isir said at a news conference in Jayapura on Friday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T07:38:20+00:00"
+    },
+    {
+      "id": "09deec568ebcd9595d6f",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-04T07:36:17+00:00"
+    },
+    {
+      "id": "07960e129ed3c7e1e824",
+      "title": "This ancient herbal remedy could make it easier to drink less alcohol",
+      "summary": "An herbal remedy used for centuries in traditional East Asian medicine could offer a surprisingly effective way to help people cut back on binge drinking. In a study of 120 adults with alcohol use disorder, UC San Francisco researchers found that taking a standardized kudzu extract before anticipated heavy drinking significantly reduced the frequency of binge drinking compared with a placebo.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-04T07:33:12+00:00"
+    },
     {
       "id": "75f3972660b0ac9755ab",
       "title": "Nyt stx-gymnasium åbner i København",
@@ -107,6 +215,15 @@
       "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
       "source": "The Guardian World",
       "category": "International politik",
+      "published": "2026-12-04T07:00:38+00:00"
+    },
+    {
+      "id": "799788783cf06bc0b9d4",
+      "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+      "summary": "The UK’s datacentre pipeline is the biggest in Europe and could consume 153TWh of electricity each year, analysis finds Plans to build 140 datacentres in the UK could leave the sector using more than half the electricity used by the whole country in 2025, an investigation has found. The UK’s datacentre pipeline is the biggest in Europe, the Guardian and SourceMaterial found in a collaborative analysis by European media outlets of documents relating to 2,900 active and planned facilities. New datacentres are projected to use 153 terawatt hours (TWh) of electricity every year if developers realise all announced plans. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-04T07:00:38+00:00"
     },
     {
@@ -171,15 +288,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-04T05:47:40+00:00"
-    },
-    {
-      "id": "832660188153288c1efe",
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T05:45:05+00:00"
     },
     {
       "id": "682de8e6de0a32f0e692",
@@ -272,6 +380,15 @@
       "published": "2026-12-04T04:22:31+00:00"
     },
     {
+      "id": "ab5c5360c48d0d0eea63",
+      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+      "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the gorillas rarely display close social bonds and do not always share the rewards of their teamwork.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-04T04:21:49+00:00"
+    },
+    {
       "id": "bd53345458a3ca59676b",
       "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
       "summary": "NSW government move welcomed as ‘momentous win for trees, koalas, and people’ despite accusations decision motivated by Greens threat Get our breaking news email , free app or daily news podcast Chris Minns has said his government’s commitment to end native forest logging by 2030 is a “pragmatic” decision amid spiralling subsidies, after accusations Labor is trying to salvage progressive votes following the Greens’ success at the Victorian election. The Minns government said on Friday that the logging of state hardwood forests would be progressively phased out from 2027 as existing timber supply agreements expire. Continue reading...",
@@ -290,13 +407,13 @@
       "published": "2026-12-04T04:09:36+00:00"
     },
     {
-      "id": "770293a5244f3e166258",
-      "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
-      "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 Get our breaking news email , free app or daily news podcast A former union adviser to ex-Victorian premier Daniel Andrews has faced questions over his dealings with senior CFMEU organisers. Matthew Toner faced questioning by the royal commission into alleged corruption in Victoria’s construction sector on Friday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T04:00:22+00:00"
+      "id": "c1258f75d9b1388322d2",
+      "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
+      "summary": "New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise. Scientists discovered that activating a specific brain circuit enhanced the benefits of physical training, while silencing it prevented further endurance gains.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-04T03:19:50+00:00"
     },
     {
       "id": "f14bf1541f64a552d338",
@@ -585,6 +702,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T21:55:23+00:00"
+    },
+    {
+      "id": "e6baaec7f193416e513b",
+      "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+      "summary": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy The Nvidia CEO Jensen Huang was accused of having “sold out” his country as he testified before the Senate after becoming embroiled in what US intelligence believes to be an international espionage scandal. Lawmakers argued on Thursday that Huang had lied and had endangered US national security after an extraordinary month in which he resigned following reports of extramarital affairs with an alleged Chinese spy and two company employees, only to be reinstated last week. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T21:54:11+00:00"
     },
     {
       "id": "428438d977475498f876",
@@ -1217,6 +1343,15 @@
       "published": "2026-12-03T19:50:34+00:00"
     },
     {
+      "id": "ead0aba9bf99968f25b8",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-03T19:37:21+00:00"
+    },
+    {
       "id": "4126f5d126d345454e77",
       "title": "Danmark ydmyger Spanien i formodet gruppefinale",
       "summary": "",
@@ -1451,6 +1586,15 @@
       "published": "2026-12-03T16:55:13+00:00"
     },
     {
+      "id": "8900c3b1bc01befbb3d3",
+      "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+      "summary": "US intelligence agencies and tech giants urgently called for switch to advanced encryption, rattling investors ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption Bitcoin slumped nearly 14% on Thursday, dragging the global crypto market’s value below $2tn, after an unusual call from US technology companies for stronger cryptography fueled concerns over an industry built on encryption. The global crypto market has lost about $200bin in value over the past 24 hours. The cryptocurrency industry has been warning of and preparing for AI-assisted cryptography breakthroughs that could crack the protections for transactions and digital wallets. This week’s coordinated warning from leading technology companies rattled investors and heightened fears the threat may be getting closer. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T16:52:27+00:00"
+    },
+    {
       "id": "91c15e17662fcbd6dd26",
       "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
       "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
@@ -1527,8 +1671,8 @@
       "title": "China proposes ‘emotions kill switch’ for robot companions",
       "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a potential solution to its looming demographic crisis, a vision in which robots replace the dwindling workforce and take care of ageing citizens. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
+      "source": "The Guardian World",
+      "category": "International politik",
       "published": "2026-12-03T15:37:09+00:00"
     },
     {
@@ -1557,6 +1701,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-03T15:00:02+00:00"
+    },
+    {
+      "id": "a32a8abcf77a80256420",
+      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+      "summary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others perceive them. However, the identified variants explain only a small fraction of personality differences, underscoring the importance of life experiences and environmental influences.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-03T14:58:39+00:00"
     },
     {
       "id": "1d1aec768f84b47b5460",
@@ -2079,6 +2232,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-03T07:15:29+00:00"
+    },
+    {
+      "id": "c82053eef035586afca8",
+      "title": "The best science, tech and nature books of 2026",
+      "summary": "From the invention of chemistry to tech fascism and the complex life and legacy of Stephen Hawking – plus reasons to feel hopeful about climate change This has been a feast of a year for science books, and particularly for chemistry, which I often think of as the Cinderella among technical subjects. The centrepiece of my festive (periodic) table is The Age of Alchemy: How Early Innovators Shaped Modern Chemistry (Profile), which deservedly won the 2026 Royal Society Trivedi science book prize, the leading accolade of the genre. “No one person created chemistry,” science writer Kit Chapman declares in his delightfully addictive account, “and even if they had, it certainly wouldn’t have been some white European in a powdered wig.” Rather, its ingredients were bubbling away centuries before the Enlightenment, courtesy of alchemists, herbalists, mystics and conmen in places like the Indian subcontinent, the Americas and the Islamic world. Priests and hustlers would peddle solutions, literally, for polishing silverware, dyeing robes and gilding cheap coins. If you are in the business of diplomatic gifting, do order one for Robert F Kennedy Jr, the US health secretary who recently dismis",
+      "url": "https://www.theguardian.com/books/2026/dec/03/the-best-science-tech-and-nature-books-of-2026",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T07:00:44+00:00"
     },
     {
       "id": "0db061eb8efa16989600",
@@ -4392,168 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-01T00:56:43+00:00"
-    },
-    {
-      "id": "3d569974a982f76fe563",
-      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-      "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain’s remarkable energy efficiency to develop more sustainable AI systems.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-01T00:06:49+00:00"
-    },
-    {
-      "id": "bf1e3bfd1954fd7f381c",
-      "title": "One of the most widely used food additives may trigger gut inflammation",
-      "summary": "A common food additive found in countless everyday products may have a troubling effect on gut health. Scientists discovered that prolonged xanthan gum consumption in rats triggered colon inflammation, disrupted gut bacteria, and weakened the intestine’s protective barrier. The findings may help explain previous cases of severe intestinal disease in premature infants exposed to the thickener.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-11-30T23:22:26+00:00"
-    },
-    {
-      "id": "3f639ac4eccf4c3c9d47",
-      "title": "The 300 very best Cyber Monday deals ending tonight – vetted by Guardian US",
-      "summary": "Editor’s update: Cyber Monday is over. See 150+ Cyber Monday deals you can still snag for the best remaining deals Over Black Friday weekend, our editors and product reviewers vetted an endless sea of deals to help you save on holiday gifts , TV streaming , winter gear , household supplies , plastic-free kitchen gear and much more . Cyber Monday brings its own raft of sales, and while some will inevitably get extended (like Black Friday, it is more of a vibe than a date), others expire at midnight tonight. Here are the best Cyber Monday sales we recommend on products we’ve personally tested, including reusable silicone lids for the kitchen, table knives your guests will rave about and an indispensable travel neck pillow . Our 2026 ultimate holiday gift guide Gift ideas our readers love Gifts under $50 Gifts under $10 Best low-tech gifts Global gifts for Americans Gifts you can personalize Gifts for perpetually cold people Gifts for a regular dinner party host Gifts for stylish home decorating Gifts for a hard-to-gift person Unique gifts from indie retailers Advent calendars: The ‘Best’ , food , chocolate , coffee , beauty A full list of our gift guides Continue reading...",
-      "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-30T23:04:44+00:00"
-    },
-    {
-      "id": "16e06d7a991d6f93ab0f",
-      "title": "Cyber Monday deals under $20: Bubble blankets, Disney+, Thule packing cubes and more",
-      "summary": "Take advantage of these budget-friendly deals on home, beauty, travel and tech favorites tested by Filter staff Cyber Monday ended. See 150+ Cyber Monday deals you can still snag for the best remaining deals We sifted through hundreds of Cyber Monday sales across every category to find the cheapest – but still worth it – deals. Here are 26 useful things under $20 we would add to cart. We test products here at the Filter US and handpicked these deals. You can learn more about us at the bottom of the list. Products marked ( sold out ) are out of stock or no longer discounted. Our 2026 ultimate holiday gift guide Gift ideas our readers love Gifts under $50 Gifts under $10 Best low-tech gifts Global gifts for Americans Gifts you can personalize Gifts for perpetually cold people Gifts for a regular dinner party host Gifts for stylish home decorating Gifts for a hard-to-gift person Unique gifts from indie retailers Advent calendars: The ‘Best’ , food , chocolate , coffee , beauty A full list of our gift guides Continue reading...",
-      "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-cyber-monday-deals-under-20",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-30T21:42:23+00:00"
-    },
-    {
-      "id": "e1aadddde55eea55e9f7",
-      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
-      "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there. In a joint notice issued by the state department and the homeland security department, along with the US trade representative, the Trump administration said American and other foreign companies were at risk for the confiscation of proprietary information and products, punishment for complying with US export laws, and travel disruptions in and out of China for Chinese and foreign executives and workers. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-11-30T21:23:57+00:00"
-    },
-    {
-      "id": "4f48e60d610cae3a41dd",
-      "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
-      "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
-      "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-11-30T20:30:14+00:00"
-    },
-    {
-      "id": "4dea0115d950a9219898",
-      "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
-      "summary": "Opposition leader sets out blueprint for her country’s future after returning from exile Venezuela’s main opposition leader, María Corina Machado, called on millions of fellow citizens to return home as she launched her blueprint for the country’s future. Nearly 8 million people – about a quarter of the population – have abandoned Venezuela over the past decade because of its economic collapse and slide into authoritarian rule. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-11-30T19:51:44+00:00"
-    },
-    {
-      "id": "427efd95d4ebc3f8b79c",
-      "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
-      "summary": "No one was injured in the crash, and the lorry driver was cited for careless driving after state troopers said speed was a factor.",
-      "url": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-30T19:38:01+00:00"
-    },
-    {
-      "id": "c9140ea065c2ad0ab40a",
-      "title": "DWP cyber attack likely carried out using AI, says Burnham",
-      "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-30T18:23:03+00:00"
-    },
-    {
-      "id": "421c8f15b3b29a110305",
-      "title": "Meta glasses thief gave himself away by recording his face, Canadian police say",
-      "summary": "Police say they got a ‘clear view’ of a man who allegedly stole smart glasses after he recorded a video of his face Police in Canada say they got a “clear view” of a man whose ploy to swipe a pair of Meta smart glasses went wrong after he accidentally recorded a video of his own face. Authorities say a man walked into an eyewear store in Innisfil, Ontario, earlier in the month and asked staff if he could try on a pair of Ray-Ban Meta glasses. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-11-30T18:21:19+00:00"
-    },
-    {
-      "id": "ac24a07e07e3385607f4",
-      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-      "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump-Kim meeting. Pyongyang’s official Korean Central News Agency said Kim’s trip to China would come “soon”, while China’s state news agency, Xinhua, confirmed a state visit would take place, without giving a date or location within China. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-11-30T15:10:33+00:00"
-    },
-    {
-      "id": "936f91c1d11bfb504e50",
-      "title": "This bullet-stopping metal foam could make cars dramatically safer",
-      "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-11-30T12:45:40+00:00"
-    },
-    {
-      "id": "0c20326478d3159d47e3",
-      "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
-      "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientists’ understanding of how we process sound and lead to significant improvements in cochlear implant technology.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-11-30T12:34:53+00:00"
-    },
-    {
-      "id": "b7127b46993c3bb3c341",
-      "title": "600 years of collective happiness research points to one surprisingly simple secret",
-      "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-11-30T12:25:06+00:00"
-    },
-    {
-      "id": "1f304cd7e9d1c8668419",
-      "title": "How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II",
-      "summary": "Lorenz Hemicker learned that his paternal grandfather, Ernst, had overseen the digging of the pits where the Nazis and their Latvian collaborators shot the victims of the 1941 Rumbula Massacre",
-      "url": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-11-30T12:15:00+00:00"
-    },
-    {
-      "id": "b0ad90e7cce435d3bdaf",
-      "title": "Vitamin B12 may be far more important for healthy aging than we thought",
-      "summary": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrupts energy production in muscle cells, while supplementation improves this function in older mice. Even marginally low levels of the vitamin may have broader health consequences than previously thought.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-11-30T11:56:34+00:00"
-    },
-    {
-      "id": "02881e33129719c15c16",
-      "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
-      "summary": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while reducing a key marker of kidney damage by 55% compared with a placebo. It works by suppressing a hormone that contributes to high blood pressure and kidney scarring.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-11-30T10:59:10+00:00"
-    },
-    {
-      "id": "8beba986ef5e63c5a13d",
-      "title": "A single injection could help stop osteoarthritis in its tracks",
-      "summary": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes responsible for cartilage destruction, but its levels diminish as the disease advances. In animal experiments, a single gene therapy injection produced long-lasting cartilage protection and pain relief.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-11-30T10:26:24+00:00"
     }
   ]
 }
