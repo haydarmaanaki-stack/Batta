@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:50:21.235476+00:00",
+  "updated_at": "2026-12-04T01:21:31.528923+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,96 @@
     }
   ],
   "articles": [
+    {
+      "id": "dedfb664df4dab3e8d2d",
+      "title": "How 2026 became one of the most extraordinary weather years on record",
+      "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+      "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-04T00:56:00+00:00"
+    },
+    {
+      "id": "f14bf1541f64a552d338",
+      "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+      "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector. Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Australia’s largest supermarket chain, which had argued that the discounts represented genuine savings during a period of high costs. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T00:38:12+00:00"
+    },
+    {
+      "id": "0ee167329570a7e37c71",
+      "title": "Why people see totally different social media comments",
+      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T00:14:54+00:00"
+    },
+    {
+      "id": "3c7a1ce060fdacf4bd5f",
+      "title": "How raising cows taught city kids about their food",
+      "summary": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
+      "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-04T00:00:08+00:00"
+    },
+    {
+      "id": "2568755eaa757cbf6b10",
+      "title": "One Nation’s controversial general manager Kelvin Morton resigns, ‘effective immediately’",
+      "summary": "Morton was tasked with improving party’s internal processes but tenure was marred by series of leaks and disputes Get our daily political email , free app or daily news podcast One Nation’s general manager and national treasurer, Kelvin Morton , has resigned from the party less than a year after he was hired to improve its vetting processes. Morton, who had been on leave since at least November, released a statement on Thursday announcing his resignation and thanking the party leader, Pauline Hanson, for the opportunity during a “pivotal period”. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/one-nation-general-manager-kelvin-morton-resigns-effective-immediately-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-03T23:53:47+00:00"
+    },
+    {
+      "id": "d26c44ed478658d9ae0b",
+      "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+      "summary": "Well, there it is.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-03T23:18:34+00:00"
+    },
+    {
+      "id": "278a3bf5d988baa2a5fd",
+      "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+      "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
+      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T23:15:32+00:00"
+    },
+    {
+      "id": "45661b8941e1b12706b6",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T23:02:31+00:00"
+    },
+    {
+      "id": "75899c338b382718af7b",
+      "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+      "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+      "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T22:59:13+00:00"
+    },
+    {
+      "id": "482ba5973853006486a0",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T22:51:27+00:00"
+    },
     {
       "id": "06ce48c0daf7cfd6c129",
       "title": "The NSA's six steps to prepare for post-quantum cryptography",
@@ -315,15 +405,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T21:36:11+00:00"
-    },
-    {
-      "id": "45661b8941e1b12706b6",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T21:35:35+00:00"
     },
     {
       "id": "d69f8c772535d4042b78",
@@ -1631,15 +1712,6 @@
       "published": "2026-12-03T09:49:12+00:00"
     },
     {
-      "id": "482ba5973853006486a0",
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T09:48:56+00:00"
-    },
-    {
       "id": "e749c2506b3439e771ce",
       "title": "PC Gamer magazine's new issue is on sale now: RuneScape, coming with a huge A1 poster and a glossy 2027 calendar",
       "summary": "Plus, Game of the Year Awards, WH40K: Dawn of War IV, Exterminauts, Tropico 7, Call of Duty: Modern Warfare 4, Soldier of Fortune, PC cases tested, and much more, too",
@@ -1719,15 +1791,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-03T08:18:01+00:00"
-    },
-    {
-      "id": "278a3bf5d988baa2a5fd",
-      "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
-      "summary": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
-      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T08:10:06+00:00"
     },
     {
       "id": "efb5fef32b970a195340",
@@ -4491,69 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-11-26T16:18:30+00:00"
-    },
-    {
-      "id": "64197c66139c41ea21d6",
-      "title": "‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record",
-      "summary": "The US and Russia’s candidate for secretary general is on a charm offensive. Can she overcome London’s resistance to her bid? Lana Nusseibeh is in Britain this week, attempting to present herself as a potential future UN secretary general, and shift the focus from her past as a United Arab Emirates diplomat who denied the country’s role in arming a militia accused of war crimes and genocide in Sudan’s four-year civil war. It is a high-risk strategy that involves meeting ministers, MPs, academics and holding a public event with the UN Association. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-11-26T12:37:42+00:00"
-    },
-    {
-      "id": "da9c922ba02a1320e0da",
-      "title": "Dressmaker review – delightful business sim is a cut above",
-      "summary": "PC; Cosy Lives/Free Lives Catering to the exacting whims of a small town preparing for some grand visitors presents absorbing, beautifully designed – and surprisingly thrilling – challenges The small town of Twillford is abuzz with intrigue and excitement. A local duke has died and ladies of a certain standing are determined to make an impression at the funeral. As a newly arrived dressmaker with the only clothing shop in the area, you’re about to get plenty of work. Thus begins this utterly delightful sim game, in which you talk to customers, gather their style preferences and tailor specific outfits just for them. It could be a suitably respectful funeral frock, with just a hint of style to catch the eye of the duke’s wealthy relatives, or perhaps a work outfit for a farmer who loves bright colours. Once you have your brief, you open your sketchbook and draft a pattern using fabric swatches and a pencil to colour in your design. Need something elegant? How about a strapless bodice. An outfit for the office? A pencil skirt is a good call. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/nov/26/dressmaker-review-delightful-business-sim-is-a-cut-above",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-26T12:00:34+00:00"
-    },
-    {
-      "id": "29f2b2d83a49bfb7f98c",
-      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-26T09:27:44+00:00"
-    },
-    {
-      "id": "1b5c200d0220b0026cc9",
-      "title": "Images from Earth's asteroid defence test reveal new crater",
-      "summary": "The crash was 'like something out of a disaster movie,' the BBC's science editor Rebecca Morelle says.",
-      "url": "https://www.bbc.co.uk/news/videos/cmjwjnxp2jgno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-25T23:20:43+00:00"
-    },
-    {
-      "id": "a60791c866814e25b9ec",
-      "title": "Moment Nasa spacecraft hit asteroid - and what happened next",
-      "summary": "The crash was \"like something out of a disaster movie\", the BBC's science editor Rebecca Morelle says.",
-      "url": "https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-25T20:11:46+00:00"
-    },
-    {
-      "id": "6cd45e2d2b78eb32e04a",
-      "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
-      "summary": "The asteroid's surface was transformed after a spacecraft was deliberately crashed into it four years ago",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-25T17:30:16+00:00"
-    },
-    {
-      "id": "04d7a75d17591af0239d",
-      "title": "The rising cost of putting food on the table in India",
-      "summary": "India's food inflation is broadening, squeezing household budgets.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-25T01:02:13+00:00"
     }
   ]
 }
