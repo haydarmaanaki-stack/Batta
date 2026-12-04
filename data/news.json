@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:17:48.467145+00:00",
+  "updated_at": "2026-12-04T21:58:11.589958+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,96 @@
   ],
   "articles": [
     {
+      "id": "7782e83701b975f92305",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T21:55:57+00:00"
+    },
+    {
+      "id": "c898fbbaef292e48c432",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T21:32:30+00:00"
+    },
+    {
+      "id": "fe89a7c0f2fbc9ab4134",
+      "title": "Trump benåder afdøde Billie Holiday for narkodom",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/trump-benaader-afdoede-billie-holiday-narkodom",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-04T21:18:06+00:00"
+    },
+    {
+      "id": "4e61f0147b23a2a06fb8",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T21:14:42+00:00"
+    },
+    {
+      "id": "a0c200bd362face4f732",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T21:13:36+00:00"
+    },
+    {
+      "id": "9adcd2f30c823b7e4c2f",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T21:12:07+00:00"
+    },
+    {
+      "id": "11e87ac1b360f3d479eb",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T21:00:52+00:00"
+    },
+    {
+      "id": "74e4fe924f25e935a115",
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T20:54:46+00:00"
+    },
+    {
+      "id": "7de95de3e09f202aba8c",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T20:37:49+00:00"
+    },
+    {
+      "id": "84d93882f8e627c232dd",
+      "title": "Mindst 23 mennesker omkommet i forlis ud for Tunesien",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-23-mennesker-omkommet-i-forlis-ud-tunesien",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T20:32:48+00:00"
+    },
+    {
       "id": "766a1e9ebccb6c7d8174",
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
@@ -72,6 +162,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-04T20:09:20+00:00"
+    },
+    {
+      "id": "2d5db39382855437ede3",
+      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T20:03:12+00:00"
     },
     {
       "id": "a473d58a766380186cab",
@@ -128,6 +227,15 @@
       "published": "2026-12-04T19:09:39+00:00"
     },
     {
+      "id": "ed455f8c40fcd36ac886",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T19:02:19+00:00"
+    },
+    {
       "id": "d058b364ea31b1225367",
       "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
       "summary": "\"There's a lot of responsibility to making a really good Meltagun.\"",
@@ -182,15 +290,6 @@
       "published": "2026-12-04T18:34:37+00:00"
     },
     {
-      "id": "4e61f0147b23a2a06fb8",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T18:33:59+00:00"
-    },
-    {
       "id": "857d78fd387b4d7be601",
       "title": "The European Space Agency is seeking its own human spaceflight program",
       "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
@@ -207,15 +306,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-04T18:26:00+00:00"
-    },
-    {
-      "id": "a0c200bd362face4f732",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T18:24:10+00:00"
     },
     {
       "id": "eed61d06ca0882ed1737",
@@ -327,7 +417,7 @@
     },
     {
       "id": "0ff6dc23c0a4b41d3487",
-      "title": "AMD says neural rendering is in the works to match Nvidia – and of backporting FSR, 'we did it for love'",
+      "title": "AMD says neural rendering is in the works to match Nvidia—and of backporting FSR, 'we did it for love'",
       "summary": "Soon you won't need to inject DLSS 5 into games with third-party mods.",
       "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
       "source": "PC Gamer",
@@ -634,20 +724,11 @@
     {
       "id": "a0ef836b49f17c9af367",
       "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO Business live – latest updates OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. The company has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lacklustre debut of its latest model, GPT-6.2, according the Wall Street Journal. Continue reading...",
+      "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. The company has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lacklustre debut of its latest model, GPT-6.2, according the Wall Street Journal. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-04T12:01:26+00:00"
-    },
-    {
-      "id": "c898fbbaef292e48c432",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T12:00:42+00:00"
     },
     {
       "id": "fba5040adb77a33e3cc3",
@@ -4473,87 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-02T04:37:55+00:00"
-    },
-    {
-      "id": "85025768ac1bd7b71c22",
-      "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
-      "summary": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, after a decades-long pursuit by Bougainville to secede Papua New Guinea’s parliament has knocked back Bougainville’s bid for independence, refusing to ratify a referendum in which residents of the outlying islands overwhelmingly voted to secede. Bougainville, home to about 300,000 people who are culturally and ethnically distinct from the rest of the PNG archipelago, voted 97.7% for independence in a 2019 referendum. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T04:11:43+00:00"
-    },
-    {
-      "id": "a0d6d69e479ceb378085",
-      "title": "This common treatment for achilles tendon pain is no better than a placebo",
-      "summary": "A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment after one year. Although corticosteroid injections provided some short-term relief, the benefits did not last.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T03:55:12+00:00"
-    },
-    {
-      "id": "a3bdda827fa2cc403842",
-      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T03:25:23+00:00"
-    },
-    {
-      "id": "1617da4041a36ee684f2",
-      "title": "Katie Razzall: Channel 4's U-turn on Edwards documentary was late and damaging",
-      "summary": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T03:24:20+00:00"
-    },
-    {
-      "id": "7e89384ae917a56b780e",
-      "title": "December is a surprisingly good month for updates and expansions to PC games you already own",
-      "summary": "It's time to bust out old toys as Silksong, Subnautica 2, and Path of Exile 2 drop new updates and expansions.",
-      "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T03:23:38+00:00"
-    },
-    {
-      "id": "f6dabbebb55791ea7286",
-      "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
-      "summary": "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class-action lawsuit from parents of school-aged children and lawmakers calling for an investigation of the company. Parents from eight states filed a lawsuit on Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to “eliminate” Google’s Gemini AI technology from its education products. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T02:38:36+00:00"
-    },
-    {
-      "id": "ef2504a2ac963d71e5f0",
-      "title": "Scientists create an “invisibility cloak” that could transform diabetes treatment",
-      "summary": "Scientists have developed an ultrathin “invisibility cloak” inspired by human egg cells that protects transplanted insulin-producing cells from immune attacks. The technology kept most treated diabetic mice diabetes-free for over 100 days without continuous immunosuppression, offering a promising new direction for diabetes treatment.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014310.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T02:02:51+00:00"
-    },
-    {
-      "id": "9d087fc175d81f0d82b9",
-      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-      "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
-      "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T01:54:24+00:00"
-    },
-    {
-      "id": "dfa3997d012487be57df",
-      "title": "England's waste mountains are growing. Why are they so hard to stop?",
-      "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-02T01:19:35+00:00"
     }
   ]
 }
