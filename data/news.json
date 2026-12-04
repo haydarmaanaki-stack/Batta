@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:21:31.528923+00:00",
+  "updated_at": "2026-12-04T03:44:38.673373+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "f14bf1541f64a552d338",
+      "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+      "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector. Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Australia’s largest supermarket chain, which had argued that the discounts represented genuine savings during a period of high costs. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T03:04:00+00:00"
+    },
+    {
+      "id": "888e69ec7c6bbeb1c5fa",
+      "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
+      "summary": "Jervis Bay broke its December heat record as the sweltering temperatures continued in nearly all mainland states Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email , free app or daily news podcast The temperature has climbed to 41C in Sydney and to 42C in Birdsville as nearly all mainland states swelter through a heatwave, with some places breaking their December heat records. Forecasters issued a heatwave warning for all mainland states – excluding Victoria – with conditions to ease across the weekend. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T02:14:15+00:00"
+    },
+    {
+      "id": "07acc67ccdb246e97846",
+      "title": "Number of billionaires hits record high, banking giant says",
+      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T01:51:56+00:00"
+    },
+    {
+      "id": "13e7f068c7f296168cb2",
+      "title": "Sen. Kennedy slams Jensen Huang over affair: 'Do you think Elvis is still alive?'",
+      "summary": "The Republican lawmaker isn't convinced Huang didn't know he was in dangerous waters.",
+      "url": "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T01:50:30+00:00"
+    },
+    {
+      "id": "9432b5d458c1ec376184",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-04T01:41:18+00:00"
+    },
+    {
+      "id": "b6d62ce3e99329a6967a",
+      "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+      "summary": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-04T01:41:14+00:00"
+    },
+    {
       "id": "dedfb664df4dab3e8d2d",
       "title": "How 2026 became one of the most extraordinary weather years on record",
       "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
@@ -65,13 +119,22 @@
       "published": "2026-12-04T00:56:00+00:00"
     },
     {
-      "id": "f14bf1541f64a552d338",
-      "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-      "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector. Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Australia’s largest supermarket chain, which had argued that the discounts represented genuine savings during a period of high costs. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-      "source": "The Guardian World",
+      "id": "0ac5084823f82723144d",
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-04T00:38:12+00:00"
+      "published": "2026-12-04T00:22:08+00:00"
+    },
+    {
+      "id": "875743a342808f42c977",
+      "title": "New York City to ban fast e-bikes after fatal crashes",
+      "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T00:19:25+00:00"
     },
     {
       "id": "0ee167329570a7e37c71",
@@ -135,6 +198,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-03T22:59:13+00:00"
+    },
+    {
+      "id": "fccba60f291b772e7b41",
+      "title": "What we learned from Jensen Huang's tense Senate hearing",
+      "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-03T22:57:43+00:00"
     },
     {
       "id": "482ba5973853006486a0",
@@ -279,15 +351,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T22:01:49+00:00"
-    },
-    {
-      "id": "9432b5d458c1ec376184",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T22:01:10+00:00"
     },
     {
       "id": "400597ed15116e40ba31",
@@ -922,7 +985,7 @@
     {
       "id": "d8fca874950ce55c106c",
       "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
-      "summary": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy Burnham and Emmanuel Macron supposedly plotted to aid Ukraine in order to seize Kaliningrad and drive Russia “back into the steppes”. A purported Japanese-language transcript of their phone call, which the UK and France have both called fake, was first posted by an anonymous blogger and then widely reported in Russian state media, before being endorsed by Vladimir Putin ’s personal spokesperson on Thursday. Continue reading...",
+      "summary": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy Burnham and Emmanuel Macron supposedly plotted to aid Ukraine in order to seize Kaliningrad and drive Russia “back into the steppes”. A purported Japanese-language transcript of their phone call, which the UK has called fake and France has ridiculed as a forgery, was first posted by an anonymous blogger and then widely reported in Russian state media, before being endorsed by Vladimir Putin ’s personal spokesperson on Thursday. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4491,69 +4554,6 @@
       "source": "BBC Culture",
       "category": "Kultur og filosofi",
       "published": "2026-11-27T22:03:22+00:00"
-    },
-    {
-      "id": "a84f71235d1a87c82efe",
-      "title": "New satellite data shows how fast some African cities are sinking",
-      "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
-      "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-27T19:03:18+00:00"
-    },
-    {
-      "id": "d9337035990231fec584",
-      "title": "The Com: the global cybercrime network posing a ‘chilling threat’ to children",
-      "summary": "FBI estimates thousands of people identify as members, or recent members, of group linked to indecent images of girls and blackmail It sounds benign: the Com, short for the Community. But crime agencies around the world warn that it is far from that and the young cybercriminals involved are causing havoc and putting children at chilling, sickening risk. Beau-Jack Mensforth was jailed by a UK judge on Friday for his activities as part of the Com. He was one individual operating from his bedroom in north-east England, but there are probably thousands more like him and parents are being urged by police to be aware and to check their children’s devices. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/nov/27/the-com-global-cybercrime-network-posing-chilling-threat-to-children",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-27T17:53:30+00:00"
-    },
-    {
-      "id": "c4623be2985704159927",
-      "title": "It’s the biggest ever month for video games – so why am I playing a title from 2006? | Dominik Diamond",
-      "summary": "While everyone else is giddy over Zelda and GTA, Dominik Diamond finds himself behind the times on a Nintendo Wii I find myself on the wrong side of gaming history this month. I have zero zeitgeist. My takes are as fresh as something found at the rear of the fridge. I haven’t even played Grand Theft Auto VI yet, but we’ll get to that. Worse, all month, the Nintendo sector of the gaming world has been going googly eyed over Zelda. The Ocarina of Time remake seems to have produced more joy than all the puppies in the world. But not for me. I have never liked Zelda. It’s like being a movie reviewer who doesn’t like Disney, or a vegan shark. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/nov/27/legend-zelda-ocarina-of-time-grand-theft-auto-vi-six-dominik-diamond",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-27T14:00:13+00:00"
-    },
-    {
-      "id": "0be5abc59576333010d5",
-      "title": "GTA in Istanbul? Meet the game developers bringing virtual crime chaos to their home cities",
-      "summary": "From Helsinki to Istanbul, independent developers are putting Grand Theft Auto-style action on their home streets, and without billion-dollar budgets. They tell us how they do it Like most kids who shouldn’t have been playing Grand Theft Auto III in 2001, Eamonn Swayah imagined a version of Rockstar Games’ groundbreaking criminal sandbox set in his own back yard. In his case, that was a Manchester council estate, complete with local accents, driving on the left, and plenty of ways to hustle. He didn’t know it, but swapping the game’s facsimile of early 2000s New York City for a different setting was an idea he shared with many watchful game developers. Rockstar’s 3D open world template, it turned out, could be plonked in just about any location, so long as it had people and enough cars to run them over with. After GTA III attracted immense commercial success (and controversy), dozens of copycats and spiritual sequels hit the market throughout the 00s and 2010s. Gamers had a pithy name for them: “GTA clones”. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/nov/27/gta-grand-theft-auto-clones",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-11-27T10:15:20+00:00"
-    },
-    {
-      "id": "d69a88649a9e22bd375e",
-      "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
-      "summary": "What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscape As a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved staying in his hostel room to produce beats rather than returning to his family house in Lagos, the more frenetic city of his birth. In 2022, one of his beats became popular on TikTok, and a version featuring ad-libbed vocals from a hypeman sent it viral. He was invited to the music video shoot in Lagos and thought his big break had finally come, but when the video was released, he was absent. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-11-27T06:00:56+00:00"
-    },
-    {
-      "id": "0716955a245c7094c76f",
-      "title": "Oxford museum displays seized belongings of Naga freedom fighter Gaidinliu for first time",
-      "summary": "Notebooks, clothes and ritual objects taken by British forces in India in the 1930s go on show at Pitt Rivers Museum In 1932, British forces in north-east India imprisoned a 17-year-old girl called Gaidinliu for leading an uprising against colonial rule. While pursuing the freedom fighter through hills and valleys in the homeland of the Naga people, colonial officers also seized some of her most treasured possessions. They were sent to the University of Oxford’s Pitt Rivers Museum and kept in storage. Now, for the first time, the museum is exhibiting the collection of 27 items, including a basket of Gaidinliu’s notebooks believed to contain her prophetic visions as the leader of a Naga Indigenous religion, clothes, bracelets and amulets. Continue reading...",
-      "url": "https://www.theguardian.com/culture/2026/nov/26/oxford-pitt-rivers-museum-naga-gaidinliu",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-11-26T19:03:47+00:00"
-    },
-    {
-      "id": "a234e11d051b30f45817",
-      "title": "Fireball steals the show during Thanksgiving drone display in Indiana",
-      "summary": "The glowing object was captured on video as holiday-themed drones illuminated the night sky.",
-      "url": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-11-26T16:18:30+00:00"
     }
   ]
 }
