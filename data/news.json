@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:58:11.589958+00:00",
+  "updated_at": "2026-12-04T23:00:31.572954+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "3e76b76587b91522adad",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T22:52:03+00:00"
+    },
+    {
+      "id": "766a1e9ebccb6c7d8174",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T22:26:29+00:00"
+    },
+    {
+      "id": "413f42fa955686eadaac",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "summary": "LA used 100+ people and 2 helicopters in search for man.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T22:14:15+00:00"
+    },
+    {
+      "id": "ab4e4c645ee674fc4638",
+      "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+      "summary": "A government filing says PlayerUnknown Productions had been looking for new financial backers since early 2025, but had come up empty.",
+      "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T22:13:26+00:00"
+    },
     {
       "id": "7782e83701b975f92305",
       "title": "Trump posthumously pardons jazz legend Billie Holiday",
@@ -144,15 +180,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-04T20:32:48+00:00"
-    },
-    {
-      "id": "766a1e9ebccb6c7d8174",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T20:13:49+00:00"
     },
     {
       "id": "633a73f73a90c09653c8",
@@ -4527,33 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-02T04:56:23+00:00"
-    },
-    {
-      "id": "ace7d919b81e740ee47b",
-      "title": "Watch: How Warren Buffett became a billionaire through investing",
-      "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
-      "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T04:49:26+00:00"
-    },
-    {
-      "id": "ad347817a1433584deb9",
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T04:40:45+00:00"
-    },
-    {
-      "id": "0de091ead8469feaf1b5",
-      "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
-      "summary": "A break in the clouds gave NASA’s Landsat 9 satellite a remarkable view of Russia’s highly active Shivelyuch volcano and its enormous summit caldera. The volcano’s unstable lava domes can unleash scorching avalanches of ash and rock, while powerful eruptions can disrupt air travel thousands of miles away.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T04:37:55+00:00"
     }
   ]
 }
