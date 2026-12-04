@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:07:11.629236+00:00",
+  "updated_at": "2026-12-04T12:12:51.665192+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,114 @@
   ],
   "articles": [
     {
+      "id": "faa39ce51bbbca90d4b7",
+      "title": "All Genshin Impact 7.3 livestream codes",
+      "summary": "Grab the latest Primogems from the special program.",
+      "url": "https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T12:08:02+00:00"
+    },
+    {
+      "id": "a0ef836b49f17c9af367",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO Business live – latest updates OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. The company has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lacklustre debut of its latest model, GPT-6.2, according the Wall Street Journal. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T12:01:26+00:00"
+    },
+    {
+      "id": "c898fbbaef292e48c432",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T12:00:42+00:00"
+    },
+    {
+      "id": "fba5040adb77a33e3cc3",
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "summary": "Help yourself to prizes by helping us raise money for good causes.",
+      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T12:00:10+00:00"
+    },
+    {
+      "id": "63c2a6ab36bf6746ad90",
+      "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+      "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot again in the next hour as they will be holding a press conference in Paris. We will bring you that when it happens. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T11:59:49+00:00"
+    },
+    {
+      "id": "5e9e2481e63897aa2acd",
+      "title": "Sundhedsstyrelsen advarer om farligt stof i ecstasypiller",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/sundhedsstyrelsen-advarer-om-farligt-stof-i-ecstasypiller",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-04T11:58:00+00:00"
+    },
+    {
+      "id": "c6b5eb900de0c895aae6",
+      "title": "Dolphin sightings off west coast of Scotland reach record levels",
+      "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
+      "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-04T11:56:19+00:00"
+    },
+    {
+      "id": "f4b8767f25677a7b697c",
+      "title": "Five killed in fire at Russian nuclear research centre",
+      "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in the Nizhny ⁠Novgorod region of Russia, but there is no threat to the public or environment, ⁠the emergencies ministry has said. The Russian ​Federal Nuclear Centre, ‌located near Sarov, ‌300 miles (480km) south-east of Moscow, said the incident, reportedly at an industrial site housing non-nuclear production facilities, had been contained. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-04T11:51:52+00:00"
+    },
+    {
+      "id": "46d0d0f8b122dc3a5c86",
+      "title": "'I can't go home', Nepal flood survivor recalls",
+      "summary": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
+      "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-04T11:37:49+00:00"
+    },
+    {
+      "id": "0ca701f4cf15a3df495b",
+      "title": "Dolphin sightings hit record levels off west coast of Scotland",
+      "summary": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides.",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-04T11:36:23+00:00"
+    },
+    {
+      "id": "e762dad93713cb0da2bb",
+      "title": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
+      "summary": "'We're all trying to find the guy who did this,' the AI companies say in perfect unison.",
+      "url": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T11:26:44+00:00"
+    },
+    {
+      "id": "3213f32c39d7a32200b9",
+      "title": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC",
+      "summary": "What's nine more months?",
+      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T11:05:20+00:00"
+    },
+    {
       "id": "7a586568489a9317b347",
       "title": "Dispatch season 2 is in development, and 'your choices from Season 1' will matter",
       "summary": "Invisigal will remember this.",
@@ -63,15 +171,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-04T10:58:49+00:00"
-    },
-    {
-      "id": "63c2a6ab36bf6746ad90",
-      "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
-      "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Sweden’s prime minister Ulf Kristersson said his ⁠new centre-right government will prioritise boosting long-term economic growth and will continue tax cuts. The minority four-party government, which will rely on the anti-immigration Sweden Democrats for support, takes office later ⁠in the day following ⁠a parliamentary election ​in September. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T10:47:38+00:00"
     },
     {
       "id": "e06d57bc42557a0e80c7",
@@ -119,15 +218,6 @@
       "published": "2026-12-04T09:58:48+00:00"
     },
     {
-      "id": "f4b8767f25677a7b697c",
-      "title": "Five killed in fire at Russian nuclear research centre",
-      "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in the Nizhny ⁠Novgorod region of Russia, but there is no threat to the public or environment, ⁠the emergencies ministry has said. The Russian ​Federal Nuclear Centre, ‌located near Sarov, ‌300 miles (480km) south-east of Moscow, said the incident, reportedly at an industrial site housing non-nuclear production facilities, had been contained. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T09:50:17+00:00"
-    },
-    {
       "id": "17874dbd64decf095bc4",
       "title": "Vi er helt vilde med at gå til koncert",
       "summary": "",
@@ -148,7 +238,7 @@
     {
       "id": "34e95b5396f28c8e6ee0",
       "title": "Record rainfall in California triggers widespread flooding and mudslides",
-      "summary": "Some places receive up to 25cm of rain in 24 hours as US state feels impact of powerful low-pressure system At the start of this week, parts of California experienced significant flooding as a result of a powerful low-pressure system in the region on Tuesday. The rapidly deepening system brought unusually high amounts of atmospheric moisture from the Pacific Ocean into southern California and parts of neighbouring states Arizona and Nevada. The National Weather Service issued a rare alert for high risk of excessive rainfall for southern California, including the city of Los Angeles, with forecasts suggesting that 24-hour rainfall totals in excess of 5 to 10 in(130 to 250mm) could be reached in places. These forecasts were realised, with widespread flooding, mudslides and some roads left impassable. The affects were also exacerbated by burn scars from last year’s wildfires, changing the composition of soils and preventing them from absorbing rainfall as effectively as normal. Numerous long-standing daily rainfall records were broken, with Death Valley, Nevada, receiving more than its average annual rainfall in 24 hours. Continue reading...",
+      "summary": "Some places receive up to 25cm of rain in 24 hours as US state feels impact of powerful low-pressure system Parts of California experienced significant flooding as a result of a powerful low-pressure system on Tuesday. The rapidly deepening system brought unusually high amounts of atmospheric moisture from the Pacific Ocean into southern California and parts of the neighbouring states of Arizona and Nevada. The National Weather Service issued a rare alert for a high risk of excessive rainfall in southern California, including the city of Los Angeles, with forecasts suggesting that 24-hour rainfall totals in excess of 5-10in (130-250mm) could be reached in places. These forecasts were realised, with widespread flooding, mudslides and some roads left impassable. The effects were exacerbated by burn scars from last year’s wildfires, changing the composition of soils and preventing them from absorbing rainfall as effectively as normal. Numerous longstanding daily rainfall records were broken, with Death Valley in Nevada receiving more than its average annual rainfall in 24 hours. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
       "source": "The Guardian World",
       "category": "International politik",
@@ -156,8 +246,8 @@
     },
     {
       "id": "eed61d06ca0882ed1737",
-      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-      "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+      "title": "Five dead in explosives accident at Russian nuclear centre, officials say",
+      "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -180,15 +270,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-04T09:09:39+00:00"
-    },
-    {
-      "id": "a0ef836b49f17c9af367",
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "summary": "Firm, which has struggled to increase sales since September, under pressure before potential flotation Business live – latest updates OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. OpenAI has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lacklustre debut of its latest model, GPT-6.2, according the Wall Street Journal. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T09:02:39+00:00"
     },
     {
       "id": "63128daefdbf999d2ba5",
@@ -229,7 +310,7 @@
     {
       "id": "883bc8043adc23870bc4",
       "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
-      "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said. “A total of 62 people died, and then 69 people were injured – 54 civilians, two military personnel and 13 police personnel,” police spokesperson Johnny Isir said at a news conference in Jayapura on Friday. Continue reading...",
+      "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said. “A total of 62 people died, and then 69 people were injured – 54 civilians, two military personnel and 13 police personnel,” a police spokesperson, Johnny Isir, said at a news conference in Jayapura on Friday. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
       "source": "The Guardian World",
       "category": "International politik",
@@ -270,15 +351,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-04T07:16:32+00:00"
-    },
-    {
-      "id": "c898fbbaef292e48c432",
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T07:12:22+00:00"
     },
     {
       "id": "19a37080d0c1540a1110",
@@ -333,15 +405,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-04T06:41:41+00:00"
-    },
-    {
-      "id": "c6b5eb900de0c895aae6",
-      "title": "Dolphin sightings off west coast of Scotland reach record levels",
-      "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
-      "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-04T06:37:32+00:00"
     },
     {
       "id": "b72f5d039e372dcd379d",
@@ -621,6 +684,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-03T22:59:13+00:00"
+    },
+    {
+      "id": "5095763add446d9c4b26",
+      "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
+      "summary": "Republicans and Democrats alike pledge more scrutiny of Nvidia CEO after grilling of tech billionaire US politics – follow live Top Democrats warned that Thursday’s high-profile grilling of Jensen Huang was “just the start” for the Nvidia CEO as they prepare to take control of the US Congress. Chuck Schumer, who will soon be the next Senate majority leader, said Huang’s testimony before the Senate banking committee today “only further makes clear he cannot be trusted to tell the truth”. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-03T22:58:59+00:00"
     },
     {
       "id": "fccba60f291b772e7b41",
@@ -1761,8 +1833,8 @@
       "title": "China proposes ‘emotions kill switch’ for robot companions",
       "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a potential solution to its looming demographic crisis, a vision in which robots replace the dwindling workforce and take care of ageing citizens. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-03T15:37:09+00:00"
     },
     {
@@ -4482,78 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-01T12:25:47+00:00"
-    },
-    {
-      "id": "2f28c82b4177ee1afbae",
-      "title": "Shoppers and staff rescued from flooded retail park",
-      "summary": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
-      "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-01T12:08:11+00:00"
-    },
-    {
-      "id": "e2dbb05a99b14eb34030",
-      "title": "Turmeric supplements may not relieve arthritis pain after all",
-      "summary": "Turmeric supplements may offer far less relief from knee osteoarthritis pain than previously believed, according to a new Cochrane review. Researchers also uncovered concerns about the trustworthiness of several clinical trials, raising questions about earlier claims of turmeric’s effectiveness.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-01T12:01:33+00:00"
-    },
-    {
-      "id": "1896c43c91d30ef06e17",
-      "title": "Former WoW lead who pulled the MMO out of its dark age now in charge of 'a dedicated team' for Blizzard's legacy games",
-      "summary": "Holly Longdale took over as executive producer for World of Warcraft in 2022.",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/former-wow-lead-who-pulled-the-mmo-out-of-its-dark-age-now-in-charge-of-a-dedicated-team-for-blizzards-legacy-games/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T11:38:11+00:00"
-    },
-    {
-      "id": "be51ef5dcbfe708a9b4f",
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-01T11:19:10+00:00"
-    },
-    {
-      "id": "990c5eeafe2ec9d905eb",
-      "title": "Next-gen GeForce cards flicker into view – leaker suggests plans are afoot for RTX Rubin",
-      "summary": "It's not much, but it's all we've got.",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/next-gen-geforce-cards-flicker-into-view-leaker-suggests-plans-are-afoot-for-rtx-rubin/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-01T11:11:26+00:00"
-    },
-    {
-      "id": "7625311658a45de64372",
-      "title": "£1m appeal to address 'critical moment' for nature",
-      "summary": "Trust says \"a wilder Essex is a better place for all of us\" as it launches the Great Nature Appeal.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2kkm0rxyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-01T10:56:40+00:00"
-    },
-    {
-      "id": "9ca69284c1b4a39d8d62",
-      "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
-      "summary": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
-      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-01T10:56:33+00:00"
-    },
-    {
-      "id": "2f1c76599bf6a52ed79f",
-      "title": "Why some keto diets fuel inflammation instead of fighting it",
-      "summary": "Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation, while other types of fat tend to suppress it. The findings could resolve a longstanding mystery surrounding the conflicting health benefits and risks of ketogenic diets.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193110.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-01T10:46:09+00:00"
     }
   ]
 }
