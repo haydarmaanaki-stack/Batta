@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:20:47.819987+00:00",
+  "updated_at": "2026-12-05T08:59:52.619492+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "796a49dbbd7043446f0b",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T08:40:39+00:00"
+    },
+    {
+      "id": "e18967bdf505f0149f82",
+      "title": "Brand i kinesisk motorvejstunnel har kostet 26 mennesker livet",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/brand-i-kinesisk-motorvejstunnel-har-kostet-26-mennesker-livet",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-05T08:03:30+00:00"
+    },
+    {
+      "id": "397bd2d99a7e2e704e05",
+      "title": "Meet the face behind a viral AI chatbot",
+      "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
+      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T07:48:33+00:00"
+    },
+    {
       "id": "941730565c2c28baeb4c",
       "title": "Volunteers plant hundreds of wildflowers for bees",
       "summary": "The aim is to create a wildflower meadow for pollinators like bees, alongside trees and hedges.",
@@ -81,15 +108,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-05T06:57:02+00:00"
-    },
-    {
-      "id": "d361e8fadad22647756e",
-      "title": "Meet the face behind a viral AI chatbot",
-      "summary": "An AI chatbot modeled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T06:56:25+00:00"
     },
     {
       "id": "027ee9dfbf7c0dcb9cb6",
@@ -157,7 +175,7 @@
     {
       "id": "764401de10fe440c9a2b",
       "title": "At least two Australians among miners taken hostage in Pakistan",
-      "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email , free app or daily news podcast At least two Australians are among 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west. Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province and took several ⁠people hostage, including foreign nationals, ⁠the province’s chief ​minister, Sarfraz Bugti, said on Saturday. Continue reading...",
+      "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email , free app or daily news podcast At least two Australians are among up to 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west. More than ⁠950 people, including foreigners, have ⁠been ⁠secured by ​security forces, after militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province, killing at least five people, wounding 14 and taking hostages, including foreign nationals, the province’s chief ​minister, Sarfraz Bugti, said on Saturday. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -189,15 +207,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-05T04:23:36+00:00"
-    },
-    {
-      "id": "796a49dbbd7043446f0b",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T03:57:42+00:00"
     },
     {
       "id": "766a1e9ebccb6c7d8174",
@@ -3597,8 +3606,8 @@
       "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
       "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
       "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
+      "source": "BBC World",
+      "category": "International politik",
       "published": "2026-12-03T00:31:07+00:00"
     },
     {
@@ -4545,15 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T12:08:46+00:00"
-    },
-    {
-      "id": "d832e4bfa4fb1034ee71",
-      "title": "Do adults need a measles booster vaccine? It's complicated.",
-      "summary": "The quick guide for protecting yourself against measles now that it's back",
-      "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T12:00:02+00:00"
     }
   ]
 }
