@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:55:33.807644+00:00",
+  "updated_at": "2026-12-05T21:54:59.104934+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 23,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "b957c5cd42e58a3e0c5c",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T21:48:29+00:00"
+    },
+    {
+      "id": "88f34cbd7017dae08f59",
+      "title": "One Australian hostage killed by militants in Pakistan mine attack",
+      "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage was among those killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T21:27:32+00:00"
+    },
+    {
+      "id": "f8052b0f59fc9f0c45d1",
+      "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
+      "summary": "\"Never had I expected to, one day, contribute to adding new things to my favorite game of all time in an official capacity.\"",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-05T21:02:14+00:00"
+    },
+    {
+      "id": "43a189555cda1720fd79",
+      "title": "Togtrafikken genoptages i Jylland efter politiarbejde",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tog-holder-stille-flere-steder-i-jylland",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-05T20:59:02+00:00"
+    },
+    {
+      "id": "96345447d4b1c3cf9941",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T20:56:26+00:00"
+    },
+    {
       "id": "9d197a8f4f79511d2777",
       "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
       "summary": "The lightest of touches.",
@@ -65,13 +110,13 @@
       "published": "2026-12-05T20:46:28+00:00"
     },
     {
-      "id": "b957c5cd42e58a3e0c5c",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "id": "2e96244ecf15393b5307",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-05T20:41:14+00:00"
+      "published": "2026-12-05T20:46:13+00:00"
     },
     {
       "id": "29736c0cc5db0efa5605",
@@ -454,7 +499,7 @@
     {
       "id": "f0a7745034d912d2b9ce",
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
       "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4509,51 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-02T17:05:18+00:00"
-    },
-    {
-      "id": "83c8a4f291b3a1a8defd",
-      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-      "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T16:57:18+00:00"
-    },
-    {
-      "id": "4df90c76078fdb0ed32f",
-      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-      "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become the next UN secretary general. Abu Dhabi’s withdrawal from the Quad, a Sudan diplomatic grouping, is designed to show the UAE wants a ceasefire and a rapid transfer to civilian rule. The UAE has been accused of prolonging the Sudan civil war by arming the Rapid Support Forces, a faction accused of numerous war crimes. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T16:56:00+00:00"
-    },
-    {
-      "id": "0a4b900d9397bff61ef3",
-      "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
-      "summary": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
-      "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T16:49:54+00:00"
-    },
-    {
-      "id": "deb35b6c15942321e302",
-      "title": "Swimming spots 'not meeting minimum standards'",
-      "summary": "Swimming spots 'not meeting minimum standards', figures show",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r29l337o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-02T16:38:35+00:00"
-    },
-    {
-      "id": "2e04a063d353f22c3d45",
-      "title": "Call of Duty: Modern Warfare 4 has added a PvE option to DMZ, but it'll have fewer incentives than its PvP counterpart",
-      "summary": "First Arc Raiders and now this.",
-      "url": "https://www.pcgamer.com/games/call-of-duty/call-of-duty-modern-warfare-4-has-added-a-pve-option-to-dmz-but-itll-have-fewer-incentives-than-its-pvp-counterpart/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T16:38:23+00:00"
     }
   ]
 }
