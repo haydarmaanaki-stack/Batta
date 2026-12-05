@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:54:59.104934+00:00",
+  "updated_at": "2026-12-05T22:52:27.394560+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "c936d047427187dd8c91",
+      "title": "Meet the goats soft-launching Scottish-grown cashmere",
+      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-05T22:37:56+00:00"
+    },
+    {
+      "id": "29736c0cc5db0efa5605",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T22:02:07+00:00"
+    },
+    {
       "id": "b957c5cd42e58a3e0c5c",
       "title": "US military executes Fort Hood attacker by firing squad",
       "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
@@ -67,7 +85,7 @@
     {
       "id": "88f34cbd7017dae08f59",
       "title": "One Australian hostage killed by militants in Pakistan mine attack",
-      "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage was among those killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
+      "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
       "source": "The Guardian World",
       "category": "International politik",
@@ -117,15 +135,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-05T20:46:13+00:00"
-    },
-    {
-      "id": "29736c0cc5db0efa5605",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T20:30:55+00:00"
     },
     {
       "id": "f26e82e70007adcc1515",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-02T17:08:22+00:00"
-    },
-    {
-      "id": "0a4c3f0a4a6fbfb1178d",
-      "title": "How new materials can beat copper for internal chip wiring",
-      "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
-      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T17:05:18+00:00"
     }
   ]
 }
