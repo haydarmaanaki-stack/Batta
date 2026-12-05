@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:55:01.567444+00:00",
+  "updated_at": "2026-12-05T16:56:58.471930+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,22 @@
   ],
   "articles": [
     {
-      "id": "29736c0cc5db0efa5605",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "id": "9a8136735f1db1e2d250",
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% and is subject to UN inspection. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-05T15:39:33+00:00"
+      "published": "2026-12-05T16:23:16+00:00"
+    },
+    {
+      "id": "77f2244bedc1a176eae1",
+      "title": "The great RPG debate: Should we give crafting in RPGs the boot?",
+      "summary": "Or is crafting a +1 longsword a critical part of the adventure?",
+      "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-05T16:00:00+00:00"
     },
     {
       "id": "db818bfad322944c8ae4",
@@ -71,7 +80,25 @@
       "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-05T15:38:18+00:00"
+      "published": "2026-12-05T15:56:01+00:00"
+    },
+    {
+      "id": "74e4fe924f25e935a115",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T15:55:50+00:00"
+    },
+    {
+      "id": "29736c0cc5db0efa5605",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T15:39:33+00:00"
     },
     {
       "id": "3f5315014a036e7091c5",
@@ -94,7 +121,7 @@
     {
       "id": "088e084722239356e71d",
       "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "summary": "Campaign group Pull the Plug call for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming together to pressure the government to act on AI. Rather than darts or raffles, pubs and community centres are hosting heated debates on job-stealing chatbots and the loud hum of datacentres. While sharing different politics, jobs and economic backgrounds, concerned Britons are joining forces against the unregulated technology. Continue reading...",
+      "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming together to pressure the government to act on AI. Rather than darts or raffles, pubs and community centres are hosting heated debates on job-stealing chatbots and the loud hum of datacentres. While sharing different politics, jobs and economic backgrounds, concerned Britons are joining forces against the unregulated technology. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -189,15 +216,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-05T12:00:27+00:00"
-    },
-    {
-      "id": "9a8136735f1db1e2d250",
-      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-      "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% and is subject to UN inspection. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-05T11:39:34+00:00"
     },
     {
       "id": "e2a00f3cf3dbb83ff7e5",
@@ -666,15 +684,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-04T21:12:07+00:00"
-    },
-    {
-      "id": "74e4fe924f25e935a115",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T20:54:46+00:00"
     },
     {
       "id": "7de95de3e09f202aba8c",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-02T15:00:33+00:00"
-    },
-    {
-      "id": "3a4de7e2a0822ae590d8",
-      "title": "Final Fantasy 14 has brought Americans and Europeans together, and it's off to a surprisingly great start",
-      "summary": "The Eorzea Exchange Programme.",
-      "url": "https://www.pcgamer.com/games/final-fantasy/final-fantasy-14-has-brought-americans-and-europeans-together-and-its-off-to-a-surprisingly-great-start/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T14:54:35+00:00"
     }
   ]
 }
