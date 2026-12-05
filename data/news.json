@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:07:37.762824+00:00",
+  "updated_at": "2026-12-05T04:12:22.717009+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "766a1e9ebccb6c7d8174",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T03:48:08+00:00"
+    },
     {
       "id": "a0c200bd362face4f732",
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
@@ -153,15 +162,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-04T22:35:33+00:00"
-    },
-    {
-      "id": "766a1e9ebccb6c7d8174",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T22:26:29+00:00"
     },
     {
       "id": "413f42fa955686eadaac",
