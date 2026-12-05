@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:59:52.619492+00:00",
+  "updated_at": "2026-12-05T10:00:33.325438+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 32,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "bcfbed0c4c229a7cefad",
+      "title": "Midlertidige botilbud skal løse problem med ulovlige ventelister",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/midlertidige-botilbud-skal-loese-problem-med-ulovlige-ventelister",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-05T09:31:03+00:00"
+    },
+    {
+      "id": "e4b76c62bde271b9e330",
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
+      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T09:14:54+00:00"
+    },
+    {
+      "id": "f0a7745034d912d2b9ce",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T08:54:40+00:00"
+    },
+    {
       "id": "796a49dbbd7043446f0b",
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
@@ -63,6 +90,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-05T08:40:39+00:00"
+    },
+    {
+      "id": "29736c0cc5db0efa5605",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T08:10:36+00:00"
     },
     {
       "id": "e18967bdf505f0149f82",
@@ -99,6 +135,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-05T07:08:52+00:00"
+    },
+    {
+      "id": "5a0ca7742041b5d2a0cd",
+      "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
+      "summary": "Extending the licence fee to streamers would only stoke public resentment – but the broadcaster is crucial to our national wellbeing, and we must say so “Slopaganda” is, according to the publishers of the Oxford English Dictionary, officially its word of 2026 . If it doesn’t ring any bells, you’ll know it when you see it: crude, emotionally provocative AI-generated content that drives a political agenda. Think of those tacky memes of Donald Trump as Jesus , or more seriously of what Radosław Sikorski, Poland’s foreign minister, calls “ cognitive war ” – the Russian strategy of industrial disinformation and psychological manipulation that makes a modern battlefield of all our minds. That slopaganda beat “doomerism” and “post-literate” to the dictionary crown sums up what a truly rotten year it’s been for truth, optimism, reading, thinking and storytelling. If only we had a national institution promoting all five, eh? Gaby Hinsliff is a Guardian columnist Continue reading...",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T07:00:19+00:00"
     },
     {
       "id": "bf7e44cba3785cad0ec7",
@@ -144,6 +189,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-05T06:05:38+00:00"
+    },
+    {
+      "id": "905effc3bc8c7499543d",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T06:02:51+00:00"
     },
     {
       "id": "04a288961a238ba7d6b4",
@@ -270,6 +324,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-05T01:42:21+00:00"
+    },
+    {
+      "id": "1514fad36198b35f1505",
+      "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
+      "summary": "Lawmakers release transcript of their questioning CEO on Nvidia’s business dealings and his affair with a woman suspected of being a Chinese spy Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his company’s operations and his affair with a suspected spy from China, according to a transcript released late Friday. The committees said Huang said “I do not recall” 138 times and “I don’t know” 122 times during his testimony, according to a summary of the nearly 300-page transcript. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T01:35:10+00:00"
     },
     {
       "id": "e34e03f9591091d8dca6",
@@ -4491,69 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-02T12:58:22+00:00"
-    },
-    {
-      "id": "2d4657f1cc86a063925e",
-      "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-      "summary": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rare opportunity to test and calibrate all nine of the spacecraft’s scientific instruments.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T12:40:02+00:00"
-    },
-    {
-      "id": "cdf50ff4149580d9e0f3",
-      "title": "California officials vote to strip John Wayne's name from airport",
-      "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T12:26:33+00:00"
-    },
-    {
-      "id": "184617273ee55002854a",
-      "title": "AI reveals why deadly brain cancer may be so difficult to stop",
-      "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T12:25:20+00:00"
-    },
-    {
-      "id": "501e3ad7c2d860a83a00",
-      "title": "We finally got inside a datacentre. Here’s what’s happening – video",
-      "summary": "John Harris and John Domokos go even deeper into the political war over datacentres. They spend time with the pressure group that wants to call time on the&nbsp;ever-growing number in Slough, Britain's&nbsp;datacentre capital – and manage to actually get inside one, among the gleaming modernity of Docklands, in east London. They then return to Scotland, for the country's first national anti-datacentre protest. 'It's a fight we can't afford to lose,' says one marcher. But is that exactly what's about to happen? This is the second of a two-parter on datacentres. Watch the first episode here. Continue reading...",
-      "url": "https://www.theguardian.com/commentisfree/video/2026/dec/02/we-finally-got-inside-a-datacentre-heres-whats-happening-video",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T12:22:57+00:00"
-    },
-    {
-      "id": "a88173649e4ea24f9c89",
-      "title": "Why a campaign for children to pray at dawn is dividing Algeria",
-      "summary": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T12:19:47+00:00"
-    },
-    {
-      "id": "2d2fdad337eb2de6fb92",
-      "title": "Ultra-processed foods may change your brain in just two weeks",
-      "summary": "Just two weeks of eating ultraprocessed foods may alter how young adults’ brains respond to rewarding foods. Researchers found changes in a brain region involved in reward and self-control among participants aged 18 to 21, who also ate more even when they weren't hungry. These effects were not observed in slightly older adults, despite the brain continuing to mature well into the 20s.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T12:13:08+00:00"
-    },
-    {
-      "id": "aaf0ad082491bc75b031",
-      "title": "Apple Studio Display XDR monitor review",
-      "summary": "Apple’s most expensive screen has everything you need... as long as you’re using a Mac.",
-      "url": "https://www.pcgamer.com/hardware/gaming-monitors/apple-studio-display-xdr-review/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T12:08:46+00:00"
     }
   ]
 }
