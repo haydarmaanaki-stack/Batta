@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:57:51.698288+00:00",
+  "updated_at": "2026-12-05T15:55:01.567444+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -62,7 +62,52 @@
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-05T14:54:37+00:00"
+      "published": "2026-12-05T15:39:33+00:00"
+    },
+    {
+      "id": "db818bfad322944c8ae4",
+      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+      "summary": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo Russian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia’s main square, injuring five including two young children. Video footage of the attack showed a group posing for pictures with Ukrainian flags in front of the 20-metre tall tree as the drone struck and then exploded, in the latest Russian strike on a civilian target. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T15:38:18+00:00"
+    },
+    {
+      "id": "3f5315014a036e7091c5",
+      "title": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
+      "summary": "Offline modes will still be playable for those who own nWay's fighter.",
+      "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-05T15:36:54+00:00"
+    },
+    {
+      "id": "afb66010a69b4d663bad",
+      "title": "Tysker mistænkes for langvarig kidnapning af barn",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tysker-mistaenkes-langvarig-kidnapning-af-barn",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-05T15:35:30+00:00"
+    },
+    {
+      "id": "088e084722239356e71d",
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "summary": "Campaign group Pull the Plug call for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming together to pressure the government to act on AI. Rather than darts or raffles, pubs and community centres are hosting heated debates on job-stealing chatbots and the loud hum of datacentres. While sharing different politics, jobs and economic backgrounds, concerned Britons are joining forces against the unregulated technology. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T15:20:27+00:00"
+    },
+    {
+      "id": "11e87ac1b360f3d479eb",
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T15:11:37+00:00"
     },
     {
       "id": "d292bc4cea68fe74e617",
@@ -126,15 +171,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-05T12:28:39+00:00"
-    },
-    {
-      "id": "11e87ac1b360f3d479eb",
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T12:07:15+00:00"
     },
     {
       "id": "202fd79d315ecc842758",
@@ -4518,42 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T14:54:35+00:00"
-    },
-    {
-      "id": "c6b7270b3c34250ba824",
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T14:53:53+00:00"
-    },
-    {
-      "id": "a0fbea122064b24fa5b1",
-      "title": "Upcoming OLED gaming monitors look to be cheaper, brighter, and just generally more awesome, so roll on 2027",
-      "summary": "I'm digging the new esports panels, myself.",
-      "url": "https://www.pcgamer.com/hardware/gaming-monitors/upcoming-oled-gaming-monitors-look-to-be-cheaper-brighter-and-just-generally-more-awesome-so-roll-on-2027/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T14:31:55+00:00"
-    },
-    {
-      "id": "634f94e260aae28d6042",
-      "title": "Pokalsensationen Brabrand leverer ny overraskelse mod AGF",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12960361#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T14:23:52+00:00"
-    },
-    {
-      "id": "2d17e623a30563cba82c",
-      "title": "Did Anthropic just break encryption? – podcast",
-      "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecurity in practice, Ian Sample speaks to Chris Peikert, professor of computer science and engineering at the University of Michigan Clip: GB News What is Anthropic’s encryption breakthrough and how will it affect data security? Continue reading...",
-      "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T14:18:23+00:00"
     }
   ]
 }
