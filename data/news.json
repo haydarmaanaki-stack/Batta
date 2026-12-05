@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:08:24.204211+00:00",
+  "updated_at": "2026-12-05T07:20:47.819987+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 35,
+      "count": 32,
       "status": "ok"
     },
     {
@@ -56,13 +56,76 @@
   ],
   "articles": [
     {
+      "id": "941730565c2c28baeb4c",
+      "title": "Volunteers plant hundreds of wildflowers for bees",
+      "summary": "The aim is to create a wildflower meadow for pollinators like bees, alongside trees and hedges.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-05T07:13:55+00:00"
+    },
+    {
+      "id": "2effbcdad5904df4acae",
+      "title": "Serbisk borger udleveret til Danmark - sigtet for drab i marts",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/serbisk-borger-udlevere-til-danmark-sigtet-drab-i-marts",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-05T07:08:52+00:00"
+    },
+    {
       "id": "bf7e44cba3785cad0ec7",
-      "title": "Anthropic investor calls for global AI regulations or risk extinction",
-      "summary": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\".",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-05T06:01:17+00:00"
+      "published": "2026-12-05T06:57:02+00:00"
+    },
+    {
+      "id": "d361e8fadad22647756e",
+      "title": "Meet the face behind a viral AI chatbot",
+      "summary": "An AI chatbot modeled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T06:56:25+00:00"
+    },
+    {
+      "id": "027ee9dfbf7c0dcb9cb6",
+      "title": "Narko bliver smuglet i post og pakker",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/narko-bliver-smuglet-i-post-og-pakker",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-05T06:53:00+00:00"
+    },
+    {
+      "id": "dbf587f5cefa1bc14a86",
+      "title": "Udlændinge er taget som gidsler i Pakistan",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/udlaendinge-er-taget-som-gidsler-i-pakistan",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-05T06:43:43+00:00"
+    },
+    {
+      "id": "7f7d3abefac1bbdcb113",
+      "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+      "summary": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and dropping strips of beef jerky. The action angered the Cuban government, with President Miguel Diaz Canel calling it “a clear counter-revolutionary provocation that is part of an escalating pattern of aggression”. At least one Cuban military jet was seen streaking above the city in an effort to chase Mylrea off. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T06:33:58+00:00"
+    },
+    {
+      "id": "d1090e17b014ac24148a",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T06:05:38+00:00"
     },
     {
       "id": "04a288961a238ba7d6b4",
@@ -72,6 +135,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-05T05:34:37+00:00"
+    },
+    {
+      "id": "73104dc30394c3d9e750",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T05:25:10+00:00"
     },
     {
       "id": "8b678f81e887cc31607f",
@@ -85,7 +157,7 @@
     {
       "id": "764401de10fe440c9a2b",
       "title": "At least two Australians among miners taken hostage in Pakistan",
-      "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals At least two Australians are among 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west. Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province and took several ⁠people hostage, including foreign nationals, ⁠the province’s chief ​minister, Sarfraz Bugti, said on Saturday. Continue reading...",
+      "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email , free app or daily news podcast At least two Australians are among 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west. Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province and took several ⁠people hostage, including foreign nationals, ⁠the province’s chief ​minister, Sarfraz Bugti, said on Saturday. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4482,78 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-02T12:00:02+00:00"
-    },
-    {
-      "id": "94ceea04ca2f79075c93",
-      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-      "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T11:57:59+00:00"
-    },
-    {
-      "id": "9c645ade50e3de9a3e17",
-      "title": "Dressmaker is getting a huge update this week—it's so good that it makes me want to finish the game",
-      "summary": "That's my weekend plans sorted.",
-      "url": "https://www.pcgamer.com/games/sim/dressmaker-is-getting-a-huge-update-this-week-its-so-good-that-it-makes-me-want-to-finish-the-game/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T11:54:43+00:00"
-    },
-    {
-      "id": "df960713a3058a4d7c73",
-      "title": "Rejsende kan igen forvente lange køer i Københavns Lufthavn",
-      "summary": "Siden den 8. oktober har der været flere episoder i lufthavnen, hvor passagerer har måttet vente ekstra længe for at komme i gennem sikkerhedskontrollen.",
-      "url": "https://www.dr.dk/nyheder/seneste/rejsende-kan-se-frem-til-lange-koeer-i-koebenhavns-lufthavn",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T11:37:28+00:00"
-    },
-    {
-      "id": "38aa8ae0c0ed62ef3dd3",
-      "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
-      "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-02T11:31:35+00:00"
-    },
-    {
-      "id": "1ee909970d5d1b09cef8",
-      "title": "Jensen Huang 'very naive about the challenge we face from China' says US congressman – democrats target Nvidia CEO's relationship with White House",
-      "summary": "Huang perceived to not be tough enough on China.",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-very-naive-about-the-challenge-we-face-from-china-says-us-congressman-ranking-democrats-target-nvidia-ceos-relationship-with-white-house/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T11:27:31+00:00"
-    },
-    {
-      "id": "92e15fd78c9c1ce610e2",
-      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-      "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
-      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T11:26:40+00:00"
-    },
-    {
-      "id": "f229be272defe1de9fb8",
-      "title": "Earth’s soil is worth $325 trillion, but we’re treating it like dirt",
-      "summary": "Earth’s soil is a vast, interconnected planetary system worth an estimated $325 trillion, yet it lacks the international protections given to the oceans and atmosphere. Scientists are pushing for a landmark global treaty to protect this overlooked resource as widespread degradation threatens ecosystems, food security, and the global economy.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014718.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T11:24:43+00:00"
-    },
-    {
-      "id": "8cf02b1adfb037648f24",
-      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-      "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
-      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T11:20:30+00:00"
     }
   ]
 }
