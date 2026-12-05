@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:11:39.956211+00:00",
+  "updated_at": "2026-12-05T14:16:11.100577+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "d292bc4cea68fe74e617",
+      "title": "Germany returns thousands of ‘lost’ prehistoric artefacts to Greece",
+      "summary": "‘Crucial’ objects, missing for decades, were excavated from cave near Thebes during Nazi occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said. For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and 677 bone fragments, were thought to be lost. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T14:07:48+00:00"
+    },
+    {
+      "id": "3a60167655a59a2e9db6",
+      "title": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
+      "summary": "PC, Playstation 5, Xbox; Raccoons Studio/Astragon Entertainment The latest in the job simulator cottage industry lets you live out your 2010s reality TV fantasy as you buy, sort, sell and expand in a surreally shabby open world The reality TV show Storage Hunters was my guilty pleasure during the early 2010s: a ridiculous carnival attraction, based around the practice of auctioning abndoned storage units to a rabble of eccentric misfits. Alongside its rival show, Storage Wars, it took the reality format away from talent shows and celebrity lifestyles, and into grittier territory – inspired perhaps by the 2008 financial crisis. The hope was that behind every corrugated iron door there may be a fortune hiding amid the piles of clothes and broken furniture. It was grimly fascinating viewing. Now it’s back as fresh meat in the insatiable job simulator market , a genre that has become its own cottage industry since the success of Euro Truck Simulator, Farming Simulator and PowerWash Simulator . Released a while ago on PC, but now updated for Xbox and PlayStation 5, Storage Hunter Simulator puts you in the role of a young storage auction newbie living in a rural open world consisting mos",
+      "url": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T14:00:27+00:00"
+    },
+    {
+      "id": "49fb7e5ca2d6c8cfc4f7",
+      "title": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
+      "summary": "\"The next question was, well, could we approach them about creating something new?\"",
+      "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-05T13:53:04+00:00"
+    },
+    {
+      "id": "872b9412e49550e1a44e",
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T13:49:14+00:00"
+    },
+    {
+      "id": "643197cae79d1878c00b",
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at about 11.50pm on Friday, the state broadcaster CCTV reported on Saturday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T13:01:34+00:00"
+    },
     {
       "id": "f300badf01719517decf",
       "title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
@@ -117,24 +162,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-05T11:39:34+00:00"
-    },
-    {
-      "id": "872b9412e49550e1a44e",
-      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-      "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-05T11:28:06+00:00"
-    },
-    {
-      "id": "643197cae79d1878c00b",
-      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-      "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at about 11.50pm on Friday, the state broadcaster CCTV reported on Saturday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-05T11:24:02+00:00"
     },
     {
       "id": "e2a00f3cf3dbb83ff7e5",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-02T14:18:23+00:00"
-    },
-    {
-      "id": "ad542cf6e000655c4b72",
-      "title": "Finally some CPU action: Intel drops Core Ultra Series 4 teaser for Nova Lake CPUs – more to come at CES '27",
-      "summary": "Dare I say I'm a little excited to see what Intel's been cooking up?",
-      "url": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T14:07:14+00:00"
-    },
-    {
-      "id": "80b1b6162864dac38615",
-      "title": "Manglende klokker ved jernbaneoverskæring var ikke skyld i dødsulykke, konkluderer bilinspektør",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/manglende-klokker-ved-jernbaneoverskaering-var-ikke-skyld-i-doedsulykke-konkluderer-bilinspektoer",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T14:03:52+00:00"
-    },
-    {
-      "id": "c50385de4d96e5bab0df",
-      "title": "Professor says West Point fired him for challenging climate science censorship",
-      "summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T14:01:21+00:00"
     }
   ]
 }
