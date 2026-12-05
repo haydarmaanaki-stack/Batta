@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:00:37.083090+00:00",
+  "updated_at": "2026-12-05T20:55:33.807644+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 25,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -56,13 +56,49 @@
   ],
   "articles": [
     {
+      "id": "9d197a8f4f79511d2777",
+      "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
+      "summary": "The lightest of touches.",
+      "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-05T20:46:28+00:00"
+    },
+    {
       "id": "b957c5cd42e58a3e0c5c",
       "title": "US military executes Fort Hood attacker by firing squad",
       "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-05T19:42:19+00:00"
+      "published": "2026-12-05T20:41:14+00:00"
+    },
+    {
+      "id": "29736c0cc5db0efa5605",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T20:30:55+00:00"
+    },
+    {
+      "id": "f26e82e70007adcc1515",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "summary": "\"China appears to have done something the United States has not done.\"",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T20:24:32+00:00"
+    },
+    {
+      "id": "cf5f323ff80d2cc8c67e",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T20:16:36+00:00"
     },
     {
       "id": "2060fa1cfd5b7cd24246",
@@ -108,15 +144,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-05T18:55:01+00:00"
-    },
-    {
-      "id": "29736c0cc5db0efa5605",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T18:08:07+00:00"
     },
     {
       "id": "b368389b427a1dda23cf",
@@ -4527,33 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T16:38:23+00:00"
-    },
-    {
-      "id": "9332dde5987f832fb269",
-      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-      "summary": "State spent years digging through Amazon's trash to prevent pollution.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T16:32:33+00:00"
-    },
-    {
-      "id": "02854ce150f2b00af8f6",
-      "title": "Thief: The Dark Project Remastered review: A new standard for remasters, and what this classic deserved",
-      "summary": "Nightdive's finest work to date.",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T16:28:38+00:00"
-    },
-    {
-      "id": "f0dc1e80f744ec7d1d12",
-      "title": "Surfers, sinkholes and rescue missions - California battered by storms",
-      "summary": "A slow-moving winter storm brought life-threatening flash flooding to parts of southern California.",
-      "url": "https://www.bbc.co.uk/news/videos/c61wr92rdpnjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-02T16:27:36+00:00"
     }
   ]
 }
