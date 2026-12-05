@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:00:02.231411+00:00",
+  "updated_at": "2026-12-05T01:32:24.652990+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "11e87ac1b360f3d479eb",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T01:26:01+00:00"
+    },
+    {
+      "id": "8933cd7a65fbf791ff1c",
+      "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+      "summary": "Something called \"Soul\" will supposedly put all of our lives on a new trajectory.",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-05T00:41:02+00:00"
+    },
     {
       "id": "154e65a9512084662d25",
       "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
@@ -189,15 +207,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-04T21:12:07+00:00"
-    },
-    {
-      "id": "11e87ac1b360f3d479eb",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T21:00:52+00:00"
     },
     {
       "id": "74e4fe924f25e935a115",
@@ -4545,15 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-02T07:15:18+00:00"
-    },
-    {
-      "id": "9f8f41d5217f6e906daf",
-      "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
-      "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department for Work and Pensions’ IT systems over the weekend seemed to have rattled the British prime ministerand he was talking with urgency about preventing “potentially significant consequences for harm”. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T07:00:26+00:00"
     }
   ]
 }
