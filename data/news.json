@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:12:30.356713+00:00",
+  "updated_at": "2026-12-05T06:08:24.204211+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "bf7e44cba3785cad0ec7",
+      "title": "Anthropic investor calls for global AI regulations or risk extinction",
+      "summary": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T06:01:17+00:00"
+    },
+    {
+      "id": "04a288961a238ba7d6b4",
+      "title": "Elprisen falder efter flere dages højdespringere",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/elprisen-falder-efter-flere-dages-hoejdespringere",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-05T05:34:37+00:00"
+    },
+    {
       "id": "8b678f81e887cc31607f",
       "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
       "summary": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” – cemented his party’s extraordinary rise from protest camps to parliament by becoming one of Spain’s deputy prime ministers. Over the course of six short years, Pablo Iglesias and his anti-austerity Podemos party had succeeded in upending the country’s bipartisan political system and had even briefly threatened to overtake the Socialists as the dominant party of the Spanish left. Continue reading...",
@@ -67,7 +85,7 @@
     {
       "id": "764401de10fe440c9a2b",
       "title": "At least two Australians among miners taken hostage in Pakistan",
-      "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals At least two Australians are among 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s southwest. Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province and took several ⁠people hostage, including foreign nationals, ⁠the province’s chief ​minister, Sarfraz Bugti, said on Saturday. Continue reading...",
+      "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals At least two Australians are among 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west. Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province and took several ⁠people hostage, including foreign nationals, ⁠the province’s chief ​minister, Sarfraz Bugti, said on Saturday. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -94,11 +112,20 @@
     {
       "id": "7a2382654dd364fff288",
       "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
-      "summary": "US president says he invited as many as 15 world leaders from ‘very important countries’ Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner to his Palm Beach resort. On Friday morning local time, the US president told reporters world leaders would converge at his Palm Beach home for the 14 December occasion, instead of the Trump National Doral golf club near Miami where the global gathering is taking place, 110 kilometres away. Continue reading...",
+      "summary": "US president says he invited as many as 15 world leaders from ‘very important countries’ Get our daily political email , free app or daily news podcast Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner to his Palm Beach resort. On Friday morning local time, the US president told reporters world leaders would converge at his Palm Beach home for the 14 December occasion, instead of the Trump National Doral golf club near Miami where the global gathering is taking place, 110km away. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-05T04:23:36+00:00"
+    },
+    {
+      "id": "796a49dbbd7043446f0b",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T03:57:42+00:00"
     },
     {
       "id": "766a1e9ebccb6c7d8174",
@@ -108,6 +135,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-05T03:48:08+00:00"
+    },
+    {
+      "id": "bfdb02c04794e9c2ead1",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T03:44:06+00:00"
     },
     {
       "id": "a0c200bd362face4f732",
@@ -146,6 +182,24 @@
       "published": "2026-12-05T02:00:24+00:00"
     },
     {
+      "id": "1e8c40fd83659f39aee1",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T01:42:21+00:00"
+    },
+    {
+      "id": "e34e03f9591091d8dca6",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T01:32:28+00:00"
+    },
+    {
       "id": "2823225c57f0c1d70ac6",
       "title": "Second US judge blocks Trump's plan to build giant arch",
       "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
@@ -162,6 +216,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-05T00:41:02+00:00"
+    },
+    {
+      "id": "be71bc8c69a7089f9cc8",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T00:11:33+00:00"
     },
     {
       "id": "154e65a9512084662d25",
@@ -189,6 +252,15 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-04T23:09:11+00:00"
+    },
+    {
+      "id": "4f232840cebf8139fba2",
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T23:00:13+00:00"
     },
     {
       "id": "3e76b76587b91522adad",
@@ -549,6 +621,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-04T17:22:08+00:00"
+    },
+    {
+      "id": "9a43202cc411b56842fc",
+      "title": "Chris Hemsworth charged at by man at Avengers event",
+      "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-04T17:17:58+00:00"
     },
     {
       "id": "5519b25f94c18aed344b",
@@ -4473,87 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-02T11:20:30+00:00"
-    },
-    {
-      "id": "a07a4c4afbcd7f516609",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T11:10:28+00:00"
-    },
-    {
-      "id": "eb3321f8059827539bc3",
-      "title": "Keychron might give us a real competitor to Logitech's Superstrike mouse this month – analog clicks with adjustable haptic feedback",
-      "summary": "This seems better than the company's MagOptic solution.",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/keychron-might-give-us-a-real-competitor-to-logitechs-superstrike-mouse-this-month-analog-clicks-with-adjustable-haptic-feedback/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T11:09:34+00:00"
-    },
-    {
-      "id": "ff0b6b5c954d9b9bad49",
-      "title": "Endnu en person er anholdt i sag om røveri af Pokémon-kort",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/endnu-en-person-er-anholdt-i-sag-om-roeveri-af-pokemon-kort",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T10:58:38+00:00"
-    },
-    {
-      "id": "241862db4d7afb27e4a5",
-      "title": "A common vitamin could help fight fatty liver disease at its roots",
-      "summary": "Researchers have identified a hidden genetic driver of fatty liver disease and discovered that a familiar vitamin may help counteract it. A small RNA molecule called miR-93 disrupts healthy liver metabolism, triggering fat accumulation, inflammation, and scarring. After screening 150 FDA-approved drugs, scientists found that niacin (vitamin B3) was the most effective at suppressing this molecule.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T10:58:12+00:00"
-    },
-    {
-      "id": "d9a45e1bbe361f805044",
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T10:18:44+00:00"
-    },
-    {
-      "id": "2b3e2baf402ecc2f01de",
-      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-      "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardian’s website on 7 December . Sign up here to be emailed a link when the film is live Continue reading...",
-      "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T10:00:58+00:00"
-    },
-    {
-      "id": "f87c55ddab5bd833e1e9",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T09:37:40+00:00"
-    },
-    {
-      "id": "4cbecb657d7b63d77c44",
-      "title": "Ugandan music legend Jose Chameleone dies aged 47",
-      "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T09:25:26+00:00"
-    },
-    {
-      "id": "1b883998ddb152446c23",
-      "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
-      "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health and gene activity, raising fresh questions about the sweetener’s safety.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-02T09:02:11+00:00"
     }
   ]
 }
