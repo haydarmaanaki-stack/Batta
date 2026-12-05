@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:00:31.572954+00:00",
+  "updated_at": "2026-12-05T00:00:02.231411+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "154e65a9512084662d25",
+      "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+      "summary": "Stephen Gillett is taking over Twitch in January, and some users have concerns about where the company is headed.",
+      "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-04T23:38:18+00:00"
+    },
+    {
+      "id": "375b6534b0a49294f4c0",
+      "title": "Light reveals the invisible flaws in next-generation semiconductors",
+      "summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced electronics, optical devices, and quantum technologies.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-04T23:20:33+00:00"
+    },
+    {
+      "id": "78b24bd6fa2cc5f34d89",
+      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-04T23:09:11+00:00"
+    },
+    {
       "id": "3e76b76587b91522adad",
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
       "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
@@ -63,6 +90,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-04T22:52:03+00:00"
+    },
+    {
+      "id": "07260035bd48a97abb7d",
+      "title": "One of the world’s largest insects is making an incredible comeback",
+      "summary": "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-04T22:35:33+00:00"
     },
     {
       "id": "766a1e9ebccb6c7d8174",
@@ -81,6 +117,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-04T22:14:15+00:00"
+    },
+    {
+      "id": "7472de3c4dda27616864",
+      "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
+      "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled the Nvidia CEO, Jensen Huang , for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China. By the end of the hearing, the senators indicated this inquiry was just the beginning. It was clear the lawmakers’ scrutiny of Nvidia’s chip diversion to China and Huang’s embarrassing affairs with the alleged spy Alice Huang, along with at least two company employees, would continue to be problems for the Silicon Valley titan. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T22:13:48+00:00"
     },
     {
       "id": "ab4e4c645ee674fc4638",
@@ -317,6 +362,15 @@
       "published": "2026-12-04T18:34:37+00:00"
     },
     {
+      "id": "4c37d55dc38cedf6a562",
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-04T18:28:02+00:00"
+    },
+    {
       "id": "857d78fd387b4d7be601",
       "title": "The European Space Agency is seeking its own human spaceflight program",
       "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
@@ -344,6 +398,15 @@
       "published": "2026-12-04T18:19:52+00:00"
     },
     {
+      "id": "a95f4778ba005635a79c",
+      "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+      "summary": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he read something that stopped him in his tracks. As he made his way from Heathrow to the first in a series of constituency events across the country, the AI minister read a report from the UK’s AI Safety Institute (AISI) that made it clear the technology was developing far more quickly than expected. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-04T18:12:21+00:00"
+    },
+    {
       "id": "ab32c7124ee061a4cf6d",
       "title": "Girl dies after incident on small boat trying to cross Channel",
       "summary": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police were notified at 9.15am on Friday that a child was receiving medical treatment on board the vessel. The girl, believed to be of primary school age, was airlifted to hospital shortly afterwards but was later pronounced dead. Continue reading...",
@@ -351,6 +414,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-04T18:08:58+00:00"
+    },
+    {
+      "id": "5870fd6e76ab13bfcb97",
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-04T17:53:21+00:00"
     },
     {
       "id": "82177ef5a4b731183645",
@@ -434,6 +506,15 @@
       "published": "2026-12-04T16:52:39+00:00"
     },
     {
+      "id": "70d08c3807d13bb3d336",
+      "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+      "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-04T16:48:15+00:00"
+    },
+    {
       "id": "9bc78e826de42435b29b",
       "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
       "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
@@ -462,7 +543,7 @@
     },
     {
       "id": "c3c3cd3ede0654f8c6b2",
-      "title": "The holidays are here. Our 150 favorite holiday gifts",
+      "title": "We tested thousands of holiday gifts. These 150 made the cut",
       "summary": "The holidays are here. Our team spent a year testing products, and the last few months obsessively testing gifts of all kinds Nothing says holiday cheer quite like panic-browsing websites and p between 47 open tabs in market of the perfect gift . But finding an item that elicits delight is one of the best parts of this time of year, when you have a little help. So we’ve curated 145 presents to reclaim holiday shopping as a joyous activity. For months, we cooked, ate, traveled, hiked, ran, showered and slept with test products by our side. Our comprehensive list spans safe bets (who doesn’t like chocolate ?) to odd gems ( butter-shaped candle , anyone?). You’ll find a range of prices from a $6 cleaning cloth for a notoriously dirty laptop owner to a sophisticated trenchcoat for your stylish sister. Happy gifting. Our 2026 ultimate holiday gift guide (You’re here!) Gift ideas our readers love Gifts under $50 Gifts under $10 Best low-tech gifts Global gifts for Americans Gifts you can personalize Gifts for perpetually cold people Gifts for a regular dinner party host Gifts for stylish home decorating Gifts for a hard-to-gift person Unique gifts from indie retailers Advent calendars: T",
       "url": "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
       "source": "The Guardian Technology",
@@ -675,15 +756,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-04T13:26:00+00:00"
-    },
-    {
-      "id": "7472de3c4dda27616864",
-      "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
-      "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled Nvidia CEO Jensen Huang for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China. By the end of the hearing, the senators indicated this inquiry was just the beginning. It was clear the lawmakers’ scrutiny of Nvidia’s chip diversion to China and Huang’s embarrassing affairs with the alleged spy Alice Huang, along with at least two company employees, would continue to be problems for the Silicon Valley titan. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T13:15:27+00:00"
     },
     {
       "id": "0fe5c81da22d2359201b",
@@ -4482,78 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-02T07:00:26+00:00"
-    },
-    {
-      "id": "3d9edaffafbb48638fd3",
-      "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
-      "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week. It is the first time La Scala has dispensed with blackface in the title role of the opera since it debuted at the theatre in 1887. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T07:00:25+00:00"
-    },
-    {
-      "id": "933b510cab247ed2f357",
-      "title": "EVs outsell petrol cars in EU over a full year for the first time",
-      "summary": "Analysts hail milestone in shift to cleaner vehicles as EV sales reach record market shares in 49 countries Electric cars have outsold petrol cars in the EU for a full year for the first time, in what analysts have called a milestone in the global shift to cleaner vehicles. Battery electric vehicles (BEVs) rose to 23% of new car registrations in the EU in the 12 months to October 2026, while petrol cars fell to 22%, according to Ember, an energy thinktank. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T07:00:23+00:00"
-    },
-    {
-      "id": "bbfe1634bbbac34bafdf",
-      "title": "Håndboldstjernen Emil Nielsen er den første finalist til stor pris",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/seneste-sport/haandboldstjernen-emil-nielsen-er-den-foerst-finalist-til-stor-pris",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T06:39:51+00:00"
-    },
-    {
-      "id": "66bfafe35a09f1b48faf",
-      "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-      "summary": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader. The two men, three decades apart in age but joined by communist ideologies and a diplomatic alliance, greeted each other warmly as a military band provided a triumphant soundtrack on Tuesday. A choir of children dressed in matching red and black uniforms sang songs about welcoming and friendship, bobbing from side to side in perfect unison. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T06:28:52+00:00"
-    },
-    {
-      "id": "94c74f3b1c72f2042177",
-      "title": "Woman speaks out for first time on alleged 2006 sexual assault by Russell Brand",
-      "summary": "Alexis, not her real name, says Brand sexually assaulted her shortly after meeting at a comedy club in 2006.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gn9py2g42o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T06:08:02+00:00"
-    },
-    {
-      "id": "d04456a6f4c5278d77ff",
-      "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
-      "summary": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths Thousands of patients in England are to be offered a world-first AI test that can predict the risk of heart attacks a decade in advance. Guidance published on Wednesday by the National Institute for Health and Care Excellence (Nice) recommends the use of the AI tool, CaRi-Heart, for everyone who undergoes a cardiac CT scan after experiencing chest pain. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T06:00:25+00:00"
-    },
-    {
-      "id": "c601ecbf7dc5212ca007",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T05:04:02+00:00"
-    },
-    {
-      "id": "ac386000b141decc901f",
-      "title": "Westernskuespillers navn fjernes fra californisk lufthavn",
-      "summary": "Den legendariske westernskuespiller John Wayne kommer ikke længere til at have en lufthavn opkaldt efter sig.",
-      "url": "https://www.dr.dk/nyheder/seneste/westernskuespillers-navn-fjernes-fra-californisk-lufthavn",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T04:56:23+00:00"
     }
   ]
 }
