@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:01:46.066024+00:00",
+  "updated_at": "2026-12-05T11:58:38.966425+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "29736c0cc5db0efa5605",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T11:46:11+00:00"
+    },
+    {
+      "id": "9a8136735f1db1e2d250",
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general said in Doha. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, so long as the uranium is not enriched beyond 3.75% and is subject to UN inspection. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T11:39:34+00:00"
+    },
+    {
+      "id": "872b9412e49550e1a44e",
+      "title": "Use of AI in warfare is bringing ‘frontline closer to home’, warns MI6 chief",
+      "summary": "Blaise Metreweli says countries such as Russia are using cyber and cognitive warfare to divide and disrupt democracies The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T11:28:06+00:00"
+    },
+    {
+      "id": "643197cae79d1878c00b",
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at about 11.50pm on Friday, the state broadcaster CCTV reported on Saturday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T11:24:02+00:00"
+    },
+    {
+      "id": "796a49dbbd7043446f0b",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T11:20:56+00:00"
+    },
+    {
+      "id": "e2a00f3cf3dbb83ff7e5",
+      "title": "Wildlife charity launches winter bird appeal",
+      "summary": "Cornwall Wildlife Trust is aiming to raise £20,000 to help restore habitats.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-05T11:13:59+00:00"
+    },
+    {
+      "id": "d2ece94f5073a52365ee",
+      "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+      "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand. Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with “more price competition”. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T11:00:24+00:00"
+    },
+    {
       "id": "bf7e44cba3785cad0ec7",
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
@@ -65,15 +128,6 @@
       "published": "2026-12-05T10:59:40+00:00"
     },
     {
-      "id": "643197cae79d1878c00b",
-      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-      "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at around 11.50pm on Friday, the state broadcaster CCTV reported on Saturday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-05T10:52:29+00:00"
-    },
-    {
       "id": "56bb0e950f8f5415d5d4",
       "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
       "summary": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
@@ -81,6 +135,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-05T10:09:33+00:00"
+    },
+    {
+      "id": "4148ddd94ea90e07e135",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T10:04:08+00:00"
     },
     {
       "id": "0ad1a983b384c2eee18f",
@@ -126,24 +189,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-05T08:54:40+00:00"
-    },
-    {
-      "id": "796a49dbbd7043446f0b",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T08:40:39+00:00"
-    },
-    {
-      "id": "29736c0cc5db0efa5605",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T08:10:36+00:00"
     },
     {
       "id": "e18967bdf505f0149f82",
@@ -4509,51 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-02T13:50:57+00:00"
-    },
-    {
-      "id": "786897585bfe76932101",
-      "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
-      "summary": "Andy Burnham believes Channel 4 made the \"right decision\" to pull its documentary about the ex-BBC newsreader.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T13:41:56+00:00"
-    },
-    {
-      "id": "11abfa036c6f70639581",
-      "title": "Phoebe Bridgers' fans criticise huge delays to enter London's O2 concert",
-      "summary": "The US singer kicked off the UK leg of her tour last week and is due to play a second show at the O2 later.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1ew4vl5n1yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T13:32:46+00:00"
-    },
-    {
-      "id": "0ea7999ac81c5d68a112",
-      "title": "Frankrig og Holland enige om nyt forsvarssamarbejde",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/frankrig-og-holland-enige-om-nyt-forsvarssamarbejde",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T13:22:02+00:00"
-    },
-    {
-      "id": "d072f90ec43f558a961f",
-      "title": "Salg af brændstof er steget med over 50 procent hos flere tankstationer",
-      "summary": "Bilister strømmede tirsdag til landets tankstationer, efter at priserne på benzin og diesel faldt med to kroner literen.",
-      "url": "https://www.dr.dk/nyheder/seneste/salg-af-braendstof-er-steget-med-over-50-procent-hos-flere-tankstationer",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T13:18:44+00:00"
-    },
-    {
-      "id": "866c0e108fe17e9235fe",
-      "title": "Where will Warren Buffett's billions go?",
-      "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T13:11:25+00:00"
     }
   ]
 }
