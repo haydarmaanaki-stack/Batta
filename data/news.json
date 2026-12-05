@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:52:27.394560+00:00",
+  "updated_at": "2026-12-05T23:51:14.819915+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 24,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -56,13 +56,13 @@
   ],
   "articles": [
     {
-      "id": "c936d047427187dd8c91",
-      "title": "Meet the goats soft-launching Scottish-grown cashmere",
-      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-05T22:37:56+00:00"
+      "id": "5a62d15f667988d99117",
+      "title": "British businessman released after 18 years’ imprisonment in Dubai",
+      "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was convicted in 2011 along with three others of defrauding Dubai Islamic Bank (DIB). Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T23:34:30+00:00"
     },
     {
       "id": "29736c0cc5db0efa5605",
@@ -71,7 +71,25 @@
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-05T22:02:07+00:00"
+      "published": "2026-12-05T23:09:51+00:00"
+    },
+    {
+      "id": "48e074b2ed4502f3b180",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T22:59:01+00:00"
+    },
+    {
+      "id": "c936d047427187dd8c91",
+      "title": "Meet the goats soft-launching Scottish-grown cashmere",
+      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-05T22:37:56+00:00"
     },
     {
       "id": "b957c5cd42e58a3e0c5c",
@@ -85,7 +103,7 @@
     {
       "id": "88f34cbd7017dae08f59",
       "title": "One Australian hostage killed by militants in Pakistan mine attack",
-      "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
+      "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. The identity of the Australian who was killed has not been publicly disclosed. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-02T17:16:57+00:00"
-    },
-    {
-      "id": "d786424dc6d4879a5770",
-      "title": "Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade",
-      "summary": "The dhampir ain't dead yet.",
-      "url": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T17:15:16+00:00"
-    },
-    {
-      "id": "d99eebc95900c96d4727",
-      "title": "Top Paramount officials and Russia-based mercenary held secret talks during Warner Bros bidding war",
-      "summary": "Exclusive: Skydance outside counsel offered soldier-for-hire up to $100,000 for expenses linked to ‘business transactions that are unconsummated’ Several top Skydance executives discussed business ventures with a mercenary who has admitted to running a targeted assassination mission in the Middle East , according to a Guardian investigation. The discussions began in fall 2025 and lasted for several months, including during a critical time when the company, then known as Paramount Skydance, was bidding for control of Warner Bros. Abraham Golan, a professional mercenary currently based in Moscow, is not a figure one would expect to find dining with the top management of a large publicly traded US entertainment company in the middle of a historic corporate takeover. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/02/paramount-skydance-russia-mercenary",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T17:08:22+00:00"
     }
   ]
 }
