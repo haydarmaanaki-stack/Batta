@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:58:38.966425+00:00",
+  "updated_at": "2026-12-05T13:11:39.956211+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "f300badf01719517decf",
+      "title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+      "summary": "\"My personal taste in writing is very close to how AI sounds.\"",
+      "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-05T12:39:45+00:00"
+    },
+    {
+      "id": "796a49dbbd7043446f0b",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T12:28:39+00:00"
+    },
+    {
+      "id": "11e87ac1b360f3d479eb",
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T12:07:15+00:00"
+    },
+    {
+      "id": "202fd79d315ecc842758",
+      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T12:00:40+00:00"
+    },
+    {
+      "id": "9469fee28cf0eda7c7a9",
+      "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+      "summary": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago ‘I often recommend this to my patients,” says&nbsp;Dr&nbsp;Emma, offering me a jar of expensive-looking dietary supplements and smiling. “If&nbsp;you’re struggling, this could help.” Dr Emma looks great – middle-aged, like me, but, even wearing scrubs and on a hospital ward, she’s glowing and trim,&nbsp;with&nbsp;thick dark hair and a reassuring northern accent. In other circumstances, I might be tempted to try whatever it is she’s taking; it&nbsp;certainly looks like it’s working. But I know not to trust Dr Emma, because 20 minutes ago she didn’t exist. Dr Emma is an AI avatar and she’s talking to me from my laptop. I can barely use an Excel spreadsheet, but, nonetheless, I just built her. She’s going to help me sell the supplements that I listed for sale in the online shop I designed this morning. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T12:00:27+00:00"
+    },
+    {
       "id": "29736c0cc5db0efa5605",
       "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
       "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
@@ -67,7 +112,7 @@
     {
       "id": "9a8136735f1db1e2d250",
       "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-      "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general said in Doha. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, so long as the uranium is not enriched beyond 3.75% and is subject to UN inspection. Continue reading...",
+      "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% and is subject to UN inspection. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
       "source": "The Guardian World",
       "category": "International politik",
@@ -75,8 +120,8 @@
     },
     {
       "id": "872b9412e49550e1a44e",
-      "title": "Use of AI in warfare is bringing ‘frontline closer to home’, warns MI6 chief",
-      "summary": "Blaise Metreweli says countries such as Russia are using cyber and cognitive warfare to divide and disrupt democracies The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading...",
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -90,15 +135,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-05T11:24:02+00:00"
-    },
-    {
-      "id": "796a49dbbd7043446f0b",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T11:20:56+00:00"
     },
     {
       "id": "e2a00f3cf3dbb83ff7e5",
@@ -387,15 +423,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-05T02:08:26+00:00"
-    },
-    {
-      "id": "11e87ac1b360f3d479eb",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T02:00:24+00:00"
     },
     {
       "id": "1e8c40fd83659f39aee1",
@@ -4527,33 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-02T14:01:21+00:00"
-    },
-    {
-      "id": "24962e7a8d7f0489b680",
-      "title": "Olivia was raped by fellow soldiers. A new inquiry will examine why military sexual violence is ‘systemic’",
-      "summary": "Use of technology to perpetrate violence in the defence force will feature in inquiry led by former senator Natasha Stott Despoja Get our breaking news email , free app or daily news podcast Olivia was at a work function at an army base on the night two fellow soldiers raped her at the nearby barracks. Her drink had been topped up repeatedly over the course of the night. The then-lance corporal, who is still serving in the Australian Defence Force (ADF) and whose real name Guardian Australia has agreed not to use, was on a training course. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/olivia-was-raped-by-fellow-soldiers-a-new-inquiry-will-examine-why-military-sexual-violence-is-systemic-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T14:00:34+00:00"
-    },
-    {
-      "id": "98f99f765e29da1b21c8",
-      "title": "Victoria’s election broke the two-party system – and it’s making the count more complex than ever",
-      "summary": "Voters’ shift away from major parties leads to fewer seats where Labor and the Coalition are the final two candidates Victorian election results: live votes tracker, map and seat counts Booth-by-booth: see how the Victorian election was won and lost with this detailed map Full Story podcast: Victorian Greens leader Ellen Sandell on the ‘very big fight’ to come The Coalition may have triumphed in Victoria’s 2026 state election but minor-party and independent candidates reached the final two in almost half of the electorates. The decline of the vote for the two major parties has made counting the vote “more complex than ever before”, the Victorian electoral commissioner said on Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/news/2026/dec/03/vic-election-two-party-system-complex-vote-count-results",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T14:00:33+00:00"
-    },
-    {
-      "id": "7e95694e01373d6d8252",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T13:50:57+00:00"
     }
   ]
 }
