@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:32:24.652990+00:00",
+  "updated_at": "2026-12-05T03:07:37.762824+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,49 @@
   ],
   "articles": [
     {
+      "id": "a0c200bd362face4f732",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T02:34:15+00:00"
+    },
+    {
+      "id": "5b3a24e402f9e7084149",
+      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+      "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email , free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideally one emblazoned with her favourite toy: Barbie. So Lauren googled “Barbie smart watch for kids” and found an Amazon listing of a seemingly perfect gift, enshrouded in pink silicone and multicoloured stars. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T02:32:25+00:00"
+    },
+    {
+      "id": "482ba5973853006486a0",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T02:08:26+00:00"
+    },
+    {
       "id": "11e87ac1b360f3d479eb",
       "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-05T01:26:01+00:00"
+      "published": "2026-12-05T02:00:24+00:00"
+    },
+    {
+      "id": "2823225c57f0c1d70ac6",
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T01:32:05+00:00"
     },
     {
       "id": "8933cd7a65fbf791ff1c",
@@ -189,15 +225,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-04T21:14:42+00:00"
-    },
-    {
-      "id": "a0c200bd362face4f732",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T21:13:36+00:00"
     },
     {
       "id": "9adcd2f30c823b7e4c2f",
@@ -702,15 +729,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-04T14:14:50+00:00"
-    },
-    {
-      "id": "2823225c57f0c1d70ac6",
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T14:05:34+00:00"
     },
     {
       "id": "bb4353d5017f59d5ff9b",
@@ -1404,15 +1422,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-03T22:57:43+00:00"
-    },
-    {
-      "id": "482ba5973853006486a0",
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T22:51:27+00:00"
     },
     {
       "id": "06ce48c0daf7cfd6c129",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-02T07:19:41+00:00"
-    },
-    {
-      "id": "e3dc8018b805f07f2cd5",
-      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-      "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T07:15:18+00:00"
     }
   ]
 }
