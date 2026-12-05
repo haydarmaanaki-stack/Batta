@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T04:12:22.717009+00:00",
+  "updated_at": "2026-12-05T05:12:30.356713+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "8b678f81e887cc31607f",
+      "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
+      "summary": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” – cemented his party’s extraordinary rise from protest camps to parliament by becoming one of Spain’s deputy prime ministers. Over the course of six short years, Pablo Iglesias and his anti-austerity Podemos party had succeeded in upending the country’s bipartisan political system and had even briefly threatened to overtake the Socialists as the dominant party of the Spanish left. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T05:00:16+00:00"
+    },
+    {
+      "id": "764401de10fe440c9a2b",
+      "title": "At least two Australians among miners taken hostage in Pakistan",
+      "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals At least two Australians are among 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s southwest. Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province and took several ⁠people hostage, including foreign nationals, ⁠the province’s chief ​minister, Sarfraz Bugti, said on Saturday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T04:46:18+00:00"
+    },
+    {
+      "id": "621128b9c0bbd767fa27",
+      "title": "USA's FN-ambassadør bliver ny pressesekretær i Det Hvide Hus",
+      "summary": "Donald Trump har været uden fast pressesekretær siden midten af oktober.",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-s-fn-ambassadoer-bliver-ny-pressesekretaer-i-det-hvide-hus",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-05T04:33:29+00:00"
+    },
+    {
+      "id": "63d19f26d8e141cdf198",
+      "title": "Amerikansk pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/amerikansk-pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-05T04:28:48+00:00"
+    },
+    {
+      "id": "7a2382654dd364fff288",
+      "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+      "summary": "US president says he invited as many as 15 world leaders from ‘very important countries’ Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner to his Palm Beach resort. On Friday morning local time, the US president told reporters world leaders would converge at his Palm Beach home for the 14 December occasion, instead of the Trump National Doral golf club near Miami where the global gathering is taking place, 110 kilometres away. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T04:23:36+00:00"
+    },
     {
       "id": "766a1e9ebccb6c7d8174",
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
@@ -4509,51 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-02T09:02:11+00:00"
-    },
-    {
-      "id": "66b2848f958f903cd29e",
-      "title": "National Trust launches 'radical' river restoration",
-      "summary": "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate.",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-02T08:29:02+00:00"
-    },
-    {
-      "id": "31ae7a34a40fae12194b",
-      "title": "Chinese cuisine gains Unesco cultural heritage status",
-      "summary": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T08:23:26+00:00"
-    },
-    {
-      "id": "f0443aa7578e4393f166",
-      "title": "Jacqueline Wilson among Radio 4's festive Today editors",
-      "summary": "Other hosts include astronaut Dr Rosemary Coogan and fashion magazine editor Edward Enninful.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8l3dwz4do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T07:48:55+00:00"
-    },
-    {
-      "id": "8e5068214b284de3f3bc",
-      "title": "MLB lockout begins after failure to agree deal",
-      "summary": "The start of the 2027 Major League Baseball season is in doubt after owners and the players' union fail to agree on a collective bargaining agreement.",
-      "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T07:26:22+00:00"
-    },
-    {
-      "id": "f12cb09b8f9e00e885a7",
-      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-      "summary": "The man said he targeted the woman so that he would receive the death penalty.",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T07:19:41+00:00"
     }
   ]
 }
