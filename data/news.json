@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:59:42.848581+00:00",
+  "updated_at": "2026-12-05T20:00:37.083090+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "b957c5cd42e58a3e0c5c",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T19:42:19+00:00"
+    },
+    {
+      "id": "2060fa1cfd5b7cd24246",
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-05T19:15:21+00:00"
+    },
+    {
+      "id": "796a49dbbd7043446f0b",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T19:04:15+00:00"
+    },
+    {
+      "id": "35398621eba990f9480b",
+      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+      "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement . The report, conducted by economics and policy advisory firm Mandala on behalf of the Victorian Treaty Authority, found the treaty would contribute at least $2.3bn in economic value to the state over the next 10 years – 2.5 times its cost. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T19:00:35+00:00"
+    },
+    {
+      "id": "b03f686401a172dde876",
+      "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
+      "summary": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis Get our breaking news email , free app or daily news podcast When Bob Russell did the maths earlier this month, he found the figure in front of him hard to believe. The cost of insuring his Brisbane home and contents had increased by 533% since 2010. Despite switching insurers four times in search of a better deal, the 76-year-old says his premium kept climbing. It almost doubled between 2020 and 2024, before rising by nearly a quarter again over the past two years. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T19:00:33+00:00"
+    },
     {
       "id": "aca18c82d4e596387d6a",
       "title": "Hezbollah says it is launching political movement to defend its existence",
@@ -279,15 +324,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-05T12:39:45+00:00"
-    },
-    {
-      "id": "796a49dbbd7043446f0b",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T12:28:39+00:00"
     },
     {
       "id": "202fd79d315ecc842758",
@@ -4518,42 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-02T16:27:36+00:00"
-    },
-    {
-      "id": "4d2eff23b3454bc54ede",
-      "title": "SteelSeries Sensei Pro review",
-      "summary": "SteelSeries is most definitely back.",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/steelseries-sensei-pro-review/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T16:20:55+00:00"
-    },
-    {
-      "id": "f1ed54f5e5b2ed598d39",
-      "title": "Historic pond to be restored after protest",
-      "summary": "The pond has relied on rainwater in recent years, causing it to dry out during hot summers.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d79484y4go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-02T16:19:14+00:00"
-    },
-    {
-      "id": "14d802b0882c0052af5a",
-      "title": "Centerleder i Lemvig Kommune brugte 45 gange kommunens penge på sig selv",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/centerleder-i-lemvig-kommune-brugte-45-gange-kommunens-penge-paa-sig-selv",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T16:16:23+00:00"
-    },
-    {
-      "id": "3e405e1fa12376f45d73",
-      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T16:12:07+00:00"
     }
   ]
 }
