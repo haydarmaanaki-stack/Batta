@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:12:03.495468+00:00",
+  "updated_at": "2026-12-06T06:05:05.473212+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "22b7fc955d10b0c99204",
+      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+      "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said. The Kremlin was poised to fight through the winter while Ukraine ⁠holds its ground, ⁠John Ratcliffe said, but Putin might be forced to the negotiating ⁠table as more Russians see Ukraine’s longer-range strikes hitting targets in Moscow and St Petersburg. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T05:15:15+00:00"
+    },
     {
       "id": "9d9dc2e363dc20bcf80a",
       "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
@@ -4545,15 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-02T18:04:03+00:00"
-    },
-    {
-      "id": "7231f8e44b1c1a435849",
-      "title": "Smart glasses to be banned from UK parliament amid security concerns",
-      "summary": "Restrictions will apply to any wearable devices capable of recording and will come into effect next week Smart glasses and other wearable devices capable of recording will be banned at the UK parliament from next week amid security concerns over covert filming. The restrictions, which will come into effect on Monday, will also apply to camera-equipped pin badges and some headphones, although exceptions may be granted for certain medical, accessibility or disability needs. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T18:03:55+00:00"
     }
   ]
 }
