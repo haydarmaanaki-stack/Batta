@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:59:31.426722+00:00",
+  "updated_at": "2026-12-06T20:00:09.316604+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "dd7698eb15b3566471d2",
+      "title": "Israel’s Eisenkot announces formation of new government, ousting Netanyahu – latest updates",
+      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister In a succinct post on X announcing his breakthrough, Gadi Eisenkot wrote: “I did it.” Eisenkot had also sought support from United Torah Judaism (UTJ), which won seven seats in the election, but a major sticking point in the negotiations has been the party’s demand for legislation exempting ultra-Orthodox, or Haredi, men from compulsory military service. Any such law would face scrutiny from Israel’s supreme court, which struck down a previous exemption in 2024. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T19:54:52+00:00"
+    },
+    {
+      "id": "68cac2c63ecd60d74d18",
+      "title": "WHO efter øget vold: Ebola-smitte er på vej ud af kontrol i DR Congo",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/who-efter-oeget-vold-ebola-smitte-er-paa-vej-ud-af-kontrol-i-dr-congo",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-06T19:48:19+00:00"
+    },
+    {
+      "id": "bb4d5605ba5dc9904b1d",
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T19:42:03+00:00"
+    },
+    {
+      "id": "3fb3d559f8be5517927c",
+      "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+      "summary": "It's a weird time for enjoying games on the personal computer.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-06T19:39:10+00:00"
+    },
+    {
+      "id": "6d282eb5599538facfad",
+      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Israel politics live – latest updates Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Israeli politics for three decades, but has spent more than 10 of those years out of government. He has been ousted from the prime minister’s office twice before, in 1999 and 2021 – and after the first of those defeats left politics altogether – but he made comebacks both times. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T19:34:09+00:00"
+    },
+    {
+      "id": "a2da2b667e294e6826fd",
+      "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+      "summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot is set to become Israel’s new prime minister, ousting Benjamin Netanyahu and promising to bring change to a country mired in a multi-front war, riven by deep domestic divisions, isolated internationally and accused of committing genocide in Gaza. The former head of Israel’s military stitched together a broad coalition of uneasy allies united principally by the desire to unseat Netanyahu and his Jewish-supremacist partners. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T19:22:11+00:00"
+    },
+    {
+      "id": "81f34591f105105a7e29",
+      "title": "FCK-chef får rødt kort efter vildt VAR-drama i Horsens",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12993782#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-06T19:13:51+00:00"
+    },
+    {
       "id": "a4810f2e19057d3b9196",
       "title": "Gambian president wins third term in tight election",
       "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
@@ -94,7 +157,7 @@
     {
       "id": "d9d7ff00c41bd3a34bb3",
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
       "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -246,8 +309,8 @@
     },
     {
       "id": "c2314ae85674ae98cddf",
-      "title": "Sydney auction clearance rate remains on six-year low ahead of Reserve Bank meeting",
-      "summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data Get our daily political email , free app or daily news podcast For a second week running, Sydney’s auctions have recorded their worst results since the pandemic lockdowns, with the Reserve Bank expected to keep interest rates at 18-year highs on Tuesday. Australia’s housing downturn continued into December with more than half of properties auctioned in the week ending Sunday failing to sell, taking the national clearance rate to 44.4%, according to property data firm Cotality. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
+      "summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data Get our daily political email , free app or daily news podcast For a second week running, Sydney’s auctions have recorded their worst results since the Covid pandemic lockdowns, with the Reserve Bank expected to keep interest rates at 18-year highs on Tuesday. Australia’s housing downturn continued into December with more than half of properties auctioned in the week ending Sunday failing to sell, taking the national clearance rate to 44.4%, according to property data firm Cotality. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
       "source": "The Guardian World",
       "category": "International politik",
@@ -265,7 +328,7 @@
     {
       "id": "09d319bee7ebb24973ae",
       "title": "Velankanni faces a $10,000 bill to stay in Australia while studying. Are Labor’s visa changes an overcorrection?",
-      "summary": "Migration Institute chief says ‘increasingly harsh’ policies could go too far and deter too many migrants Get our breaking news email , free app or daily news podcast International students are warning the government will lose “genuine talent and research capabilities” in its campaign to curb migration, as experts say the suite of new rules could lead to an overcorrection. Velankanni Jesika Nadar, a biotechnology master’s student, is facing a bill of more than $10,000 to stay in Australia to complete her studies and work in her field. Continue reading...",
+      "summary": "Migration Institute chief says ‘increasingly harsh’ policies could go too far and deter too many migrants Get our breaking news email , free app or daily news podcast International students are warning the government will lose “genuine talent and research capabilities” in its campaign to curb migration, as experts say the new rules could lead to an overcorrection. Velankanni Jesika Nadar, a biotechnology master’s student, is facing a bill of more than $10,000 to stay in Australia to complete her studies and work in her field. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -405,15 +468,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-06T10:51:18+00:00"
-    },
-    {
-      "id": "bb4d5605ba5dc9904b1d",
-      "title": "British runner 'stable' after Colombia crash",
-      "summary": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
-      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T10:48:06+00:00"
     },
     {
       "id": "49bafcd74f2a11b823e4",
@@ -606,7 +660,7 @@
     },
     {
       "id": "6d47fb2250fb6ee20817",
-      "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+      "title": "Cheetah cubs born as part of zoo breeding programme",
       "summary": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo.",
       "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -4500,60 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-03T07:15:29+00:00"
-    },
-    {
-      "id": "c82053eef035586afca8",
-      "title": "The best science, tech and nature books of 2026",
-      "summary": "From the invention of chemistry to tech fascism and the complex life and legacy of Stephen Hawking – plus reasons to feel hopeful about climate change This has been a feast of a year for science books, and particularly for chemistry, which I often think of as the Cinderella among technical subjects. The centrepiece of my festive (periodic) table is The Age of Alchemy: How Early Innovators Shaped Modern Chemistry (Profile), which deservedly won the 2026 Royal Society Trivedi science book prize, the leading accolade of the genre. “No one person created chemistry,” science writer Kit Chapman declares in his delightfully addictive account, “and even if they had, it certainly wouldn’t have been some white European in a powdered wig.” Rather, its ingredients were bubbling away centuries before the Enlightenment, courtesy of alchemists, herbalists, mystics and conmen in places like the Indian subcontinent, the Americas and the Islamic world. Priests and hustlers would peddle solutions, literally, for polishing silverware, dyeing robes and gilding cheap coins. If you are in the business of diplomatic gifting, do order one for Robert F Kennedy Jr, the US health secretary who recently dismis",
-      "url": "https://www.theguardian.com/books/2026/dec/03/the-best-science-tech-and-nature-books-of-2026",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T07:00:44+00:00"
-    },
-    {
-      "id": "0db061eb8efa16989600",
-      "title": "Dansk svømmer scorer VM-finaleplads på yderste mandat",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-scorer-vm-finaleplads-paa-yderste-mandat",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T06:51:38+00:00"
-    },
-    {
-      "id": "7c904c900b514a80b27d",
-      "title": "How to get the Benefactor Dubsta in GTA 6",
-      "summary": "Randy won't even give you a phone call for this one. Rude.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T06:22:40+00:00"
-    },
-    {
-      "id": "a051502d0944da807e7e",
-      "title": "Major tree and hedgerow planting drive to begin",
-      "summary": "More than 6,000 trees will be planted as well as a kilometre of new hedgerow and an orchard.",
-      "url": "https://www.bbc.co.uk/news/articles/cmr4ge1zl6w3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T06:05:09+00:00"
-    },
-    {
-      "id": "7efa6428b02740ea8f0d",
-      "title": "Can Danish prison with Airbnb-style conjugal units offer blueprint for prison reform in England?",
-      "summary": "A far cry from prisons plagued by drones and drugs, jails like Storstrøm are inspiring initiatives such as ‘Scandi wings’ • Inside ‘the world’s most humane prison’ – podcast At first glance, the two-bedroom flat looks like any mid-range Airbnb. There is Ikea furniture in the living room and a framed print saying “peaceful mind, grateful heart” above the sofa; a double bedroom and another with a bunkbed. But the knives in the kitchen are all on wires, securely attached to the wall, and there are CCTV cameras watching every move of those inside. Welcome to the besøgslejligheder , one of three “guest apartments” at Storstrøm maximum-security jail in Denmark. They facilitate conjugal visits – an alien concept in countries such as the UK, but common in Scandinavia – part of a philosophy that aims to make prison life as similar as possible to the outside world. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/03/danish-prison-storstrom-blueprint-prison-reform-england",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T06:00:43+00:00"
-    },
-    {
-      "id": "2de6c7625d7f0d6f49f1",
-      "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
-      "summary": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-03T05:41:43+00:00"
     }
   ]
 }
