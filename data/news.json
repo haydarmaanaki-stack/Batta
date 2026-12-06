@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:54:33.965067+00:00",
+  "updated_at": "2026-12-06T23:52:46.341783+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,18 +56,45 @@
   ],
   "articles": [
     {
+      "id": "9be00a14927fddf9de3f",
+      "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
+      "summary": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-06T23:17:36+00:00"
+    },
+    {
+      "id": "f9c8c9fcfd16c2ca1497",
+      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+      "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an emergency ejection. A full investigation was still underway, according to the post. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T23:12:36+00:00"
+    },
+    {
       "id": "dd7698eb15b3566471d2",
-      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
       "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next step toward forming a new Israeli governing coalition, announcing that he has the votes needed to be sworn into office later this week.” “As we await the Knesset vote, any new government will require time and space to set its own direction for the future of Israel. American decision-makers should respect Israel’s democratic process and continue to help forge a path for deeper cooperation between the two allies.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-06T22:15:17+00:00"
+      "published": "2026-12-06T23:04:10+00:00"
+    },
+    {
+      "id": "456d0199a2a8b670e3d1",
+      "title": "Watch: What hurdles remain before a new Israeli government forms?",
+      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T22:51:59+00:00"
     },
     {
       "id": "a0c6843090948d23a1d6",
-      "title": "NSW resident isolating as possible first Ebola case in Australia",
-      "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast New South Wales health authorities say they are supporting a person who could have Ebola after recently returning from the Democratic Republic of the Congo, which has a current outbreak of the disease. NSW Health said the person reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”. Continue reading...",
+      "title": "NSW man isolating as possible first Ebola case in Australia",
+      "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast A New South Wales man with a possible Ebola infection has undergone testing at a biocontainment facility in Sydney after returning from the epicentre of a deadly outbreak. The man had recently returned from a work trip to the Democratic Republic of the Congo when he reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”, NSW Health said. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
       "source": "The Guardian World",
       "category": "International politik",
@@ -409,7 +436,7 @@
     {
       "id": "9d250f0c64fef8b3e114",
       "title": "Surfer dies in shark attack in eastern Australia",
-      "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+      "summary": "Police identified the surfer as 22-year-old Phillip Davies.",
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-03T09:36:43+00:00"
-    },
-    {
-      "id": "d465f05905b7a5e48a0d",
-      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-      "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-03T09:34:08+00:00"
-    },
-    {
-      "id": "1ad4ccc42bd8026c7d5d",
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T09:28:18+00:00"
-    },
-    {
-      "id": "9b9166cf6cbd34359258",
-      "title": "This tiny Italian village may hold the secrets to living to 100",
-      "summary": "A picturesque Sardinian village could be home to one of the longest-lived female populations on Earth. Researchers estimate that 13.8% of women in Bolotana who reach age 70 will live to 100, compared with just 3.6% in the United States. Extensive historical records provide strong evidence of the community’s exceptional longevity.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061056.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-03T09:07:30+00:00"
     }
   ]
 }
