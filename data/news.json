@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:56:10.099334+00:00",
+  "updated_at": "2026-12-06T13:05:54.829157+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 25,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "ac084a8ecbdc96f84c6c",
+      "title": "Fund af 1,3 kilo amfetamin fører til varetægtsfængsling",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fund-af-1-3-kilo-amfetamin-foerer-til-varetaegtsfaengsling",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-06T12:47:25+00:00"
+    },
+    {
+      "id": "816ac2542683da9b7b36",
+      "title": "One in five cancers may share the same hidden weakness",
+      "summary": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth. Removing the protein reversed these harmful effects in animal models. The discovery could open the door to new treatments for multiple types of cancer.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-06T12:31:54+00:00"
+    },
+    {
+      "id": "a3442e871461726fdd00",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T12:17:02+00:00"
+    },
+    {
+      "id": "5211b32952c28a8174f8",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-06T12:15:42+00:00"
+    },
+    {
+      "id": "a77bafeba14f6b47ce63",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T12:09:52+00:00"
+    },
+    {
       "id": "531fad452c9b3086430e",
       "title": "3,2 milliarder i kontanter vurderes som værdiløse",
       "summary": "",
@@ -93,7 +138,7 @@
     },
     {
       "id": "7a7379929327855ba4ea",
-      "title": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
+      "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
       "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders have met to consider a proposed coalition with the prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to shore up political alliances before a Sunday deadline to form a coalition government. Eisenkot, whose Yashar party was endorsed by a majority of 67 lawmakers, is trying to woo both Arab and Orthodox Jewish parties into an unlikely coalition united by their desire to unseat Netanyahu, who since the election in October has been caretaker prime minister. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
       "source": "The Guardian World",
@@ -112,7 +157,7 @@
     {
       "id": "49bafcd74f2a11b823e4",
       "title": "UK business secretary rejects calls for new law to regulate AI",
-      "summary": "Jonathan Reynolds says move would put British access to cutting edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing. Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British access to cutting edge technology being developed abroad at risk. Continue reading...",
+      "summary": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing. Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British access to cutting-edge technology being developed abroad at risk. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -182,15 +227,6 @@
       "published": "2026-12-06T09:13:27+00:00"
     },
     {
-      "id": "a3442e871461726fdd00",
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T09:08:08+00:00"
-    },
-    {
       "id": "946189aeb8910b44afcc",
       "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
       "summary": "Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’ A long-forgotten 18th-century palace in Madrid whose walls once heaved with works by Francisco de Goya , and whose elegant salons fizzed with the ideas, debates and passions of the Spanish Enlightenment , has opened to the public for the first time after being painstakingly reclaimed from ruin. The neoclassical Palacio del Capricho, which was completed in 1798 and now sits in a quiet north-eastern suburb not far from Barajas airport, was the summer residence of the Duke and Duchess of Osuna. Continue reading...",
@@ -245,6 +281,15 @@
       "published": "2026-12-06T08:00:50+00:00"
     },
     {
+      "id": "6e495723510da6fa8c0c",
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "summary": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-06T07:34:35+00:00"
+    },
+    {
       "id": "3649ba812c44ce682816",
       "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
       "summary": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast A local surfer has been identified as the young man killed in a shark attack in front of onlookers at an isolated New South Wales beach. Partial human remains and a broken board were earlier found in the search for Phillip Davies, a 22-year-old surfer who went missing from Handkerchief beach on Sunday morning. Continue reading...",
@@ -261,6 +306,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-06T07:00:49+00:00"
+    },
+    {
+      "id": "b2e3071b2eafca814314",
+      "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+      "summary": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-06T06:39:56+00:00"
     },
     {
       "id": "4d1b13d4710dfd9157aa",
@@ -319,7 +373,7 @@
     {
       "id": "aedcb89c0ee25b571a5f",
       "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
-      "summary": "In a tiny village in Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhere Auchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy. Its estimated population is 635, and it has its own primary school. Though a recently closed chemical works – which may be turned into a weapons factory – sits a little more than three miles away and the village nudges a clump of industrial-scale batteries near local wind turbines, Auchtertool is surrounded by the kind of rolling fields where people walk their dogs and while away summer evenings. There are nearby woods and copses, along with the small Camilla Loch; sight unseen, you would never know you were half an hour’s drive from Edinburgh. Now, however, this once-quiet place is suddenly full of angry noise. The Scottish company Intelligent Land Investments ( ILI ) has plans for a datacentre – covering 40 football pitches – that will, to quote a recent BBC story , “run round-the-clock to support artificial intelligence”. Running at full capacity, it will consume every year the same amount of electricity as 1.6m typical h",
+      "summary": "In a tiny village in Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhere Auchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy. Its estimated population is 635, and it has its own primary school. Though a recently closed chemical works – which may be turned into a weapons factory – sits a little more than three miles away and the village nudges a clump of industrial-scale batteries near local wind turbines, Auchtertool is surrounded by the kind of rolling fields where people walk their dogs and while away summer evenings. There are nearby woods and copses, along with the small Camilla Loch; sight unseen, you would never know you were half an hour’s drive from Edinburgh. Now, however, this once-quiet place is suddenly full of angry noise. The Scottish company Intelligent Land Investments ( ILI ) has plans for a datacentre – the size of 40 football pitches – that will, to quote a recent BBC story , “run round-the-clock to support artificial intelligence”. Running at full capacity, it will consume every year the same amount of electricity as 1.6m typica",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -425,6 +479,24 @@
       "published": "2026-12-06T00:14:51+00:00"
     },
     {
+      "id": "bc5772aea59960caca20",
+      "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
+      "summary": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these abnormalities earlier, potentially preventing heart attacks, strokes, and other serious health problems.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-05T23:50:41+00:00"
+    },
+    {
+      "id": "25d54f152841e737329b",
+      "title": "Scientists discover a hidden world of microbial activity on your skin",
+      "summary": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The breakthrough could reshape our understanding of skin health and lead to more targeted treatments for acne, eczema, and psoriasis.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-05T23:42:20+00:00"
+    },
+    {
       "id": "05e9b670ee7a44ab2bc0",
       "title": "The Pakistani dramas winning fans in India – despite the divide",
       "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
@@ -443,6 +515,24 @@
       "published": "2026-12-05T22:59:01+00:00"
     },
     {
+      "id": "cd044b58a4a1210a099b",
+      "title": "Popular dairy alternatives could leave you short on four essential nutrients",
+      "summary": "Swapping dairy products for plant-based alternatives may come with an overlooked nutritional cost. Researchers from the University of Surrey and Queen’s University Belfast found that even partially replacing milk, yogurt, and cheese with plant-based alternatives could significantly reduce intake of four essential nutrients: iodine, calcium, riboflavin, and vitamin B12.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-05T22:58:13+00:00"
+    },
+    {
+      "id": "ded73d0ba08fe5df8456",
+      "title": "MIT scientists reveal the hidden death toll of America’s data centers",
+      "summary": "MIT researchers estimate that air pollution driven by data center electricity demand contributed to 650 premature deaths across the United States in 2023 alone. Surprisingly, communities hundreds of miles from major data center hubs may face some of the greatest health risks.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-05T22:38:35+00:00"
+    },
+    {
       "id": "b957c5cd42e58a3e0c5c",
       "title": "US military executes Fort Hood attacker by firing squad",
       "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
@@ -450,6 +540,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-05T21:48:29+00:00"
+    },
+    {
+      "id": "5e4acc60ea58a5d81482",
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work together to trigger this remarkable transformation.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-05T21:29:51+00:00"
     },
     {
       "id": "f8052b0f59fc9f0c45d1",
@@ -477,6 +576,15 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-05T20:56:26+00:00"
+    },
+    {
+      "id": "f6c4f165d3a5a609d6ad",
+      "title": "People who live to 100 share a surprising gut bacteria trait",
+      "summary": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing toward a promising new strategy for healthier aging.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-05T20:51:29+00:00"
     },
     {
       "id": "9d197a8f4f79511d2777",
@@ -4446,114 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-03T00:15:42+00:00"
-    },
-    {
-      "id": "e8e679ef89a883b32474",
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T00:08:05+00:00"
-    },
-    {
-      "id": "b8951c73b24af3643890",
-      "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
-      "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power list – becoming the first artist to top the list in consecutive years. Mahama, whose work often uses found materials including textile remnants, became the first African person to top the annual ranking of people who have shaped the art world last year. Continue reading...",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T00:01:35+00:00"
-    },
-    {
-      "id": "785c3551bed2cdc32bd7",
-      "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
-      "summary": "Orchestra member killed hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone damaged the German embassy in Kyiv and the Ukrainian National Opera building, killing a member of the orchestra, hours after Moscow again called on western diplomats to evacuate the city. The Ukrainian National Opera ⁠suspended ⁠the ​troupe’s activities after the strike, which came during a wave of Russian attacks on locations across the Ukrainian capital and the neighbouring region that killed at least eight people and injured 34. Six people were killed in a strike on a bus station in the eastern city of Kharkiv earlier on Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T23:48:51+00:00"
-    },
-    {
-      "id": "3b355d446a3a1bc5ca42",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T23:41:16+00:00"
-    },
-    {
-      "id": "00cc098c19f8858db153",
-      "title": "What video is real and what's fake from California storm?",
-      "summary": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
-      "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-02T23:24:12+00:00"
-    },
-    {
-      "id": "ac44013212b38bf34470",
-      "title": "What footage is real and what's fake from the California floods?",
-      "summary": "AI-generated footage has been circulating online as parts of California experience heavy rain and flooding.",
-      "url": "https://www.bbc.co.uk/news/videos/c63rg757lgpxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-02T23:02:26+00:00"
-    },
-    {
-      "id": "98d2eabf3e2a1a9e5fc7",
-      "title": "Syrian ex-general accused over chemical weapons use held in France",
-      "summary": "Bassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say Syrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from Lebanon, French anti-terror prosecutors said. Al-Hassan was arrested in Beirut on 18 November after an international arrest warrant was issued by France and circulated by Interpol. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T22:56:58+00:00"
-    },
-    {
-      "id": "2c4798977be8ff9d6324",
-      "title": "Domstol i USA tillader alligevel henrettelse af manden bag Fort Hood-massakren",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/domstol-i-usa-tillader-alligevel-henrettelse-af-manden-bag-fort-hood-massakren",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-02T22:50:43+00:00"
-    },
-    {
-      "id": "17e941c30c6145208730",
-      "title": "Ministers announce CCTV camera trial in nurseries in England",
-      "summary": "Exclusive: Pilot surveillance scheme comes as early years sector has been under scrutiny over child safety Ministers have announced a trial of CCTV cameras in nurseries in England after a series of high-profile abuse scandals. The pilot will see video surveillance in up to 90 early years settings after an expert review found compelling evidence they made nurseries safer. Continue reading...",
-      "url": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T22:30:33+00:00"
-    },
-    {
-      "id": "148606bb3b4ddb33cefc",
-      "title": "Pedro Sánchez denies role in alleged plot targeting corruption investigations",
-      "summary": "Outgoing PM says accusations ‘absolutely false’ after Spanish police ask judge to open investigation into him Pedro Sánchez has denied claims he was involved in an alleged plot to sabotage investigations into government corruption after Spanish police asked a national court judge to open an investigation into him. The Guardia Civil’s report claims Sánchez, the outgoing prime minister of Spain, had a “relevant role and responsibility” in the alleged plot by a suspected criminal network that sought compromising material on judges, prosecutors and police to “erode” their credibility. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/02/pedro-sanchez-denies-role-in-alleged-plot-targeting-corruption-investigations",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T22:17:33+00:00"
-    },
-    {
-      "id": "358e98d3447f0a590e90",
-      "title": "Our 24 favorite Michael Caine performances",
-      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
-      "url": "https://arstechnica.com/culture/2026/12/our-24-favorite-michael-caine-performances/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T21:59:12+00:00"
-    },
-    {
-      "id": "56360953246feceec218",
-      "title": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season",
-      "summary": "Whether they're for you or someone you love, these gifts are going to be a hit with gamers.",
-      "url": "https://www.pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T21:50:56+00:00"
     }
   ]
 }
