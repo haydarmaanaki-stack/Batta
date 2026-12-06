@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:51:14.819915+00:00",
+  "updated_at": "2026-12-06T01:19:55.147920+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,45 @@
   ],
   "articles": [
     {
+      "id": "856d54ac13081c20a3f7",
+      "title": "Five celestial events to look out for this winter",
+      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-06T00:49:54+00:00"
+    },
+    {
+      "id": "854ff28b59ce9c279318",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-06T00:37:46+00:00"
+    },
+    {
+      "id": "4313aadce91744b19aa9",
+      "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+      "summary": "That's 138 times he did not know something and 122 he did not recall.",
+      "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-06T00:14:51+00:00"
+    },
+    {
+      "id": "3649ba812c44ce682816",
+      "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+      "summary": "Police say man in his 20s missing after shark attack at Handkerchief beach, south of Narooma, on Sunday morning Police say they have found human remains and part of a surfboard belonging to a missing man who was reportedly attacked by a shark at a beach near Narooma on the New South Wales south coast Authorities have closed beaches between Dalmeny and Bermagui amid the large-scale search and rescue operation, involving a rescue helicopter, inflatable rescue boats and jet skis. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-05T23:41:30+00:00"
+    },
+    {
       "id": "5a62d15f667988d99117",
       "title": "British businessman released after 18 years’ imprisonment in Dubai",
-      "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was convicted in 2011 along with three others of defrauding Dubai Islamic Bank (DIB). Continue reading...",
+      "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was convicted in 2011 along with three others, including his business partner Charles Ridley, of defrauding Dubai Islamic Bank (DIB). Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
       "source": "The Guardian World",
       "category": "International politik",
@@ -147,7 +183,7 @@
     },
     {
       "id": "2e96244ecf15393b5307",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-02T17:24:44+00:00"
-    },
-    {
-      "id": "efc919c3af77a28aeaf2",
-      "title": "Hit songwriter Kamille to represent UK at Eurovision 2027",
-      "summary": "The musician has previously written number one hits for Little Mix, Clean Bandit, and Jess Glynne.",
-      "url": "https://www.bbc.co.uk/news/articles/crgqxzjyvlq7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T17:23:59+00:00"
-    },
-    {
-      "id": "91af33cd0acb3b250416",
-      "title": "If you can read this text, you aren’t an AI",
-      "summary": "A team has developed a font that makes it harder for AI to scrape your text.",
-      "url": "https://www.pcgamer.com/hardware/if-you-can-read-this-text-you-arent-an-ai/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T17:22:11+00:00"
-    },
-    {
-      "id": "140b49210fd9ddc70e14",
-      "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-      "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
-      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T17:17:36+00:00"
-    },
-    {
-      "id": "a6780da2faf5b92b08fa",
-      "title": "Stigning i antallet med covid-19 eller influenza",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/stigning-i-antallet-med-covid-19-eller-influenza",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T17:16:57+00:00"
     }
   ]
 }
