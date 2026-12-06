@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:05:05.473212+00:00",
+  "updated_at": "2026-12-06T07:20:11.822183+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 24,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "f13c5dc16af0079124e2",
+      "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+      "summary": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a recent judgment by the world’s highest court that found the south-east Asia country guilty of genocide, a human rights campaigner has warned. The former ambassador is on trial over trespassing charges for refusing to leave a London diplomatic residence in 2021. He was locked out of the embassy for declaring his loyalty to the deposed civilian leader Aung San Suu Kyi as Myanmar’s military seized power, triggering mass protests that spiralled into a civil war. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T07:00:49+00:00"
+    },
+    {
+      "id": "266126b3a9b22852fdb8",
+      "title": "Man arrested as crowds begin to gather at Sydney’s Bondi beach to honour victims of terror attack",
+      "summary": "Large police presence in area ahead of event expected to draw about 15,000 people Get our breaking news email , free app or daily news podcast Jewish community members are beginning to gather at Sydney’s Bondi beach where there is a major security and police presence to remember the victims of a terror attack last December. About 15,000 people were expected to gather at Bondi Beach Park on Sunday evening for the Chabad of Bondi’s event, titled “We Are One – From Darkness to Light”. The event was touted as an opportunity to remember those lives lost, and find a way through collective grief to a celebration of Jewish identity. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T06:40:36+00:00"
+    },
+    {
+      "id": "4d1b13d4710dfd9157aa",
+      "title": "Digital svindel får selskaber til at tilbyde ny forsikring",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/digital-svindel-faar-selskaber-til-tilbyde-ny-forsikring",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-06T06:35:56+00:00"
+    },
+    {
+      "id": "37a3320625c1a7b1ff0c",
+      "title": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
+      "summary": "South Australia endured temperatures as high as 46C on Sunday ahead of an expected cool change Get our breaking news email , free app or daily news podcast Australia’s south-east is facing heightened bushfire risk as high winds combine with scorching temperatures ahead of a cool change expected to bring relief to heatwave-affected areas. On Sunday, the Bureau of Meteorology forecast heatwaves to intensify in Australia’s north and west, with extreme heat expected across the Pilbara and in Queensland’s north on Tuesday and Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T06:33:20+00:00"
+    },
+    {
+      "id": "12de917f64e1ef17bde7",
+      "title": "Rare butterfly's future 'can't be taken for granted'",
+      "summary": "Experts warn the survival of Britain's swallowtail butterfly is under threat.",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-06T06:30:24+00:00"
+    },
+    {
+      "id": "6d47fb2250fb6ee20817",
+      "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+      "summary": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo.",
+      "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-06T06:29:25+00:00"
+    },
+    {
+      "id": "21498ff22f6a0260d113",
+      "title": "'An extraordinary year' for UK weather",
+      "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
+      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-06T06:25:01+00:00"
+    },
+    {
+      "id": "6190db6f0ad156db0034",
+      "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
+      "summary": "Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’ More than 1.5m Facebook and Instagram accounts used by under-16s have been removed over the past year, Meta says, as investigations into the social media sites by the online safety watchdog continue for potential non-compliance. The fresh data comes as the social media ban for young people nears its first anniversary with the global tech company revealing it had doubled the number of account removals in the five months since its last update. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T06:00:48+00:00"
+    },
+    {
+      "id": "dc1eeeabc622d3ffcfda",
+      "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
+      "summary": "Foreign secretary urged to bring in general ban on financing of settlements instead of sanctions on individual entities The UK’s flagship plans to deter Israeli settlement expansion in the West Bank will not have the intended impact and need to be redrafted, pro-Palestinian sanctions experts have told the foreign secretary. Ed Miliband announced the groundbreaking sanctions on unlawful settlements in September when he said the UK government accepted a 2024 international court of justice ruling that the Israel occupation of Palestine was unlawful. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T06:00:46+00:00"
+    },
+    {
       "id": "22b7fc955d10b0c99204",
       "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
       "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said. The Kremlin was poised to fight through the winter while Ukraine ⁠holds its ground, ⁠John Ratcliffe said, but Putin might be forced to the negotiating ⁠table as more Russians see Ukraine’s longer-range strikes hitting targets in Moscow and St Petersburg. Continue reading...",
@@ -99,6 +180,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-06T03:04:45+00:00"
+    },
+    {
+      "id": "50fb741a5f0be0586b4a",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T02:39:16+00:00"
     },
     {
       "id": "26b5aaa6329a3b4b9c56",
@@ -4464,96 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-02T19:21:36+00:00"
-    },
-    {
-      "id": "94a083164b73ae21e99d",
-      "title": "Bluebottle forecasting app takes the sting out of trips to the beach",
-      "summary": "Many Australian beachgoers have felt the pain inflicted by the iridescent blue siphonophore. A new tool is helping swimmers avoid the scourge Get our breaking news email , free app or daily news podcast Beachgoers have long been able to monitor conditions at their favoured splashing grounds. Water quality, wind speed, swell: there’s an app for that. Now, researchers have built another platform to help swimmers predict the painful scourge that is the bluebottle. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/bluebottle-watch-app-helping-swimmers-jellyfish-stingers",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T19:18:29+00:00"
-    },
-    {
-      "id": "474940852f5c69aca18a",
-      "title": "Chanel’s love letter to Italy delivers colour, movement – and joy",
-      "summary": "Matthieu Blazy’s playful tribute to Roman culture features farfalle -shaped tweed and cherubic putti frolicking on Italian silks To a soundtrack of high heels click-clacking across a cobbled piazza, Chanel’s show in Rome opened with a voluptuous model in 1950s flicked eyeliner sashaying the catwalk in a bombshell black dress. It was as if Anita Ekberg had walked straight out of the Trevi fountain in Fellini’s La Dolce Vita and on to the catwalk. For this “love letter to Italy”, staged in the marble halls of the Palazzo Farnese, Chanel turned on the charm with playful winks to Roman culture: there was boucle tweed woven in the butterfly shape of farfalle pasta, Sophia Loren cat’s eye sunglasses and cherubic putti frolicking on Italian silks. Chanel is in a happy place. In the two years since Matthieu Blazy took over the house, he has made it stand for joy. On stage at the Royal Albert Hall earlier this week to collect the top prize at the Fashion awards, where he was named designer of the year for his electrifying revival of the house, Blazy hit the familiar beats of his joy-first approach, describing himself as “the happiest man in the room”. His clothes sing with colour and moveme",
-      "url": "https://www.theguardian.com/fashion/2026/dec/02/chanels-love-letter-to-italy-delivers-colour-movement-and-joy",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T19:10:08+00:00"
-    },
-    {
-      "id": "58fe92f2dd84419f17b5",
-      "title": "Twitch CEO Dan Clancy is stepping down",
-      "summary": "The executive says he will keep streaming on the site while exploring issues related to \"the role technology plays in our society and how people connect.\"",
-      "url": "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T19:02:09+00:00"
-    },
-    {
-      "id": "543f6d528e0617ff134c",
-      "title": "Spain’s far-right Vox faces business lobby pushback over mass deportation plans",
-      "summary": "Main business association chief says immigration is good and ‘orderly regularisation’ vital to ease labour shortages Spain’s far-right Vox party is facing growing pushback over its plans for mass deportations as the head of the country’s business lobby defended immigration as a force for good and said “orderly regularisation” was vital to the labour market. The anti-immigration Vox, which is likely to enter a coalition government with the conservative People’s party (PP) after a breakthrough performance in Sunday’s election, campaigned hard for the mass expulsions of undocumented people as well as some legal residents who depend on social assistance or who are deemed to be “seeking to impose customs, habits or cultures foreign to our way of life”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/02/spain-vox-pushback-business-lobby-mass-deportation-plans",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T19:01:20+00:00"
-    },
-    {
-      "id": "3879a3ac3f9d3b80bc52",
-      "title": "Australian outback land to become vast wildlife sanctuary after UK-based family’s donation",
-      "summary": "Nonprofit buys Wooleen Station after biggest sum of money given by UK philanthropy for Australian conservation An area of Australian outback larger than Rome is to become a sanctuary for endangered wildlife after a multimillion dollar donation by a UK-based family. Wooleen Station, a nature-rich expanse of 1,289 sq km (498 sq miles) of red sand, rocks, seasonal wetlands and arid grassland in the Murchison bioregion of Western Australia, has been bought by Australian Wildlife Conservancy (AWC) thanks to the biggest ever sum of money given by UK philanthropy towards Australian conservation. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/02/australian-outback-wooleen-station-wildlife-sanctuary-donation",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T19:00:28+00:00"
-    },
-    {
-      "id": "fd693983e96cdd183f62",
-      "title": "Brit Awards spotlights next big stars with Critics' Choice nominees",
-      "summary": "Three artists have been shortlisted for the award which showcases up-and-coming talent.",
-      "url": "https://www.bbc.co.uk/news/articles/cvde164y7ypjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T18:51:26+00:00"
-    },
-    {
-      "id": "f42e8362152d31f51fe7",
-      "title": "TV 2 får tilladelse til at anke dom om plejehjemsdokumentar",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/tv-2-faar-tilladelse-til-anke-dom-om-plejehjemsdokumentar",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T18:50:21+00:00"
-    },
-    {
-      "id": "594248838cbbe2c3a98f",
-      "title": "700 kunder uden strøm i Nordjylland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/700-kunder-uden-stroem-i-nordjylland",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T18:19:26+00:00"
-    },
-    {
-      "id": "5e05021f478c51856a13",
-      "title": "BBC to launch review of its coverage of Israel-Palestine conflict",
-      "summary": "Corporation says ‘independent’ and ‘thorough’ scrutiny will be applied to its reporting on Israel, Gaza, West Bank and southern Lebanon The BBC board has announced an “independent, impartial, transparent, thorough and balanced” review of the broadcaster’s handling of the Israel-Palestine conflict, as the broadcaster continues to face claims of bias over its coverage. The review, which is the fourth in a series commissioned by the board, will examine content across BBC news and current affairs, as well as programming from the BBC World Service, on the conflict in Israel, Gaza, the occupied West Bank and southern Lebanon. Continue reading...",
-      "url": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T18:06:56+00:00"
-    },
-    {
-      "id": "1726c8561cb8bd9f3e41",
-      "title": "Efter 100 år lukker og slukker nordjysk avis",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/efter-100-aar-lukker-og-slukker-nordjysk-avis",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T18:04:03+00:00"
     }
   ]
 }
