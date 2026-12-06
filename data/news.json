@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:58:45.667668+00:00",
+  "updated_at": "2026-12-06T11:56:10.099334+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 24,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "531fad452c9b3086430e",
+      "title": "3,2 milliarder i kontanter vurderes som værdiløse",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/3-2-milliarder-i-kontanter-vurderes-som-vaerdiloese",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-06T11:40:32+00:00"
+    },
+    {
+      "id": "48e1c8e39b30d40fc267",
+      "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+      "summary": "\"You can actually call yourself on the phone. It’s very weird.\"",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-06T11:39:09+00:00"
+    },
+    {
+      "id": "266126b3a9b22852fdb8",
+      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+      "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T11:01:20+00:00"
+    },
+    {
+      "id": "6437d5e7aca8f3384da9",
+      "title": "Mand truet med kniv i pirattaxa efter julefrokost",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-truet-med-kniv-i-pirattaxa-efter-julefrokost",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-06T10:56:54+00:00"
+    },
+    {
       "id": "7a7379929327855ba4ea",
       "title": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
       "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders have met to consider a proposed coalition with the prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to shore up political alliances before a Sunday deadline to form a coalition government. Eisenkot, whose Yashar party was endorsed by a majority of 67 lawmakers, is trying to woo both Arab and Orthodox Jewish parties into an unlikely coalition united by their desire to unseat Netanyahu, who since the election in October has been caretaker prime minister. Continue reading...",
@@ -67,7 +103,7 @@
     {
       "id": "01e7f5ae70206ba27de9",
       "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
       "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -128,15 +164,6 @@
       "published": "2026-12-06T09:43:22+00:00"
     },
     {
-      "id": "266126b3a9b22852fdb8",
-      "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
-      "summary": "Thousands attend event, including prime minister, New South Wales premier and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T09:33:29+00:00"
-    },
-    {
       "id": "f7496f01394a892e6d84",
       "title": "Mand dræbt i hajangreb i Australien",
       "summary": "",
@@ -157,7 +184,7 @@
     {
       "id": "a3442e871461726fdd00",
       "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
       "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -171,6 +198,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-06T09:00:50+00:00"
+    },
+    {
+      "id": "cc96f4e0924db41373b6",
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T08:58:29+00:00"
     },
     {
       "id": "5a62d15f667988d99117",
@@ -283,7 +319,7 @@
     {
       "id": "aedcb89c0ee25b571a5f",
       "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
-      "summary": "In a tiny village near Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhere Auchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy. Its estimated population is 635, and it has its own primary school. Though a recently closed chemical works – which may be turned into a weapons factory – sits a little more than three miles away and the village nudges a clump of industrial-scale batteries near local wind turbines, Auchtertool is surrounded by the kind of rolling fields where people walk their dogs and while away summer evenings. There are nearby woods and copses, along with the small Camilla Loch; sight unseen, you would never know you were half an hour’s drive from Edinburgh. Now, however, this once-quiet place is suddenly full of angry noise. The Scottish company Intelligent Land Investments ( ILI ) has plans for a datacentre – covering 40 football pitches – that will, to quote a recent BBC story , “run round-the-clock to support artificial intelligence”. Running at full capacity, it will consume every year the same amount of electricity as 1.6m typical",
+      "summary": "In a tiny village in Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhere Auchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy. Its estimated population is 635, and it has its own primary school. Though a recently closed chemical works – which may be turned into a weapons factory – sits a little more than three miles away and the village nudges a clump of industrial-scale batteries near local wind turbines, Auchtertool is surrounded by the kind of rolling fields where people walk their dogs and while away summer evenings. There are nearby woods and copses, along with the small Camilla Loch; sight unseen, you would never know you were half an hour’s drive from Edinburgh. Now, however, this once-quiet place is suddenly full of angry noise. The Scottish company Intelligent Land Investments ( ILI ) has plans for a datacentre – covering 40 football pitches – that will, to quote a recent BBC story , “run round-the-clock to support artificial intelligence”. Running at full capacity, it will consume every year the same amount of electricity as 1.6m typical h",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4518,42 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T21:50:56+00:00"
-    },
-    {
-      "id": "8f47249cbefc4a269df4",
-      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-      "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
-      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T21:41:40+00:00"
-    },
-    {
-      "id": "3b43184c4232e2eb52e4",
-      "title": "Aalborg sikrer sig akkurat vigtig Champions League-sejr i vikartræners debut",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12964119#liveblog-embed",
-      "source": "DR",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T21:38:23+00:00"
-    },
-    {
-      "id": "e3d0afd4f4619a89346d",
-      "title": "Thomas Frank stadig uden Premier League-sejr efter absurd kollaps",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12964064#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T21:31:18+00:00"
-    },
-    {
-      "id": "6b20fa41b07dfdcee7ea",
-      "title": "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'",
-      "summary": "The former Rockstar head writer is developing his own satirical open world adventure.",
-      "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T21:13:12+00:00"
     }
   ]
 }
