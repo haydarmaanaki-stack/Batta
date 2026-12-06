@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:00:09.316604+00:00",
+  "updated_at": "2026-12-06T20:56:28.085745+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -57,12 +57,39 @@
   "articles": [
     {
       "id": "dd7698eb15b3566471d2",
-      "title": "Israel’s Eisenkot announces formation of new government, ousting Netanyahu – latest updates",
-      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister In a succinct post on X announcing his breakthrough, Gadi Eisenkot wrote: “I did it.” Eisenkot had also sought support from United Torah Judaism (UTJ), which won seven seats in the election, but a major sticking point in the negotiations has been the party’s demand for legislation exempting ultra-Orthodox, or Haredi, men from compulsory military service. Any such law would face scrutiny from Israel’s supreme court, which struck down a previous exemption in 2024. Continue reading...",
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Speaking shortly after announcing that he had told president Isaac Herzog of his success in forming a government, Gadi Eisenkot addressed the IDF’s conscription laws, stating that forming a broad unity government capable of passing a non-compromised conscription law was not an option. “I can look you in the eye and say with certainty that such a government is not possible. Time and again, that possibility was rejected out of hand. I was not the one who rejected it. Anyone who tells you otherwise is knowingly lying,” he said. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-06T19:54:52+00:00"
+      "published": "2026-12-06T20:38:27+00:00"
+    },
+    {
+      "id": "4967c5808e500dd770cc",
+      "title": "FCK-cheftræner kalder sit røde kort 'utilgiveligt' og kritiserer dommerpræstationen",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12994266#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-06T20:36:02+00:00"
+    },
+    {
+      "id": "266126b3a9b22852fdb8",
+      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+      "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T20:33:49+00:00"
+    },
+    {
+      "id": "8f95b2154870f8e5a31f",
+      "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+      "summary": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in Washington The Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has both captivated and frustrated successive US administrations and increasingly turned American public opinion against Israel. Netanyahu’s exit, if it comes, will give Eisenkot an opportunity to distance Israel from the ex-prime minister’s toxic legacy, but the damage done to US support for Israel, once a bedrock of US foreign policy, will leave him with an uphill battle. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T20:20:17+00:00"
     },
     {
       "id": "68cac2c63ecd60d74d18",
@@ -103,7 +130,7 @@
     {
       "id": "a2da2b667e294e6826fd",
       "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
-      "summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot is set to become Israel’s new prime minister, ousting Benjamin Netanyahu and promising to bring change to a country mired in a multi-front war, riven by deep domestic divisions, isolated internationally and accused of committing genocide in Gaza. The former head of Israel’s military stitched together a broad coalition of uneasy allies united principally by the desire to unseat Netanyahu and his Jewish-supremacist partners. Continue reading...",
+      "summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot announced late on Sunday that he has formed an “emergency government” to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week. If it passes, the former head of Israel’s military will become its 15th prime minister, taking leadership of a country mired in a multi-front war, riven by deep domestic divisions, isolated internationally and accused of committing genocide in Gaza. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
       "source": "The Guardian World",
       "category": "International politik",
@@ -443,15 +470,6 @@
       "published": "2026-12-06T11:39:09+00:00"
     },
     {
-      "id": "266126b3a9b22852fdb8",
-      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-      "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T11:01:20+00:00"
-    },
-    {
       "id": "6437d5e7aca8f3384da9",
       "title": "Mand truet med kniv i pirattaxa efter julefrokost",
       "summary": "",
@@ -517,7 +535,7 @@
     {
       "id": "88f34cbd7017dae08f59",
       "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-      "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Former Australian Army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
+      "summary": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Former Australian army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T07:50:22+00:00"
-    },
-    {
-      "id": "41ea3c39671b54c0224e",
-      "title": "ABC ombudsman to investigate Victorian election night coverage after Greens leader makes complaint",
-      "summary": "David Shoebridge claimed public broadcaster showed ‘clear bias’ in Saturday night coverage Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The ABC’s ombudsman will investigate the broadcaster’s Saturday night coverage of the Victorian election after receiving a complaint from the federal Greens leader, David Shoebridge, over alleged bias. On Saturday evening, the ABC did not cover the speech by the Victorian Greens leader, Ellen Sandell, despite the party now becoming the state’s opposition . All other party leaders’ election night speeches were played in full. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/abc-ombudsman-to-investigate-victorian-election-night-coverage-greens-complaint",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T07:17:04+00:00"
-    },
-    {
-      "id": "b1ba4eeb3d33a6148022",
-      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-      "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
-      "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T07:15:29+00:00"
     }
   ]
 }
