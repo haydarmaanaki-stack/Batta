@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:59:23.689920+00:00",
+  "updated_at": "2026-12-06T10:58:45.667668+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "7a7379929327855ba4ea",
+      "title": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
+      "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders have met to consider a proposed coalition with the prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to shore up political alliances before a Sunday deadline to form a coalition government. Eisenkot, whose Yashar party was endorsed by a majority of 67 lawmakers, is trying to woo both Arab and Orthodox Jewish parties into an unlikely coalition united by their desire to unseat Netanyahu, who since the election in October has been caretaker prime minister. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T10:53:08+00:00"
+    },
+    {
+      "id": "01e7f5ae70206ba27de9",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T10:51:18+00:00"
+    },
+    {
+      "id": "49bafcd74f2a11b823e4",
+      "title": "UK business secretary rejects calls for new law to regulate AI",
+      "summary": "Jonathan Reynolds says move would put British access to cutting edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing. Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British access to cutting edge technology being developed abroad at risk. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-06T10:28:41+00:00"
+    },
+    {
+      "id": "f9b95ca91ed5c70dfc5d",
+      "title": "København ser ud til at blive en gågade rigere",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/koebenhavn-ser-ud-til-blive-en-gaagade-rigere",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-06T10:19:45+00:00"
+    },
+    {
+      "id": "854ff28b59ce9c279318",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-06T10:17:43+00:00"
+    },
+    {
+      "id": "32feb1bea37d4e7410c6",
+      "title": "JTX Sprint-9 Pro review: a powerful, easy-to-use treadmill – with punishing programmes",
+      "summary": "What this running machine lacks in entertainment and touchscreens, it makes up for in power • The best treadmills for your home JTX has long offered reasonably priced home fitness equipment that combines features from its commercial kit with designs better suited to home gyms and living rooms. The Sprint-9 Pro sits at the very top of the company’s domestic treadmill range. It shares many of the features of its Club-Pro commercial treadmill , but reduces some of the bulk with a narrower belt and lighter frame, which also help keep costs down. The DC motor offers the same 4-horsepower (hp) max output as the Club-Pro’s AC unit, but is quieter and lighter – although not designed to handle continuous 10-16-hour daily operation like a commercial model. Continue reading...",
+      "url": "https://www.theguardian.com/thefilter/2026/dec/06/jtx-sprint-9-pro-treadmill-review",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-06T10:00:52+00:00"
+    },
+    {
       "id": "856d54ac13081c20a3f7",
       "title": "Five celestial events to look out for this winter",
       "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
@@ -76,7 +130,7 @@
     {
       "id": "266126b3a9b22852fdb8",
       "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
-      "summary": "Thousands attend event, including prime minister, New South Wales premier and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast Australia’s prime minister, Anthony Albanese, has told a crowd at Sydney’s Bondi beach “you do not stand alone” as thousands turned out to honour the victims of last year’s terror attack. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event organised by the Chabad of Bondi centre, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
+      "summary": "Thousands attend event, including prime minister, New South Wales premier and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -99,15 +153,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-06T09:13:27+00:00"
-    },
-    {
-      "id": "01e7f5ae70206ba27de9",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T09:12:23+00:00"
     },
     {
       "id": "a3442e871461726fdd00",
@@ -326,13 +371,13 @@
       "published": "2026-12-06T01:39:25+00:00"
     },
     {
-      "id": "854ff28b59ce9c279318",
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-06T00:37:46+00:00"
+      "id": "6706288ddad515d334dc",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T01:04:36+00:00"
     },
     {
       "id": "4313aadce91744b19aa9",
@@ -342,6 +387,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-06T00:14:51+00:00"
+    },
+    {
+      "id": "05e9b670ee7a44ab2bc0",
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-05T23:02:49+00:00"
     },
     {
       "id": "48e074b2ed4502f3b180",
@@ -4500,60 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-02T21:13:12+00:00"
-    },
-    {
-      "id": "64ad98fce7661929c712",
-      "title": "'Better safer than sorry': Bernie Sanders declares AI a ‘national emergency’ – video",
-      "summary": "Independent senator from Vermont declares AI to be a 'national emergency' on the US Senate floor on Wednesday amid mounting fears over the potential effect of the technology’s rapid development Continue reading...",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T21:12:38+00:00"
-    },
-    {
-      "id": "e8ed296c45737d4f629e",
-      "title": "Hugh Jackman 'on verge of Norwich City investment'",
-      "summary": "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy.",
-      "url": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T21:12:25+00:00"
-    },
-    {
-      "id": "2d7688c83c48d71fa534",
-      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-      "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
-      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-02T20:42:41+00:00"
-    },
-    {
-      "id": "9d8f863aee94bf5bc63e",
-      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T20:35:19+00:00"
-    },
-    {
-      "id": "de6a02d9e2f762f7db52",
-      "title": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
-      "summary": "Extraction will \"still be the fastest way to get rich\" in Marathon after Symbiosis update.",
-      "url": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T20:30:15+00:00"
-    },
-    {
-      "id": "1e5e1d8be475d80c35c3",
-      "title": "FC Midtjylland udnytter usikker FCK-keeper og tager først stik",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12963374#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-02T20:27:46+00:00"
     }
   ]
 }
