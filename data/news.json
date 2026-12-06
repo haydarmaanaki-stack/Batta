@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:19:55.147920+00:00",
+  "updated_at": "2026-12-06T02:58:02.869471+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "26b5aaa6329a3b4b9c56",
+      "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+      "summary": "Which will make the people who hate Pierre happy.",
+      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-06T02:39:00+00:00"
+    },
+    {
+      "id": "3649ba812c44ce682816",
+      "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+      "summary": "Police say search called off after man in his 20s was reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast Police say they have found human remains and part of a surfboard belonging to a missing man who was reportedly attacked by a shark at a beach near Narooma on the New South Wales south coast Authorities have called off efforts to locate the surfer – aged in his 20s – after a wide-scale search and rescue operation involving a rescue helicopter, inflatable rescue boats and jetskis. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T02:05:51+00:00"
+    },
+    {
+      "id": "4fd6eb900d84819f2138",
+      "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
+      "summary": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update Get our daily political email , free app or daily news podcast Anthony Albanese says he will “definitely” contest the next federal election after murmurs of leadership speculation in the wake of Labor’s wipeout at the Victorian state election. As inflation surged to 4.9% in the year to October, and the Liberals achieved a thumping win to bring Labor’s 12-year reign in Victoria to an end, the prime minister remained defiant that he would lead the federal government to a 2028 election. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T01:39:25+00:00"
+    },
+    {
       "id": "856d54ac13081c20a3f7",
       "title": "Five celestial events to look out for this winter",
       "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
@@ -81,15 +108,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-06T00:14:51+00:00"
-    },
-    {
-      "id": "3649ba812c44ce682816",
-      "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
-      "summary": "Police say man in his 20s missing after shark attack at Handkerchief beach, south of Narooma, on Sunday morning Police say they have found human remains and part of a surfboard belonging to a missing man who was reportedly attacked by a shark at a beach near Narooma on the New South Wales south coast Authorities have closed beaches between Dalmeny and Bermagui amid the large-scale search and rescue operation, involving a rescue helicopter, inflatable rescue boats and jet skis. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-05T23:41:30+00:00"
     },
     {
       "id": "5a62d15f667988d99117",
@@ -138,8 +156,8 @@
     },
     {
       "id": "88f34cbd7017dae08f59",
-      "title": "One Australian hostage killed by militants in Pakistan mine attack",
-      "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. The identity of the Australian who was killed has not been publicly disclosed. Continue reading...",
+      "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+      "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast An Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. The identity of the Australian who was killed has not been publicly disclosed. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
       "source": "The Guardian World",
       "category": "International politik",
@@ -229,7 +247,7 @@
     {
       "id": "35398621eba990f9480b",
       "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-      "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement . The report, conducted by economics and policy advisory firm Mandala on behalf of the Victorian Treaty Authority, found the treaty would contribute at least $2.3bn in economic value to the state over the next 10 years – 2.5 times its cost. Continue reading...",
+      "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our daily political email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement . The report, conducted by economics and policy advisory firm Mandala on behalf of the Victorian Treaty Authority, found the treaty would contribute at least $2.3bn in economic value to the state over the next 10 years – 2.5 times its cost. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-02T17:47:02+00:00"
-    },
-    {
-      "id": "c22b5edc73af7b428427",
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T17:43:28+00:00"
-    },
-    {
-      "id": "107e8ec352e87d1b23ba",
-      "title": "Coles and Woolworths multi-buy deals can leave shoppers worse off and at risk of exploitation, data shows",
-      "summary": "Exclusive: Multi-buy offers might offer customers ‘illusion of saving’ when in fact they are spending more than when individual items on ‘special’, expert says Get our breaking news email , free app or daily news podcast Coles and Woolworths regularly offer thousands of “multi-buy” promotions that can leave Australian shoppers worse off than if they had bought the groceries just weeks or even days earlier, analysis shows. The major supermarkets commonly raise a product’s price before launching a multi-buy special, meaning they become more expensive per item, according to pricing data seen by Guardian Australia. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T17:24:44+00:00"
     }
   ]
 }
