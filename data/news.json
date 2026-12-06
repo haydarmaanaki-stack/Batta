@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:56:28.085745+00:00",
+  "updated_at": "2026-12-06T21:55:49.587570+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,40 @@
   ],
   "articles": [
     {
+      "id": "2bb11b63dd9f3c4ca0f9",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T21:27:27+00:00"
+    },
+    {
       "id": "dd7698eb15b3566471d2",
       "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Speaking shortly after announcing that he had told president Isaac Herzog of his success in forming a government, Gadi Eisenkot addressed the IDF’s conscription laws, stating that forming a broad unity government capable of passing a non-compromised conscription law was not an option. “I can look you in the eye and say with certainty that such a government is not possible. Time and again, that possibility was rejected out of hand. I was not the one who rejected it. Anyone who tells you otherwise is knowingly lying,” he said. Continue reading...",
+      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister He has been called the man who is everything the Israeli prime minister, Benjamin Netanyahu , is not. Gadi Eisenkot , a former general and the frontrunner to become Israel’s next prime minister, is unpolished where Netanyahu is slick. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-06T20:38:27+00:00"
+      "published": "2026-12-06T21:24:38+00:00"
+    },
+    {
+      "id": "7adbb89d2db8fd52f269",
+      "title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-06T21:10:02+00:00"
+    },
+    {
+      "id": "a0c6843090948d23a1d6",
+      "title": "NSW resident isolating as possible first Ebola case in Australia",
+      "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast New South Wales health authorities say they are supporting a person who could have Ebola after recently returning from the Democratic Republic of the Congo, which has a current outbreak of the disease. NSW Health said the person reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”. They were in a stable condition and initially isolated at home on the mid-north coast. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T20:59:33+00:00"
     },
     {
       "id": "4967c5808e500dd770cc",
@@ -211,7 +238,7 @@
     {
       "id": "e62fb43ae96eaa5437b9",
       "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+      "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
       "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-03T08:28:58+00:00"
-    },
-    {
-      "id": "dee8712af80e960f3952",
-      "title": "Podimo investerer i chat-funktion",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/podimo-investerer-i-chat-funktion",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T08:27:06+00:00"
-    },
-    {
-      "id": "eeb6e98e4415644d1ecd",
-      "title": "Lab-grown human embryo models have a surprising problem",
-      "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnancy, and the earliest stages of human life.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-03T08:18:01+00:00"
-    },
-    {
-      "id": "efb5fef32b970a195340",
-      "title": "Queensland to limit public service workers’ compensation claims for psychological injury under new laws",
-      "summary": "Bill passed by parliament on Thursday also gives minister powers to halt industrial action by public sector workers Get our daily political email , free app or daily news podcast Queensland will limit public sector workers’ ability to get compensation for psychological injury, and hand the state’s industrial relations minister the power to halt any industrial action they undertake. The Crisafulli government has also repealed a ban on unregistered so-called “red unions” – which emerged during the pandemic to oppose vaccine mandates – allowing them to represent workers at the industrial relations commission. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/queensland-workers-compensation-psychological-injury-ptsd-public-service-proposed-laws",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T07:50:22+00:00"
     }
   ]
 }
