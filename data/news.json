@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:58:59.746591+00:00",
+  "updated_at": "2026-12-06T09:59:23.689920+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 25,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -56,22 +56,76 @@
   ],
   "articles": [
     {
+      "id": "856d54ac13081c20a3f7",
+      "title": "Five celestial events to look out for this winter",
+      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-06T09:49:06+00:00"
+    },
+    {
       "id": "88f34cbd7017dae08f59",
       "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
       "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Former Australian Army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-06T08:54:40+00:00"
+      "published": "2026-12-06T09:43:22+00:00"
     },
     {
       "id": "266126b3a9b22852fdb8",
       "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
-      "summary": "Thousands attend event, including dignitaries and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast For 35 years, the Chabad of Bondi has lit a menorah at Bondi beach to mark the beginning of Hanukah. Usually, around 1,500 people attend their event. This year, tens of thousands have turned out in the largest Jewish gathering Australia has ever seen, with the prime minister, Anthony Albanese, declaring “you do not stand alone”. Continue reading...",
+      "summary": "Thousands attend event, including prime minister, New South Wales premier and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast Australia’s prime minister, Anthony Albanese, has told a crowd at Sydney’s Bondi beach “you do not stand alone” as thousands turned out to honour the victims of last year’s terror attack. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event organised by the Chabad of Bondi centre, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-06T08:38:06+00:00"
+      "published": "2026-12-06T09:33:29+00:00"
+    },
+    {
+      "id": "f7496f01394a892e6d84",
+      "title": "Mand dræbt i hajangreb i Australien",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-draebt-i-hajangreb-i-australien",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-06T09:25:37+00:00"
+    },
+    {
+      "id": "e61facfc5dd1f3e097f1",
+      "title": "Bilist sigtes for at stikke af fra hjælpeløs mand",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/bilist-sigtes-stikke-af-fra-hjaelpeloes-mand",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-06T09:13:27+00:00"
+    },
+    {
+      "id": "01e7f5ae70206ba27de9",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T09:12:23+00:00"
+    },
+    {
+      "id": "a3442e871461726fdd00",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T09:08:08+00:00"
+    },
+    {
+      "id": "946189aeb8910b44afcc",
+      "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+      "summary": "Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’ A long-forgotten 18th-century palace in Madrid whose walls once heaved with works by Francisco de Goya , and whose elegant salons fizzed with the ideas, debates and passions of the Spanish Enlightenment , has opened to the public for the first time after being painstakingly reclaimed from ruin. The neoclassical Palacio del Capricho, which was completed in 1798 and now sits in a quiet north-eastern suburb not far from Barajas airport, was the summer residence of the Duke and Duchess of Osuna. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T09:00:50+00:00"
     },
     {
       "id": "5a62d15f667988d99117",
@@ -92,15 +146,6 @@
       "published": "2026-12-06T08:19:12+00:00"
     },
     {
-      "id": "a3442e871461726fdd00",
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T08:13:55+00:00"
-    },
-    {
       "id": "c936d047427187dd8c91",
       "title": "Meet the goats soft-launching Scottish-grown cashmere",
       "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
@@ -114,8 +159,8 @@
       "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
       "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train AI models. The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new AI policy. Continue reading...",
       "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
+      "source": "The Guardian World",
+      "category": "International politik",
       "published": "2026-12-06T08:00:50+00:00"
     },
     {
@@ -188,6 +233,15 @@
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
       "source": "The Guardian World",
       "category": "International politik",
+      "published": "2026-12-06T06:00:48+00:00"
+    },
+    {
+      "id": "aedcb89c0ee25b571a5f",
+      "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+      "summary": "In a tiny village near Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhere Auchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy. Its estimated population is 635, and it has its own primary school. Though a recently closed chemical works – which may be turned into a weapons factory – sits a little more than three miles away and the village nudges a clump of industrial-scale batteries near local wind turbines, Auchtertool is surrounded by the kind of rolling fields where people walk their dogs and while away summer evenings. There are nearby woods and copses, along with the small Camilla Loch; sight unseen, you would never know you were half an hour’s drive from Edinburgh. Now, however, this once-quiet place is suddenly full of angry noise. The Scottish company Intelligent Land Investments ( ILI ) has plans for a datacentre – covering 40 football pitches – that will, to quote a recent BBC story , “run round-the-clock to support artificial intelligence”. Running at full capacity, it will consume every year the same amount of electricity as 1.6m typical",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-06T06:00:48+00:00"
     },
     {
@@ -270,15 +324,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-06T01:39:25+00:00"
-    },
-    {
-      "id": "856d54ac13081c20a3f7",
-      "title": "Five celestial events to look out for this winter",
-      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
-      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-06T00:49:54+00:00"
     },
     {
       "id": "854ff28b59ce9c279318",
@@ -4509,51 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-02T20:27:46+00:00"
-    },
-    {
-      "id": "9e8b3425c1b760213178",
-      "title": "Public inquiry call after toxic waste documentary",
-      "summary": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime.",
-      "url": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-02T20:27:07+00:00"
-    },
-    {
-      "id": "5e31236d29deec3f0acd",
-      "title": "The cozy game launches in December are sparse but there are several DLCs for games I already love",
-      "summary": "Honestly, I could stand to spend this month catching up on my backlog anyhow.",
-      "url": "https://www.pcgamer.com/games/new-cozy-games-december-2026/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-02T20:19:40+00:00"
-    },
-    {
-      "id": "f6e362ba5bbb00f19d03",
-      "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
-      "summary": "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’ Business Insider has announced plans to cut approximately 25% of its workforce, marking its third round of job cuts this year amid decreased site traffic and the rise of AI. In an internal memo to staff on Wednesday, CEO Christian Baesler said the publisher, which is owned by German media group Axel Springer, would be making significant organizational changes. Continue reading...",
-      "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T20:01:10+00:00"
-    },
-    {
-      "id": "44a3e1b00b9f9ad304a3",
-      "title": "EU citizens to face lottery for UK youth mobility scheme visas",
-      "summary": "Cap of 100,000 visas will be divided among member states by population and each country will run a ballot Visas for EU citizens coming to the UK under the youth mobility scheme will be decided by lottery, it has emerged. Under the agreement, struck by Andy Burnham in Brussels in November , the total cap of 100,000 visas will first be divided among member states according to population, and each country will then run a ballot to select candidates. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-02T20:00:04+00:00"
-    },
-    {
-      "id": "cc7a901ec145dab43c98",
-      "title": "'Sorry about that': Jensen Huang speaks at Nvidia conference after company scandal – video",
-      "summary": "Nvidia’s embattled CEO made a surprise appearance at his company’s conference in Washington DC on Wednesday, the day after he was on Capitol Hill for interviews with US lawmakers over his relationship with an alleged Chinese intelligence asset Continue reading...",
-      "url": "https://www.theguardian.com/technology/video/2026/dec/02/jensen-huang-speaks-at-nvidia-conference-after-company-scandal-video",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-02T19:57:07+00:00"
     }
   ]
 }
