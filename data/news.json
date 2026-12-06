@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:04:04.107289+00:00",
+  "updated_at": "2026-12-06T05:12:03.495468+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 23,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -56,6 +56,15 @@
   ],
   "articles": [
     {
+      "id": "9d9dc2e363dc20bcf80a",
+      "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Get our daily political email , free app or daily news podcast Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction. Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest of the proposed loop. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T03:55:29+00:00"
+    },
+    {
       "id": "b1df9eba043efe752777",
       "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
       "summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people India’s southernmost state has deployed commandos, thermal drones and even goats in a bid to find a tiger that escaped from its zoo enclosure. The tiger, named T37, was found to be missing from its cage at the Arignar Anna zoological park, also known as the Vandalur zoo, in Tamil Nadu state on Saturday morning, state forest minister RV Ranjithkumar said. “Search operations to locate the tiger that went missing ... are being carried out intensively,” he said. Continue reading...",
@@ -72,6 +81,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-06T03:21:21+00:00"
+    },
+    {
+      "id": "9d250f0c64fef8b3e114",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T03:04:45+00:00"
     },
     {
       "id": "26b5aaa6329a3b4b9c56",
@@ -273,7 +291,7 @@
     },
     {
       "id": "aca18c82d4e596387d6a",
-      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
       "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-02T18:03:55+00:00"
-    },
-    {
-      "id": "871679cead2efdb3d178",
-      "title": "Michael Sheen to play King Henry VIII in new drama series",
-      "summary": "Sheen is known for playing real-life roles, from Andrew Mountbatten-Windsor to ex-PM Tony Blair.",
-      "url": "https://www.bbc.co.uk/news/articles/cvkg5990k5w5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T18:01:27+00:00"
-    },
-    {
-      "id": "bd1a12d953ed11ebd1d7",
-      "title": "How Sir Michael Caine had the last laugh with his film flops",
-      "summary": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
-      "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Culture",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-02T17:59:37+00:00"
     }
   ]
 }
