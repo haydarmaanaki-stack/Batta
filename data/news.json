@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:55:49.587570+00:00",
+  "updated_at": "2026-12-06T22:54:33.965067+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "dd7698eb15b3566471d2",
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next step toward forming a new Israeli governing coalition, announcing that he has the votes needed to be sworn into office later this week.” “As we await the Knesset vote, any new government will require time and space to set its own direction for the future of Israel. American decision-makers should respect Israel’s democratic process and continue to help forge a path for deeper cooperation between the two allies.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T22:15:17+00:00"
+    },
+    {
+      "id": "a0c6843090948d23a1d6",
+      "title": "NSW resident isolating as possible first Ebola case in Australia",
+      "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast New South Wales health authorities say they are supporting a person who could have Ebola after recently returning from the Democratic Republic of the Congo, which has a current outbreak of the disease. NSW Health said the person reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T22:03:52+00:00"
+    },
+    {
+      "id": "2b3e2baf402ecc2f01de",
+      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
+      "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardian’s website at 2pm on 7 December . Sign up here to be emailed a link when the film is live Continue reading...",
+      "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T22:00:09+00:00"
+    },
+    {
+      "id": "e809073b8bab3ac08ebf",
+      "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
+      "summary": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relations minister will say on Monday, as Labour and the Conservatives draw battle lines over the issue. The Tory leader’s proposal risks “throwing a hand grenade” into the UK’s relationship with the EU, Hamish Falconer will tell MPs, as the Conservatives attempt to block the government’s recent deal with Brussels . Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T22:00:06+00:00"
+    },
+    {
       "id": "2bb11b63dd9f3c4ca0f9",
       "title": "Watch: Destruction as tornadoes hit southern US states",
       "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
@@ -65,15 +101,6 @@
       "published": "2026-12-06T21:27:27+00:00"
     },
     {
-      "id": "dd7698eb15b3566471d2",
-      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister He has been called the man who is everything the Israeli prime minister, Benjamin Netanyahu , is not. Gadi Eisenkot , a former general and the frontrunner to become Israel’s next prime minister, is unpolished where Netanyahu is slick. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T21:24:38+00:00"
-    },
-    {
       "id": "7adbb89d2db8fd52f269",
       "title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
       "summary": "",
@@ -81,15 +108,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-06T21:10:02+00:00"
-    },
-    {
-      "id": "a0c6843090948d23a1d6",
-      "title": "NSW resident isolating as possible first Ebola case in Australia",
-      "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast New South Wales health authorities say they are supporting a person who could have Ebola after recently returning from the Democratic Republic of the Congo, which has a current outbreak of the disease. NSW Health said the person reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”. They were in a stable condition and initially isolated at home on the mid-north coast. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T20:59:33+00:00"
     },
     {
       "id": "4967c5808e500dd770cc",
@@ -4536,24 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-03T09:07:30+00:00"
-    },
-    {
-      "id": "cc6d3bb45d7f96e514f1",
-      "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
-      "summary": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others The head of the UN relief agency for Palestinians sacked 70 employees in Gaza because he believed they were on an Israeli hitlist and their presence could endanger other staff and civilians. The UN Relief and Works Agency’s acting commissioner general, Christian Saunders, said he had no choice but to dismiss the workers, not because there was evidence to support the Israeli claims but because there was strong reason to believe they would be targeted by Israel. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T08:59:58+00:00"
-    },
-    {
-      "id": "bd8f4747412170b88649",
-      "title": "Dansk aktieindeks sætter rekord",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/dansk-aktieindeks-saetter-rekord",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T08:28:58+00:00"
     }
   ]
 }
