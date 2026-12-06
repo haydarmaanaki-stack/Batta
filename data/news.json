@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:58:02.869471+00:00",
+  "updated_at": "2026-12-06T04:04:04.107289+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "b1df9eba043efe752777",
+      "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+      "summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people India’s southernmost state has deployed commandos, thermal drones and even goats in a bid to find a tiger that escaped from its zoo enclosure. The tiger, named T37, was found to be missing from its cage at the Arignar Anna zoological park, also known as the Vandalur zoo, in Tamil Nadu state on Saturday morning, state forest minister RV Ranjithkumar said. “Search operations to locate the tiger that went missing ... are being carried out intensively,” he said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T03:26:31+00:00"
+    },
+    {
+      "id": "29736c0cc5db0efa5605",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T03:21:21+00:00"
+    },
     {
       "id": "26b5aaa6329a3b4b9c56",
       "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
@@ -117,15 +135,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-05T23:34:30+00:00"
-    },
-    {
-      "id": "29736c0cc5db0efa5605",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T23:09:51+00:00"
     },
     {
       "id": "48e074b2ed4502f3b180",
@@ -4545,15 +4554,6 @@
       "source": "BBC Culture",
       "category": "Kultur og filosofi",
       "published": "2026-12-02T17:59:37+00:00"
-    },
-    {
-      "id": "b893943fd589faaec45e",
-      "title": "Nato dropper topmøde, for første gang siden Ukraine-krigen startede",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/nato-dropper-topmoede-foerste-gang-siden-ukraine-krigen-startede",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-02T17:47:02+00:00"
     }
   ]
 }
