@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:29:33.889974+00:00",
+  "updated_at": "2026-12-07T15:16:03.571988+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 33,
       "status": "ok"
     },
     {
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "a86dff05c8527c4baf7b",
+      "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
+      "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coalition-building. “Their internal disputes and which of them ultimately becomes the leader of this regime make no difference to us,” foreign ministry spokesman Esmaeil Baghaei said. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T15:04:18+00:00"
+    },
+    {
+      "id": "36eb103e08f0e90d9f77",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-07T14:50:45+00:00"
+    },
+    {
+      "id": "4a847ae3e58c432282da",
+      "title": "Israel extends detention of Palestinian Hebrew University student",
+      "summary": "Court decision prompts outcry from rights groups who say Mahdi Tounsi’s detention without trial is part of an anti-Arab crackdown An Israeli court has approved a six-month administrative detention order against Palestinian student activist Mahdi Tounsi, allowing him to remain detained without charges or trial , despite protests from civil society which said his detention was linked to a nationwide anti-Arab crackdown. Tounsi, a 26-year-old Hebrew University student from East Jerusalem, is an activist who works on Arab-Jewish coexistence initiatives, including with a group called Standing Together. He was arrested by police last month on suspicion of a connection to a terrorist act. His lawyers say that neither Tounsi nor his legal team have been shown any evidence used to justify his continued detention. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T14:50:17+00:00"
+    },
+    {
+      "id": "4020c0287527fd758496",
+      "title": "A love letter to arcades: How I helped make Arcade Dreams",
+      "summary": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
+      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T14:37:31+00:00"
+    },
+    {
+      "id": "c600d248489b5dcecec3",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T14:27:44+00:00"
+    },
+    {
+      "id": "7eb9977eaf9f9d1225b3",
+      "title": "Scott Reef gas proposal a ‘litmus test’ for Albanese government’s environmental protections, Labor MPs say",
+      "summary": "Murray Watt expected to make a decision on Woodside’s Browse gas development, off WA’s Kimberley coast, next year Get our daily political email , free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woodside offshore gas development will be a “litmus test” for whether the Albanese government plans to use a revamped national environment law to protect nature. The environment minister, Murray Watt, is expected to make a decision on whether to approve the Browse gas proposal near Scott Reef, about 300km off the Kimberley coast, next year. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T14:00:27+00:00"
+    },
+    {
+      "id": "ae4408d052704ef24d97",
+      "title": "Chevron’s LNG plant in WA burned off six times more gas than expected, FOI reveals",
+      "summary": "Documents show greenhouse gas footprint of Gorgon gas project off Pilbara coast significantly larger than estimated, while also releasing unburned methane Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A giant Chevron fossil fuel plant in Western Australia has burned off excess gas at a level six times higher than initially expected, substantially adding to its large greenhouse gas footprint, figures obtained using freedom of information laws show. The revelation follows a separate investigation by WA regulators that found Chevron’s Gorgon liquefied natural (LNG) gas development off the Pilbara coast had also been releasing large methane plumes to ease pressure building in its struggling carbon capture and storage (CCS) system. Sign up to get climate and environment editor Adam Morton’s Clear Air column as a free newsletter Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T14:00:27+00:00"
+    },
+    {
+      "id": "256a9fb526156fea8216",
+      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ Business live – latest updates The billionaire Elon Musk’s Tesla and SpaceX ventures have abandoned talks about a mooted mega merger which would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T13:44:13+00:00"
+    },
+    {
+      "id": "439751a227a33045b778",
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T13:43:25+00:00"
+    },
+    {
       "id": "f3ed2b6f37c9a489f2db",
       "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
       "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
@@ -65,22 +146,22 @@
       "published": "2026-12-07T13:20:40+00:00"
     },
     {
-      "id": "36eb103e08f0e90d9f77",
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-07T13:04:24+00:00"
+      "id": "680c72bd4591d9aa540f",
+      "title": "AI is raising concerns over digital security: tell us how you are responding",
+      "summary": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future vulnerabilities in encryption . Areas that are at risk include online shopping, internet banking, email privacy and corporate computer systems. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T13:16:42+00:00"
     },
     {
-      "id": "a86dff05c8527c4baf7b",
-      "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
-      "summary": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran Bank chief calls on new government to protect Israel’s key trade relationships The Bank of Israel governor, Amir Yaron , has urged the incoming government to maintain relationships with key trading partners to prevent the imposition of more sanctions. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-      "source": "The Guardian World",
+      "id": "dfee4d64f3fb8dd634c5",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-07T12:51:17+00:00"
+      "published": "2026-12-07T13:10:26+00:00"
     },
     {
       "id": "2dafd6881bd60fba5b03",
@@ -99,15 +180,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-07T12:45:58+00:00"
-    },
-    {
-      "id": "256a9fb526156fea8216",
-      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ Business live – latest updates The billionaire Elon Musk’s Tesla and SpaceX ventures have abandoned talks about a mooted mega merger which would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said that both companies have been “unable to reach agreement” on the terms of a combination. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T12:43:41+00:00"
     },
     {
       "id": "bf97e32facc2d1d1b091",
@@ -138,7 +210,7 @@
     },
     {
       "id": "d0b496f43d738878bfcc",
-      "title": "WoW: Forever has removed, bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
+      "title": "WoW: Forever has bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
       "summary": "\"This is obviously not intended.\"",
       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
       "source": "PC Gamer",
@@ -1248,8 +1320,8 @@
       "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
       "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train AI models. The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new AI policy. Continue reading...",
       "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
+      "source": "The Guardian World",
+      "category": "International politik",
       "published": "2026-12-06T08:00:50+00:00"
     },
     {
@@ -4482,78 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-03T18:02:08+00:00"
-    },
-    {
-      "id": "7dfdc1f1b23d61563f42",
-      "title": "EA gives its first look at Iron Man gameplay, but I'm not exactly feeling superheroic hype",
-      "summary": "Motive's armored Avenger game is launching in 2027.",
-      "url": "https://www.pcgamer.com/games/action/ea-gives-its-first-look-at-iron-man-gameplay-but-im-not-exactly-feeling-superheroic-hype/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T18:01:54+00:00"
-    },
-    {
-      "id": "4dfaa953d317f11cb9e8",
-      "title": "What is the threat to online security and how worried should we be?",
-      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T17:33:59+00:00"
-    },
-    {
-      "id": "6b4ffe8ec68fddab6614",
-      "title": "SAS' kommende ejer vil skifte navn",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/sas-kommende-ejer-vil-skifte-navn",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T17:31:54+00:00"
-    },
-    {
-      "id": "5996779c57f43276eecc",
-      "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
-      "summary": "Factions now in 423 of 773 municipalities, researchers say, with 56% of Amazon’s economy exposed to organised crime Drug factions are strengthening their stranglehold on the Brazilian Amazon and are now present in more than half of the rainforest region’s municipalities, a study has revealed. The report by the Brazilian Forum on Public Safety (FBSP) found that crime groups had advanced into 423 of the Amazon’s 773 municipalities, up from 178 in 2023. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T17:27:47+00:00"
-    },
-    {
-      "id": "b00eadb35450e179f20a",
-      "title": "Norway’s ruling party ousts Nobel peace prize chief in unprecedented move",
-      "summary": "Labour politicians decline to nominate Jørgen Watne Frydnes for customary second term, prompting Donald Trump to claim decision ‘proves’ political bias The head of the Nobel peace prize committee has been ousted by politicians from Norway’s governing Labour party in an unprecedented move that was leapt upon by Donald Trump as “proof” that the award was “politically controlled”. The politicians declined to nominate Jørgen Watne Frydnes for a second term after his appointment expires on 31 December, instead putting forward the theologian Sturla Stålsett. The usual practice has been that members who wished to serve a second ‌term could do so. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T17:18:12+00:00"
-    },
-    {
-      "id": "cfca6cb6de9dac77d7bf",
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T17:17:29+00:00"
-    },
-    {
-      "id": "53d5619e2849e936bd0c",
-      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
-      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T17:14:10+00:00"
-    },
-    {
-      "id": "678a2b9c875901b87841",
-      "title": "Activision's Halo will be made by newly-acquired Methodical Games, led by Call of Duty and Epic vets",
-      "summary": "\"We're excited to work with them to make a Halo game for all the longtime fans and for a new generation of gamers,\" said studio head Frank Gigliotti.",
-      "url": "https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T17:05:00+00:00"
     }
   ]
 }
