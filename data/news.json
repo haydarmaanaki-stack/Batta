@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:08:30.879305+00:00",
+  "updated_at": "2026-12-07T13:29:33.889974+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 33,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -50,11 +50,92 @@
     },
     {
       "source": "Smithsonian History",
-      "count": 20,
+      "count": 21,
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "f3ed2b6f37c9a489f2db",
+      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+      "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+      "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T13:20:40+00:00"
+    },
+    {
+      "id": "36eb103e08f0e90d9f77",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-07T13:04:24+00:00"
+    },
+    {
+      "id": "a86dff05c8527c4baf7b",
+      "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
+      "summary": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran Bank chief calls on new government to protect Israel’s key trade relationships The Bank of Israel governor, Amir Yaron , has urged the incoming government to maintain relationships with key trading partners to prevent the imposition of more sanctions. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T12:51:17+00:00"
+    },
+    {
+      "id": "2dafd6881bd60fba5b03",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T12:48:42+00:00"
+    },
+    {
+      "id": "8746d5738425dcc63156",
+      "title": "Maono PD200W review",
+      "summary": "Who knew a wireless mic could sound this good? Or be this reasonably priced?",
+      "url": "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T12:45:58+00:00"
+    },
+    {
+      "id": "256a9fb526156fea8216",
+      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ Business live – latest updates The billionaire Elon Musk’s Tesla and SpaceX ventures have abandoned talks about a mooted mega merger which would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said that both companies have been “unable to reach agreement” on the terms of a combination. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T12:43:41+00:00"
+    },
+    {
+      "id": "bf97e32facc2d1d1b091",
+      "title": "Gloom deepens in German car industry as orders slump",
+      "summary": "Fall of nearly 8% month on month in October, while Mercedes has just agreed deal to suspend 35-hour week Why are Europe’s carmakers scrambling to scale back their operations? Business live – latest updates Germany’s car manufacturers suffered a steep slump in orders in October, in the latest sign of gloom for a sector long considered the backbone of the country’s economy. Automotive industry orders fell by 7.9% in October compared with the previous month, according to official data, pulling the wider factory sector down with it, which declined by 3.1% during the same period. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T12:41:43+00:00"
+    },
+    {
+      "id": "98e905e8fa6332bc5d03",
+      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+      "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
+      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T12:18:49+00:00"
+    },
+    {
+      "id": "e50efdd18e431305e958",
+      "title": "This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs",
+      "summary": "Centuries before social media popularized doomscrolling, Thomas Lupton's \"A Thousand Notable Things\" captivated readers with its short, easily digestible nuggets of wisdom",
+      "url": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-12-07T12:15:00+00:00"
+    },
     {
       "id": "d0b496f43d738878bfcc",
       "title": "WoW: Forever has removed, bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
@@ -74,6 +155,15 @@
       "published": "2026-12-07T11:56:44+00:00"
     },
     {
+      "id": "3875bf0db33bb24d4168",
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+      "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T11:52:50+00:00"
+    },
+    {
       "id": "23f9bdacd9af3e6f11ee",
       "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
       "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
@@ -90,24 +180,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-07T11:51:28+00:00"
-    },
-    {
-      "id": "2dafd6881bd60fba5b03",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T11:46:54+00:00"
-    },
-    {
-      "id": "a86dff05c8527c4baf7b",
-      "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
-      "summary": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran Where Eisenkot separates himself from Netanyahu’s government is over the latter’s decision to place the far-right, pro-settler minister Bezalel Smotrich in charge of the occupied West Bank, where there has been a surge of settler violence , prompting widespread international condemnation and sanctions. Eisenkot has said he would immediately “reverse” that situation and put the army back in charge of the West Bank . Sceptics say Eisenkot and his allies are pushing for a return to an old, failed strategy: managing the conflict with the Palestinians – not solving it – with an aim of mitigating international pressure on Israel. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T11:40:55+00:00"
     },
     {
       "id": "a0a9a4d2aae2346fad18",
@@ -1176,8 +1248,8 @@
       "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
       "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train AI models. The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new AI policy. Continue reading...",
       "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-06T08:00:50+00:00"
     },
     {
@@ -4482,78 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T17:05:00+00:00"
-    },
-    {
-      "id": "c1f83cc14a11e5aecbe6",
-      "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
-      "summary": "Ed Miliband holds press conference with German counterpart Johann Wadephul following recent damage to their diplomatic buildings in Kyiv Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime minister, Pedro Sánchez. PP’s leader and most likely future prime minister Alberto Núñez Feijóo and Vox’s Santiago Abascal agreed on establishing “a small negotiating team … to look into the policy details that are to guide the new administration.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T16:57:33+00:00"
-    },
-    {
-      "id": "6e0381512b3d40d632b8",
-      "title": "Itch.io steps up after Steam steps back, announces a games festival of its own coming in February",
-      "summary": "The announcement of Itch.io's new, as-yet-unnamed fest comes just days after Valve pulled the plug on the Steam Next Fest planned for Febuary.",
-      "url": "https://www.pcgamer.com/software/platforms/itch-io-steps-up-after-steam-steps-back-announces-a-games-festival-of-its-own-coming-in-february/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T16:55:13+00:00"
-    },
-    {
-      "id": "8900c3b1bc01befbb3d3",
-      "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
-      "summary": "US intelligence agencies and tech giants urgently called for switch to advanced encryption, rattling investors ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption Bitcoin slumped nearly 14% on Thursday, dragging the global crypto market’s value below $2tn, after an unusual call from US technology companies for stronger cryptography fueled concerns over an industry built on encryption. The global crypto market has lost about $200bin in value over the past 24 hours. The cryptocurrency industry has been warning of and preparing for AI-assisted cryptography breakthroughs that could crack the protections for transactions and digital wallets. This week’s coordinated warning from leading technology companies rattled investors and heightened fears the threat may be getting closer. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T16:52:27+00:00"
-    },
-    {
-      "id": "91c15e17662fcbd6dd26",
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T16:46:35+00:00"
-    },
-    {
-      "id": "f6ce0a0facef2c7901b9",
-      "title": "What we know about the Senegal migrant boat tragedy",
-      "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
-      "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T16:26:47+00:00"
-    },
-    {
-      "id": "8f29d373edd0ab4108ea",
-      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-      "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: “Do not ignore this.” The statement followed a notice from the US National Security Agency (NSA) that unspecified discoveries by leading AI companies posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T16:23:58+00:00"
-    },
-    {
-      "id": "57159d273d102035899c",
-      "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-      "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January. Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief, Fisayo Soyombo, were this week remanded in custody over charges related to cyberstalking and defamation. Both men pleaded not guilty. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T16:13:15+00:00"
-    },
-    {
-      "id": "a9e293c8237201d7d77f",
-      "title": "What are the concerns about encryption and what secrets are at stake?",
-      "summary": "AI advances are said to be weakening protections for sensitive information. Here is what you need to know US tech companies and security agencies on both sides of the Atlantic have urged organisations to adopt stronger standards of encryption amid concerns that AI advances are weakening protections for sensitive information. “Do not ignore this,” said one leading cybersecurity figure. Here we answer some key questions about the latest AI advances and what they mean for the security of the digital systems that underpin much of society. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T16:05:57+00:00"
     }
   ]
 }
