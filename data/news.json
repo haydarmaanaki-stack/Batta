@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T15:16:03.571988+00:00",
+  "updated_at": "2026-12-07T16:23:48.159631+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,94 @@
   ],
   "articles": [
     {
+      "id": "bbc8b309c707f57d6188",
+      "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
+      "summary": "Contrary to widespread claims, life is not necessarily better when wetter.",
+      "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T16:08:29+00:00"
+    },
+    {
       "id": "a86dff05c8527c4baf7b",
       "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
       "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coalition-building. “Their internal disputes and which of them ultimately becomes the leader of this regime make no difference to us,” foreign ministry spokesman Esmaeil Baghaei said. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-07T15:04:18+00:00"
+      "published": "2026-12-07T16:05:13+00:00"
+    },
+    {
+      "id": "f2210d108895ddbade99",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T16:00:39+00:00"
+    },
+    {
+      "id": "a30fff8391fd9e30df99",
+      "title": "Why are data centres such a big deal in Scotland?",
+      "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-07T15:56:02+00:00"
+    },
+    {
+      "id": "256a9fb526156fea8216",
+      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination, which Musk had supported. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T15:55:11+00:00"
+    },
+    {
+      "id": "2ff61715fd97bdc90567",
+      "title": "TSMC's CEO publicly roasts equipment suppliers over chip shortage: 'We have invited all our equipment vendors to come here because they did not give us enough tools. That's why we cannot create enough wafers'",
+      "summary": "'We continue to expand our capacity and actually, they continue to be short of delivery.'",
+      "url": "https://www.pcgamer.com/hardware/tsmcs-ceo-publicly-roasts-equipment-suppliers-over-chip-shortage-we-have-invited-all-our-equipment-vendors-to-come-here-because-they-did-not-give-us-enough-tools-thats-why-we-cannot-create-enough-wafers/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T15:42:45+00:00"
+    },
+    {
+      "id": "f087fe4f6593916dfd46",
+      "title": "Kolding får grønt lys til to nye uddannelser til ingeniør",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/kolding-faar-groent-lys-til-nye-uddannelser-til-ingenioer",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-07T15:23:23+00:00"
+    },
+    {
+      "id": "2dafd6881bd60fba5b03",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T15:21:07+00:00"
+    },
+    {
+      "id": "84bb0216d5c4beecaa26",
+      "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+      "summary": "The new GT-S is more performance-focused than the Grand Touring.",
+      "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T15:15:45+00:00"
+    },
+    {
+      "id": "ec2f9da61e3ee2009219",
+      "title": "Tre anholdt i Sverige mistænkt for terrorfinansiering",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tre-anholdt-i-sverige-mistaenkt-terrorfinansiering",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-07T15:13:59+00:00"
     },
     {
       "id": "36eb103e08f0e90d9f77",
@@ -76,7 +157,7 @@
     {
       "id": "4a847ae3e58c432282da",
       "title": "Israel extends detention of Palestinian Hebrew University student",
-      "summary": "Court decision prompts outcry from rights groups who say Mahdi Tounsi’s detention without trial is part of an anti-Arab crackdown An Israeli court has approved a six-month administrative detention order against Palestinian student activist Mahdi Tounsi, allowing him to remain detained without charges or trial , despite protests from civil society which said his detention was linked to a nationwide anti-Arab crackdown. Tounsi, a 26-year-old Hebrew University student from East Jerusalem, is an activist who works on Arab-Jewish coexistence initiatives, including with a group called Standing Together. He was arrested by police last month on suspicion of a connection to a terrorist act. His lawyers say that neither Tounsi nor his legal team have been shown any evidence used to justify his continued detention. Continue reading...",
+      "summary": "Court decision prompts outcry from rights groups who say Mahdi Tounsi’s detention without trial is part of an anti-Arab crackdown An Israeli court has approved a six-month administrative detention order against the Palestinian student activist Mahdi Tounsi, allowing him to remain detained without charges or trial , despite protests from civil society groups who said his detention was linked to a nationwide anti-Arab crackdown. Tounsi, a 26-year-old Hebrew University student from East Jerusalem, is an activist who works on Arab-Jewish coexistence initiatives, including with a group called Standing Together. He was arrested by police last month on suspicion of a connection to a terrorist act. His lawyers say that neither Tounsi nor his legal team have been shown any evidence used to justify his continued detention. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student",
       "source": "The Guardian World",
       "category": "International politik",
@@ -119,15 +200,6 @@
       "published": "2026-12-07T14:00:27+00:00"
     },
     {
-      "id": "256a9fb526156fea8216",
-      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ Business live – latest updates The billionaire Elon Musk’s Tesla and SpaceX ventures have abandoned talks about a mooted mega merger which would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T13:44:13+00:00"
-    },
-    {
       "id": "439751a227a33045b778",
       "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
       "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
@@ -162,15 +234,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-07T13:10:26+00:00"
-    },
-    {
-      "id": "2dafd6881bd60fba5b03",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T12:48:42+00:00"
     },
     {
       "id": "8746d5738425dcc63156",
@@ -976,7 +1039,7 @@
     {
       "id": "5b4ad35c45830230381c",
       "title": "The 47 best gift ideas for tweens and teens in 2026 – picked by actual tweens and teens",
-      "summary": "Uggs are still in, and you can’t go wrong with Olivia Rodrigo Legos, Lululemon, Roblox or a Lola blanket The best gifts under $50 and best gifts under $10 Get inspired by our full array of guides , including a gift guide for the person who has everything and a guide to cozy gifts . Holiday shopping for a tween or teen forces us to confront a harsh reality: we aren’t cool any more. Our 2026 ultimate holiday gift guide Gift ideas our readers love Gifts under $50 Gifts under $10 Best low-tech gifts Gifts you can personalize Gifts for a regular dinner party host Gifts for stylish home decorating Gifts for a hard-to-gift person Unique gifts from indie retailers Continue reading...",
+      "summary": "Uggs are still in, and you can’t go wrong with Olivia Rodrigo Legos, Lululemon, Roblox or a Lola blanket The best gifts under $50 and best gifts under $10 How do I find the perfect holiday gift? We’re here to help – ask us Get inspired by our full array of guides , including a gift guide for the person who has everything and a guide to cozy gifts . Holiday shopping for a tween or teen forces us to confront a harsh reality: we aren’t cool any more. Our 2026 ultimate holiday gift guide Gift ideas our readers love Gifts under $50 Gifts under $10 Best low-tech gifts Gifts you can personalize Gifts for a regular dinner party host Gifts for stylish home decorating Gifts for a hard-to-gift person Unique gifts from indie retailers Continue reading...",
       "url": "https://www.theguardian.com/thefilter-us/2026/dec/06/best-gift-ideas-tweens-teens",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -2475,15 +2538,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-04T19:50:38+00:00"
-    },
-    {
-      "id": "f2210d108895ddbade99",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T19:48:39+00:00"
     },
     {
       "id": "0d803c11fdaf33dd0f82",
@@ -4500,60 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-03T18:48:17+00:00"
-    },
-    {
-      "id": "929d89aec883fe093be0",
-      "title": "Fem anholdt og stort lager af ulovligt fyrværkeri beslaglagt",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/fem-anholdt-og-stort-lager-af-ulovligt-fyrvaerkeri-beslaglagt",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T18:48:10+00:00"
-    },
-    {
-      "id": "bd01c9b5d5707b7ce7bd",
-      "title": "I just found my favorite car yet in GTA 6, and it's this Cuban Hermes throwback from GTA: Vice City",
-      "summary": "It's a real blast from the past.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T18:44:34+00:00"
-    },
-    {
-      "id": "094d5cb14035e559752f",
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T18:39:06+00:00"
-    },
-    {
-      "id": "ce448666ebe4e0a6e465",
-      "title": "Unusual yellow warning for fog could cause longer journey times",
-      "summary": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
-      "url": "https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T18:34:15+00:00"
-    },
-    {
-      "id": "73e93abd9c0a9185c25d",
-      "title": "Geoff Keighley teases a Witcher appearance at The Game Awards",
-      "summary": "But which?",
-      "url": "https://www.pcgamer.com/games/the-witcher/geoff-keighley-teases-a-witcher-appearance-at-the-game-awards/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T18:28:59+00:00"
-    },
-    {
-      "id": "e65024ab68853c8bd2b0",
-      "title": "How is El Niño impacting global weather?",
-      "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
-      "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T18:02:08+00:00"
     }
   ]
 }
