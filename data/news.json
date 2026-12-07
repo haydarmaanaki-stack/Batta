@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:52:46.742023+00:00",
+  "updated_at": "2026-12-07T10:28:26.233518+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 33,
+      "count": 34,
       "status": "ok"
     },
     {
@@ -56,13 +56,130 @@
   ],
   "articles": [
     {
+      "id": "6d531166428eb0cec562",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T10:27:14+00:00"
+    },
+    {
+      "id": "a86dff05c8527c4baf7b",
+      "title": "Eisenkot government would be a chance for US to ‘readjust’ relationship with Israel, says Schumer – live",
+      "summary": "Incoming US Senate majority leader says Netanyahu has ‘hurt Israel’ as Knesset confidence vote on Eisenkot government looms Katz accuses Eisenkot of rushing government announcement to prevent new Israel-US attack on Iran The Israeli defence minister, Israel Katz , has accused Gadi Eisenkot of rushing to form a new government to prevent a possible Israeli-US attack on Iran. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T10:09:46+00:00"
+    },
+    {
+      "id": "edca02579da8e8a18778",
+      "title": "Scientists discover a surprising source of protein we’ve been throwing away",
+      "summary": "Common marigold flowers could hold the key to a surprising new source of sustainable plant-based protein. Their remarkable heat resistance, flavor-enhancing potential, and ability to improve food texture could turn discarded flowers into valuable ingredients.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200740.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-07T09:47:47+00:00"
+    },
+    {
+      "id": "77348eeb6a1a2b0350be",
+      "title": "Stretching diamonds unlocks a hidden quantum power",
+      "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-07T09:43:30+00:00"
+    },
+    {
+      "id": "9997d5f2445051e77f65",
+      "title": "A natural antibiotic disarms a deadly fungus without killing it",
+      "summary": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly exhausting its glucose supply, forcing it to return to a less harmful form. Gladiolin also boosts the power of an existing antifungal drug, potentially reducing the need for toxic doses.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-07T09:35:53+00:00"
+    },
+    {
       "id": "d7cb1ee21da2edb2b571",
       "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
       "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
       "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-07T08:36:25+00:00"
+      "published": "2026-12-07T09:34:52+00:00"
+    },
+    {
+      "id": "8bdc611f5a25d9a9c5e4",
+      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+      "summary": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of researchers discovered that Neptune’s deep atmosphere appears significantly richer in oxygen than Uranus’s. This surprising chemical difference suggests the two ice giants may not have formed from the same reservoir of cosmic materials as previously believed.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-07T09:28:44+00:00"
+    },
+    {
+      "id": "d9e7646d830c6a251fcd",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T09:27:38+00:00"
+    },
+    {
+      "id": "3e047762d495d6d36d4e",
+      "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
+      "summary": "A pioneering mRNA vaccine reduced the size of neuroblastoma tumors by 70% and delayed their development in preclinical experiments. The innovative technology could open the door to more effective and personalized treatments for some of the hardest-to-treat cancers.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-07T09:20:21+00:00"
+    },
+    {
+      "id": "7494280ee01cbe38e49d",
+      "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+      "summary": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
+      "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T09:15:47+00:00"
+    },
+    {
+      "id": "e298c5fdaa780e126332",
+      "title": "Warning ticket prices will rise if more budget airlines collapse",
+      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T09:09:20+00:00"
+    },
+    {
+      "id": "984c80dd9eb41b466928",
+      "title": "Australian prison deaths at 46-year high labelled a ‘national shame’ amid concerns over tough-on-crime policies",
+      "summary": "New data finds record 122 people died in prisons in 2025-26, surpassing last year’s number by 30% Get our breaking news email , free app or daily news podcast The number of people dying in prisons across Australia has reached a record high for the second year in a row, new data shows, which one legal service says is unsurprising given “politicians compete over who can be tougher on crime”. A report released by the Australian Institute of Criminology on Monday found 122 people died in prisons from 1 July 2025 to 30 June 2026, the highest since national monitoring of the deaths began in 1979-80. It surpassed the record 90 deaths in prisons in 2024-25 by 30%. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T09:00:19+00:00"
+    },
+    {
+      "id": "7338a7bebb1e250094b4",
+      "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
+      "summary": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to achieve perfectly stable blood sugar could create unnecessary stress and limit everyday enjoyment.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-07T08:48:28+00:00"
+    },
+    {
+      "id": "f03a6ea1158c04af1b05",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T08:37:10+00:00"
     },
     {
       "id": "6b763ed6283c912d097f",
@@ -102,21 +219,12 @@
     },
     {
       "id": "bfca73366898d1f7f361",
-      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
       "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
       "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-07T07:39:15+00:00"
-    },
-    {
-      "id": "6d531166428eb0cec562",
-      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T07:27:16+00:00"
     },
     {
       "id": "bf4f8c7394ecf5a4a532",
@@ -184,7 +292,7 @@
     {
       "id": "555437c44fd236971eb4",
       "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
-      "summary": "Worn during the pivotal battle of Marengo in 1800, it is only the second time the iconic blade will be auctioned The sabre with its curved and gold-encrusted blade was carried by Napoleon Bonaparte as he galvanised his veteran soldiers, later known as “ les grognards ” (the grumblers), to drive the Austrians out of Italy. The battle of Marengo on 14 June 1800 was a close shave for Napoleon, whose troops were heavily outnumbered. It was his first battle as France’s First Consul after seizing power in a coup the previous year; and very nearly his last. Continue reading...",
+      "summary": "Worn during the pivotal battle of Marengo in 1800, the iconic blade is being auctioned for only the second time The sabre with its curved and gold-encrusted blade was carried by Napoleon Bonaparte as he galvanised his veteran soldiers, later known as “ les grognards ” (the grumblers), to drive the Austrians out of Italy. The battle of Marengo on 14 June 1800 was a close shave for Napoleon, whose troops were heavily outnumbered. It was his first battle as France’s First Consul after seizing power in a coup the previous year; and very nearly his last. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france",
       "source": "The Guardian World",
       "category": "International politik",
@@ -198,6 +306,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-07T05:58:28+00:00"
+    },
+    {
+      "id": "450aa3579c76deba9449",
+      "title": "Keto diets may trigger weight loss for all the wrong reasons",
+      "summary": "The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics. Researchers discovered that an extremely low-protein keto diet triggered liver stress and inflammation in genetically susceptible mice, suppressing their appetite and causing weight loss. Surprisingly, a modest increase in protein content produced dramatically different results.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-07T04:49:30+00:00"
     },
     {
       "id": "2284b8a5d9d38037d14e",
@@ -234,6 +351,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-07T04:16:05+00:00"
+    },
+    {
+      "id": "0f4507fdd34bd1a1f5a1",
+      "title": "Diabetes drug reveals a surprising way to protect against heart attacks and strokes",
+      "summary": "An FDA-approved diabetes drug may have a remarkable ability to protect against heart attacks and strokes. Scientists discovered that sotagliflozin suppresses excessive platelet activation, reducing blood clot formation by approximately 60% in mice. Its unique mechanism sets it apart from other widely prescribed diabetes medications.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010143.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-07T04:10:33+00:00"
     },
     {
       "id": "b885f29ae75289943a14",
@@ -308,15 +434,6 @@
       "published": "2026-12-07T00:25:11+00:00"
     },
     {
-      "id": "e298c5fdaa780e126332",
-      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T00:05:38+00:00"
-    },
-    {
       "id": "a0c6843090948d23a1d6",
       "title": "NSW man with possible Ebola transported to biocontainment facility for testing",
       "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast A New South Wales man with a possible Ebola infection will undergo testing at a biocontainment facility in Sydney after returning from the epicentre of a deadly outbreak. The man had recently returned from a work trip to the Democratic Republic of the Congo when he reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”, NSW Health said. Continue reading...",
@@ -360,6 +477,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-06T23:04:10+00:00"
+    },
+    {
+      "id": "3955e0a4230080c7e57a",
+      "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+      "summary": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one another out. Previously demonstrated with light, this extraordinary phenomenon could unlock powerful new ways to manipulate electrons.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-06T22:57:23+00:00"
     },
     {
       "id": "456d0199a2a8b670e3d1",
@@ -515,6 +641,15 @@
       "published": "2026-12-06T18:21:00+00:00"
     },
     {
+      "id": "5ecc255010d29ea26c23",
+      "title": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation",
+      "summary": "An experimental drug has shown remarkable early potential against hard-to-treat pancreatic and lung cancers by targeting mutations once considered nearly impossible to treat. The drug shrank tumors in a substantial proportion of previously treated patients and was generally well tolerated, although larger clinical trials are needed.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-06T18:04:33+00:00"
+    },
+    {
       "id": "d9d7ff00c41bd3a34bb3",
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
@@ -540,6 +675,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-06T17:29:12+00:00"
+    },
+    {
+      "id": "8c133c31756384a8342f",
+      "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+      "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements, although a direct causal link remains unproven.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-06T17:27:17+00:00"
     },
     {
       "id": "e62fb43ae96eaa5437b9",
@@ -585,15 +729,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-06T16:45:42+00:00"
-    },
-    {
-      "id": "d9e7646d830c6a251fcd",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T16:45:33+00:00"
     },
     {
       "id": "f306904b7522873a4b7c",
@@ -4419,141 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T14:57:17+00:00"
-    },
-    {
-      "id": "af55a975da928b2d4419",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T14:55:41+00:00"
-    },
-    {
-      "id": "b69e19a7e36715c63feb",
-      "title": "GOG wants photos of your big box PC games",
-      "summary": "For a thing it's doing.",
-      "url": "https://www.pcgamer.com/software/platforms/gog-wants-photos-of-your-big-box-pc-games/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T14:53:55+00:00"
-    },
-    {
-      "id": "826ef9426116b1d1d67b",
-      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-      "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
-      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T14:52:17+00:00"
-    },
-    {
-      "id": "b03f646fdeb69c798e11",
-      "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
-      "summary": "Flock is realizing that mass surveillance has a PR problem.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T14:50:20+00:00"
-    },
-    {
-      "id": "44550e8e1e6f24430aa9",
-      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-      "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
-      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T14:20:47+00:00"
-    },
-    {
-      "id": "3e8464f3a27605655cb7",
-      "title": "As it happened: Nvidia CEO Jensen Huang's hearing at US Congress",
-      "summary": "Huang just spent a couple of hours in front of US senators. Here's what was said.",
-      "url": "https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T14:01:46+00:00"
-    },
-    {
-      "id": "2be5c4ceb001788278cc",
-      "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
-      "summary": "Australia declines to make statement at first review conference of Treaty on the Prohibition of Nuclear Weapons at United Nations in New York Get our daily political email , free app or daily news podcast The Australian government is continuing to stall on a global treaty to outlaw nuclear weapons despite Anthony Albanese promising eight years ago that Labor would sign and ratify the agreement once in power. It has been party policy since 2018 that Labor would “sign and ratify the ban treaty” once in government. Speaking while in opposition, Albanese said ratifying the treaty was not simple or easy but it was “just” . Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T14:00:19+00:00"
-    },
-    {
-      "id": "73b5540fadc2d286a25f",
-      "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
-      "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
-      "url": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T14:00:19+00:00"
-    },
-    {
-      "id": "bd209599b279ad0eaa6e",
-      "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
-      "summary": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian copyright law, with resistance firming to Labor’s looming legislation threatening to shatter hopes of bipartisan cooperation. Guardian Australia understands the draft laws – covering datacentres, copyright, and privacy and safety issues – will not be released this year, as Anthony Albanese had pledged in September. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T14:00:18+00:00"
-    },
-    {
-      "id": "ab69b744036df0adaa5c",
-      "title": "Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women along for the joyride",
-      "summary": "While voices on Fox have been hitting the moral panic button about its amorality, alt-right gamers complain it’s gone woke – but both sides are showing how outdated they remain united in their sexual politics When Grand Theft Auto VI was finally launched in November, the game drew unanimous praise from critics all over the world and hundreds of hours of fervid media coverage. It was always likely, after such an onslaught, that the game would be drawn into the perpetual culture wars. While political reaction in the UK has been muted across the board ( when asked about the game, Kemi Badenoch could only muster a slight concern about screen time and instead reminisced about playing Mortal Kombat as a child), the American right has – to use the parlance of the game – completely lost its shit. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/03/grand-theft-auto-vi-has-divided-the-american-right-but-not-on-reactionary-sexual-politics",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T14:00:16+00:00"
-    },
-    {
-      "id": "e2f9e0b34f2c09d46f9f",
-      "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
-      "summary": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
-      "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T13:58:20+00:00"
-    },
-    {
-      "id": "95f6ff56eb4cd44560dc",
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T13:56:25+00:00"
-    },
-    {
-      "id": "bb00577d384d109e8955",
-      "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-      "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence. Violence has swept across Indonesia’s Papua region, with angry mobs burning homes, shops and vehicles and killing at least 38 people amid heightened tensions surrounding the anniversary of Papua’s independence declaration. Unidentified attackers set fire to buildings and vehicles in Jayapura, the capital of Papua province, shortly after midnight on Wednesday, killing six people, including civilians trapped in the flames and a police officer who died while helping evacuate residents and contain the fire, Papua police spokesperson Cahyo Sukarnito said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T13:55:56+00:00"
-    },
-    {
-      "id": "e7b5089f466e3084058a",
-      "title": "Race to form new Israeli governing coalition hit by ultimatum",
-      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T13:51:18+00:00"
-    },
-    {
-      "id": "10bb14c1038c7e4b497f",
-      "title": "Dansk svømmer ender langt fra medaljerne i VM-finale",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-ender-langt-fra-medaljerne-i-vm-finale",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T13:47:01+00:00"
     }
   ]
 }
