@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:07:55.711692+00:00",
+  "updated_at": "2026-12-07T04:23:15.620461+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "423c82f667c90a750c73",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T03:47:59+00:00"
+    },
+    {
+      "id": "b885f29ae75289943a14",
+      "title": "Amerikanske børser åbner for handel 23 timer i døgnet",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/amerikanske-boerser-aabner-handel-23-timer-i-doegnet",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-07T03:45:51+00:00"
+    },
+    {
+      "id": "ac39c5492ff61dfb4790",
+      "title": "Hacked personal data of 10m Woolworths customers offered for sale on dark web",
+      "summary": "Supermarket giant apologises after it ‘identified that a sample of data claimed to relate to our customers’ appeared online Get our breaking news email , free app or daily news podcast A purported hacker on the dark web is offering to sell the personal information of up to 14 million Australians obtained in the Woolworths hack last week , the supermarket giant has confirmed. According to screenshots of the site seen by Guardian Australia, a person known as “KrimCo” claimed they had 93 gigabytes’ worth of personal data of Woolworths customers up for sale. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T03:41:14+00:00"
+    },
+    {
+      "id": "231ded4f4eafcac2cffe",
+      "title": "Fatal shark bite on NSW south coast believed to be from juvenile great white",
+      "summary": "It’s the sixth fatal shark attack in Australia this year but the first serious bite ever recorded in the Narooma area Get our breaking news email , free app or daily news podcast The family of a 22-year-old man who died after a fatal shark bite off Australia’s south-east coast say he was an avid surfer who loved being on the water. Phillip Davies’ remains were found on Sunday afternoon after reports the surfer had not resurfaced after being attacked by a shark at Handkerchief beach near Narooma on the New South Wales south coast, about 7.45am that morning. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T03:37:37+00:00"
+    },
+    {
       "id": "768b791c472e6f88bb71",
       "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
       "summary": "Yep, you can play it solo too.",
@@ -65,6 +101,15 @@
       "published": "2026-12-07T01:41:42+00:00"
     },
     {
+      "id": "bfca73366898d1f7f361",
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T01:35:32+00:00"
+    },
+    {
       "id": "d7cb1ee21da2edb2b571",
       "title": "Eisenkot says he's ready to form Israeli government",
       "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
@@ -72,6 +117,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-07T01:32:32+00:00"
+    },
+    {
+      "id": "0848c223f1b11cbc2fec",
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T01:20:04+00:00"
     },
     {
       "id": "60376254b7a26626ac31",
@@ -4500,60 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-03T11:00:49+00:00"
-    },
-    {
-      "id": "58a5d46319292c0a8d1b",
-      "title": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
-      "summary": "Rene Haas affirmed ‘long-term commitment’ to chip designer hours before Jensen Huang’s reinstatement Arm’s chief executive has reportedly negotiated a pay package worth hundreds of millions of dollars as the UK-headquartered chip designer fought off an approach from Nvidia. Rene Haas will become one of the highest-paid executives in the world if the pay deal is approved by shareholders, according to the Financial Times. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T10:54:15+00:00"
-    },
-    {
-      "id": "69d51bab5a57fea8b421",
-      "title": "A nutrient found in red meat and fitness supplements may fuel inflammation",
-      "summary": "Yale researchers have discovered that L-carnitine, a nutrient abundant in red meat and popular fitness supplements, can unexpectedly amplify inflammation. In mice experiencing sepsis-like inflammation, the molecule activated an immune alarm system that worsened outcomes and increased mortality. The discovery could open new avenues for treating sepsis and understanding several chronic inflammatory diseases.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-03T10:50:49+00:00"
-    },
-    {
-      "id": "7ff4f99f2e65f9867a71",
-      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-      "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
-      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T10:41:17+00:00"
-    },
-    {
-      "id": "83f8bd6ee971b31cc6a6",
-      "title": "How to steal the Piccia Furia in GTA 6",
-      "summary": "Collect this fancy car for Randy's list.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-piccia-furia-location/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T10:37:03+00:00"
-    },
-    {
-      "id": "6ed9439ac65f5adf5df2",
-      "title": "This popular fermented food could help flush nanoplastics from your body",
-      "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice given the probiotic excreted more than twice as many nanoplastics as untreated mice.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-03T10:34:09+00:00"
-    },
-    {
-      "id": "d40814c05e1a47414d4e",
-      "title": "Amazon just broke its own record for the largest launch contract in history",
-      "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
-      "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T10:31:08+00:00"
     }
   ]
 }
