@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T04:23:15.620461+00:00",
+  "updated_at": "2026-12-07T06:24:54.695709+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,103 @@
   ],
   "articles": [
     {
+      "id": "82eb3e1f9b74e4021011",
+      "title": "Curlews have record year despite extreme weather",
+      "summary": "Numbers of curlew have declined due to decades of habitat loss and changes in farming practices.",
+      "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-07T06:16:18+00:00"
+    },
+    {
+      "id": "e821fb666f1b083f1918",
+      "title": "Wilson government pledges law change after death of woman and unborn child in Melbourne car crash",
+      "summary": "Coalition promises to recognise deaths of unborn children after fatal crash involving Sayera Zaki on Friday Booth-by-booth results map: where the election was won and lost Full Victorian election results: live votes tracker and seat counts Get our daily political email , free app or daily news podcast The Victorian Coalition government has made its first major new commitment since winning the election, pledging to change the state’s laws to recognise the deaths of unborn children after a fatal crash involving a heavily pregnant woman. Sayera Zaki, who was 37 weeks pregnant, was driving home from visiting family in Melbourne’s south-east on Friday night when her car was hit by a Mercedes allegedly travelling at high speeds. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/jess-wilson-pledge-unborn-children-killed-melbourne-car-crash-pregnant-woman-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T06:05:10+00:00"
+    },
+    {
+      "id": "9cda5c25ca6835e408c3",
+      "title": "Australia’s unemployment rate to creep only slightly higher, Myefo predicts – despite ‘pretty soft’ economy",
+      "summary": "Jim Chalmers flags ‘focus on savings’ to fight inflation in mid-year budget update, as Chris Minns says NSW is ‘open to taking a haircut’ Get our daily political email , free app or daily news podcast This week’s mid-year budget update will predict only slightly higher unemployment next year despite a slowing economy, as the New South Wales premier, Chris Minns, says his state is “open to taking a haircut” as part of federal spending cuts to curb high inflation. As the Reserve Bank held its final two-day board meeting for 2026, Jim Chalmers on Monday said “responsible economic management” would be “the defining characteristic” of Friday’s mid-year economic and fiscal outlook , or Myefo. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T06:00:19+00:00"
+    },
+    {
+      "id": "555437c44fd236971eb4",
+      "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
+      "summary": "Worn during the pivotal battle of Marengo in 1800, it is only the second time the iconic blade will be auctioned The sabre with its curved and gold-encrusted blade was carried by Napoleon Bonaparte as he galvanised his veteran soldiers, later known as “ les grognards ” (the grumblers), to drive the Austrians out of Italy. The battle of Marengo on 14 June 1800 was a close shave for Napoleon, whose troops were heavily outnumbered. It was his first battle as France’s First Consul after seizing power in a coup the previous year; and very nearly his last. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T06:00:19+00:00"
+    },
+    {
+      "id": "ddf3e6e5b46070531bce",
+      "title": "North Korea calls on its citizens to crowdfund warship construction",
+      "summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy. The footage was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme about public support for education. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T05:58:28+00:00"
+    },
+    {
+      "id": "a0a9a4d2aae2346fad18",
+      "title": "'They hate you', Zelensky warns UK about Russia",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T05:49:18+00:00"
+    },
+    {
+      "id": "bf4f8c7394ecf5a4a532",
+      "title": "Woman, 23, allegedly beaten to death by partner in Brisbane CBD",
+      "summary": "Queensland police allege 22-year-old man fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 23-year-old woman was allegedly beaten to death by her 22-year-old partner in Brisbane’s CBD on Sunday, in what police have characterised as a “particularly vicious” attack. Police allege the young man then injured a third person, a 56-year-old woman, in a car crash while attempting to flee the scene. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T05:37:35+00:00"
+    },
+    {
+      "id": "2284b8a5d9d38037d14e",
+      "title": "USA dræber to personer i angreb mod formodet narkobåd",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-draeber-personer-i-angreb-mod-formodet-narkobaad",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-07T04:43:26+00:00"
+    },
+    {
+      "id": "231ded4f4eafcac2cffe",
+      "title": "Shark bite that killed surfer on NSW coast believed to be from juvenile great white",
+      "summary": "It’s the sixth fatal shark attack in Australia this year but the first serious bite ever recorded in the Narooma area Get our breaking news email , free app or daily news podcast Bite marks from a surfboard have been used to identify the type of shark that fatally attacked a 22-year-old surfer in Australia’s south-east. Phillip Davies’ remains were found on Sunday afternoon after reports the surfer had not resurfaced after being attacked by a shark at Handkerchief beach near Narooma on the New South Wales south coast, about 7.45am that morning. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T04:25:08+00:00"
+    },
+    {
       "id": "423c82f667c90a750c73",
       "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-      "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
       "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-07T03:47:59+00:00"
+      "published": "2026-12-07T04:25:00+00:00"
+    },
+    {
+      "id": "db3b63163e0d615ec78d",
+      "title": "Alan Jones’s defence collapsed after five ‘honest, credible’ men gave sexual assault evidence, court told",
+      "summary": "Court hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Listen to the podcast Alan Jones on Trial The sweeping claims made by Alan Jones’s defence team at the start of his four-month trial collapsed after five “honest, credible” men gave evidence that they were indecently assaulted or sexually touched by the former broadcaster, a Sydney court has heard. “Your honour, the defendant’s position in this trial has been that none of these 21 offences occurred,” prosecutor Georgina Wright SC said in her closing arguments on Monday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/alan-jones-trial-case-collapsed-with-credible-evidence-closing-arguments-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T04:16:05+00:00"
     },
     {
       "id": "b885f29ae75289943a14",
@@ -81,15 +171,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-07T03:41:14+00:00"
-    },
-    {
-      "id": "231ded4f4eafcac2cffe",
-      "title": "Fatal shark bite on NSW south coast believed to be from juvenile great white",
-      "summary": "It’s the sixth fatal shark attack in Australia this year but the first serious bite ever recorded in the Narooma area Get our breaking news email , free app or daily news podcast The family of a 22-year-old man who died after a fatal shark bite off Australia’s south-east coast say he was an avid surfer who loved being on the water. Phillip Davies’ remains were found on Sunday afternoon after reports the surfer had not resurfaced after being attacked by a shark at Handkerchief beach near Narooma on the New South Wales south coast, about 7.45am that morning. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T03:37:37+00:00"
     },
     {
       "id": "768b791c472e6f88bb71",
@@ -111,7 +192,7 @@
     },
     {
       "id": "d7cb1ee21da2edb2b571",
-      "title": "Eisenkot says he's ready to form Israeli government",
+      "title": "Eisenkot says he is ready to form Israeli government",
       "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
       "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -156,7 +237,7 @@
     },
     {
       "id": "a677ba5900d56ab68f90",
-      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
       "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
       "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
@@ -816,8 +897,8 @@
       "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
       "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train AI models. The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new AI policy. Continue reading...",
       "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-06T08:00:50+00:00"
     },
     {
@@ -4473,87 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-03T12:07:15+00:00"
-    },
-    {
-      "id": "66d5b50a427bbdb3830e",
-      "title": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'",
-      "summary": "Rockstar had to learn \"how to find satire in a post-satire world\".",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T11:57:51+00:00"
-    },
-    {
-      "id": "4ac7670dfa67888c6b33",
-      "title": "Microsoft Danmark ansætter ny chef",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/microsoft-danmark-ansaetter-ny-chef",
-      "source": "DR",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T11:27:36+00:00"
-    },
-    {
-      "id": "875f386c87f746b3d1a8",
-      "title": "Meet the people working to save NI's coastline from climate change",
-      "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
-      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T11:26:27+00:00"
-    },
-    {
-      "id": "57fd92a5375601dcbe9a",
-      "title": "Brand i vaskehal på Avedøre Holme",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/brand-i-vaskehal-paa-avedoere-holme",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T11:05:55+00:00"
-    },
-    {
-      "id": "7a66fb271fcde1f93006",
-      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T11:04:20+00:00"
-    },
-    {
-      "id": "a6a3083734427cab2f08",
-      "title": "The RTX 5070 is the most popular graphics card right now, for really reals this time",
-      "summary": "This is the second time it's hit the top spot, but the last time was just down to some statistical bull***t.",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/the-rtx-5070-is-the-most-popular-graphics-card-right-now-for-really-reals-this-time/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T11:02:43+00:00"
-    },
-    {
-      "id": "bead0d88080bf35ee646",
-      "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-      "summary": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December . The film, which features anonymous accounts by soldiers and military insiders, is named after an acronym euphemistically used by Israel’s military to indicate the number of civilians that it expects will be killed in an airstrike. NAZA is in cinemas worldwide and will screen for free on the Guardian’s website on 7 December. Sign up here to be emailed a link when the film is live Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T11:02:37+00:00"
-    },
-    {
-      "id": "860ddf90a78cb399b045",
-      "title": "Make Europe great again: how the rising far right wants to emulate America",
-      "summary": "Proposed tax and spending cuts based on a hostility to immigrants are right out of Trump’s playbook. But will Europeans accept more threadbare states? France is in flames. Spain’s far-right Vox party just got a shot at government. Germany’s extreme Alternative für Deutschland (AfD) looks set to become the largest force in the Bundestag . Europe, it seems, is poised to be swept by the far right. And the standard-bearers for a bruised Maga United States are enjoying their schadenfreude: the Europeans had it coming. In Spain and across Europe, hostility towards immigrants and the aspiration to ethnic purity is fuelling the far right’s gains. But the political convulsions pose an existential threat to the continent’s postwar social contract, anchored in a robust, universal safety net. The ascendant right is eager to drop the social democratic consensus and embrace the US right’s hostility against the welfare state. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T11:00:49+00:00"
-    },
-    {
-      "id": "9139c0d5975194193373",
-      "title": "Art Basel Miami 2026: artists confront onset of AI and advanced technology",
-      "summary": "At this year’s assembly, artists from across the world will showcase work, many of which grapples with and makes the most of our brave new tech-first world “It’s nice to have it be AI without it having to be words,” mixed media artist Sarah Meyohas said while discussing her contribution to this year’s Art Basel Miami Beach. “We’re used to AI just being words, words, words, but that’s only the format that marketers decided would sell the most. It’s not the format most native to AI. It’s nice to have something that’s artificially intelligent, but not existing as a chatbot.” Represented by Boesky Gallery as a part of Art Basel Miami Beach’s Zero 10 section showcasing “art of the digital era” – inaugurated by the art fair last year – Meyohas’s installation piece Phase Transition requires some explanation. Upon first blush visitors will see seal-like forms lounging all over the gallery space – a closer examination reveals small glass chambers that are set into the seals, bearing a curious black liquid that seems to move of its own volition. Continue reading...",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T11:00:49+00:00"
     }
   ]
 }
