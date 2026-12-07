@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:23:48.159631+00:00",
+  "updated_at": "2026-12-07T18:10:27.229159+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,22 @@
   ],
   "articles": [
     {
-      "id": "bbc8b309c707f57d6188",
-      "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
-      "summary": "Contrary to widespread claims, life is not necessarily better when wetter.",
-      "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T16:08:29+00:00"
+      "id": "256a9fb526156fea8216",
+      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination, which Musk had supported. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T17:58:43+00:00"
+    },
+    {
+      "id": "84b34043b2428b330445",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T17:52:54+00:00"
     },
     {
       "id": "a86dff05c8527c4baf7b",
@@ -71,7 +80,151 @@
       "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-07T16:05:13+00:00"
+      "published": "2026-12-07T17:50:13+00:00"
+    },
+    {
+      "id": "493b00bdfd78656bd156",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T17:49:22+00:00"
+    },
+    {
+      "id": "ba93798e5fc92a56d3f6",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+      "summary": "The White House says the funding strategy was 'thoroughly vetted' by the justice department but some experts are questioning it.",
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T17:38:53+00:00"
+    },
+    {
+      "id": "dde9af03d58cc21ba129",
+      "title": "Svensk minister var hjemme med sine børn, da mand forsøgte at bryde ind",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/svensk-minister-var-hjemme-med-sine-boern-da-mand-forsoegte-bryde-ind",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-07T17:35:12+00:00"
+    },
+    {
+      "id": "2440ce81155a42dbf825",
+      "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
+      "summary": "Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groups New stained-glass windows that have angered some conservatives and heritage groups were unveiled at Notre Dame Cathedral in Paris on Monday, adding a modern flourish to the beloved 12th-century landmark. The windows were designed by the contemporary French painter Claire Tabouret , depicting a range of Pentecostal scenes in bright hues of turquoise, yellow, pink and red. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T17:33:27+00:00"
+    },
+    {
+      "id": "126f18553159620877d6",
+      "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
+      "summary": "Namin' and shamin' the programs holding you back.",
+      "url": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T17:31:37+00:00"
+    },
+    {
+      "id": "05843487da5e4f9c72cf",
+      "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+      "summary": "Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the Everglades A Canadian pilot who recently dropped leaflets over Cuba’s capital while flying a small plane on Friday is said to be missing after a crash in the Florida Everglades during a separate trip. However, in an unusual twist, a social media profile linked to the missing pilot, 37-year-old Steven Mylrea, appeared to be active after the reported crash. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T17:22:04+00:00"
+    },
+    {
+      "id": "00436a8cd3bc09cdeb9b",
+      "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+      "summary": "The 2026 season delivered some good racing despite flawed technical regulations.",
+      "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T17:17:43+00:00"
+    },
+    {
+      "id": "5ddd62f26005e69810c6",
+      "title": "Former South African football star found murdered in Johannesburg",
+      "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T17:16:57+00:00"
+    },
+    {
+      "id": "1511b46370213547246c",
+      "title": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
+      "summary": "It's a problem with Hyper-Threading, apparently, and there is currently no fix.",
+      "url": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T17:16:56+00:00"
+    },
+    {
+      "id": "8a0b016218ab46cf156f",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T17:08:23+00:00"
+    },
+    {
+      "id": "22764456b0589adf29a7",
+      "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
+      "summary": "Impossible at first glance, but reveals hidden depths along the way.",
+      "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T16:49:29+00:00"
+    },
+    {
+      "id": "3ab68ed52e49667eaf84",
+      "title": "Smurte afføring på færgens gulv og vægge",
+      "summary": "Politiet efterlyser vidner til hærværk begået på færgen mellem Fanø og Esbjerg, natten til søndag.",
+      "url": "https://www.dr.dk/nyheder/seneste/smurte-affoering-paa-faergens-gulv-og-vaegge",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-07T16:45:00+00:00"
+    },
+    {
+      "id": "3006b7137924af4ceb0d",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "summary": "Two teenagers and a 12-year-old have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T16:30:23+00:00"
+    },
+    {
+      "id": "98a906e1f5ec5e306be2",
+      "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
+      "summary": "Mainstream parties scrambling to find candidate to stop Ulrich Siegmund winning Saxony-Anhalt ballot The far-right Alternative für Deutschland is on the brink of taking power in a German state for the first time as mainstream parties scramble to find a last-minute candidate capable of attracting enough support to block the anti-immigrant force from taking office. After its victory in Saxony-Anhalt’s parliament election in September, the AfD is determined to get its candidate, Ulrich Siegmund, elected state leader in a secret ballot on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T16:30:23+00:00"
+    },
+    {
+      "id": "0af444376bc42e2e0246",
+      "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+      "summary": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wire Israel coalition government – latest updates When Gadi Eisenkot announced he had formed a new Israeli government , he admitted he did not know exactly who would be in it. It was an unprecedented gamble, which Eisenkot defended as a response to an unprecedented threat from the outgoing government of Benjamin Netanyahu. “It is time to pull the emergency brake,” he said in a long statement to voters. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T16:17:37+00:00"
+    },
+    {
+      "id": "bbc8b309c707f57d6188",
+      "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
+      "summary": "Contrary to widespread claims, life is not necessarily better when wetter.",
+      "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T16:08:29+00:00"
     },
     {
       "id": "f2210d108895ddbade99",
@@ -90,15 +243,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-07T15:56:02+00:00"
-    },
-    {
-      "id": "256a9fb526156fea8216",
-      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination, which Musk had supported. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T15:55:11+00:00"
     },
     {
       "id": "2ff61715fd97bdc90567",
@@ -4410,150 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T20:03:43+00:00"
-    },
-    {
-      "id": "e8b52f3173eef930e9af",
-      "title": "Watch: World's largest wildlife crossing opens in California",
-      "summary": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
-      "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T20:03:29+00:00"
-    },
-    {
-      "id": "e771b1b19915dad84f87",
-      "title": "Google gives Googlebook OS some much-needed attention in big December update",
-      "summary": "Google is addressing several notable pain points in its new laptop OS.",
-      "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T20:01:42+00:00"
-    },
-    {
-      "id": "d8fca874950ce55c106c",
-      "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
-      "summary": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy Burnham and Emmanuel Macron supposedly plotted to aid Ukraine in order to seize Kaliningrad and drive Russia “back into the steppes”. A purported Japanese-language transcript of their phone call, which the UK has called fake and France has ridiculed as a forgery, was first posted by an anonymous blogger and then widely reported in Russian state media, before being endorsed by Vladimir Putin ’s personal spokesperson on Thursday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T20:00:46+00:00"
-    },
-    {
-      "id": "babd688886dd08269cd6",
-      "title": "Build your own perfect slice of beach heaven in wonderfully relaxing sim Sandcastle",
-      "summary": "Arriving just in time to warm you up this winter.",
-      "url": "https://www.pcgamer.com/games/sim/build-your-own-perfect-slice-of-beach-heaven-in-wonderfully-relaxing-sim-sandcastle/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T19:58:24+00:00"
-    },
-    {
-      "id": "b3fa93fc024885bb592d",
-      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T19:50:34+00:00"
-    },
-    {
-      "id": "ead0aba9bf99968f25b8",
-      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-      "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-03T19:37:21+00:00"
-    },
-    {
-      "id": "4126f5d126d345454e77",
-      "title": "Danmark ydmyger Spanien i formodet gruppefinale",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=12970604#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T19:35:14+00:00"
-    },
-    {
-      "id": "419f1e991c7ed7539a6d",
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T19:28:02+00:00"
-    },
-    {
-      "id": "e7ee780927685c5b7b94",
-      "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
-      "summary": "Fallout from seizure of explosives destined for Hezbollah militants is first real test of government’s vow to restore monopoly on violence In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldiers at the checkpoint, noticing that the minivan was overloaded, waved it to the side for a routine inspection. What they found inside was anything but ordinary: the vehicle was packed full of hundreds of pounds of explosives. Its two drivers were arrested. Three months later, what was supposed to be a routine traffic stop has turned into a case that has rocked Lebanon. The explosives were destined for Hezbollah militants in the south of the country and, according to the group, were essential to the group’s ability to protect Lebanon from Israel. The Lebanese government disagreed, saying the state should be the sole owner of arms and the only party that could take the decision to go to war with Israel. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T19:22:03+00:00"
-    },
-    {
-      "id": "601cb41c91f1e2dcaf56",
-      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
-      "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T19:17:46+00:00"
-    },
-    {
-      "id": "87ed7b34f5b282e445fa",
-      "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
-      "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks that killed five people and led to 19 being taken to hospital for treatment. The roof above a central lobby of the Oasis mall in the Obolon district was hit before 9am, killing four and injuring 26, according to the city’s police, in a Russian strike that was not preceded by an air raid warning. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T19:15:52+00:00"
-    },
-    {
-      "id": "e371d90fc56ed95ed8c5",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T19:10:57+00:00"
-    },
-    {
-      "id": "3e132c1ef0fc036039ff",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T18:53:03+00:00"
-    },
-    {
-      "id": "2d657c117149f4200de4",
-      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-      "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T18:50:25+00:00"
-    },
-    {
-      "id": "72e5338ba763452b8703",
-      "title": "Varsel om tåge og rimtåge over dele af landet",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/varsel-om-taage-og-rimtaage-over-dele-af-landet",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T18:49:47+00:00"
-    },
-    {
-      "id": "eed8407b787e79da6bae",
-      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-      "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T18:48:17+00:00"
     }
   ]
 }
