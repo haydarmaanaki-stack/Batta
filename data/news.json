@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:28:26.233518+00:00",
+  "updated_at": "2026-12-07T12:08:30.879305+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 34,
+      "count": 33,
       "status": "ok"
     },
     {
@@ -50,11 +50,92 @@
     },
     {
       "source": "Smithsonian History",
-      "count": 21,
+      "count": 20,
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "d0b496f43d738878bfcc",
+      "title": "WoW: Forever has removed, bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
+      "summary": "\"This is obviously not intended.\"",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T12:00:06+00:00"
+    },
+    {
+      "id": "423c82f667c90a750c73",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T11:56:44+00:00"
+    },
+    {
+      "id": "23f9bdacd9af3e6f11ee",
+      "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+      "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T11:52:38+00:00"
+    },
+    {
+      "id": "5422377a89fd65cd07b8",
+      "title": "What do Australian teenagers think of the social media ban one year on?",
+      "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+      "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T11:51:28+00:00"
+    },
+    {
+      "id": "2dafd6881bd60fba5b03",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T11:46:54+00:00"
+    },
+    {
+      "id": "a86dff05c8527c4baf7b",
+      "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
+      "summary": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran Where Eisenkot separates himself from Netanyahu’s government is over the latter’s decision to place the far-right, pro-settler minister Bezalel Smotrich in charge of the occupied West Bank, where there has been a surge of settler violence , prompting widespread international condemnation and sanctions. Eisenkot has said he would immediately “reverse” that situation and put the army back in charge of the West Bank . Sceptics say Eisenkot and his allies are pushing for a return to an old, failed strategy: managing the conflict with the Palestinians – not solving it – with an aim of mitigating international pressure on Israel. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T11:40:55+00:00"
+    },
+    {
+      "id": "a0a9a4d2aae2346fad18",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T11:38:45+00:00"
+    },
+    {
+      "id": "bfca73366898d1f7f361",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T11:28:46+00:00"
+    },
+    {
+      "id": "a5bfca08671fdec7725e",
+      "title": "One of last WW2 Navajo Code Talkers dies",
+      "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T11:16:10+00:00"
+    },
     {
       "id": "6d531166428eb0cec562",
       "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
@@ -62,16 +143,52 @@
       "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-07T10:27:14+00:00"
+      "published": "2026-12-07T11:11:22+00:00"
     },
     {
-      "id": "a86dff05c8527c4baf7b",
-      "title": "Eisenkot government would be a chance for US to ‘readjust’ relationship with Israel, says Schumer – live",
-      "summary": "Incoming US Senate majority leader says Netanyahu has ‘hurt Israel’ as Knesset confidence vote on Eisenkot government looms Katz accuses Eisenkot of rushing government announcement to prevent new Israel-US attack on Iran The Israeli defence minister, Israel Katz , has accused Gadi Eisenkot of rushing to form a new government to prevent a possible Israeli-US attack on Iran. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+      "id": "6f2f647adf296704b9c3",
+      "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+      "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive areas. They are one of only two Black families in the 20-flat building. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-07T10:09:46+00:00"
+      "published": "2026-12-07T11:00:24+00:00"
+    },
+    {
+      "id": "aa24c08b32cec109bfdf",
+      "title": "Otters returning to Welsh rivers after 50 years",
+      "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+      "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-07T10:51:08+00:00"
+    },
+    {
+      "id": "938430b8b3c05172ea3a",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T10:49:32+00:00"
+    },
+    {
+      "id": "1aa0712a85eb8ebd2722",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T10:47:52+00:00"
+    },
+    {
+      "id": "3fb6d0554d3b1c195bd6",
+      "title": "Mand trængte i weekenden ind i den svenske udenrigsministers hjem",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-traengte-i-weekenden-ind-i-den-svenske-udenrigsministers-hjem",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-07T10:32:46+00:00"
     },
     {
       "id": "edca02579da8e8a18778",
@@ -209,24 +326,6 @@
       "published": "2026-12-07T08:01:07+00:00"
     },
     {
-      "id": "a0a9a4d2aae2346fad18",
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T07:41:57+00:00"
-    },
-    {
-      "id": "bfca73366898d1f7f361",
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T07:39:15+00:00"
-    },
-    {
       "id": "bf4f8c7394ecf5a4a532",
       "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
       "summary": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday was subject to a domestic violence protection order, police say. He is alleged to have injured a 56-year-old woman in a car crash while attempting to flee the scene. Continue reading...",
@@ -335,15 +434,6 @@
       "published": "2026-12-07T04:25:08+00:00"
     },
     {
-      "id": "423c82f667c90a750c73",
-      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T04:25:00+00:00"
-    },
-    {
       "id": "db3b63163e0d615ec78d",
       "title": "Alan Jones’s defence collapsed after five ‘honest, credible’ men gave sexual assault evidence, court told",
       "summary": "Court hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Listen to the podcast Alan Jones on Trial The sweeping claims made by Alan Jones’s defence team at the start of his four-month trial collapsed after five “honest, credible” men gave evidence that they were indecently assaulted or sexually touched by the former broadcaster, a Sydney court has heard. “Your honour, the defendant’s position in this trial has been that none of these 21 offences occurred,” prosecutor Georgina Wright SC said in her closing arguments on Monday. Continue reading...",
@@ -405,15 +495,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-07T01:05:11+00:00"
-    },
-    {
-      "id": "938430b8b3c05172ea3a",
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T00:45:21+00:00"
     },
     {
       "id": "a677ba5900d56ab68f90",
@@ -4473,87 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-03T16:05:57+00:00"
-    },
-    {
-      "id": "f7a951e0e253ece511f7",
-      "title": "Extreme weather this summer cost EU €112bn, double last year’s total, experts say",
-      "summary": "Annual loss from heat, drought and floods – made worse by climate breakdown – is expected to rise as damage accumulates Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the European Central Bank has found, more than double the amount in 2025. Heat , drought and floods hit the EU’s overall economic output by an estimated 0.66%, according to the study published on Thursday. Because the costs of extreme weather accumulate, the annual loss is projected to reach €304bn by 2030, or 1.8% of the EU’s gross value added (GVA). Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T16:00:19+00:00"
-    },
-    {
-      "id": "e36c7e1ac800b4b6b38c",
-      "title": "Is the UK government prepared for an AI attack? – podcast",
-      "summary": "Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee, he said AI was reaching a dangerous tipping point. Now, a further warning has emerged from firms including OpenAI and Anthropic that stronger safeguards are needed urgently to protect our data. Is the UK government behind the curve on AI threats, and what can it do? You can read about senior Labour MP’s concerns about AI safety here Tell us what you think of Guardian podcasts with our survey here Send questions for Pippa and Kiran to politicsweeklyuk@theguardian.com Watch episodes of Politics Weekly on our YouTube channel here Continue reading...",
-      "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T15:39:50+00:00"
-    },
-    {
-      "id": "132609de1187f3b55cc2",
-      "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
-      "summary": "European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’ EU authorities have accused the owner of Facebook and Instagram of failing to crack down on scam ads that were said to have left users on its sites exposed to “a risk of severe financial losses”. The European Commission said Meta was in breach of the EU’s Digital Services Act (DSA) over alleged failings to protect users from scammers. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T15:39:28+00:00"
-    },
-    {
-      "id": "f987f5fb7b3d9e7371c5",
-      "title": "China proposes ‘emotions kill switch’ for robot companions",
-      "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a potential solution to its looming demographic crisis, a vision in which robots replace the dwindling workforce and take care of ageing citizens. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T15:37:09+00:00"
-    },
-    {
-      "id": "1e3afc64e0fd7fd4c341",
-      "title": "The project mapping out NI's coastlines for future generations",
-      "summary": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
-      "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T15:32:30+00:00"
-    },
-    {
-      "id": "66a82598908536d99965",
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T15:17:53+00:00"
-    },
-    {
-      "id": "0176a0fa0afed424b0eb",
-      "title": "Ford issues massive recall after exhaust leaks kill two",
-      "summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
-      "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T15:00:02+00:00"
-    },
-    {
-      "id": "a32a8abcf77a80256420",
-      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
-      "summary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others perceive them. However, the identified variants explain only a small fraction of personality differences, underscoring the importance of life experiences and environmental influences.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-03T14:58:39+00:00"
-    },
-    {
-      "id": "1d1aec768f84b47b5460",
-      "title": "British police fly to Grenada to investigate suspicious death of UK national",
-      "summary": "Met officers to spend a week on Caribbean island after campaign by family of Andrew Frederick, whose body was found in January Metropolitan police officers have flown to the Caribbean to investigate the suspicious death of a British man in Grenada after an almost year-long campaign by his family. Andrew Frederick’s body was found in a ransacked property in Grenada on 4 January. The 47-year-old British national was last known to be safe and well when he spoke to his girlfriend on the phone at about 11pm two days earlier, police said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T14:57:17+00:00"
     }
   ]
 }
