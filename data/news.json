@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:05:19.933641+00:00",
+  "updated_at": "2026-12-07T22:10:17.359046+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "ad428784235e5ed6d365",
+      "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
+      "summary": "It won't be the same without you.",
+      "url": "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T22:07:11+00:00"
+    },
+    {
+      "id": "2e2cd65ab04fbb777340",
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-07T21:42:06+00:00"
+    },
+    {
+      "id": "c2166a13eabf6a420192",
+      "title": "California orders wireless carriers to publish accurate signal strength maps",
+      "summary": "AT&#038;T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T21:41:12+00:00"
+    },
+    {
+      "id": "a2d441f40c2b4fc09f50",
+      "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
+      "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email , free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car reportedly drove over a cliff in the Blue Mountains on Monday afternoon. New South Wales police said emergency services were called to the nearby lookout on Hawkesbury Road, Hawkesbury Heights, at 4pm after reports a hatchback had driven over a cliff and crashed down an embankment. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T21:16:52+00:00"
+    },
+    {
+      "id": "493b00bdfd78656bd156",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T21:16:30+00:00"
+    },
+    {
       "id": "ba93798e5fc92a56d3f6",
       "title": "White House uses $300m in settlement funds for Trump's DC projects",
       "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
@@ -65,18 +110,9 @@
       "published": "2026-12-07T20:59:09+00:00"
     },
     {
-      "id": "2e2cd65ab04fbb777340",
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-07T20:47:19+00:00"
-    },
-    {
       "id": "ffac2263cadc3bcb422a",
       "title": "NSW man tests negative for Ebola after returning from trip to Democratic Republic of Congo with symptoms",
-      "summary": "Health authorities say the man tested positive for malaria and is receiving care Get our breaking news email , free app or daily news podcast Health authorities has confirmed a New South Wales man has malaria, not Ebola, after returning from the Democratic Republic of Congo with symptoms. On Tuesday morning, NSW Health said the patient being treated at the NSW Biocontainment Centre at Westmead had tested negative for Ebola. Continue reading...",
+      "summary": "Health authorities say the man tested positive for malaria and is receiving care Get our breaking news email , free app or daily news podcast Health authorities have confirmed a New South Wales man has malaria, not Ebola, after returning from the Democratic Republic of Congo with symptoms. On Tuesday morning, NSW Health said the patient being treated at the NSW Biocontainment Centre at Westmead had tested negative for Ebola. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/08/nsw-man-tests-negative-for-ebola-after-returning-from-trip-to-democratic-republic-of-congo-with-symptoms",
       "source": "The Guardian World",
       "category": "International politik",
@@ -189,15 +225,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-07T17:50:13+00:00"
-    },
-    {
-      "id": "493b00bdfd78656bd156",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T17:49:22+00:00"
     },
     {
       "id": "dde9af03d58cc21ba129",
@@ -342,15 +369,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-07T15:42:45+00:00"
-    },
-    {
-      "id": "a2d441f40c2b4fc09f50",
-      "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
-      "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email , free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car reportedly drove over a cliff in the Blue Mountains on Monday afternoon. New South Wales police said emergency services were called to the nearby lookout on Hawkesbury Road, Hawkesbury Heights, at 4pm after reports a hatchback had driven over a cliff and crashed down an embankment. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T15:38:03+00:00"
     },
     {
       "id": "f087fe4f6593916dfd46",
@@ -1975,7 +1993,7 @@
     {
       "id": "2060fa1cfd5b7cd24246",
       "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-      "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
+      "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they were speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4536,24 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T20:22:07+00:00"
-    },
-    {
-      "id": "f04bb41e575a9dd9c2ff",
-      "title": "Snowpiercer-like survival game Frostrail launches into early access this winter",
-      "summary": "When Hell freezes over.",
-      "url": "https://www.pcgamer.com/games/survival-crafting/snowpiercer-like-survival-game-frostrail-launches-into-early-access-this-winter/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:21:31+00:00"
-    },
-    {
-      "id": "28a9eeb4782ae9c1983d",
-      "title": "Holstin transports old-school Resident Evil to '90s Poland and has perhaps the coolest camera trick I've ever seen",
-      "summary": "Isometric over-the-shoulder: they said it could never be done.",
-      "url": "https://www.pcgamer.com/games/horror/holstin-transports-old-school-resident-evil-to-90s-poland-and-has-perhaps-the-coolest-camera-trick-ive-ever-seen/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:18:58+00:00"
     }
   ]
 }
