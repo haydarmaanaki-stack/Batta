@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:24:54.695709+00:00",
+  "updated_at": "2026-12-07T08:52:46.742023+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 35,
+      "count": 33,
       "status": "ok"
     },
     {
@@ -56,6 +56,105 @@
   ],
   "articles": [
     {
+      "id": "d7cb1ee21da2edb2b571",
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T08:36:25+00:00"
+    },
+    {
+      "id": "6b763ed6283c912d097f",
+      "title": "Musiker Kevin Godley er død",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/musiker-kevin-godley-er-doed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-07T08:32:52+00:00"
+    },
+    {
+      "id": "bd9eb6a627b768dedaac",
+      "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+      "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email , free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in damages over a defamatory press release. The Central Land Council chief executive, Lesley Turner, sued Price over a July 2024 media release that claimed there was a no-confidence motion against him. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T08:02:43+00:00"
+    },
+    {
+      "id": "9be4ff2cab2af6dfc5f5",
+      "title": "Deep cuts to home battery program could affect 430,000 Australian households, modelling shows",
+      "summary": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has been warned that deep cuts to a home battery subsidy program could mean hundreds of thousands of Australians miss out on the chance to reduce their energy bills. The federal government’s Cheaper Home Batteries program, which has made Australia a global leader in residential energy storage, is one of several areas facing an uncertain future as the federal government plans what the treasurer, Jim Chalmers, has described as “quite substantial” savings in the mid-year budget update on Friday. Sign up to get climate and environment editor Adam Morton’s Clear Air column as a free newsletter Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T08:01:07+00:00"
+    },
+    {
+      "id": "a0a9a4d2aae2346fad18",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T07:41:57+00:00"
+    },
+    {
+      "id": "bfca73366898d1f7f361",
+      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T07:39:15+00:00"
+    },
+    {
+      "id": "6d531166428eb0cec562",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T07:27:16+00:00"
+    },
+    {
+      "id": "bf4f8c7394ecf5a4a532",
+      "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
+      "summary": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday was subject to a domestic violence protection order, police say. He is alleged to have injured a 56-year-old woman in a car crash while attempting to flee the scene. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T07:20:56+00:00"
+    },
+    {
+      "id": "6728ad5d8b82a0fa78bc",
+      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T07:11:13+00:00"
+    },
+    {
+      "id": "9fc30a8948c1f197a2c7",
+      "title": "Ikea uddeler julebonus efter godt regnskabsår",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ikea-uddeler-julebonus-efter-godt-regnskabsaar",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-07T06:56:28+00:00"
+    },
+    {
+      "id": "8e79590c7aec330e37e1",
+      "title": "Otters make 'remarkable' return to rivers after 50 years",
+      "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-07T06:30:24+00:00"
+    },
+    {
       "id": "82eb3e1f9b74e4021011",
       "title": "Curlews have record year despite extreme weather",
       "summary": "Numbers of curlew have declined due to decades of habitat loss and changes in farming practices.",
@@ -67,7 +166,7 @@
     {
       "id": "e821fb666f1b083f1918",
       "title": "Wilson government pledges law change after death of woman and unborn child in Melbourne car crash",
-      "summary": "Coalition promises to recognise deaths of unborn children after fatal crash involving Sayera Zaki on Friday Booth-by-booth results map: where the election was won and lost Full Victorian election results: live votes tracker and seat counts Get our daily political email , free app or daily news podcast The Victorian Coalition government has made its first major new commitment since winning the election, pledging to change the state’s laws to recognise the deaths of unborn children after a fatal crash involving a heavily pregnant woman. Sayera Zaki, who was 37 weeks pregnant, was driving home from visiting family in Melbourne’s south-east on Friday night when her car was hit by a Mercedes allegedly travelling at high speeds. Continue reading...",
+      "summary": "Coalition promises to recognise deaths of unborn children after fatal crash involving Sayera Zaki on Friday Booth-by-booth results map: where the election was won and lost Full Victorian election results: live votes tracker and seat counts Get our daily political email , free app or daily news podcast The Victorian Coalition government has made its first major new commitment since winning the election, pledging to change the state’s laws to recognise the deaths of unborn children after a fatal crash involving a heavily pregnant woman. Sayera Zaki, who was 37 weeks pregnant, was driving home from visiting family in Melbourne’s south-east on Friday night when her car was hit by a Mercedes allegedly travelling at high speeds. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/07/jess-wilson-pledge-unborn-children-killed-melbourne-car-crash-pregnant-woman-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -99,24 +198,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-07T05:58:28+00:00"
-    },
-    {
-      "id": "a0a9a4d2aae2346fad18",
-      "title": "'They hate you', Zelensky warns UK about Russia",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T05:49:18+00:00"
-    },
-    {
-      "id": "bf4f8c7394ecf5a4a532",
-      "title": "Woman, 23, allegedly beaten to death by partner in Brisbane CBD",
-      "summary": "Queensland police allege 22-year-old man fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 23-year-old woman was allegedly beaten to death by her 22-year-old partner in Brisbane’s CBD on Sunday, in what police have characterised as a “particularly vicious” attack. Police allege the young man then injured a third person, a 56-year-old woman, in a car crash while attempting to flee the scene. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T05:37:35+00:00"
     },
     {
       "id": "2284b8a5d9d38037d14e",
@@ -182,24 +263,6 @@
       "published": "2026-12-07T01:41:42+00:00"
     },
     {
-      "id": "bfca73366898d1f7f361",
-      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
-      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T01:35:32+00:00"
-    },
-    {
-      "id": "d7cb1ee21da2edb2b571",
-      "title": "Eisenkot says he is ready to form Israeli government",
-      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T01:32:32+00:00"
-    },
-    {
       "id": "0848c223f1b11cbc2fec",
       "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
       "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
@@ -216,15 +279,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-07T01:05:11+00:00"
-    },
-    {
-      "id": "bd9eb6a627b768dedaac",
-      "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
-      "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email , free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in damages over a defamatory press release. The Central Land Council chief executive, Lesley Turner, sued Price over a July 2024 media release that claimed there was a no-confidence motion against him. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T00:47:03+00:00"
     },
     {
       "id": "938430b8b3c05172ea3a",
@@ -686,6 +740,15 @@
       "published": "2026-12-06T13:00:57+00:00"
     },
     {
+      "id": "a91a173e5daa5cd698cb",
+      "title": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+      "summary": "Exclusive: Campaigners claim local council erred by failing to carry out environmental impact assessment Plans for a major datacentre near the M1 in Bedfordshire are facing a legal challenge from campaigners who claim it could blow a large hole in Britain’s carbon dioxide budget. Consent for the Houghton Regis datacentre was granted in October and the facility is expected to be used by Amazon, one of the world’s largest providers of computing power, data storage and cloud services. But anti-datacentre campaigners are seeking a judicial review of the decision, claiming the local council failed to assess the project’s greenhouse gas emissions. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-06T13:00:55+00:00"
+    },
+    {
       "id": "ac084a8ecbdc96f84c6c",
       "title": "Fund af 1,3 kilo amfetamin fører til varetægtsfængsling",
       "summary": "",
@@ -897,8 +960,8 @@
       "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
       "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train AI models. The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new AI policy. Continue reading...",
       "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
+      "source": "The Guardian World",
+      "category": "International politik",
       "published": "2026-12-06T08:00:50+00:00"
     },
     {
@@ -4491,69 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-03T13:47:01+00:00"
-    },
-    {
-      "id": "aba4d538916dbae3613e",
-      "title": "Fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, eSafety finds",
-      "summary": "Online safety commissioner says abusive behaviour is disturbing and has no place in Australian workplaces – yet only 15% of incidents are reported Get our breaking news email , free app or daily news podcast Workers who have been spied on by their bosses via cameras, or harassed by co-workers using group chats, are among the one-in-three Australians who say they have experienced technology-facilitated abuse in the past three years, the eSafety commissioner has found. The national survey of 2,127 Australian workers found bullying and harassment was the most common form of abuse (23%), followed by monitoring/surveillance (15%), tech-facilitated sexual harassment (15%) and online hate (8%). Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T13:01:51+00:00"
-    },
-    {
-      "id": "10f43f261bafadbb1b07",
-      "title": "Even an aggressive moratorium may not be enough to stop this huge datacenter",
-      "summary": "The Tonawanda Seneca Nation in New York is fighting plans to build a hyperscale datacenter next to a cherished forest When Grandell Logan was growing up, his dad would take him into the Big Woods, a 400-hectare (1,000 acre) forest on the Tonawanda reservation near Buffalo, New York , to teach him about plant medicines and the spirituality behind them. “It’s something that I cherish: the fact that he had taken the time to do that with me,” said Logan, who is a member of the Tonawanda Seneca Nation and its language resource coordinator. His father, Scott Logan, is one of the Nation’s chiefs. The Big Woods are a special place for tribal members, who hunt, fish and gather plants there. But the tribe is facing a looming threat: a developer wants to build a hyperscale datacenter next door. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T13:00:52+00:00"
-    },
-    {
-      "id": "7df37ea1bb4b90349719",
-      "title": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?",
-      "summary": "The best-selling fiction author of all time vanished on this day 100 years ago. The simplest explanation may be the correct one: Christie herself maintained that she'd suffered from memory loss at a time of great emotional stress",
-      "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-12-03T12:45:00+00:00"
-    },
-    {
-      "id": "bc6c0d0b10571e06010a",
-      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-      "summary": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T12:44:57+00:00"
-    },
-    {
-      "id": "4dccaa4cee074be08299",
-      "title": "Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
-      "summary": "App capitalises on popularity of pre-loved clothes shopping as it takes on eBay and Facebook Marketplace ‘Give every item a long life’: Vinted boss on how the site is moving beyond fashion Business live – latest updates Vinted, the secondhand sales app beloved by bargain hunters, is reportedly seeking a far from thrifty price tag of its own – with investors in fundraising talks that would value the company at €16bn (£13.4bn). The resale platform was founded in 2008 and has become a popular alternative to eBay and Facebook Marketplace in Europe, having expanded into books, electronics and homeware in recent years. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T12:43:21+00:00"
-    },
-    {
-      "id": "e62d9e7b3b3d8dacbe21",
-      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T12:15:38+00:00"
-    },
-    {
-      "id": "762ae9c7c33de98044eb",
-      "title": "Where to spot Geminid meteor shower in the West",
-      "summary": "This year's Geminid meteor shower will be visible from from Friday and will peak on 14 December.",
-      "url": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T12:07:15+00:00"
     }
   ]
 }
