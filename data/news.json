@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:10:17.359046+00:00",
+  "updated_at": "2026-12-07T23:15:04.661973+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,78 @@
   ],
   "articles": [
     {
+      "id": "881b34dbb26390037fc2",
+      "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+      "summary": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair.",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T23:09:48+00:00"
+    },
+    {
+      "id": "fefe0b29d4076197fcd2",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-07T23:02:57+00:00"
+    },
+    {
+      "id": "4ab67cad2f0930bb4f7f",
+      "title": "How to get the Pfister Growler in GTA 6",
+      "summary": "Randy wants this car and it's one of the easiest to get.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T22:47:19+00:00"
+    },
+    {
+      "id": "c0922a344408869ae367",
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "summary": "Alleged tampering went on for 5 years.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T22:30:19+00:00"
+    },
+    {
+      "id": "c60445c896fe722ad0fe",
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T22:30:14+00:00"
+    },
+    {
+      "id": "413914c438e9a3cee8e5",
+      "title": "UK social media ban for under-16s to start on 26 May",
+      "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T22:30:03+00:00"
+    },
+    {
+      "id": "3b0ed87389272b30f241",
+      "title": "BlizzCon won't be back until November 2028",
+      "summary": "After making its big return in 2026, Blizzard's big festival is going to be a no-show in '27.",
+      "url": "https://www.pcgamer.com/games/blizzcon-wont-be-back-until-november-2028/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T22:20:34+00:00"
+    },
+    {
+      "id": "e390ef3394949ae971f2",
+      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T22:07:54+00:00"
+    },
+    {
       "id": "ad428784235e5ed6d365",
       "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
       "summary": "It won't be the same without you.",
@@ -63,6 +135,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-07T22:07:11+00:00"
+    },
+    {
+      "id": "60376254b7a26626ac31",
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "summary": "Iran-backed militia also killed nine people in a later series of attacks, shattering Gulf kingdom’s image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. A separate wave of attacks on Monday killed nine people, and a fresh explosion rang out over Riyadh on Monday night, with authorities saying a Houthi missile had been intercepted. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T22:06:31+00:00"
     },
     {
       "id": "2e2cd65ab04fbb777340",
@@ -156,8 +237,8 @@
     },
     {
       "id": "b9e3fa6b1126c38cad57",
-      "title": "Iron Man AI disclosure appears on Steam listing, is removed just a couple hours later",
-      "summary": "The AI disclosure on Steam was vague to the point of uselessness, but now it's gone entirely and without explanation.",
+      "title": "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
+      "summary": "The AI disclosure on Steam is vague to the point of uselessness, but that's probably the point.",
       "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
       "source": "PC Gamer",
       "category": "Gaming",
@@ -956,15 +1037,6 @@
       "published": "2026-12-07T01:20:04+00:00"
     },
     {
-      "id": "60376254b7a26626ac31",
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. The drone strike on Al Faisaliah Tower in Riyadh, the second such attack in days on a high-rise, caused a blast to ring out around the city centre. Police cordoned off an area around the 267-metre (875-foot) tower as ambulances attended the scene. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T01:05:11+00:00"
-    },
-    {
       "id": "a677ba5900d56ab68f90",
       "title": "India wants to be a chip powerhouse. What's standing in its way?",
       "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
@@ -1644,8 +1716,8 @@
       "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
       "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train AI models. The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new AI policy. Continue reading...",
       "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-06T08:00:50+00:00"
     },
     {
@@ -4482,78 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T20:32:34+00:00"
-    },
-    {
-      "id": "1ecb558824bb5314c3a7",
-      "title": "RollerGirl is a small town slice-of-life sim where the music you listen to is as important as your dialogue choices",
-      "summary": "Help your neighbours and fix your car in this chill, open-ended narrative adventure.",
-      "url": "https://www.pcgamer.com/games/sim/rollergirl-is-a-small-town-slice-of-life-sim-where-the-music-you-listen-to-is-as-important-as-your-dialogue-choices/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:30:30+00:00"
-    },
-    {
-      "id": "58f067e8f63800465c00",
-      "title": "The better you fight, the more powerful your enemies become in this action-RPG metroidvania from the creators of Guacamelee—and you can try it for free right now",
-      "summary": "Reclaim the memories of your ancestors from a brain-eating monster.",
-      "url": "https://www.pcgamer.com/games/action/the-better-you-fight-the-more-powerful-your-enemies-become-in-this-action-rpg-metroidvania-from-the-creators-of-guacamelee-and-you-can-try-it-for-free-right-now/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:29:26+00:00"
-    },
-    {
-      "id": "ae75de9e46da34fe3012",
-      "title": "Heindahl fik drømmen om comeback opfyldt",
-      "summary": "Stregspilleren har massevis af landskampe under bæltet. Alligevel var kampen mod Spanien en af de mere specielle.",
-      "url": "https://www.dr.dk/sporten/haandbold/em/danmark-aabner-em-spanien-venter-bag-foerste-laage?focusId=12971052#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T20:28:05+00:00"
-    },
-    {
-      "id": "73b9dc17cd83004d7574",
-      "title": "Rule ancient Scotland from the back of a giant crab in this newly revealed roguelike RTS autobattler",
-      "summary": "I have no idea whether Highland Gods is historically accurate or not.",
-      "url": "https://www.pcgamer.com/games/roguelike/rule-ancient-scotland-from-the-back-of-a-giant-crab-in-this-newly-revealed-roguelike-rts-autobattler/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:26:59+00:00"
-    },
-    {
-      "id": "a07cb55f0418446caedd",
-      "title": "With its brilliant cel-shaded art style, this co-op action-RPG makes dungeon crawling with your friends a visual treat",
-      "summary": "You can play in Shadows of Chroma Tower’s playtest on Steam now.",
-      "url": "https://www.pcgamer.com/games/rpg/with-its-brilliant-cel-shaded-art-style-this-co-op-action-rpg-makes-dungeon-crawling-with-your-friends-a-visual-treat/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:25:47+00:00"
-    },
-    {
-      "id": "42e9b459904717f304e2",
-      "title": "Work as an underpaid warehouse packer under the eye of a colourful 2D giant in this life sim that combines drudgery and surrealism",
-      "summary": "Corporeal: Fulfilment is as dreamily weird as it is anti-capitalist.",
-      "url": "https://www.pcgamer.com/games/life-sim/work-as-an-underpaid-warehouse-packer-under-the-eye-of-a-colourful-2d-giant-in-this-life-sim-that-combines-drudgery-and-surrealism/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:24:46+00:00"
-    },
-    {
-      "id": "d2485eae04616677770f",
-      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
-      "summary": "Happy Rocky Day!",
-      "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T20:22:32+00:00"
-    },
-    {
-      "id": "6c6a6259a9a433821207",
-      "title": "Flashy roguelike beat–’em-up SlashZero reveals its all-punching, all-kicking third character in this new gameplay trailer",
-      "summary": "Float like a butterfly, sting like a bee.",
-      "url": "https://www.pcgamer.com/games/roguelike/flashy-roguelike-beat-em-up-slashzero-reveals-its-all-punching-all-kicking-third-character-in-this-new-gameplay-trailer/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:22:07+00:00"
     }
   ]
 }
