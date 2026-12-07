@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:52:46.341783+00:00",
+  "updated_at": "2026-12-07T01:22:54.604368+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 34,
+      "count": 35,
       "status": "ok"
     },
     {
@@ -56,6 +56,78 @@
   ],
   "articles": [
     {
+      "id": "60376254b7a26626ac31",
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. The drone strike on Al Faisaliah Tower in Riyadh, the second such attack in days on a high-rise, caused a blast to ring out around the city centre. Police cordoned off an area around the 267-metre (875-foot) tower as ambulances attended the scene. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T01:05:11+00:00"
+    },
+    {
+      "id": "bd9eb6a627b768dedaac",
+      "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+      "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release emailed to almost 2,000 journalists Get our daily political email , free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in damages over a defamatory press release. The Central Land Council chief executive, Lesley Turner, sued Price over a July 2024 media release that claimed there was a no-confidence motion against him. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T00:47:03+00:00"
+    },
+    {
+      "id": "938430b8b3c05172ea3a",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T00:45:21+00:00"
+    },
+    {
+      "id": "a677ba5900d56ab68f90",
+      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T00:28:13+00:00"
+    },
+    {
+      "id": "65a596e2081ef588aeb3",
+      "title": "Genforeningsvenligt parti bliver størst ved valg i Nordcypern",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/genforeningsvenligt-parti-bliver-stoerst-ved-valg-i-nordcypern",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-07T00:25:11+00:00"
+    },
+    {
+      "id": "e298c5fdaa780e126332",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T00:05:38+00:00"
+    },
+    {
+      "id": "a0c6843090948d23a1d6",
+      "title": "NSW man with possible Ebola transported to biocontainment facility for testing",
+      "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast A New South Wales man with a possible Ebola infection will undergo testing at a biocontainment facility in Sydney after returning from the epicentre of a deadly outbreak. The man had recently returned from a work trip to the Democratic Republic of the Congo when he reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”, NSW Health said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T23:53:31+00:00"
+    },
+    {
+      "id": "266126b3a9b22852fdb8",
+      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+      "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-06T23:44:08+00:00"
+    },
+    {
       "id": "9be00a14927fddf9de3f",
       "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
       "summary": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
@@ -84,7 +156,7 @@
     },
     {
       "id": "456d0199a2a8b670e3d1",
-      "title": "Watch: What hurdles remain before a new Israeli government forms?",
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
       "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
       "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -92,13 +164,13 @@
       "published": "2026-12-06T22:51:59+00:00"
     },
     {
-      "id": "a0c6843090948d23a1d6",
-      "title": "NSW man isolating as possible first Ebola case in Australia",
-      "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast A New South Wales man with a possible Ebola infection has undergone testing at a biocontainment facility in Sydney after returning from the epicentre of a deadly outbreak. The man had recently returned from a work trip to the Democratic Republic of the Congo when he reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”, NSW Health said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
-      "source": "The Guardian World",
+      "id": "d7cb1ee21da2edb2b571",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-06T22:03:52+00:00"
+      "published": "2026-12-06T22:43:46+00:00"
     },
     {
       "id": "2b3e2baf402ecc2f01de",
@@ -144,15 +216,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-06T20:36:02+00:00"
-    },
-    {
-      "id": "266126b3a9b22852fdb8",
-      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-      "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T20:33:49+00:00"
     },
     {
       "id": "8f95b2154870f8e5a31f",
@@ -524,6 +587,15 @@
       "published": "2026-12-06T12:09:52+00:00"
     },
     {
+      "id": "e41ff235994ec06f8efa",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet.",
+      "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T12:09:25+00:00"
+    },
+    {
       "id": "531fad452c9b3086430e",
       "title": "3,2 milliarder i kontanter vurderes som værdiløse",
       "summary": "",
@@ -864,6 +936,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-06T01:04:36+00:00"
+    },
+    {
+      "id": "ec33efdae55bcb9180da",
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-06T00:28:18+00:00"
     },
     {
       "id": "4313aadce91744b19aa9",
@@ -4473,87 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-03T10:29:57+00:00"
-    },
-    {
-      "id": "5f935ee945f14f17f967",
-      "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
-      "summary": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory. Using implanted electrodes, scientists directly observed exercise-induced bursts of brain waves traveling from the hippocampus to other regions associated with cognitive function. The discovery offers an unprecedented glimpse into how physical activity may sharpen the mind.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-03T10:22:30+00:00"
-    },
-    {
-      "id": "1dff0333c380764a4857",
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T10:18:30+00:00"
-    },
-    {
-      "id": "f04e082bf364b5d6b733",
-      "title": "Utilstrækkeligt indeklima bringer DM i svømning i fare",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/utilstraekkeligt-indeklima-bringer-dm-i-svoemning-i-fare",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T10:17:59+00:00"
-    },
-    {
-      "id": "afc17bb9a0c6ec69b67b",
-      "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-      "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-03T10:12:00+00:00"
-    },
-    {
-      "id": "30db7f6557c3bbd90c31",
-      "title": "Asio warns Jewish communities face ‘heightened’ terrorism threat as Hanukah begins",
-      "summary": "National spy agency issues new threat assessment as anniversary of Bondi terror attack approaches Get our breaking news email , free app or daily news podcast Australia faces a “heightened terrorist threat” as the Jewish community prepares to mark the first day of Hanukah on Friday, the national security and domestic intelligence agency has warned. A threat assessment circulated by the Australian Security Intelligence Organisation (Asio) on Thursday evening listed the national terrorism threat as “probable” amid “multi-faceted, concurrent threats”. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/asio-warns-jewish-communities-face-heightened-threat-period-for-terrorism-as-hanukah-begins-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T10:07:42+00:00"
-    },
-    {
-      "id": "8c2e2ef4645db93c483d",
-      "title": "British charity runner in critical condition after Colombia road incident",
-      "summary": "Mike Humphreys was 150 miles from end of challenge to run length of South America when he was seriously injured A British endurance athlete who is running the length of South America for charity is in a critical condition in hospital after being involved in a road incident in Riohacha, Colombia. Mike Humphreys, 40, was only five days and 150 miles from the finish when he was injured, his support team said. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T10:06:02+00:00"
-    },
-    {
-      "id": "2ed7e371f3141212e164",
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-03T09:49:12+00:00"
-    },
-    {
-      "id": "e749c2506b3439e771ce",
-      "title": "PC Gamer magazine's new issue is on sale now: RuneScape, coming with a huge A1 poster and a glossy 2027 calendar",
-      "summary": "Plus, Game of the Year Awards, WH40K: Dawn of War IV, Exterminauts, Tropico 7, Call of Duty: Modern Warfare 4, Soldier of Fortune, PC cases tested, and much more, too",
-      "url": "https://www.pcgamer.com/games/pc-gamer-magazines-new-issue-is-on-sale-now-runescape-coming-with-a-huge-a1-poster-and-a-glossy-2027-calendar/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T09:46:14+00:00"
-    },
-    {
-      "id": "d89e19f70ed220433277",
-      "title": "Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena?",
-      "summary": "PC, PlayStation 5, Nintendo Switch/Switch 2, Xbox; Ubisoft Musical levels remain the highlight of this platforming classic, but a fizzing visual revamp has made it worse rather than better Absent limbs aside, there’s not really much remarkable about Rayman. He can run, he can jump, he can punch, he can float for a little while by twirling his quiff around like a helicopter. These kinds of abilities are – in terms of platformer game heroes, at least – pretty much par for the (obstacle) course. But then you could say the same about Mario, and he’s certainly done all right for himself. The secret of these games, you see, is that the hero doesn’t need to be remarkable, as long as the levels they’re running and jumping through are. And that’s precisely why 2013’s Rayman Legends is so fondly remembered that it’s receiving this remake. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/03/rayman-legends-retold-review",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T09:36:43+00:00"
     }
   ]
 }
