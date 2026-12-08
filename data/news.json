@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:18:56.164642+00:00",
+  "updated_at": "2026-12-08T07:28:17.495466+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 33,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -56,9 +56,81 @@
   ],
   "articles": [
     {
+      "id": "7ee59be5c0622d0a7c0d",
+      "title": "Sonos Beam Ultra review: the best compact soundbar for a serious TV upgrade",
+      "summary": "New bar packs nine speakers into small footprint for crystal clear dialogue, quality music, surpringly powerful bass and all the Dolby Atmos trimmings Sonos’s latest soundbar squeezes nine speakers for superb sound quality into a compact and light package, capable of filling your room with immersive music without taking up half your TV unit. The new Beam Ultra takes the longstanding fan favourite Beam and adds better dialogue from a dedicated centre channel and two speakers in the top for Dolby Atmos height effects. The new model sits alongside the £449 Beam (Gen 2) costing £699 (€699/$699/A$1,099) – a significant price hike but £300 less than the top Arc Ultra model. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/sonos-beam-ultra-review-best-compact-soundbar-tv-upgrade",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T07:00:54+00:00"
+    },
+    {
+      "id": "8dea225cfec6bcadeeb3",
+      "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+      "summary": "The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspects A planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freedom of information (FoI) laws, civil liberties groups have warned. The government has promised the biggest police overhaul in more than six decades , with a National Police Service (NPS) – previously labelled the British FBI – set to be the jewel in the crown. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T07:00:53+00:00"
+    },
+    {
+      "id": "27813fc1367e972abe59",
+      "title": "Britisk medie har Danmark som verdens ottende bedste hold før VM",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13000199#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-08T06:57:46+00:00"
+    },
+    {
+      "id": "496b9652579b04926ef2",
+      "title": "Woolworths online shopping shut down after second cyber-attack",
+      "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company within days. Users trying to access the company’s website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T06:53:47+00:00"
+    },
+    {
+      "id": "c23905bb232b34cc8997",
+      "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+      "summary": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T06:52:29+00:00"
+    },
+    {
+      "id": "6cae0ef2f79212cc91c7",
+      "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+      "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullock warning rates would have to stay high and 2027 would be “a difficult year for many Australians”. “Today’s decision does not mean our job is done. Inflation remains too high and financial conditions will need to remain restrictive,” Bullock said after Tuesday’s unanimous board decision. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T06:48:59+00:00"
+    },
+    {
+      "id": "a30fff8391fd9e30df99",
+      "title": "Why are data centres such a big deal in Scotland?",
+      "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-08T06:08:56+00:00"
+    },
+    {
+      "id": "cc014b198b2cabada146",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T05:53:15+00:00"
+    },
+    {
       "id": "a547a800e2c4e701022c",
       "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-      "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said. Yixin Shen, a 40-year-old Australian citizen, has been charged with intentional foreign interference and knowingly supporting a foreign intelligence agency after being arrested in Sydney CBD on Tuesday morning. Continue reading...",
+      "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said. Yixin Shen, a 40-year-old Australian citizen, has been charged with intentional foreign interference and knowingly supporting a foreign intelligence agency after being arrested in the Sydney CBD on Tuesday morning. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -83,9 +155,18 @@
       "published": "2026-12-08T05:00:50+00:00"
     },
     {
+      "id": "d74c49cd6cd5b0563e5e",
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "summary": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T05:00:20+00:00"
+    },
+    {
       "id": "296109f99e18e32d867a",
       "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears",
-      "summary": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Get our breaking news email , free app or daily news podcast Alan Jones sponsored a young athlete from “number 1 struggle street”, introducing him to luminaries including former prime minister John Howard, but the “unequal” relationship included nine indecent assaults, a Sydney court has heard. Prosecutor Georgina Wright SC said in closing submissions on Tuesday that the court should find the promising sportsman, known as complainant J, did not consent to any sexual contact with the much older man despite returning his declarations of love. Continue reading...",
+      "summary": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Listen to the podcast Alan Jones on Trial Get our breaking news email , free app or daily news podcast Alan Jones sponsored a young athlete from “No 1 struggle street”, introducing him to luminaries including former prime minister John Howard, but the “unequal” relationship included nine indecent assaults, a Sydney court has heard. Prosecutor Georgina Wright SC said in closing submissions on Tuesday that the court should find the promising sportsman, known as complainant J, did not consent to any sexual contact with the much older man despite returning his declarations of love. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -102,30 +183,21 @@
     },
     {
       "id": "fa4f5dfeb8f51d93a8bc",
-      "title": "CFMEU ‘made a sport of’ disruptions at Victorian worksites, Big Build inquiry hears",
-      "summary": "Matthew Phelan, a former staffer to Jacinta Allan, tells royal commission the union ‘would try to cause havoc’ if it was ‘annoyed’ with contractors Get our breaking news email , free app or daily news podcast The CFMEU “made a sport of” targeting contractors it had disputes with for disruption campaigns, according to a senior Big Build bureaucrat. A royal commission has probed whether an industrial relations manager who was on the bad side of the union was let go at the indirect direction of the government to avoid future disruptions. Continue reading...",
+      "title": "Jacinta Allan’s knowledge of CFMEU stand-off on Victorian worksite probed at Big Build royal commission",
+      "summary": "Former premier’s staffer says the then transport minister was briefed on Sunbury level crossing removal where work was halted by union Get our breaking news email , free app or daily news podcast Future Victorian premier and then transport minister Jacinta Allan was briefed about a resolution to a standoff between contractors and the CFMEU, a royal commission has heard. However, senior Big Build public servant Matthew Phelan told the inquiry on Tuesday he did not know if Allan knew about the hugely impactful stoush beforehand. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T04:32:39+00:00"
     },
     {
-      "id": "496b9652579b04926ef2",
-      "title": "Woolworths online shopping shut down after second cyber-attack",
-      "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Woolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company within days. People trying to access the company’s website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-      "source": "The Guardian World",
+      "id": "a02694a2cf6029766e3e",
+      "title": "North Koreans told to use app to donate for warships",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-08T04:27:25+00:00"
-    },
-    {
-      "id": "6cae0ef2f79212cc91c7",
-      "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
-      "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, even as governor Michele Bullock warned that 2027 is “going to be a difficult year for many Australians” and flagged that a rate cut remained a distant prospect. “Today’s decision does not mean our job is done. Inflation remains too high and financial conditions will need to remain restrictive,” Bullock said following Tuesday’s unanimous board decision. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T03:42:16+00:00"
+      "published": "2026-12-08T04:19:33+00:00"
     },
     {
       "id": "0f039849c5ba89367751",
@@ -135,6 +207,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T03:29:31+00:00"
+    },
+    {
+      "id": "1454dfc4228d1b0bae43",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T03:23:34+00:00"
     },
     {
       "id": "60376254b7a26626ac31",
@@ -153,6 +234,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T02:47:30+00:00"
+    },
+    {
+      "id": "26f9b47b6ddfb4a57187",
+      "title": "Indigenous deaths in custody jump to record level in Australia",
+      "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+      "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T02:28:45+00:00"
     },
     {
       "id": "d27af4922f422251f99c",
@@ -282,7 +372,7 @@
     },
     {
       "id": "413914c438e9a3cee8e5",
-      "title": "UK social media ban for under-16s to start on 26 May",
+      "title": "Social media to be banned for under-16s from May",
       "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
       "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
@@ -594,15 +684,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-07T16:00:39+00:00"
-    },
-    {
-      "id": "a30fff8391fd9e30df99",
-      "title": "Why are data centres such a big deal in Scotland?",
-      "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.",
-      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-07T15:56:02+00:00"
     },
     {
       "id": "2ff61715fd97bdc90567",
@@ -4473,87 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T21:22:04+00:00"
-    },
-    {
-      "id": "4891abaf883b4cf2a516",
-      "title": "Thief: The Dark Project Remastered sneaks onto Steam with a brand new campaign featuring Garrett's original voice actor",
-      "summary": "Nightdive gives Thief four new missions, a tweaked campaign, a visual refresh, and much more.",
-      "url": "https://www.pcgamer.com/games/action/thief-the-dark-project-remastered-sneaks-onto-steam-with-a-brand-new-campaign-featuring-garretts-original-voice-actor/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:20:57+00:00"
-    },
-    {
-      "id": "1c65e22dba94e8899a7e",
-      "title": "Left 4 Dead meets REPO in Hazard Suits, a chaotic co-op FPS where you blast hordes of robot zombies across procedurally generated maps",
-      "summary": "It’s coming to Steam early access in April.",
-      "url": "https://www.pcgamer.com/games/fps/left-4-dead-meets-repo-in-hazard-suits-a-chaotic-co-op-fps-where-you-blast-hordes-of-robot-zombies-across-procedurally-generated-maps/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:19:17+00:00"
-    },
-    {
-      "id": "9d74dfbeff4a3d9a24e7",
-      "title": "Try powerful new gadgets and take on the deadliest monster yet in the new Lazarus DLC for Cronos: The New Dawn",
-      "summary": "It’s available now.",
-      "url": "https://www.pcgamer.com/games/horror/try-powerful-new-gadgets-and-take-on-the-deadliest-monster-yet-in-the-new-lazarus-dlc-for-cronos-the-new-dawn/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:18:16+00:00"
-    },
-    {
-      "id": "60f64e6f79eb734ed15e",
-      "title": "Bizar afslutning på Lyngbys ydmygelse af lokalrivaler",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12971311#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-03T21:17:56+00:00"
-    },
-    {
-      "id": "111fb31bd8eff171e658",
-      "title": "Every death costs you a decade in this brilliantly unique time-travel roguelike",
-      "summary": "See the world change around you as you quest for revenge in Erosion.",
-      "url": "https://www.pcgamer.com/games/roguelike/every-death-costs-you-a-decade-in-this-brilliantly-unique-time-travel-roguelike/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:17:07+00:00"
-    },
-    {
-      "id": "a20c90c6d11af174e893",
-      "title": "The Talos Principle 3 will release next March, bringing Croteam's sublime puzzling series to an ambitious, physics-defying close",
-      "summary": "The final chapter promises yet more brain-wringing puzzles and existential crises.",
-      "url": "https://www.pcgamer.com/games/puzzle/the-talos-principle-3-will-release-next-march-bringing-croteams-sublime-puzzling-series-to-an-ambitious-physics-defying-close/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:09:00+00:00"
-    },
-    {
-      "id": "d6826421d243919eb08a",
-      "title": "With slick, kinetic combat and Dead Cells DNA, Tenjutsu looks like one of the coolest games of 2027 in this new trailer",
-      "summary": "An action roguelike with pedigree (and katanas).",
-      "url": "https://www.pcgamer.com/games/roguelike/with-slick-kinetic-combat-and-dead-cells-dna-tenjutsu-looks-like-one-of-the-coolest-games-of-2027-in-this-new-trailer/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:07:54+00:00"
-    },
-    {
-      "id": "2342048ef373cbf23341",
-      "title": "RoboBash is bringing back fun with its physics-based robot minigames",
-      "summary": "Up to eight players can compete.",
-      "url": "https://www.pcgamer.com/games/robobash-is-bringing-back-fun-with-its-physics-based-robot-minigames/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:06:40+00:00"
-    },
-    {
-      "id": "c2bfa912128043f2c747",
-      "title": "Prevent the murder of Rome’s most famous ruler as a mystical shadow assassin in DarkShaper: Caesar",
-      "summary": "Coming to Steam early access in Q4 2027.",
-      "url": "https://www.pcgamer.com/games/action/prevent-the-murder-of-romes-most-famous-ruler-as-a-mystical-shadow-assassin-in-darkshaper-caesar/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:04:33+00:00"
     }
   ]
 }
