@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:03:41.434376+00:00",
+  "updated_at": "2026-12-08T23:07:40.670727+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "6e3716602c5896139555",
+      "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
+      "summary": "\"I tap Tatooine and play High Ground on Biddy Blas.\"",
+      "url": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T23:02:17+00:00"
+    },
+    {
+      "id": "9a238d25fa1752561c36",
+      "title": "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
+      "summary": "The studio is partnering with Higher Ground Productions and Gina Prince-Bythewood's Undisputed Cinema on the project.",
+      "url": "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T22:33:13+00:00"
+    },
+    {
+      "id": "09d88c0d477ed2a60ebb",
+      "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
+      "summary": "The studio's chief strategist says restoring Destiny is a \"life mission.\"",
+      "url": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T22:19:30+00:00"
+    },
+    {
+      "id": "5011fb85a6b8335a08f4",
+      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "summary": "Home delivery and direct-to-boot shopping services suspended as grocer giant ‘rapidly’ investigates hack and website remains down Get our breaking news email , free app or daily news podcast Woolworths’ website and apps remain offline and customers are being refunded for their online orders after the grocery giant reported a second cyber-attack this month. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T21:58:33+00:00"
+    },
     {
       "id": "ef92bfbe97b94156bacc",
       "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
@@ -561,7 +597,7 @@
     },
     {
       "id": "8013088be98a75385701",
-      "title": "‘Renting is impossible’: retirees feel the squeeze as super lags behind rent hikes",
+      "title": "‘Renting is impossible’: Australian retirees feel the squeeze as super lags behind rent hikes",
       "summary": "Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls Get our breaking news email , free app or daily news podcast As a single mum with two kids, doing casual teaching for most of her career, Sharon Dyson never had the opportunity to buy a house. In the late 1990s she used her superannuation to pay her rent, then used it again to help a family member in a debt crisis. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
       "source": "The Guardian World",
@@ -571,7 +607,7 @@
     {
       "id": "f5b9ce7a5b58d9a50445",
       "title": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
-      "summary": "Exclusive: Guardian investigation reveals that offenders are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected photographs of clothed children from social media apps including Instagram and TikTok and used artificial intelligence bots on Telegram to transform them into explicit images. His crimes are part of an explosion of cases around the world , including in Australia, the UK and US, in which AI platforms are being used to produce child sexual abuse material (CSAM) and to modify and sexualise imagery of people under 18. Continue reading...",
+      "summary": "Exclusive: Guardian investigation reveals that offenders around the world are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected photographs of clothed children from social media apps including Instagram and TikTok and used artificial intelligence bots on Telegram to transform them into explicit images. His crimes are part of an explosion of cases around the world , including in Australia, the UK and US, in which AI platforms are being used to produce child sexual abuse material (CSAM) and to modify and sexualise imagery of people under 18. Continue reading...",
       "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -791,6 +827,15 @@
       "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
+      "published": "2026-12-08T11:00:48+00:00"
+    },
+    {
+      "id": "b3fa04578f48c9f1f5be",
+      "title": "Pigeon hair, rust and beans: Pinterest predictions suggest no end to cost-of-living crisis in 2027",
+      "summary": "Pinterest data also highlights thriving ‘bird subculture’ on social media platform, and that users are seeking ‘interconnectivity’ in offline interactions Household financial pressures may be manifesting in people’s mood boards, based on trends forecast in the social image-sharing website Pinterest’s annual report, Pinterest Predicts. For 2027, the platform predicted 21 international trends including bean eating, adult slumber parties, rust and dressing like a bird. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/08/pigeon-hair-rust-and-beans-pinterest-predicts-2027-trends",
+      "source": "The Guardian World",
+      "category": "International politik",
       "published": "2026-12-08T11:00:48+00:00"
     },
     {
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-04T12:08:02+00:00"
-    },
-    {
-      "id": "a0ef836b49f17c9af367",
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. The company has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lacklustre debut of its latest model, GPT-6.2, according the Wall Street Journal. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T12:01:26+00:00"
-    },
-    {
-      "id": "fba5040adb77a33e3cc3",
-      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-      "summary": "Help yourself to prizes by helping us raise money for good causes.",
-      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T12:00:10+00:00"
-    },
-    {
-      "id": "5e9e2481e63897aa2acd",
-      "title": "Sundhedsstyrelsen advarer om farligt stof i ecstasypiller",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/sundhedsstyrelsen-advarer-om-farligt-stof-i-ecstasypiller",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-04T11:58:00+00:00"
-    },
-    {
-      "id": "c6b5eb900de0c895aae6",
-      "title": "Dolphin sightings off west coast of Scotland reach record levels",
-      "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
-      "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-04T11:56:19+00:00"
-    },
-    {
-      "id": "46d0d0f8b122dc3a5c86",
-      "title": "'I can't go home', Nepal flood survivor recalls",
-      "summary": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
-      "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-04T11:37:49+00:00"
     }
   ]
 }
