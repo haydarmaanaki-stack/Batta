@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T20:14:23.363975+00:00",
+  "updated_at": "2026-12-08T21:02:15.279253+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "dd9cfb5911699e25eaa3",
+      "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+      "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out The Ukrainian president, Volodymyr Zelenskyy , has urged the US not to withdraw its troops from Europe , arguing that they are a deterrent against further Russian aggression, after Donald Trump threatened to cut aid to Kyiv and reduce the US military presence in Europe. The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T20:24:44+00:00"
+    },
+    {
+      "id": "ac9b80c0b22817988a6b",
+      "title": "US government loosens block on wind power approvals",
+      "summary": "The recent infrastructure law may be driving the approvals.",
+      "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T20:14:43+00:00"
+    },
+    {
       "id": "f5bd89f375d06e8ed6e1",
       "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
       "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in the affair of the Nvidia CEO, Jensen Huang, with a suspected Chinese spy. Continue reading...",
@@ -99,15 +117,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-08T19:48:09+00:00"
-    },
-    {
-      "id": "dd9cfb5911699e25eaa3",
-      "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-      "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out US politics live – latest updates The Ukrainian president, Volodymyr Zelenskyy, has urged the US not to withdraw its troops from Europe, arguing that they are a deterrent against further Russian aggression, after Donald Trump threatened to cut aid to Kyiv and reduce the US military presence in Europe. The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies, Congress does not agree to extend government funding beyond Friday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T19:47:14+00:00"
     },
     {
       "id": "463fc78750ec283c219f",
@@ -859,7 +868,7 @@
     {
       "id": "496b9652579b04926ef2",
       "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
-      "summary": "Potential breach affecting Australia and New Zealand prompts Woolworths to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the second cyber-attack on the company within days, while Australia Post says five million customers’ personal details have been affected in a separate incident. Users trying to access the Woolworths website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
+      "summary": "Potential breach affecting Australia and New Zealand prompts Woolworths to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the second cyber-attack on the company within days, while Australia Post says 5 million customers’ personal details have been affected in a separate incident. Users trying to access the Woolworths website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4545,15 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-04T11:36:23+00:00"
-    },
-    {
-      "id": "e762dad93713cb0da2bb",
-      "title": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
-      "summary": "'We're all trying to find the guy who did this,' the AI companies say in perfect unison.",
-      "url": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T11:26:44+00:00"
     }
   ]
 }
