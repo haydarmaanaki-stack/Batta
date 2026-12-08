@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:59:57.981133+00:00",
+  "updated_at": "2026-12-08T19:09:26.922118+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -57,16 +57,70 @@
   "articles": [
     {
       "id": "35bebc41092bb51484d9",
-      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-08T17:54:28+00:00"
+      "published": "2026-12-08T18:58:15+00:00"
+    },
+    {
+      "id": "dd9cfb5911699e25eaa3",
+      "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+      "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out US politics live – latest updates The Ukrainian president, Volodymyr Zelenskyy, has urged the US not to withdraw its troops from Europe, arguing that they are a deterrent against further Russian aggression, after Donald Trump threatened to cut aid to Kyiv and reduce the US military presence in Europe. The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies, Congress does not agree to extend government funding beyond Friday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T18:54:32+00:00"
+    },
+    {
+      "id": "8cd756680c1b7265a3ae",
+      "title": "Back 4 Blood 2 leaked by SteamDB beta test listing",
+      "summary": "Just two days before The Game Awards.",
+      "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T18:40:38+00:00"
+    },
+    {
+      "id": "5bae89642acc8ab54964",
+      "title": "Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame",
+      "summary": "An RCE targeting older Source engine games came to light earlier this week.",
+      "url": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T18:37:04+00:00"
+    },
+    {
+      "id": "a30fff8391fd9e30df99",
+      "title": "Why are data centres such a big deal in Scotland?",
+      "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-08T18:33:33+00:00"
+    },
+    {
+      "id": "e613078a766525c7f646",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T18:23:44+00:00"
+    },
+    {
+      "id": "f5bd89f375d06e8ed6e1",
+      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in Nvidia CEO Jensen Huang’s affair with a suspected Chinese spy. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T18:22:05+00:00"
     },
     {
       "id": "c3fa0b8576ebf1bb26c8",
-      "title": "AI-fueled chip shortage will add $300 to new car prices by 2027, report says",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
       "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
       "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
       "source": "Ars Technica",
@@ -108,15 +162,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-08T17:30:06+00:00"
-    },
-    {
-      "id": "e613078a766525c7f646",
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "summary": "Miller, best known for his works like Sin City and 300, died from atherosclerotic cardiovascular disease, his family said in a statement.",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T17:28:31+00:00"
     },
     {
       "id": "2a80a53b4d5c15b6b57a",
@@ -828,15 +873,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-08T06:57:46+00:00"
-    },
-    {
-      "id": "a30fff8391fd9e30df99",
-      "title": "Why are data centres such a big deal in Scotland?",
-      "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
-      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-08T06:08:56+00:00"
     },
     {
       "id": "cc014b198b2cabada146",
@@ -4518,42 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-04T09:59:28+00:00"
-    },
-    {
-      "id": "90ecd0caf449381a9981",
-      "title": "National Trust buys block of land on Jurassic Coast",
-      "summary": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-04T09:58:48+00:00"
-    },
-    {
-      "id": "17874dbd64decf095bc4",
-      "title": "Vi er helt vilde med at gå til koncert",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/vi-er-helt-vilde-med-gaa-til-koncert",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-04T09:35:45+00:00"
-    },
-    {
-      "id": "34e95b5396f28c8e6ee0",
-      "title": "Record rainfall in California triggers widespread flooding and mudslides",
-      "summary": "Some places receive up to 25cm of rain in 24 hours as US state feels impact of powerful low-pressure system Parts of California experienced significant flooding as a result of a powerful low-pressure system on Tuesday. The rapidly deepening system brought unusually high amounts of atmospheric moisture from the Pacific Ocean into southern California and parts of the neighbouring states of Arizona and Nevada. The National Weather Service issued a rare alert for a high risk of excessive rainfall in southern California, including the city of Los Angeles, with forecasts suggesting that 24-hour rainfall totals in excess of 5-10in (130-250mm) could be reached in places. These forecasts were realised, with widespread flooding, mudslides and some roads left impassable. The effects were exacerbated by burn scars from last year’s wildfires, changing the composition of soils and preventing them from absorbing rainfall as effectively as normal. Numerous longstanding daily rainfall records were broken, with Death Valley in Nevada receiving more than its average annual rainfall in 24 hours. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T09:32:55+00:00"
-    },
-    {
-      "id": "7b2c04727db65869d0f2",
-      "title": "Number of youth mobility scheme places in UK for each EU country revealed",
-      "summary": "Exclusive: Only 15,000 young people from France to come to Britain under the agreement – and just 1,400 from Bulgaria UK politics live – latest updates Europe live – latest updates Fewer than 20,000 young people each from France or Germany and just 1,400 from Bulgaria will be able to come to the UK under the new youth mobility scheme between the UK and the EU. A similar formula will apply to Britons going the other way, according to a leaked draft text detailing how the quota, which the UK insisted on having, would work. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T09:12:47+00:00"
     }
   ]
 }
