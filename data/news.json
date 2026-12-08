@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:15:04.661973+00:00",
+  "updated_at": "2026-12-08T00:06:14.265494+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,49 @@
   ],
   "articles": [
     {
+      "id": "6e5dcdec3ebe76003de0",
+      "title": "Storbritanniens forbud mod sociale medier for unge træder i kraft i maj",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/storbritanniens-forbud-mod-sociale-medier-unge-traeder-i-kraft-i-maj",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-07T23:40:57+00:00"
+    },
+    {
+      "id": "209837c81e0e69d70901",
+      "title": "How to get the Buckingham Windsor Drop in GTA 6",
+      "summary": "This stately ride is another luxury car on Randy's wishlist.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-07T23:37:10+00:00"
+    },
+    {
+      "id": "e5d0c559131df144ac29",
+      "title": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include undoing healthcare cuts, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences. Schumer debuted his plans in a speech on the Senate floor, just over a month after Democrats won decisive victories in the midterm elections, where voters handed them their largest Senate majority in years and their biggest margin in the House of Representatives since the 1990s. It came a day after Schumer, who has faced growing criticism from the Democratic base culminating in an unsuccessful challenge to his role as Senate leader, announced he would not seek re-election in 2028, ending nearly three decades in the upper chamber. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T23:36:26+00:00"
+    },
+    {
       "id": "881b34dbb26390037fc2",
       "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
       "summary": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair.",
       "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-07T23:09:48+00:00"
+      "published": "2026-12-07T23:31:46+00:00"
+    },
+    {
+      "id": "984c80dd9eb41b466928",
+      "title": "‘A national shame’: number of Indigenous deaths in custody reaches record level",
+      "summary": "The number of people who died in Australian prisons or police custody was at a record high in 2025-26, amid concerns over tough-on-crime policies Get our breaking news email , free app or daily news podcast The number of Indigenous people dying in Australian prisons is at the highest level since records began, with the total number of deaths in custody also at record highs. Between July 2025 and June 2026, 147 people died in prison or police custody, with 122 of those deaths occurring in prison, which one legal service says is unsurprising given “politicians compete over who can be tougher on crime”. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-07T23:22:08+00:00"
     },
     {
       "id": "fefe0b29d4076197fcd2",
@@ -819,15 +855,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-07T09:09:20+00:00"
-    },
-    {
-      "id": "984c80dd9eb41b466928",
-      "title": "Australian prison deaths at 46-year high labelled a ‘national shame’ amid concerns over tough-on-crime policies",
-      "summary": "New data finds record 122 people died in prisons in 2025-26, surpassing last year’s number by 30% Get our breaking news email , free app or daily news podcast The number of people dying in prisons across Australia has reached a record high for the second year in a row, new data shows, which one legal service says is unsurprising given “politicians compete over who can be tougher on crime”. A report released by the Australian Institute of Criminology on Monday found 122 people died in prisons from July 2025 to June 2026, the highest since national monitoring of the deaths began in 1979-80. It surpassed the record 90 deaths in prisons in 2024-25 by 30%. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T09:00:19+00:00"
     },
     {
       "id": "7338a7bebb1e250094b4",
@@ -4527,33 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T20:44:33+00:00"
-    },
-    {
-      "id": "380adf027b0d3af41d99",
-      "title": "Collect critters, build them a paradise, then ride them into battle with devastating bosses in this co-op survival game",
-      "summary": "Wild Wild Eden is like Palworld meets Ark: Survival Evolved.",
-      "url": "https://www.pcgamer.com/games/survival-crafting/collect-critters-build-them-a-paradise-then-ride-them-into-battle-with-devastating-bosses-in-this-co-op-survival-game/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:43:10+00:00"
-    },
-    {
-      "id": "aa7fb4a0a52b9af47a3c",
-      "title": "Two intact royal tombs discovered in Guatemalan jungle",
-      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
-      "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T20:35:00+00:00"
-    },
-    {
-      "id": "de3c860076780f4d6325",
-      "title": "The latest trailer for Stage Fright, a spooky new adventure from the creators of Overcooked, shows off thrills and puzzles across two worlds",
-      "summary": "Ghost Town Games is living up to its name.",
-      "url": "https://www.pcgamer.com/games/puzzle/the-latest-trailer-for-stage-fright-a-spooky-new-adventure-from-the-creators-of-overcooked-shows-off-thrills-and-puzzles-across-two-worlds/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:32:34+00:00"
     }
   ]
 }
