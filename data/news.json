@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:02:15.279253+00:00",
+  "updated_at": "2026-12-08T22:03:41.434376+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "ef92bfbe97b94156bacc",
+      "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
+      "summary": "Grinding Gear Games is preparing the action RPG to finally leave early access later this week.",
+      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T21:46:07+00:00"
+    },
+    {
+      "id": "3006b7137924af4ceb0d",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T21:42:10+00:00"
+    },
     {
       "id": "dd9cfb5911699e25eaa3",
       "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
@@ -544,7 +562,7 @@
     {
       "id": "8013088be98a75385701",
       "title": "‘Renting is impossible’: retirees feel the squeeze as super lags behind rent hikes",
-      "summary": "Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls Get our breaking news email , free app or daily news podcast A single mum with two kids, doing casual teaching for most of her career, Sharon Dyson never had the opportunity to buy a house. In the late 1990s she used her superannuation to pay her rent, then used it again to help a family member in a debt crisis. Continue reading...",
+      "summary": "Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls Get our breaking news email , free app or daily news podcast As a single mum with two kids, doing casual teaching for most of her career, Sharon Dyson never had the opportunity to buy a house. In the late 1990s she used her superannuation to pay her rent, then used it again to help a family member in a debt crisis. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
       "source": "The Guardian World",
       "category": "International politik",
@@ -1305,15 +1323,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-07T20:41:34+00:00"
-    },
-    {
-      "id": "3006b7137924af4ceb0d",
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T20:04:54+00:00"
     },
     {
       "id": "957c0bbacb8983f682c3",
@@ -4545,15 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-04T11:37:49+00:00"
-    },
-    {
-      "id": "0ca701f4cf15a3df495b",
-      "title": "Dolphin sightings hit record levels off west coast of Scotland",
-      "summary": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides.",
-      "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-04T11:36:23+00:00"
     }
   ]
 }
