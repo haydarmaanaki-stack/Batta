@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:09:26.922118+00:00",
+  "updated_at": "2026-12-08T20:14:23.363975+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,49 @@
   ],
   "articles": [
     {
-      "id": "35bebc41092bb51484d9",
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "id": "f5bd89f375d06e8ed6e1",
+      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in the affair of the Nvidia CEO, Jensen Huang, with a suspected Chinese spy. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+      "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-08T18:58:15+00:00"
+      "published": "2026-12-08T20:05:39+00:00"
+    },
+    {
+      "id": "ee5504daee68dec56048",
+      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+      "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T20:04:38+00:00"
+    },
+    {
+      "id": "832e158576841374548c",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T19:53:50+00:00"
+    },
+    {
+      "id": "2ef32a5b353bb98d66f1",
+      "title": "Amazon's Fallout reality show is going full Traitors, but in a Vault",
+      "summary": "Fallout Shelter: The Experiment begins in January.",
+      "url": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T19:53:42+00:00"
+    },
+    {
+      "id": "6f52b38f7223ca5e885b",
+      "title": "Netanyahu opfordrer til demonstration mod Eisenkots bud på ny regering",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/netanyahu-opfordrer-til-demonstration-mod-eisenkots-bud-paa-ny-regering",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-08T19:48:09+00:00"
     },
     {
       "id": "dd9cfb5911699e25eaa3",
@@ -71,7 +107,52 @@
       "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-08T18:54:32+00:00"
+      "published": "2026-12-08T19:47:14+00:00"
+    },
+    {
+      "id": "463fc78750ec283c219f",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T19:44:47+00:00"
+    },
+    {
+      "id": "8e959b660b7ea589a3c8",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T19:31:06+00:00"
+    },
+    {
+      "id": "a17b488fb753036f416c",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "summary": "NYT wants all Grok models trained on its articles destroyed.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T19:22:29+00:00"
+    },
+    {
+      "id": "e613078a766525c7f646",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T19:15:56+00:00"
+    },
+    {
+      "id": "35bebc41092bb51484d9",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T18:58:15+00:00"
     },
     {
       "id": "8cd756680c1b7265a3ae",
@@ -99,24 +180,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-08T18:33:33+00:00"
-    },
-    {
-      "id": "e613078a766525c7f646",
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T18:23:44+00:00"
-    },
-    {
-      "id": "f5bd89f375d06e8ed6e1",
-      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-      "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in Nvidia CEO Jensen Huang’s affair with a suspected Chinese spy. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T18:22:05+00:00"
     },
     {
       "id": "c3fa0b8576ebf1bb26c8",
@@ -317,15 +380,6 @@
       "published": "2026-12-08T16:05:05+00:00"
     },
     {
-      "id": "8e959b660b7ea589a3c8",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T15:59:24+00:00"
-    },
-    {
       "id": "f4fbd68c87a96eae5bbe",
       "title": "Far-right politician elected as German state premier for first time since 1945",
       "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of Saxony-Anhalt voted for the Alternative für Deutschland’s candidate as the state’s leader in what the chancellor, Friedrich Merz, called a “profound turning point” for the country. It was a political earthquake in a country that since 1945 has tried to maintain a “firewall” against the far right, and a profound blow for Merz, who had promised to reduce the AfD’s level of support when he came into office. Continue reading...",
@@ -490,7 +544,7 @@
     {
       "id": "f5b9ce7a5b58d9a50445",
       "title": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
-      "summary": "Exclusive: Guardian investigation reveals that offenders are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected photographs of clothed children from social media apps including Instagram and TikTok and used artificial intelligence bots on Telegram to transform them into explicit images. Christopher Gerald Savage also used AI software to “nudify” images of at least 23 girls in his local area in Queensland, court records show. His search history showed searches for AI tools that would create nude pictures for free. Continue reading...",
+      "summary": "Exclusive: Guardian investigation reveals that offenders are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected photographs of clothed children from social media apps including Instagram and TikTok and used artificial intelligence bots on Telegram to transform them into explicit images. His crimes are part of an explosion of cases around the world , including in Australia, the UK and US, in which AI platforms are being used to produce child sexual abuse material (CSAM) and to modify and sexualise imagery of people under 18. Continue reading...",
       "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -535,7 +589,7 @@
     {
       "id": "4cea7a8abcd32815778e",
       "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
-      "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email , free app or daily news podcast Heavy menstrual bleeding was the primary reason for almost 35,000 hospitalisations of 10- to 54-year-olds in Australia over a single year, a new report shows. One quarter of women in their 50s said menopause symptoms made it difficult to work or study, while more than half of women aged under 54 found it difficult to carry out regular tasks while experiencing period symptoms.. Continue reading...",
+      "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email , free app or daily news podcast Heavy menstrual bleeding was the primary reason for almost 35,000 hospitalisations of 10- to 54-year-olds in Australia over a single year, a new report shows. One quarter of women in their 50s said menopause symptoms made it difficult to work or study, while more than half of women aged under 54 found it difficult to carry out regular tasks while experiencing period symptoms. Continue reading...",
       "url": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4500,60 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-04T11:26:44+00:00"
-    },
-    {
-      "id": "3213f32c39d7a32200b9",
-      "title": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC",
-      "summary": "What's nine more months?",
-      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T11:05:20+00:00"
-    },
-    {
-      "id": "7a586568489a9317b347",
-      "title": "Dispatch season 2 is in development, and 'your choices from Season 1' will matter",
-      "summary": "Invisigal will remember this.",
-      "url": "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T10:58:49+00:00"
-    },
-    {
-      "id": "e06d57bc42557a0e80c7",
-      "title": "Game companies told to do more to protect children from loot boxes",
-      "summary": "The government says agreements with game companies are not working, but stops short of legislation.",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T10:31:29+00:00"
-    },
-    {
-      "id": "832660188153288c1efe",
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T10:09:32+00:00"
-    },
-    {
-      "id": "c2b4cd74218f679de7b7",
-      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-      "summary": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth The global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for Economic Co-operation and Development has warned. Against a febrile backdrop in markets, the Paris-based group of leading industrialised nations said the world economy had defied predictions for a slowdown this year despite the energy price shock from the Iran war. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T10:00:42+00:00"
-    },
-    {
-      "id": "a91cfb3639088a0d85b5",
-      "title": "Young Africans increasingly keen to study and work in China, report shows",
-      "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
-      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T09:59:28+00:00"
     }
   ]
 }
