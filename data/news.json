@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:18:13.683747+00:00",
+  "updated_at": "2026-12-08T11:06:39.279627+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 23,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -56,6 +56,96 @@
   ],
   "articles": [
     {
+      "id": "2fd3e4519903d76fc6b3",
+      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traffic to Grok. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T11:01:22+00:00"
+    },
+    {
+      "id": "101fdf5f0a93c28fe9fe",
+      "title": "Børsens hjemmeside lagt ned i cyberangreb",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/boersens-hjemmeside-lagt-ned-i-cyberangreb",
+      "source": "DR",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T10:54:47+00:00"
+    },
+    {
+      "id": "f1ec0469cab84159e0cf",
+      "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
+      "summary": "Ulrich Siegmund narrowly misses required majority in first vote for new state premier but AfD confident for second vote Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T10:51:36+00:00"
+    },
+    {
+      "id": "749e870eb8eb467a965a",
+      "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+      "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney has increased his control of Canada’s parliament after his Liberal party won two electoral districts in federal byelections, although a surprising loss in Montreal exposed growing unease over his climate policies. Canadians voted in six federal byelections on Monday, broadly affirming that the Liberals remain Canada’s dominant party nearly two years after Carney replaced the deeply unpopular Justin Trudeau as prime minister. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T10:24:55+00:00"
+    },
+    {
+      "id": "1454dfc4228d1b0bae43",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T10:21:37+00:00"
+    },
+    {
+      "id": "881b34dbb26390037fc2",
+      "title": "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
+      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T10:17:17+00:00"
+    },
+    {
+      "id": "ba8f0df3ef454fe15a57",
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T10:06:54+00:00"
+    },
+    {
+      "id": "c60445c896fe722ad0fe",
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T09:59:39+00:00"
+    },
+    {
+      "id": "6cae0ef2f79212cc91c7",
+      "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
+      "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullock warning rates would have to stay high and 2027 would be “a difficult year for many Australians”. “Today’s decision does not mean our job is done. Inflation remains too high and financial conditions will need to remain restrictive,” Bullock said after Tuesday’s unanimous board decision. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T09:26:48+00:00"
+    },
+    {
+      "id": "d3ab70f9e70e0c71cb61",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T09:21:13+00:00"
+    },
+    {
       "id": "d74c49cd6cd5b0563e5e",
       "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
       "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
@@ -75,7 +165,7 @@
     },
     {
       "id": "ff1d22b157083b407803",
-      "title": "'I was frustrated at times but our set-up works': The couples whose careers seesaw",
+      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
       "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
       "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -83,31 +173,22 @@
       "published": "2026-12-08T08:53:27+00:00"
     },
     {
-      "id": "f1ec0469cab84159e0cf",
-      "title": "Germany’s AfD bids for first far-right state government since second world war – Europe live",
-      "summary": "Saxony-Anhalt votes for a new state premier following record victory for party in September Far-right AfD on verge of governing first German state as vote for premier looms Presiding over the meeting, AfD’s Tobias Rausch proceeds with the main vote. There are three candidates: AfD’s Ulrich Siegmund , the Left’s Eva von Angern, and the CDU’s Tamara Zieschang. There’s no option to vote against all of them, but you can abstain. “For the memory of Gilbert Dupuis – and so many others – is not guaranteed forever; it only persists as long as we defend it. Today, each of us must decide for ourselves whether we are living up to that responsibility.” “ We must never forget the impact our decisions can have, or what they might unleash. It is our responsibility to consider the consequences of our actions and to do what is right.” “ History teaches us the necessity of recognising the early signs of fascism. While it may not tell us exactly what that fascism will look like, remembrance means learning, … learning to see. Remembrance means fighting. And we will fight.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T08:53:23+00:00"
-    },
-    {
       "id": "496b9652579b04926ef2",
-      "title": "Woolworths apologises to customers as online shopping shut down after second cyber-attack",
-      "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the second cyber-attack on the company within days, while Australia Post says 5 million customers’ personal details have been accessed in a separate incident. Users trying to access the Woolworths website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
+      "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
+      "summary": "Potential breach affecting Australia and New Zealand prompts Woolworths to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the second cyber-attack on the company within days, while Australia Post says five million customers’ personal details have been affected in a separate incident. Users trying to access the Woolworths website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T08:38:37+00:00"
     },
     {
-      "id": "ba8f0df3ef454fe15a57",
-      "title": "Germany facing watershed as far-right AfD nears real power for first time",
-      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "id": "55806e321866746145e9",
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-08T08:30:45+00:00"
+      "published": "2026-12-08T08:09:19+00:00"
     },
     {
       "id": "11fb397b01cfe681e363",
@@ -117,15 +198,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T08:05:41+00:00"
-    },
-    {
-      "id": "1454dfc4228d1b0bae43",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T08:04:14+00:00"
     },
     {
       "id": "cbd0cd5dd5e5e4c9c05d",
@@ -139,7 +211,7 @@
     {
       "id": "edf41196e7c062a3b8f7",
       "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
-      "summary": "A contentious bill to radically supersize parliament and redraw constituencies could have far-reaching consequences. Plus, a stolen Taj Mahal panel goes to auction In his 12 years in power, prime minister Narendra Modi has sought to recast India’s secular republic into a Hindu nationalist state. Now, through a divisive bill that will expand parliament and redraw electoral constituencies, he will alter the country’s electoral framework, with far-reaching consequences for its already depleted democracy. India’s parliament is going to get supersized, with the number of MPs potentially jumping from 547 to 850. Along with this change, the central government will appoint a commission comprised of a former supreme court judge, election commissioners, parliamentarians and state legislators to determine constituency boundaries. Continue reading...",
+      "summary": "A contentious bill to radically supersize parliament and redraw constituencies could have far-reaching consequences. Plus, a stolen Taj Mahal panel goes to auction • Don’t get This is India delivered to your inbox? Sign up here In his 12 years in power, prime minister Narendra Modi has sought to recast India’s secular republic into a Hindu nationalist state. Now, through a divisive bill that will expand parliament and redraw electoral constituencies, he will alter the country’s electoral framework, with far-reaching consequences for its already depleted democracy. India’s parliament is going to get supersized, with the number of MPs potentially jumping from 547 to 850. Along with this change, the central government will appoint a commission comprised of a former supreme court judge, election commissioners, parliamentarians and state legislators to determine constituency boundaries. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
       "source": "The Guardian World",
       "category": "International politik",
@@ -173,31 +245,13 @@
       "published": "2026-12-08T06:57:46+00:00"
     },
     {
-      "id": "2fd3e4519903d76fc6b3",
-      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
-      "summary": "The lawsuit against SpaceXSI seeks billions of dollars in damages and claims AI chatbot Grok ‘recites Times content verbatim’ The New York Times has sued SpaceXSI in San Francisco federal court, alleging Elon Musk’s ⁠company misused millions ⁠of the ​news organisation’s articles without permission to train its AI-powered chatbot Grok. The lawsuit on Monday requests billions of dollars in damages, claiming SpaceXSI ⁠infringes the Times’ copyrights and diverts its web traffic to Grok. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T06:53:47+00:00"
-    },
-    {
       "id": "c23905bb232b34cc8997",
-      "title": "Retail giant Woolworths websites down after new suspected cyberattack",
-      "summary": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+      "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
+      "summary": "The incident comes days after the Australian firm said a database with the information of 14m customers was breached.",
       "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-08T06:52:29+00:00"
-    },
-    {
-      "id": "6cae0ef2f79212cc91c7",
-      "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
-      "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullock warning rates would have to stay high and 2027 would be “a difficult year for many Australians”. “Today’s decision does not mean our job is done. Inflation remains too high and financial conditions will need to remain restrictive,” Bullock said after Tuesday’s unanimous board decision. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T06:48:59+00:00"
     },
     {
       "id": "a30fff8391fd9e30df99",
@@ -353,15 +407,6 @@
       "published": "2026-12-08T01:19:54+00:00"
     },
     {
-      "id": "881b34dbb26390037fc2",
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-      "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T01:09:29+00:00"
-    },
-    {
       "id": "a2d441f40c2b4fc09f50",
       "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
       "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email , free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car drove over a cliff in the Blue Mountains on Monday afternoon. New South Wales police said emergency services were called to the nearby lookout on Hawkesbury Road, Hawkesbury Heights, at 4pm after reports a hatchback had driven over a cliff and crashed about 50m down an embankment. Continue reading...",
@@ -399,8 +444,8 @@
     },
     {
       "id": "e5d0c559131df144ac29",
-      "title": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
-      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include undoing healthcare cuts, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences. Schumer debuted his plans in a speech on the Senate floor, just over a month after Democrats won decisive victories in the midterm elections, where voters handed them their largest Senate majority in years and their biggest margin in the House of Representatives since the 1990s. It came a day after Schumer, who has faced growing criticism from the Democratic base culminating in an unsuccessful challenge to his role as Senate leader, announced he would not seek re-election in 2028, ending nearly three decades in the upper chamber. Continue reading...",
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences. Schumer debuted his plans in a speech on the Senate floor, just over a month after Democrats won decisive victories in the midterm elections, where voters handed them their largest Senate majority in years and their biggest margin in the House of Representatives since the 1990s. It came a day after Schumer, who has faced growing criticism from the Democratic base culminating in an unsuccessful challenge to his role as Senate leader, announced he would not seek re-election in 2028, ending nearly three decades in the upper chamber. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -408,8 +453,8 @@
     },
     {
       "id": "536e8443c6cc58afa3dc",
-      "title": "UK under-16s social media ban could apply to 150 online services",
-      "summary": "Restriction is expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithm British teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social media restrictions introduced in Australia. A minimum age of 16 for accessing social media sites will be introduced on 26 May and is expected to cover popular platforms such as YouTube, Instagram, TikTok, Facebook, Snapchat and X. Continue reading...",
+      "title": "British under-16s may be banned from up to 150 social media sites",
+      "summary": "Restriction expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithm British teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social media restrictions introduced in Australia. A minimum age of 16 for accessing social media sites will be introduced on 26 May and is expected to cover popular platforms such as YouTube, Instagram, TikTok, Facebook, Snapchat and X. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -459,15 +504,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-07T22:30:19+00:00"
-    },
-    {
-      "id": "c60445c896fe722ad0fe",
-      "title": "Seven key questions about the UK's social media ban for under-16s",
-      "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T22:30:14+00:00"
     },
     {
       "id": "413914c438e9a3cee8e5",
@@ -4518,42 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T21:49:01+00:00"
-    },
-    {
-      "id": "37f3d210cab052fc0f7d",
-      "title": "This new PvE survival game is basically like Valheim if you were three inches tall, and you can try it for free now",
-      "summary": "Trollheim: Gnomes launches in early access on December 7.",
-      "url": "https://www.pcgamer.com/games/survival-crafting/this-new-pve-survival-game-is-basically-like-valheim-if-you-were-six-inches-tall-and-you-can-try-it-for-free-now/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:47:51+00:00"
-    },
-    {
-      "id": "b1d20119d7e6d35d6a91",
-      "title": "Drill for resources to upgrade your armoured train and fend off the apocalypse in The Steam Guardian",
-      "summary": "Ratbit Games’ follow-up to The Ember Guardian sees you turning a locomotive into a mobile artillery platform to combat an endless swarm of bat monsters.",
-      "url": "https://www.pcgamer.com/games/strategy/drill-for-resources-to-upgrade-your-armoured-train-and-fend-off-the-apocalypse-in-the-steam-guardian/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:44:17+00:00"
-    },
-    {
-      "id": "6bc1a80af09cc20f7ded",
-      "title": "It's worms versus birds in Pecking Order, an asymmetric multiplayer game that puts a big twist in the food chain",
-      "summary": "Captured worms turn into birds in Talent Digital's chaotic team game, and there's a free demo available now.",
-      "url": "https://www.pcgamer.com/games/action/its-worms-versus-birds-in-pecking-order-an-asymmetric-multiplayer-game-that-puts-a-big-twist-in-the-food-chain/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:43:16+00:00"
-    },
-    {
-      "id": "21f015829202aca5f2de",
-      "title": "Echoranch dares to ask the question: 'What if Arc Raiders was a survival game that let you grow massive pumpkins?'",
-      "summary": "Take back Earth's surface from a race of hostile robots, one squash at a time.",
-      "url": "https://www.pcgamer.com/games/survival-crafting/echoranch-dares-to-ask-the-question-what-if-arc-raiders-was-a-survival-game-that-let-you-grow-massive-pumpkins/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:41:39+00:00"
     }
   ]
 }
