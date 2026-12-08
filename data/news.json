@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:14:33.094836+00:00",
+  "updated_at": "2026-12-08T16:18:21.071358+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 27,
       "status": "ok"
     },
     {
@@ -56,6 +56,96 @@
   ],
   "articles": [
     {
+      "id": "166bb5548d3399e0f521",
+      "title": "Huge clouds of river foam 'occurred naturally'",
+      "summary": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-08T16:16:32+00:00"
+    },
+    {
+      "id": "32329e88e667a795208a",
+      "title": "Grødris tilbagekaldes - risiko for biller på afveje",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/groedris-tilbagekaldes-risiko-biller-paa-afveje",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-08T16:12:28+00:00"
+    },
+    {
+      "id": "ab6a12e0673474f6c2bf",
+      "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
+      "summary": "Hopefully, we'll see some more wins this Thursday at The Game Awards.",
+      "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T16:05:05+00:00"
+    },
+    {
+      "id": "8e959b660b7ea589a3c8",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T15:59:24+00:00"
+    },
+    {
+      "id": "f1ec0469cab84159e0cf",
+      "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
+      "summary": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T15:46:04+00:00"
+    },
+    {
+      "id": "f4fbd68c87a96eae5bbe",
+      "title": "Far-right politician elected as German state premier for first time since 1945",
+      "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ Europe live – latest updates The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of Saxony-Anhalt voted for the Alternative für Deutschland’s candidate as the state’s leader in what the chancellor, Friedrich Merz, called “profound turning point” for the country. In a chaotic and unsettled session, Ulrich Siegmund, who campaigned on deportations, a nationalist school curriculum and public media restrictions, secured an absolute majority in a second round of voting. It is a profound blow for Merz, who had promised to reduce the AfD’s level of support when he came into office. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T15:45:55+00:00"
+    },
+    {
+      "id": "c0fee9ab75c0ccbf42f2",
+      "title": "Nvidia investor sues board for damage caused by rehiring Jensen Huang",
+      "summary": "Lawsuit also alleges Huang breached fiduciary duties by concealing relationship with Alice Huang An Nvidia shareholder alleged in a lawsuit the board breached its fiduciary duties ⁠by rehiring Jensen Huang ⁠as CEO in ​the wake of revelations he had an affair with a tech executive suspected of having ties to Chinese intelligence. The lawsuit filed on Friday also alleged ⁠Huang breached his fiduciary duties by concealing his relationship with former Megaspeed executive Alice Huang. Singapore-based Megaspeed is being investigated by US authorities for allegedly diverting Nvidia’s AI chips ⁠to China, in violation of US export restrictions. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T15:39:33+00:00"
+    },
+    {
+      "id": "53d4024b4391aef3c678",
+      "title": "Domprovst valgt som midlertidig løsning på manglende biskop",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/domprovst-valgt-som-midlertidig-loesning-paa-manglende-biskop",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-08T15:34:53+00:00"
+    },
+    {
+      "id": "a1895611d16f0a823ca3",
+      "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
+      "summary": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake’ Audi has been plunged into a battle with staff unions after announcing it wants to cut 12,500 jobs as part of 100,000 layoffs being made by Volkswagen as it attempts to compete with Chinese rivals. The proposed job cuts at the Volkswagen-owned carmaker, labelled “Operation Axe” by unions, are in addition to a 7,500 reduction in the workforce agreed with staff representatives in 2025. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T15:27:35+00:00"
+    },
+    {
+      "id": "1cf214df6a51cc608de5",
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T15:16:32+00:00"
+    },
+    {
       "id": "66ebcc8e4cc440eb044d",
       "title": "14 anholdt i Frankrig i sag om pædofilt streamingnetværk",
       "summary": "",
@@ -66,7 +156,7 @@
     },
     {
       "id": "6d3bda9f48ad37d67b3b",
-      "title": "Automakers say EV demand is weak. But are they making enough to find out?",
+      "title": "The EV market isn't getting a fair shake in America",
       "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
       "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
       "source": "Ars Technica",
@@ -128,15 +218,6 @@
       "published": "2026-12-08T14:35:39+00:00"
     },
     {
-      "id": "f1ec0469cab84159e0cf",
-      "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
-      "summary": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T14:34:17+00:00"
-    },
-    {
       "id": "f2210d108895ddbade99",
       "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
       "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
@@ -162,15 +243,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-08T14:12:55+00:00"
-    },
-    {
-      "id": "8e959b660b7ea589a3c8",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T14:10:15+00:00"
     },
     {
       "id": "de1b1b543426b46af310",
@@ -362,15 +434,6 @@
       "published": "2026-12-08T12:00:31+00:00"
     },
     {
-      "id": "f4fbd68c87a96eae5bbe",
-      "title": "Far-right politician elected as German state premier for first time since 1945",
-      "summary": "AfD’s Ulrich Siegmund wins 44 votes in second round in Saxony-Anhalt, meaning several MPs from other parties backed him Europe live – latest updates A far-right politician has been elected premier of a German state for the first time since the second world war. In a tense vote on Tuesday in the parliament of Saxony-Anhalt, a small, semi-rural state in the former communist east, MPs backed the Alternative für Deutschland’s candidate as the next state leader. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T11:58:56+00:00"
-    },
-    {
       "id": "2ea096ee42fbf73e16f4",
       "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
       "summary": "UIs will be reset to their December 1 state.",
@@ -468,6 +531,15 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-08T10:17:17+00:00"
+    },
+    {
+      "id": "ddec9bd27bbd89c08f3e",
+      "title": "‘A space of open browser windows’: the Whitney pays tribute to internet art",
+      "summary": "A new exhibition shares work from artists who have found inventive ways to create using the internet from webcam feeds to TikTok influencer videos In the late 90s, internet art was becoming more mainstream, along with the rest of the web. As the stock prices of start up darlings like Pets.com soared higher and higher, the Minneapolis’s Walker Arts Center launched Gallery 9, its digital arts collection, and in New York City the Guggenheim added its first digital piece to its permanent collection in 1998, to be joined by many more over the years. Enter the Whitney’s artport, debuting in 2001 and giving the institution a space to begin formally exhibiting net art. It has continued to go strong for 25 years now, leading the institution to offer a look back in the major gallery exhibition artport: A History of Internet Art. Continue reading...",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/08/the-whitney-internet-art-exhibition",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T10:00:56+00:00"
     },
     {
       "id": "c60445c896fe722ad0fe",
@@ -814,7 +886,7 @@
     {
       "id": "e5d0c559131df144ac29",
       "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
-      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences. Schumer debuted his plans in a speech on the Senate floor, just over a month after Democrats won decisive victories in the midterm elections, where voters handed them their largest Senate majority in years and their biggest margin in the House of Representatives since the 1990s. It came a day after Schumer, who has faced growing criticism from the Democratic base culminating in an unsuccessful challenge to his role as Senate leader, announced he would not seek re-election in 2028, ending nearly three decades in the upper chamber. Continue reading...",
+      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader, Chuck Schumer, on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences. Schumer debuted his plans in a speech on the Senate floor, just over a month after Democrats won decisive victories in the midterm elections, where voters handed them their largest Senate majority in years and their biggest margin in the House of Representatives since the 1990s. It came a day after Schumer, who has faced growing criticism from the Democratic base culminating in an unsuccessful challenge to his role as Senate leader, announced he would not seek re-election in 2028, ending nearly three decades in the upper chamber. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4482,78 +4554,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-04T05:47:40+00:00"
-    },
-    {
-      "id": "682de8e6de0a32f0e692",
-      "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
-      "summary": "The supermarket chains have been formally found to have acted unlawfully, but there are troubling tactics still playing out in the aisles Get our breaking news email , free app or daily news podcast Australia’s dominant supermarkets, Coles and Woolworths, have spent years playing pricing games with something as important as the food on your table – pushing those tactics beyond competitive marketing into unlawful conduct. After Friday’s federal court ruling against Woolworths’ “Prices Dropped” promotion and an earlier judgment over Coles’ “Down Down” campaign, both chains have now been formally found to have misled the very customers they are meant to serve. Jonathan Barrett is Guardian Australia’s business editor Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T05:42:14+00:00"
-    },
-    {
-      "id": "6bf89ebfec0b45a9c261",
-      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-      "summary": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismembered body at a house shocked the city. Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were accused of killing Choi in February 2023. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T05:24:48+00:00"
-    },
-    {
-      "id": "401c398d0e96b00b0a33",
-      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-      "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that the previous climate plan, launched after his predecessor Justin Trudeau took office in 2015, “was well intentioned and well-suited to its times”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T05:24:32+00:00"
-    },
-    {
-      "id": "405cba6c19ed2825b33c",
-      "title": "How to get the Gallivanter Baller ST-D in GTA 6",
-      "summary": "Randy's after a terrific car with a rather unfortunate name.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T05:24:23+00:00"
-    },
-    {
-      "id": "0ac5084823f82723144d",
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T05:10:30+00:00"
-    },
-    {
-      "id": "c70246af811db9a3d099",
-      "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
-      "summary": "Gathering in Rome allows Italian PM to position herself as a unifying figure of various political factions ahead of series of key elections All roads lead to Rome for European far-right leaders – including France’s Marine Le Pen and Spain’s Santiago Abascal – as they gather in the Italian capital from Friday for Atreju, the annual political festival organised by Giorgia Meloni’s Brothers of Italy. Entitled Il futuro ci chiama ancora (The future still calls us), this year’s 10-day event will take place at Circo Massimo, the ancient Roman chariot-racing track, where between debates, guests will be able to ice-skate, drink mulled wine and browse stalls selling Nativity figurines. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T05:00:37+00:00"
-    },
-    {
-      "id": "e94165cc6dad398b82ff",
-      "title": "Irish trivia game Boreen goes global as players take a trip down memory lane",
-      "summary": "Free daily quiz, originally designed for a group of friends, has spawned versions in England, Scotland and US It’s named after an Irish word for a small rural road. But the online game Boreen now stretches around the world, paved with nostalgia. Oisín McKnight created the trivia game in October for a handful of Irish friends and just over six weeks later it has hundreds of thousands of adherents and has spawned versions in England, Scotland and the US. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T05:00:37+00:00"
-    },
-    {
-      "id": "764c263d454a8acb9a8f",
-      "title": "All active Petit Planet codes for December 2026 at launch",
-      "summary": "Here are all the current codes you can redeem right when you land on your new planet.",
-      "url": "https://www.pcgamer.com/games/life-sim/petit-planet-codes/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T04:38:58+00:00"
     }
   ]
 }
