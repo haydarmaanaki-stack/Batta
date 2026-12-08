@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:28:57.492450+00:00",
+  "updated_at": "2026-12-08T15:14:33.094836+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,22 +56,184 @@
   ],
   "articles": [
     {
-      "id": "8e959b660b7ea589a3c8",
-      "title": "Alexandria Ocasio-Cortez announces run for Senate in 2028",
-      "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he would retire in 2028.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "id": "66ebcc8e4cc440eb044d",
+      "title": "14 anholdt i Frankrig i sag om pædofilt streamingnetværk",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/14-anholdt-i-frankrig-i-sag-om-paedofilt-streamingnetvaerk",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-08T15:05:57+00:00"
+    },
+    {
+      "id": "6d3bda9f48ad37d67b3b",
+      "title": "Automakers say EV demand is weak. But are they making enough to find out?",
+      "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+      "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T15:00:12+00:00"
+    },
+    {
+      "id": "ba8f0df3ef454fe15a57",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-08T13:24:57+00:00"
+      "published": "2026-12-08T15:00:06+00:00"
+    },
+    {
+      "id": "c2dfdddfaf9def455bcb",
+      "title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
+      "summary": "As Warframe kicks off its new era, it's staying unapologetically weird.",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T15:00:00+00:00"
+    },
+    {
+      "id": "2fd3e4519903d76fc6b3",
+      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traffic to Grok. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T14:52:05+00:00"
+    },
+    {
+      "id": "c4034ae9da4832429268",
+      "title": "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
+      "summary": "Rescuers pull nine European bison, continent’s heaviest land animal, from bog that had snared them A white-haired conservationist wearing delicate glasses reaches toward a massive European bison, looking the mud-caked animal in the eye as he struggles to free it from a swamp where it is trapped alongside its herd. The dramatic photo of Jacek Więckowski, a member of the West Pomeranian Nature Society (ZTP) conservation group, which saved the herd of nine bison on Monday, went viral overnight in Poland. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T14:43:44+00:00"
+    },
+    {
+      "id": "75fbb7f723ff0b2f466c",
+      "title": "Catalan writers up in arms over Barcelona bursary for authors using Spanish",
+      "summary": "Literary union accuses council leaders of ‘excluding authors who write in the city’s own language’ Catalan writers are protesting against a council bursary that supports Latin American authors writing about Barcelona in Spanish. Piedad Bonnett, a Colombian poet and novelist, was awarded a €20,000 (£16,700) share of the €80,000 fund this week to set down her impressions of the Catalan capital. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/08/catalan-writers-up-in-arms-over-barcelona-bursary-for-authors-using-spanish",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T14:39:37+00:00"
+    },
+    {
+      "id": "50d446ea6a903e479e73",
+      "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
+      "summary": "\"The Arkheron servers will shut down on December 31.\"",
+      "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T14:35:39+00:00"
     },
     {
       "id": "f1ec0469cab84159e0cf",
-      "title": "AfD to lead Germany’s first far-right state government since second world war – Europe live",
-      "summary": "Ulrich Siegmund elected state premier in Saxony-Anhalt after winning support from members of other parties in secret ballot Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
+      "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
+      "summary": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-08T13:09:42+00:00"
+      "published": "2026-12-08T14:34:17+00:00"
+    },
+    {
+      "id": "f2210d108895ddbade99",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T14:30:39+00:00"
+    },
+    {
+      "id": "81f2818add1b4440c566",
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+      "summary": "Tech company wants US Congress to pass sweeping laws by July 2027, saying ‘bold action’ needed to protect public AI is “veering off course” and “slipping beyond our control”, Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027. The $3.4tn US tech company, which is one of the biggest investors in OpenAI and Anthropic and operates vast datacentres underpinning global AI infrastructure, on Tuesday called for “bold action now to protect the public”, including new checks on who is accessing AI models to prevent misuse. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T14:22:39+00:00"
+    },
+    {
+      "id": "3ac37ae1c5406054392d",
+      "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+      "summary": "These have a few neat tricks, but none are worth the price of admission.",
+      "url": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T14:12:55+00:00"
+    },
+    {
+      "id": "8e959b660b7ea589a3c8",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T14:10:15+00:00"
+    },
+    {
+      "id": "de1b1b543426b46af310",
+      "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
+      "summary": "HK-47: check. Bastila: check.",
+      "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T14:08:42+00:00"
+    },
+    {
+      "id": "66fc183cc04d977fdef1",
+      "title": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
+      "summary": "This is going to get messy.",
+      "url": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T14:08:35+00:00"
+    },
+    {
+      "id": "8013088be98a75385701",
+      "title": "‘Renting is impossible’: retirees feel the squeeze as super lags behind rent hikes",
+      "summary": "Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls Get our breaking news email , free app or daily news podcast A single mum with two kids, doing casual teaching for most of her career, Sharon Dyson never had the opportunity to buy a house. In the late 1990s she used her superannuation to pay her rent, then used it again to help a family member in a debt crisis. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T14:07:36+00:00"
+    },
+    {
+      "id": "f5b9ce7a5b58d9a50445",
+      "title": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
+      "summary": "Exclusive: Guardian investigation reveals that offenders are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected photographs of clothed children from social media apps including Instagram and TikTok and used artificial intelligence bots on Telegram to transform them into explicit images. Christopher Gerald Savage also used AI software to “nudify” images of at least 23 girls in his local area in Queensland, court records show. His search history showed searches for AI tools that would create nude pictures for free. Continue reading...",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T14:00:42+00:00"
+    },
+    {
+      "id": "acdf1b2eb01ff9300f87",
+      "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+      "summary": "Lucid now has to be as thoughtful about production efficiency as range efficiency.",
+      "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T14:00:17+00:00"
+    },
+    {
+      "id": "8d37bdbc0f362f941713",
+      "title": "Saturn’s icy moon may be making alien life easier to find",
+      "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T13:42:23+00:00"
+    },
+    {
+      "id": "bc5e75aa96afb1c2bead",
+      "title": "Your brain has a hidden filter that helps decide which memories to keep",
+      "summary": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T13:25:08+00:00"
     },
     {
       "id": "4cea7a8abcd32815778e",
@@ -83,13 +245,13 @@
       "published": "2026-12-08T13:01:39+00:00"
     },
     {
-      "id": "ba8f0df3ef454fe15a57",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T12:47:17+00:00"
+      "id": "2a645e3b69b52e178cc7",
+      "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+      "summary": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds across the solar system.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T12:49:00+00:00"
     },
     {
       "id": "0400f5dd6fda4ab63c23",
@@ -99,6 +261,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-08T12:45:36+00:00"
+    },
+    {
+      "id": "93ebc0718d3d9e928559",
+      "title": "Etiopisk løber er blevet fundet død i sit hjem",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/seneste-sport/etiopisk-loeber-er-blevet-fundet-doed-i-sit-hjem",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-08T12:45:00+00:00"
     },
     {
       "id": "f934b09935786220bc01",
@@ -126,6 +297,24 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-08T12:34:05+00:00"
+    },
+    {
+      "id": "9ba7d15790be932903a5",
+      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+      "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T12:30:59+00:00"
+    },
+    {
+      "id": "1ec91467bd39a6b582bd",
+      "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+      "summary": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could help reveal how precious elements are created and distributed throughout our galaxy.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T12:19:50+00:00"
     },
     {
       "id": "1454dfc4228d1b0bae43",
@@ -209,6 +398,15 @@
       "published": "2026-12-08T11:30:44+00:00"
     },
     {
+      "id": "ab60c0c8552cb73fc5ce",
+      "title": "Scientists discover the body’s hidden “off switch” for inflammation",
+      "summary": "Scientists at University College London have uncovered a natural mechanism that helps the body switch off inflammation, potentially opening the door to safer treatments for arthritis, heart disease, and other chronic conditions. The researchers discovered that tiny fat-derived molecules called epoxy-oxylipins act as natural brakes on the immune system, preventing the excessive buildup of immune cells that can drive chronic inflammation and tissue damage.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T11:16:57+00:00"
+    },
+    {
       "id": "d74c49cd6cd5b0563e5e",
       "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
       "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
@@ -227,15 +425,6 @@
       "published": "2026-12-08T11:07:32+00:00"
     },
     {
-      "id": "2fd3e4519903d76fc6b3",
-      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
-      "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traffic to Grok. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T11:01:22+00:00"
-    },
-    {
       "id": "26b653015a59e44e5a7e",
       "title": "OpenAI claims breakthrough on century-old mathematics question",
       "summary": "The tech company claimed to have disproven the smooth four-dimensional Poincaré conjecture, the latest in a series of advances in theoretical math via AI’s assistance OpenAI claims to have made another breakthrough that mathematicians have been working towards for decades. The latest open question to fall to AI is one of the most well-known in the field of topology: the Poincaré conjecture. In a 177-page paper published on Friday, OpenAI wrote that it “disproves the smooth four-dimensional Poincaré conjecture” by showing there are infinite ways for a four-dimensional sphere to exist. Continue reading...",
@@ -252,6 +441,15 @@
       "source": "DR",
       "category": "Teknologi og AI",
       "published": "2026-12-08T10:54:47+00:00"
+    },
+    {
+      "id": "714a6a6cf2652052c1d3",
+      "title": "People with dementia who carry extra weight may live longer",
+      "summary": "People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death. Extra energy reserves and muscle mass could help explain this surprising survival advantage.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T10:33:33+00:00"
     },
     {
       "id": "749e870eb8eb467a965a",
@@ -315,6 +513,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-08T08:53:27+00:00"
+    },
+    {
+      "id": "af829d66d161a24f8dc6",
+      "title": "“Zombie cells” reveal a hidden weakness that could help fight aging",
+      "summary": "Scientists have identified an enzyme that makes aging “zombie” cells more vulnerable to death and allows them to spread that vulnerability to surrounding cells. Targeting this enzyme could offer a powerful new strategy for protecting healthy tissues and combating age-related diseases.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T08:47:02+00:00"
     },
     {
       "id": "496b9652579b04926ef2",
@@ -391,7 +598,7 @@
     {
       "id": "a30fff8391fd9e30df99",
       "title": "Why are data centres such a big deal in Scotland?",
-      "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+      "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
       "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "Videnskab",
@@ -443,6 +650,15 @@
       "published": "2026-12-08T04:47:01+00:00"
     },
     {
+      "id": "f026ebfcad1e3e8a4ad6",
+      "title": "Popular sweeteners may have hidden effects that last for generations",
+      "summary": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes linked to inflammation and impaired blood sugar regulation, raising questions about its long-term safety in humans.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T04:37:14+00:00"
+    },
+    {
       "id": "fa4f5dfeb8f51d93a8bc",
       "title": "Jacinta Allan’s knowledge of CFMEU stand-off on Victorian worksite probed at Big Build royal commission",
       "summary": "Former premier’s staffer says the then transport minister was briefed on Sunbury level crossing removal where work was halted by union Get our breaking news email , free app or daily news podcast Future Victorian premier and then transport minister Jacinta Allan was briefed about a resolution to a standoff between contractors and the CFMEU, a royal commission has heard. However, senior Big Build public servant Matthew Phelan told the inquiry on Tuesday he did not know if Allan knew about the hugely impactful stoush beforehand. Continue reading...",
@@ -468,6 +684,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T03:29:31+00:00"
+    },
+    {
+      "id": "e89b111f3fbeb8c6676d",
+      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+      "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T03:20:21+00:00"
     },
     {
       "id": "60376254b7a26626ac31",
@@ -542,6 +767,15 @@
       "published": "2026-12-08T00:43:15+00:00"
     },
     {
+      "id": "296dadc4441f2f79351e",
+      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+      "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a human hair. The achievement pushes the boundaries of quantum physics and could help scientists finally determine whether gravity obeys quantum rules.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T00:42:14+00:00"
+    },
+    {
       "id": "8d9acbd8877551492444",
       "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
       "summary": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature.",
@@ -549,6 +783,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-08T00:39:07+00:00"
+    },
+    {
+      "id": "688f42a1bf42572358af",
+      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
+      "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-08T00:25:16+00:00"
     },
     {
       "id": "6e5dcdec3ebe76003de0",
@@ -614,6 +857,15 @@
       "published": "2026-12-07T22:47:19+00:00"
     },
     {
+      "id": "34f3905ab8704c18d970",
+      "title": "Ancient grain packed with iron reveals surprising gut health benefits",
+      "summary": "An ancient grain enriched with nearly three times more iron appears to strengthen the gut's natural defenses without the harmful microbial disruptions associated with iron supplements. The findings suggest that naturally nutrient-rich crops could offer a promising way to combat iron deficiency while supporting gut health.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200735.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-07T22:39:31+00:00"
+    },
+    {
       "id": "c0922a344408869ae367",
       "title": "Recovered files expose years of bar exam tampering in Arkansas",
       "summary": "Alleged tampering went on for 5 years.",
@@ -657,6 +909,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-07T22:07:11+00:00"
+    },
+    {
+      "id": "a7674594eb66e97d3bc7",
+      "title": "This little-known green fruit could help lower blood pressure",
+      "summary": "A six-month clinical trial has revealed an unexpected potential health benefit of feijoa, a fruit packed with biologically active compounds. Although researchers found no meaningful improvements in weight loss or blood sugar control, participants consuming feijoa powder experienced greater reductions in systolic blood pressure.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200729.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-07T21:42:49+00:00"
     },
     {
       "id": "2e2cd65ab04fbb777340",
@@ -945,15 +1206,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-07T16:08:29+00:00"
-    },
-    {
-      "id": "f2210d108895ddbade99",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T16:00:39+00:00"
     },
     {
       "id": "2ff61715fd97bdc90567",
@@ -1866,7 +2118,7 @@
     },
     {
       "id": "5b4ad35c45830230381c",
-      "title": "The 47 best gift ideas for tweens and teens in 2026 – picked by actual tweens and teens",
+      "title": "The 47 best gift ideas for tweens and teens in 2026 – picked by actual tweens and teens in the US",
       "summary": "Uggs are still in, and you can’t go wrong with Olivia Rodrigo Legos, Lululemon, Roblox or a Lola blanket The best gifts under $50 and best gifts under $10 How do I find the perfect holiday gift? We’re here to help – ask us Get inspired by our full array of guides , including a gift guide for the person who has everything and a guide to cozy gifts . Holiday shopping for a tween or teen forces us to confront a harsh reality: we aren’t cool any more. Our 2026 ultimate holiday gift guide Gift ideas our readers love Gifts under $50 Gifts under $10 Best low-tech gifts Gifts you can personalize Gifts for a regular dinner party host Gifts for stylish home decorating Gifts for a hard-to-gift person Unique gifts from indie retailers Continue reading...",
       "url": "https://www.theguardian.com/thefilter-us/2026/dec/06/best-gift-ideas-tweens-teens",
       "source": "The Guardian Technology",
@@ -4302,258 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-04T04:38:58+00:00"
-    },
-    {
-      "id": "c5d260915a64877309eb",
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
-      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T04:38:48+00:00"
-    },
-    {
-      "id": "eecec51205fb75d6b93c",
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T04:22:31+00:00"
-    },
-    {
-      "id": "ab5c5360c48d0d0eea63",
-      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
-      "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the gorillas rarely display close social bonds and do not always share the rewards of their teamwork.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-04T04:21:49+00:00"
-    },
-    {
-      "id": "bd53345458a3ca59676b",
-      "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
-      "summary": "NSW government move welcomed as ‘momentous win for trees, koalas, and people’ despite accusations decision motivated by Greens threat Get our breaking news email , free app or daily news podcast Chris Minns has said his government’s commitment to end native forest logging by 2030 is a “pragmatic” decision amid spiralling subsidies, after accusations Labor is trying to salvage progressive votes following the Greens’ success at the Victorian election. The Minns government said on Friday that the logging of state hardwood forests would be progressively phased out from 2027 as existing timber supply agreements expire. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T04:11:09+00:00"
-    },
-    {
-      "id": "6b90ed87a6dbc74828e5",
-      "title": "How to get the Ascot Paragon in GTA 6",
-      "summary": "Randy's request sends you to the cultish grounds of Chateau Cellerica.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T04:09:36+00:00"
-    },
-    {
-      "id": "c1258f75d9b1388322d2",
-      "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
-      "summary": "New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise. Scientists discovered that activating a specific brain circuit enhanced the benefits of physical training, while silencing it prevented further endurance gains.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-04T03:19:50+00:00"
-    },
-    {
-      "id": "f14bf1541f64a552d338",
-      "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-      "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector. Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Australia’s largest supermarket chain, which had argued that the discounts represented genuine savings during a period of high costs. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T03:04:00+00:00"
-    },
-    {
-      "id": "07acc67ccdb246e97846",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T01:51:56+00:00"
-    },
-    {
-      "id": "13e7f068c7f296168cb2",
-      "title": "Sen. Kennedy slams Jensen Huang over affair: 'Do you think Elvis is still alive?'",
-      "summary": "The Republican lawmaker isn't convinced Huang didn't know he was in dangerous waters.",
-      "url": "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T01:50:30+00:00"
-    },
-    {
-      "id": "9432b5d458c1ec376184",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-04T01:41:18+00:00"
-    },
-    {
-      "id": "b6d62ce3e99329a6967a",
-      "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
-      "summary": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-04T01:41:14+00:00"
-    },
-    {
-      "id": "dedfb664df4dab3e8d2d",
-      "title": "How 2026 became one of the most extraordinary weather years on record",
-      "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
-      "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-04T00:56:00+00:00"
-    },
-    {
-      "id": "875743a342808f42c977",
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T00:19:25+00:00"
-    },
-    {
-      "id": "0ee167329570a7e37c71",
-      "title": "Why people see totally different social media comments",
-      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T00:14:54+00:00"
-    },
-    {
-      "id": "3c7a1ce060fdacf4bd5f",
-      "title": "How raising cows taught city kids about their food",
-      "summary": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
-      "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-04T00:00:08+00:00"
-    },
-    {
-      "id": "2568755eaa757cbf6b10",
-      "title": "One Nation’s controversial general manager Kelvin Morton resigns, ‘effective immediately’",
-      "summary": "Morton was tasked with improving party’s internal processes but tenure was marred by series of leaks and disputes Get our daily political email , free app or daily news podcast One Nation’s general manager and national treasurer, Kelvin Morton , has resigned from the party less than a year after he was hired to improve its vetting processes. Morton, who had been on leave since at least November, released a statement on Thursday announcing his resignation and thanking the party leader, Pauline Hanson, for the opportunity during a “pivotal period”. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/one-nation-general-manager-kelvin-morton-resigns-effective-immediately-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-03T23:53:47+00:00"
-    },
-    {
-      "id": "d26c44ed478658d9ae0b",
-      "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
-      "summary": "Well, there it is.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T23:18:34+00:00"
-    },
-    {
-      "id": "278a3bf5d988baa2a5fd",
-      "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
-      "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
-      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T23:15:32+00:00"
-    },
-    {
-      "id": "75899c338b382718af7b",
-      "title": "The Taliban didn't ban the use of women's names - but it's complicated",
-      "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
-      "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T22:59:13+00:00"
-    },
-    {
-      "id": "5095763add446d9c4b26",
-      "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
-      "summary": "Republicans and Democrats alike pledge more scrutiny of Nvidia CEO after grilling of tech billionaire US politics – follow live Top Democrats warned that Thursday’s high-profile grilling of Jensen Huang was “just the start” for the Nvidia CEO as they prepare to take control of the US Congress. Chuck Schumer, who will soon be the next Senate majority leader, said Huang’s testimony before the Senate banking committee “only further makes clear he cannot be trusted to tell the truth”. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T22:58:59+00:00"
-    },
-    {
-      "id": "fccba60f291b772e7b41",
-      "title": "What we learned from Jensen Huang's tense Senate hearing",
-      "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
-      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T22:57:43+00:00"
-    },
-    {
-      "id": "06ce48c0daf7cfd6c129",
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
-      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T22:46:16+00:00"
-    },
-    {
-      "id": "ba036a3bd41ce014f5a3",
-      "title": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
-      "summary": "Stephen Gillett says he'll step down from his roles at Discord and Verily Health when he takes over Twitch in January.",
-      "url": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T22:38:07+00:00"
-    },
-    {
-      "id": "25f1459e28030d3be339",
-      "title": "Kim Jong-un er hjemme igen efter historisk statsbesøg i Kina",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/kim-jong-un-er-hjemme-igen-efter-historisk-statsbesoeg-i-kina",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-03T22:31:58+00:00"
-    },
-    {
-      "id": "3c957b4b80ed4b88dd49",
-      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-      "summary": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
-      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T22:27:30+00:00"
-    },
-    {
-      "id": "8bc605da2301a014406f",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-03T22:21:29+00:00"
-    },
-    {
-      "id": "b64ed1ce907bf71d4a8e",
-      "title": "Divinity makes an intoxicating character creation promise: 'If you want to customise your lizard genitals, be my guest'",
-      "summary": "And I know you will.",
-      "url": "https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T22:11:36+00:00"
-    },
-    {
-      "id": "7aeef82996c4de3a9475",
-      "title": "Larian design lead on Divinity combat: 'The big thing that is coming back is the elemental interactions'",
-      "summary": "One of the biggest hallmarks of Original Sin sounds like it's back with a vengeance.",
-      "url": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T22:11:17+00:00"
     }
   ]
 }
