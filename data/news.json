@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:05:57.874297+00:00",
+  "updated_at": "2026-12-08T04:15:20.988989+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "a547a800e2c4e701022c",
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "summary": "Man, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s ministry of state security by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said. Yixin Shen, a 40-year-old Australian citizen, has been charged with intentional foreign interference and knowingly supporting a foreign intelligence agency after being arrested in Sydney CBD on Tuesday morning. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T04:06:58+00:00"
+    },
+    {
+      "id": "0f039849c5ba89367751",
+      "title": "Anti-Islam onslaught by bacon-wearing Sky News guest breached TV code, Australian media regulator finds",
+      "summary": "Acma finds September 2025 episode of Freya Fires Up included offensive statements about Muslims by Scottish guest Ryan Williams Get our breaking news email , free app or daily news podcast An anti-Islam diatribe by a guest wearing bacon rashers on a Sky After Dark program has breached a television code of practice. The Australian Communications and Media Authority (Acma) said a September 2025 episode of Freya Fires Up included offensive statements about Islam after guest Ryan Williams, a Scottish national, used inflammatory language to link Islam to acts of violence against women and children. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/08/islam-rant-by-bacon-wearing-sky-news-guest-ryan-williams-breached-tv-code-acma-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T03:29:31+00:00"
+    },
+    {
+      "id": "60376254b7a26626ac31",
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s capital Sanaa, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead. Saudi Arabia did not immediately comment. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T02:59:17+00:00"
+    },
+    {
       "id": "bf4f8c7394ecf5a4a532",
       "title": "Man charged with domestic violence murder of partner, 23, in Brisbane CBD to remain behind bars",
       "summary": "Queensland police allege Lim Pedro Molita, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday will remain behind bars. Lim Pedro Molita allegedly attacked his partner on Margaret Street in the Brisbane CBD shortly before 6.40am on Sunday. Continue reading...",
@@ -81,15 +108,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T02:25:18+00:00"
-    },
-    {
-      "id": "a547a800e2c4e701022c",
-      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-      "summary": "Man, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s ministry of state security by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said. The man, a 40-year-old Australian citizen, allegedly compiled dossiers using open source information on senior religious leaders, Australian high office holders and government officials, and pro-democracy Hong Kong activists. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T01:44:14+00:00"
     },
     {
       "id": "0aede00891e83ba107a0",
@@ -234,15 +252,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-07T22:07:11+00:00"
-    },
-    {
-      "id": "60376254b7a26626ac31",
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s capital Sanaa, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead. Saudi Arabia did not immediately comment. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T22:06:31+00:00"
     },
     {
       "id": "2e2cd65ab04fbb777340",
@@ -4545,15 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T20:55:15+00:00"
-    },
-    {
-      "id": "03fc818a9d977623a44c",
-      "title": "Reboop tasks you, your friends, and a load of little robots you can literally teach to build a new post-human society",
-      "summary": "I hope they don't need teaching maths. I'm terrible at that.",
-      "url": "https://www.pcgamer.com/games/survival-crafting/reboop-tasks-you-your-friends-and-a-load-of-little-robots-you-can-literally-teach-to-build-a-new-post-human-society/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:51:04+00:00"
     }
   ]
 }
