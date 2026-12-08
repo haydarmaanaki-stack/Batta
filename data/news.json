@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:28:17.495466+00:00",
+  "updated_at": "2026-12-08T09:18:13.683747+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "source": "The Guardian Technology",
-      "count": 32,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,6 +56,96 @@
   ],
   "articles": [
     {
+      "id": "d74c49cd6cd5b0563e5e",
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T09:05:02+00:00"
+    },
+    {
+      "id": "8574362e3e9283622e02",
+      "title": "New York Times sagsøger Elon Musks chatbot",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/new-york-times-sagsoeger-elon-musks-chatbot",
+      "source": "DR",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T09:04:05+00:00"
+    },
+    {
+      "id": "ff1d22b157083b407803",
+      "title": "'I was frustrated at times but our set-up works': The couples whose careers seesaw",
+      "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T08:53:27+00:00"
+    },
+    {
+      "id": "f1ec0469cab84159e0cf",
+      "title": "Germany’s AfD bids for first far-right state government since second world war – Europe live",
+      "summary": "Saxony-Anhalt votes for a new state premier following record victory for party in September Far-right AfD on verge of governing first German state as vote for premier looms Presiding over the meeting, AfD’s Tobias Rausch proceeds with the main vote. There are three candidates: AfD’s Ulrich Siegmund , the Left’s Eva von Angern, and the CDU’s Tamara Zieschang. There’s no option to vote against all of them, but you can abstain. “For the memory of Gilbert Dupuis – and so many others – is not guaranteed forever; it only persists as long as we defend it. Today, each of us must decide for ourselves whether we are living up to that responsibility.” “ We must never forget the impact our decisions can have, or what they might unleash. It is our responsibility to consider the consequences of our actions and to do what is right.” “ History teaches us the necessity of recognising the early signs of fascism. While it may not tell us exactly what that fascism will look like, remembrance means learning, … learning to see. Remembrance means fighting. And we will fight.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T08:53:23+00:00"
+    },
+    {
+      "id": "496b9652579b04926ef2",
+      "title": "Woolworths apologises to customers as online shopping shut down after second cyber-attack",
+      "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the second cyber-attack on the company within days, while Australia Post says 5 million customers’ personal details have been accessed in a separate incident. Users trying to access the Woolworths website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T08:38:37+00:00"
+    },
+    {
+      "id": "ba8f0df3ef454fe15a57",
+      "title": "Germany facing watershed as far-right AfD nears real power for first time",
+      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T08:30:45+00:00"
+    },
+    {
+      "id": "11fb397b01cfe681e363",
+      "title": "WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse",
+      "summary": "Beloved 36-metre jarrah tree may need to be felled if experts deem structural damage from chainsaw attack too extensive Get our breaking news email , free app or daily news podcast The life of the vandalised 500-year-old King Jarrah remains hanging in the balance as structural engineers determine whether chainsaw wounds have left the 36-metre giant too unstable to remain standing. Western Australian police say they continue to investigate last month’s chainsaw attack on the jarrah tree in Wellington national park, about 150km south of Perth. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T08:05:41+00:00"
+    },
+    {
+      "id": "1454dfc4228d1b0bae43",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T08:04:14+00:00"
+    },
+    {
+      "id": "cbd0cd5dd5e5e4c9c05d",
+      "title": "Visits to BoM website halve since contentious redesign that cost $96.5m",
+      "summary": "Drop reflects people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Visits to the Bureau of Meteorology’s website have halved since a contentious $96.5m redesign last year, as users shifted to the app for weather forecasts and warnings. The BoM website received about 359m clicks in the year since the relaunch in October 2025 , compared with 685m the previous year, ABC news reported . Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T07:44:51+00:00"
+    },
+    {
+      "id": "edf41196e7c062a3b8f7",
+      "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
+      "summary": "A contentious bill to radically supersize parliament and redraw constituencies could have far-reaching consequences. Plus, a stolen Taj Mahal panel goes to auction In his 12 years in power, prime minister Narendra Modi has sought to recast India’s secular republic into a Hindu nationalist state. Now, through a divisive bill that will expand parliament and redraw electoral constituencies, he will alter the country’s electoral framework, with far-reaching consequences for its already depleted democracy. India’s parliament is going to get supersized, with the number of MPs potentially jumping from 547 to 850. Along with this change, the central government will appoint a commission comprised of a former supreme court judge, election commissioners, parliamentarians and state legislators to determine constituency boundaries. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T07:30:53+00:00"
+    },
+    {
       "id": "7ee59be5c0622d0a7c0d",
       "title": "Sonos Beam Ultra review: the best compact soundbar for a serious TV upgrade",
       "summary": "New bar packs nine speakers into small footprint for crystal clear dialogue, quality music, surpringly powerful bass and all the Dolby Atmos trimmings Sonos’s latest soundbar squeezes nine speakers for superb sound quality into a compact and light package, capable of filling your room with immersive music without taking up half your TV unit. The new Beam Ultra takes the longstanding fan favourite Beam and adds better dialogue from a dedicated centre channel and two speakers in the top for Dolby Atmos height effects. The new model sits alongside the £449 Beam (Gen 2) costing £699 (€699/$699/A$1,099) – a significant price hike but £300 less than the top Arc Ultra model. Continue reading...",
@@ -83,12 +173,12 @@
       "published": "2026-12-08T06:57:46+00:00"
     },
     {
-      "id": "496b9652579b04926ef2",
-      "title": "Woolworths online shopping shut down after second cyber-attack",
-      "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company within days. Users trying to access the company’s website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.” Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "id": "2fd3e4519903d76fc6b3",
+      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "summary": "The lawsuit against SpaceXSI seeks billions of dollars in damages and claims AI chatbot Grok ‘recites Times content verbatim’ The New York Times has sued SpaceXSI in San Francisco federal court, alleging Elon Musk’s ⁠company misused millions ⁠of the ​news organisation’s articles without permission to train its AI-powered chatbot Grok. The lawsuit on Monday requests billions of dollars in damages, claiming SpaceXSI ⁠infringes the Times’ copyrights and diverts its web traffic to Grok. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-08T06:53:47+00:00"
     },
     {
@@ -155,15 +245,6 @@
       "published": "2026-12-08T05:00:50+00:00"
     },
     {
-      "id": "d74c49cd6cd5b0563e5e",
-      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-      "summary": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T05:00:20+00:00"
-    },
-    {
       "id": "296109f99e18e32d867a",
       "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears",
       "summary": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Listen to the podcast Alan Jones on Trial Get our breaking news email , free app or daily news podcast Alan Jones sponsored a young athlete from “No 1 struggle street”, introducing him to luminaries including former prime minister John Howard, but the “unequal” relationship included nine indecent assaults, a Sydney court has heard. Prosecutor Georgina Wright SC said in closing submissions on Tuesday that the court should find the promising sportsman, known as complainant J, did not consent to any sexual contact with the much older man despite returning his declarations of love. Continue reading...",
@@ -209,15 +290,6 @@
       "published": "2026-12-08T03:29:31+00:00"
     },
     {
-      "id": "1454dfc4228d1b0bae43",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T03:23:34+00:00"
-    },
-    {
       "id": "60376254b7a26626ac31",
       "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
       "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s capital Sanaa, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead. Saudi Arabia did not immediately comment. Continue reading...",
@@ -225,6 +297,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T02:59:17+00:00"
+    },
+    {
+      "id": "b20710ea71e8e4d3bf50",
+      "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
+      "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T02:51:57+00:00"
     },
     {
       "id": "bf4f8c7394ecf5a4a532",
@@ -274,7 +355,7 @@
     {
       "id": "881b34dbb26390037fc2",
       "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-      "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+      "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
       "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
@@ -326,6 +407,15 @@
       "published": "2026-12-07T23:36:26+00:00"
     },
     {
+      "id": "536e8443c6cc58afa3dc",
+      "title": "UK under-16s social media ban could apply to 150 online services",
+      "summary": "Restriction is expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithm British teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social media restrictions introduced in Australia. A minimum age of 16 for accessing social media sites will be introduced on 26 May and is expected to cover popular platforms such as YouTube, Instagram, TikTok, Facebook, Snapchat and X. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-07T23:34:29+00:00"
+    },
+    {
       "id": "984c80dd9eb41b466928",
       "title": "‘A national shame’: number of Indigenous deaths in custody reaches record level",
       "summary": "The number of people who died in Australian prisons or police custody was at a record high in 2025-26, amid concerns over tough-on-crime policies Get our breaking news email , free app or daily news podcast The number of Indigenous people dying in Australian prisons is at the highest level since records began, with the total number of deaths in custody also at record highs. Between July 2025 and June 2026, 147 people died in prison or police custody, with 122 of those deaths occurring in prison, which one legal service says is unsurprising given “politicians compete over who can be tougher on crime”. Continue reading...",
@@ -342,6 +432,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-07T23:02:57+00:00"
+    },
+    {
+      "id": "07954f8d14719eb50768",
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T23:00:49+00:00"
     },
     {
       "id": "4ab67cad2f0930bb4f7f",
@@ -425,6 +524,15 @@
       "published": "2026-12-07T21:41:12+00:00"
     },
     {
+      "id": "7adb4eb25263064495d3",
+      "title": "Snubs and surprises from this year's Golden Globe nominations",
+      "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
+      "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T21:19:41+00:00"
+    },
+    {
       "id": "493b00bdfd78656bd156",
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
       "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
@@ -468,6 +576,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-07T19:56:33+00:00"
+    },
+    {
+      "id": "267bb72fcc0cd6b49dfc",
+      "title": "Israel is on the verge of a new government. What next?",
+      "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-07T19:41:02+00:00"
     },
     {
       "id": "211e73f6b456e8c69d68",
@@ -4437,123 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T21:41:39+00:00"
-    },
-    {
-      "id": "744896e1d42ed2d7999d",
-      "title": "Thanks to this new gameplay trailer we now know that upcoming Warhammer Skaven stealth game Deathmaster is basically like if Mark of the Ninja let you control ravenous swarms of rats",
-      "summary": "Vermin hide.",
-      "url": "https://www.pcgamer.com/games/action/thanks-to-this-new-gameplay-trailer-we-now-know-that-upcoming-warhammer-skaven-stealth-game-deathmaster-is-basically-like-if-mark-of-the-ninja-let-you-control-ravenous-swarms-of-rats/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:40:37+00:00"
-    },
-    {
-      "id": "f7683833372fd2a75a7c",
-      "title": "Classless progression lets you freely mix melee and magic in this flashy Arthurian action-RPG",
-      "summary": "Battle monsters and rebuild a kingdom in Wardens of Avalon, coming February 9.",
-      "url": "https://www.pcgamer.com/games/rpg/classless-progression-lets-you-freely-mix-melee-and-magic-in-this-flashy-arthurian-action-rpg/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:40:21+00:00"
-    },
-    {
-      "id": "a644c4e08a673cd6018e",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T21:38:30+00:00"
-    },
-    {
-      "id": "f0aee5d8a9027e6991f3",
-      "title": "Take on horrifying undead monsters with musket and saber in Napoleonic extraction RPG Hunger, out now in early access",
-      "summary": "It’s like Arc Raiders but with more melee combat, build-crafting, and big, silly hats.",
-      "url": "https://www.pcgamer.com/games/fps/take-on-horrifying-undead-monsters-with-musket-and-saber-in-napoleonic-extraction-rpg-hunger-out-now-in-early-access/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:36:11+00:00"
-    },
-    {
-      "id": "d69f8c772535d4042b78",
-      "title": "Elta: Defy all Gods is like Banjo-Kazooie with uppercuts, and you can try the demo right now",
-      "summary": "Massive punches, MetroidVania exploration, and a cute dragon companion. What's not to like?",
-      "url": "https://www.pcgamer.com/games/action/elta-defy-all-gods-is-like-banjo-kazooie-with-uppercuts-and-you-can-try-the-demo-right-now/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:34:58+00:00"
-    },
-    {
-      "id": "b29898c8b80f954c06d1",
-      "title": "Thief: Reign of Ash is a tactical, deckbuilding spin on the classic stealth series from some of its original creators",
-      "summary": "Leave your calling card.",
-      "url": "https://www.pcgamer.com/games/strategy/thief-reign-of-ash-is-a-tactical-deckbuilding-spin-on-the-classic-stealth-series-from-some-of-its-original-creators/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:33:53+00:00"
-    },
-    {
-      "id": "a1aa8649ae8f2f938c82",
-      "title": "Cassette Beasts 2002 finally gets a launch date",
-      "summary": "You've got a few months to prepare.",
-      "url": "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:29:31+00:00"
-    },
-    {
-      "id": "888bf8ade287c8d52461",
-      "title": "Street Witch is a pill-popping, spell-slinging, door-kicking boomer shooter where you hunt down the goblins that kidnapped your cat, and it is literally '90s to its bones",
-      "summary": "Less John Wick, more Jane Witch.",
-      "url": "https://www.pcgamer.com/games/fps/street-witch-is-a-pill-popping-spell-slinging-door-kicking-boomer-shooter-where-you-hunt-down-the-goblins-that-kidnapped-your-cat-and-it-is-literally-90s-to-its-bones/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:27:35+00:00"
-    },
-    {
-      "id": "11a02d99c9539dfaf377",
-      "title": "Tuck into the delicious new trailer for Arcane Eats, a roguelike deckbuilder with a culinary twist",
-      "summary": "You’ll want to save some room for this one.",
-      "url": "https://www.pcgamer.com/games/roguelike/tuck-into-the-delicious-new-trailer-for-arcane-eats-a-roguelike-deckbuilder-with-a-culinary-twist/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:27:02+00:00"
-    },
-    {
-      "id": "667d7d78020db097a3fa",
-      "title": "Upcoming RTS Sword & Banner tickles all the Mount & Blade-loving parts of my brain, and you can try the demo right now",
-      "summary": "Gamers only want one thing: to smash several thousand armed dudes into one another.",
-      "url": "https://www.pcgamer.com/games/strategy/upcoming-rts-sword-and-banner-tickles-all-the-mount-and-blade-loving-parts-of-my-brain-and-you-can-try-the-demo-right-now/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:25:59+00:00"
-    },
-    {
-      "id": "76c9d3400a0170a5acb6",
-      "title": "MindsEye quietly removes the mission that promised 'evidence of the sabotage' against it",
-      "summary": "Blacklisted, which had players hunt down a masked DJ who was widely believed to be a stand-in for the YouTuber Cyber Boi, appears to have been removed last night.",
-      "url": "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:24:18+00:00"
-    },
-    {
-      "id": "9b1c7e4089b05b0c8624",
-      "title": "Become a croissant-spitting squirrel in Acornia: Mirror Worlds, a baking sim dungeon crawler where pastries are your weapons",
-      "summary": "The latest adventure from the creators of Tinykin blends shop management with dessert-based destruction.",
-      "url": "https://www.pcgamer.com/games/sim/become-a-croissant-spitting-squirrel-in-acornia-mirror-worlds-a-baking-sim-dungeon-crawler-where-pastries-are-your-weapons/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:23:20+00:00"
-    },
-    {
-      "id": "d51939bb57ea31ad0cb5",
-      "title": "‘Escape the nonsense’ and enjoy the most relaxing wilderness survival I’ve ever seen in Wild n Chill",
-      "summary": "The kind of life I want to live. (I would get eaten by a bear.)",
-      "url": "https://www.pcgamer.com/games/survival-crafting/escape-the-nonsense-and-enjoy-the-most-relaxing-wilderness-survival-ive-ever-seen-in-wild-n-chill/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:22:04+00:00"
     }
   ]
 }
