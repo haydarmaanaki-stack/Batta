@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:25:11.640116+00:00",
+  "updated_at": "2026-12-08T03:05:57.874297+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "bf4f8c7394ecf5a4a532",
+      "title": "Man charged with domestic violence murder of partner, 23, in Brisbane CBD to remain behind bars",
+      "summary": "Queensland police allege Lim Pedro Molita, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday will remain behind bars. Lim Pedro Molita allegedly attacked his partner on Margaret Street in the Brisbane CBD shortly before 6.40am on Sunday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T02:47:30+00:00"
+    },
+    {
+      "id": "d27af4922f422251f99c",
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T02:25:21+00:00"
+    },
+    {
+      "id": "95b313be85bb9403a280",
+      "title": "Dezi Freeman suspected of trying to create child abuse material before killing two police officers during raid, coroner hears",
+      "summary": "Victoria police suspected sovereign citizen sexually abused child when 10 officers sent to execute search warrant in Porepunkah in 2025 Get our breaking news email , free app or daily news podcast Police suspected Dezi Freeman sexually abused a child and was attempting to involve the alleged victim in the production of child abuse material when they raided his Porepunkah home, leading to the deaths of two officers. The Victorian coroner’s court heard on Tuesday that an inquest into the deaths of Det Leading Sen Const Neal Thompson and Sen Const Vadim de Waart-Hottart, who were killed by Freeman in Victoria’s north-east in August 2025, would not refer to the sovereign citizen by name. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T02:25:18+00:00"
+    },
+    {
+      "id": "a547a800e2c4e701022c",
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "summary": "Man, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s ministry of state security by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said. The man, a 40-year-old Australian citizen, allegedly compiled dossiers using open source information on senior religious leaders, Australian high office holders and government officials, and pro-democracy Hong Kong activists. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T01:44:14+00:00"
+    },
+    {
+      "id": "0aede00891e83ba107a0",
+      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest skyscraper and cost more than $900m. The Hanoi finance department documents seen by the AFP news agency outline the project branded with the name of President Donald Trump standing “approximately 360 metres” in the city’s downtown Xuan Dinh ward, with investment capital of 23,866bn dong ($919m). Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T01:19:54+00:00"
+    },
+    {
       "id": "881b34dbb26390037fc2",
       "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
       "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
@@ -81,15 +126,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-08T00:39:07+00:00"
-    },
-    {
-      "id": "a547a800e2c4e701022c",
-      "title": "Australian suspected of spying for China arrested in Sydney",
-      "summary": "Man, 40, expected to face foreign interference offences after being arrested in joint operation on Tuesday Get our breaking news email , free app or daily news podcast An Australian suspected of spying for China’s Ministry of State Security has been arrested in Sydney’s CBD, with police expecting to charge the man with foreign interference offences. The man, a 40-year-old Australian citizen, was arrested in a joint operation on Tuesday morning. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T00:33:51+00:00"
     },
     {
       "id": "6e5dcdec3ebe76003de0",
@@ -918,15 +954,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-07T08:01:07+00:00"
-    },
-    {
-      "id": "bf4f8c7394ecf5a4a532",
-      "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
-      "summary": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday was subject to a domestic violence protection order, police say. He is alleged to have injured a 56-year-old woman in a car crash while attempting to flee the scene. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T07:20:56+00:00"
     },
     {
       "id": "6728ad5d8b82a0fa78bc",
@@ -4527,33 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T20:51:04+00:00"
-    },
-    {
-      "id": "888365a2d92895274691",
-      "title": "Perfect Hosts promises 'a Norway ravaged by aliens' in what looks like a Scandinavian The Last of Us",
-      "summary": "The aliens are pining for the fjords.",
-      "url": "https://www.pcgamer.com/games/action/perfect-hosts-promises-a-norway-ravaged-by-aliens-in-what-looks-like-a-scandinavian-the-last-of-us/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:50:11+00:00"
-    },
-    {
-      "id": "208426099380cb7bbdfa",
-      "title": "Ready's or Not's next DLC brings a glimpse of Chinatown and a new objective type—and it's breaching and clearing onto Steam right now",
-      "summary": "The Fifth Gate adds three new missions and VIP Escort to Void Interactive's tactical FPS.",
-      "url": "https://www.pcgamer.com/games/fps/readys-or-nots-next-dlc-brings-a-glimpse-of-chinatown-and-a-new-objective-type-and-its-breaching-and-clearing-onto-steam-right-now/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:48:31+00:00"
-    },
-    {
-      "id": "43efa6acbfbe581052d3",
-      "title": "If you love open world RPGs like Skyrim but struggle to finish them, A Short Quest might be the game for you",
-      "summary": "This bite-sized adventure prioritises reactivity over scope.",
-      "url": "https://www.pcgamer.com/games/rpg/if-you-love-open-world-rpgs-like-skyrim-but-struggle-to-finish-them-a-short-quest-might-be-the-game-for-you/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:46:39+00:00"
     }
   ]
 }
