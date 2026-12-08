@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:06:14.265494+00:00",
+  "updated_at": "2026-12-08T01:25:11.640116+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "881b34dbb26390037fc2",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T01:09:29+00:00"
+    },
+    {
+      "id": "a2d441f40c2b4fc09f50",
+      "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
+      "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email , free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car drove over a cliff in the Blue Mountains on Monday afternoon. New South Wales police said emergency services were called to the nearby lookout on Hawkesbury Road, Hawkesbury Heights, at 4pm after reports a hatchback had driven over a cliff and crashed about 50m down an embankment. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T00:43:15+00:00"
+    },
+    {
+      "id": "8d9acbd8877551492444",
+      "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
+      "summary": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature.",
+      "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T00:39:07+00:00"
+    },
+    {
+      "id": "a547a800e2c4e701022c",
+      "title": "Australian suspected of spying for China arrested in Sydney",
+      "summary": "Man, 40, expected to face foreign interference offences after being arrested in joint operation on Tuesday Get our breaking news email , free app or daily news podcast An Australian suspected of spying for China’s Ministry of State Security has been arrested in Sydney’s CBD, with police expecting to charge the man with foreign interference offences. The man, a 40-year-old Australian citizen, was arrested in a joint operation on Tuesday morning. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T00:33:51+00:00"
+    },
+    {
       "id": "6e5dcdec3ebe76003de0",
       "title": "Storbritanniens forbud mod sociale medier for unge træder i kraft i maj",
       "summary": "",
@@ -81,15 +117,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-07T23:36:26+00:00"
-    },
-    {
-      "id": "881b34dbb26390037fc2",
-      "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
-      "summary": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair.",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T23:31:46+00:00"
     },
     {
       "id": "984c80dd9eb41b466928",
@@ -175,7 +202,7 @@
     {
       "id": "60376254b7a26626ac31",
       "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "summary": "Iran-backed militia also killed nine people in a later series of attacks, shattering Gulf kingdom’s image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. A separate wave of attacks on Monday killed nine people, and a fresh explosion rang out over Riyadh on Monday night, with authorities saying a Houthi missile had been intercepted. Continue reading...",
+      "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s capital Sanaa, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead. Saudi Arabia did not immediately comment. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
       "source": "The Guardian World",
       "category": "International politik",
@@ -198,15 +225,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-07T21:41:12+00:00"
-    },
-    {
-      "id": "a2d441f40c2b4fc09f50",
-      "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
-      "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email , free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car reportedly drove over a cliff in the Blue Mountains on Monday afternoon. New South Wales police said emergency services were called to the nearby lookout on Hawkesbury Road, Hawkesbury Heights, at 4pm after reports a hatchback had driven over a cliff and crashed down an embankment. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T21:16:52+00:00"
     },
     {
       "id": "493b00bdfd78656bd156",
@@ -4536,24 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T20:46:39+00:00"
-    },
-    {
-      "id": "fac9d69506b93631531a",
-      "title": "Play as Montreal's messiest bloodsucker in Vampire: The Masquerade — Eternal Whispers, a vampire RPG where you're carried forward by failure",
-      "summary": "Investigate a strange vampire religion in this Disco Elysium-inspired RPG.",
-      "url": "https://www.pcgamer.com/games/rpg/play-as-montreals-messiest-bloodsucker-in-vampire-the-masquerade-eternal-whispers-a-vampire-rpg-where-youre-carried-forward-by-failure/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:45:19+00:00"
-    },
-    {
-      "id": "d5dd78a5dac894f7a14a",
-      "title": "Occult Western Guns of Eschaton launches next week, and it's got a whole bunch of extra arms for you to use",
-      "summary": "A soulslike FPS oozing with style.",
-      "url": "https://www.pcgamer.com/games/fps/occult-western-guns-of-eschaton-launches-next-week-and-its-got-a-whole-bunch-of-extra-arms-for-you-to-use/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T20:44:33+00:00"
     }
   ]
 }
