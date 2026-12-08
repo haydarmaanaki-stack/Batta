@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:06:39.279627+00:00",
+  "updated_at": "2026-12-08T12:12:15.583949+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,105 @@
   ],
   "articles": [
     {
+      "id": "1454dfc4228d1b0bae43",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T12:08:51+00:00"
+    },
+    {
+      "id": "f3390a22c7a31e0d2812",
+      "title": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+      "summary": "As people increasingly ask chatbots for relationship advice, LLMs are also becoming the impetus for couples rupturing The breakup text Nik Salah received from a woman he had been casually seeing was straightforward enough, if a little cold. She had been thinking a lot about the relationship, the text said, and while nothing was wrong, her feelings toward Salah had changed. She did not wish to stay friends, and requested no further contact. She also told him this was “hard for [her] to say”. That was curious, because Salah’s ex left evidence that she had not in fact “said” anything at all. She had pasted the words straight from ChatGPT and forgotten to remove the prompt, so the message she supposedly labored over began with: “Here’s a clear, respectful text that includes exactly what you asked for and sets firm boundaries without being harsh.” Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T12:00:38+00:00"
+    },
+    {
+      "id": "7a8e80f9dd8f9cf6d2e7",
+      "title": "‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20",
+      "summary": "Jazzy jingles, kinetic controls, chaos for French-speakers … as Nintendo’s most playful console turns 20, its competitors, marketers and appreciators reflect on what made it special I vividly remember the first time I saw the Nintendo Wii. I was Christmas shopping at a Virgin Megastore with my mum in 2006, and we’d noticed a crowd gathering near the escalator. A woman was swinging a strange white remote in front of a giant plasma TV, her movements mirrored on a virtual tennis court. To 15-year-old me, it felt like magic, a glimpse of the future. Then I caught my mum staring, equally enraptured. We weren’t the only ones: the console went on to shift over 100m units from its launch in 2006 until it was discontinued in 2013. Even the controller-averse were convinced to give Wii Sports a go – you didn’t need any gaming expertise to waggle the simple Wii remote (also known as a “Wiimote”) at a screen and hurl a bowling ball or swing a golf club. Yet Nintendo’s sixth home console’s success was no sure thing. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T12:00:38+00:00"
+    },
+    {
+      "id": "ba8f0df3ef454fe15a57",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T12:00:20+00:00"
+    },
+    {
+      "id": "f1ec0469cab84159e0cf",
+      "title": "Germany’s far-right AfD candidate elected state premier of Saxony-Anhalt – Europe live",
+      "summary": "Win for candidate Ulrich Siegmund means country now has its first far-right state government since the end of the second world war Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T11:50:49+00:00"
+    },
+    {
+      "id": "2ea096ee42fbf73e16f4",
+      "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
+      "summary": "UIs will be reset to their December 1 state.",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T11:41:53+00:00"
+    },
+    {
+      "id": "f934b09935786220bc01",
+      "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+      "summary": "Firehiwot, 20, a steeplechaser, found dead at her house in Addis Ababa, as police say husband has taken his own life The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplechaser, was found at her house in the capital, Addis Ababa, on Sunday. Her husband, Getahun Eshetu, had taken his own life and was a suspect in her death, a senior police official told Reuters. Reuters contributed to this report Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-08T11:38:35+00:00"
+    },
+    {
+      "id": "c23905bb232b34cc8997",
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T11:35:44+00:00"
+    },
+    {
+      "id": "4142d824e1150ebf13b8",
+      "title": "Xi Jinping vil mere samarbejde med EU",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/xi-jinping-vil-mere-samarbejde-med-eu",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-08T11:30:44+00:00"
+    },
+    {
+      "id": "d74c49cd6cd5b0563e5e",
+      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T11:15:45+00:00"
+    },
+    {
+      "id": "8248d71c454f00277a89",
+      "title": "'Serious concerns' over drone factory expansion plans",
+      "summary": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-08T11:07:32+00:00"
+    },
+    {
       "id": "2fd3e4519903d76fc6b3",
       "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
       "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traffic to Grok. Continue reading...",
@@ -74,15 +173,6 @@
       "published": "2026-12-08T10:54:47+00:00"
     },
     {
-      "id": "f1ec0469cab84159e0cf",
-      "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
-      "summary": "Ulrich Siegmund narrowly misses required majority in first vote for new state premier but AfD confident for second vote Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T10:51:36+00:00"
-    },
-    {
       "id": "749e870eb8eb467a965a",
       "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
       "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney has increased his control of Canada’s parliament after his Liberal party won two electoral districts in federal byelections, although a surprising loss in Montreal exposed growing unease over his climate policies. Canadians voted in six federal byelections on Monday, broadly affirming that the Liberals remain Canada’s dominant party nearly two years after Carney replaced the deeply unpopular Justin Trudeau as prime minister. Continue reading...",
@@ -92,31 +182,13 @@
       "published": "2026-12-08T10:24:55+00:00"
     },
     {
-      "id": "1454dfc4228d1b0bae43",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T10:21:37+00:00"
-    },
-    {
       "id": "881b34dbb26390037fc2",
-      "title": "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
       "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
       "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-08T10:17:17+00:00"
-    },
-    {
-      "id": "ba8f0df3ef454fe15a57",
-      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
-      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T10:06:54+00:00"
     },
     {
       "id": "c60445c896fe722ad0fe",
@@ -144,15 +216,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-08T09:21:13+00:00"
-    },
-    {
-      "id": "d74c49cd6cd5b0563e5e",
-      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T09:05:02+00:00"
     },
     {
       "id": "8574362e3e9283622e02",
@@ -243,15 +306,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-08T06:57:46+00:00"
-    },
-    {
-      "id": "c23905bb232b34cc8997",
-      "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
-      "summary": "The incident comes days after the Australian firm said a database with the information of 14m customers was breached.",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T06:52:29+00:00"
     },
     {
       "id": "a30fff8391fd9e30df99",
@@ -4500,60 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-03T22:01:49+00:00"
-    },
-    {
-      "id": "400597ed15116e40ba31",
-      "title": "Months after massive Xbox layoffs, ZeniMax Online Studios is closing the official Elder Scrolls Online forums",
-      "summary": "\"This is the natural evolution of online communities, and we're committed to focusing our efforts, time, and resources where the majority of our players are.\"",
-      "url": "https://www.pcgamer.com/games/mmo/months-after-massive-xbox-layoffs-zenimax-online-studios-is-closing-the-official-elder-scrolls-online-forums/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:58:08+00:00"
-    },
-    {
-      "id": "e896544f8641546eb113",
-      "title": "Survive a sunken wreck full of surreal visions in unique new horror game Breathless",
-      "summary": "Is that a talking jellyfish?",
-      "url": "https://www.pcgamer.com/games/horror/survive-a-sunken-wreck-full-of-surreal-visions-in-unique-new-horror-game-breathless/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:57:46+00:00"
-    },
-    {
-      "id": "7cda740eb849e734c66a",
-      "title": "Train a team of warriors to become the champions of ancient Rome in Gladiatoria, a blood-soaked strategy autobattler",
-      "summary": "Finally, a game where I can teach criminals to beat each other to death.",
-      "url": "https://www.pcgamer.com/games/strategy/train-a-team-of-warriors-to-become-the-champions-of-ancient-rome-in-gladiatoria-a-blood-soaked-strategy-autobattler/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:55:23+00:00"
-    },
-    {
-      "id": "e6baaec7f193416e513b",
-      "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
-      "summary": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy The Nvidia CEO Jensen Huang was accused of having “sold out” his country as he testified before the Senate after becoming embroiled in what US intelligence believes to be an international espionage scandal. Lawmakers argued on Thursday that Huang had lied and had endangered US national security after an extraordinary month in which he resigned following reports of extramarital affairs with an alleged Chinese spy and two company employees, only to be reinstated last week. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-03T21:54:11+00:00"
-    },
-    {
-      "id": "428438d977475498f876",
-      "title": "Roguelike shoot 'em up Maximum Thunderness looks like a playable Saturday morning cartoon, and it's out in January",
-      "summary": "Take control of one of three heroes as you battle an alien menace.",
-      "url": "https://www.pcgamer.com/games/roguelike/roguelike-shoot-em-up-maximum-thunderness-looks-like-a-playable-saturday-morning-cartoon-and-its-out-in-january/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:49:59+00:00"
-    },
-    {
-      "id": "84b3735c93ccc9427b4a",
-      "title": "The creator of Roadwarden is back with an 'open world text RPG': Roadless",
-      "summary": "I'm here to ward roads and chew bubblegum, and I'm all out of roads.",
-      "url": "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-03T21:49:01+00:00"
     }
   ]
 }
