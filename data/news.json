@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:28:03.017292+00:00",
+  "updated_at": "2026-12-09T03:22:57.885546+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,96 @@
   ],
   "articles": [
     {
+      "id": "a2887e87560c79df9536",
+      "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+      "summary": "Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Iran-aligned ⁠group on a Saudi landmark. Thirteen people ⁠were injured when a ​projectile launched by Yemen’s Houthis struck the tower in Riyadh, Saudi Arabia’s civil defence authority said in the early hours of Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T03:08:29+00:00"
+    },
+    {
+      "id": "8e959b660b7ea589a3c8",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T02:54:35+00:00"
+    },
+    {
+      "id": "05fd4dcf1a4835a9c33e",
+      "title": "13 meldes såret efter angreb i Saudi-Arabiens hovedstad",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/13-meldes-saaret-efter-angreb-i-saudi-arabiens-hovedstad",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-09T02:51:34+00:00"
+    },
+    {
+      "id": "27b5a7430f45222f025a",
+      "title": "Tasmanian salmon farms granted emergency permit for florfenicol to manage disease",
+      "summary": "Conservation groups, fishers and the Greens express concerns about use of antibiotic under permit valid for seven months Get our breaking news email , free app or daily news podcast Australia’s veterinary medicines regulator has granted an emergency permit allowing the use of the antibiotic florfenicol in farmed salmon in Tasmania , amid concerns from conservation groups, fishers and the Greens. The Australian Pesticides and Veterinary Medicines Authority (APVMA) on Wednesday said it had granted the permit for use in the state’s south-east “following a rigorous scientific assessment”. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T02:51:16+00:00"
+    },
+    {
+      "id": "6f1bfabc393813c0ab44",
+      "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T02:45:21+00:00"
+    },
+    {
+      "id": "1b7efb99843918ac4e3b",
+      "title": "Nancy Pelosi takker af efter næsten 40 år i den amerikanske kongres",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/nancy-pelosi-takker-af-efter-naesten-40-aar-i-den-amerikanske-kongres",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T02:42:45+00:00"
+    },
+    {
+      "id": "5d1f7590850aa0424ff0",
+      "title": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
+      "summary": "His influence spread throughout popular culture.",
+      "url": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-09T02:23:59+00:00"
+    },
+    {
+      "id": "5011fb85a6b8335a08f4",
+      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "summary": "Minister for cyber security says it used to take years for bad actors to find and exploit vulnerabilities, but now it can be done in just 31 minutes Get our breaking news email , free app or daily news podcast Tony Burke has warned cyber-attackers have access to tools that were previously “unheard of” as Woolworths’ website and apps remain offline from a second cyber-attack in less than a week. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T02:18:19+00:00"
+    },
+    {
+      "id": "55a6cdd3cd3c5a46baa7",
+      "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
+      "summary": "Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase Get our breaking news email , free app or daily news podcast The Australian man accused of murdering a Thai teenager found dumped in a suitcase has voiced deep concerns about his defence case, arguing with his lawyers in court and asking a translator to change parts of his statement. Simon Peter Carman, from Perth, appeared confused by the case and started delivering his version of events from the sidelines of his three-day trial in Pattaya provincial court on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T02:14:23+00:00"
+    },
+    {
+      "id": "df6ebe13072f3d78a443",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T01:52:49+00:00"
+    },
+    {
       "id": "801ab7bff6986f3816f9",
       "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
       "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
@@ -72,15 +162,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-09T00:37:21+00:00"
-    },
-    {
-      "id": "6f1bfabc393813c0ab44",
-      "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
-      "summary": "Days earlier, Woolworths' database containing customer details had also been breached.",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T00:33:11+00:00"
     },
     {
       "id": "4cea7a8abcd32815778e",
@@ -182,15 +263,6 @@
       "published": "2026-12-08T22:19:30+00:00"
     },
     {
-      "id": "5011fb85a6b8335a08f4",
-      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-      "summary": "Home delivery and direct-to-boot shopping services suspended and website remains down as grocery giant ‘rapidly’ investigates hack Get our breaking news email , free app or daily news podcast Woolworths’ website and apps remain offline and customers are being refunded for their online orders after the grocery giant reported a second cyber-attack this month. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T21:58:33+00:00"
-    },
-    {
       "id": "ef92bfbe97b94156bacc",
       "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
       "summary": "Grinding Gear Games is preparing the action RPG to finally leave early access later this week.",
@@ -270,15 +342,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-08T19:44:47+00:00"
-    },
-    {
-      "id": "8e959b660b7ea589a3c8",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T19:31:06+00:00"
     },
     {
       "id": "a17b488fb753036f416c",
@@ -4491,69 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-04T14:47:11+00:00"
-    },
-    {
-      "id": "883bc8043adc23870bc4",
-      "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-      "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across multiple cities, police have said. Violence erupted in Papua and elsewhere in the country on Tuesday and Wednesday after an attack on a university residence for Papuan students in Kendari, on Sulawesi island, that left one student dead and several injured. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T14:46:45+00:00"
-    },
-    {
-      "id": "e0d9110ab9e5458e43ad",
-      "title": "What we know about deadly accident at Russian nuclear centre",
-      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T14:19:25+00:00"
-    },
-    {
-      "id": "02b035ffe16f658908c4",
-      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-      "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain. The 77-year-old former diplomat fled to Europe in September that year as Maduro launched a draconian crackdown to quell street protests demanding he accept defeat and step down. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T14:14:50+00:00"
-    },
-    {
-      "id": "bb4353d5017f59d5ff9b",
-      "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
-      "summary": "From job advertisements to cover letters and interviews with faceless avatars, artificial intelligence is rewriting the world of job-seeking “Open different doors. You may find a ‘you’ there that you never knew was yours,” reads my latest job application rejection letter from yet another recruiter. “Anything can happen,” promises the slightly mangled Mary Poppins quote. As a 36-year-old who once worked in communications, I’ve applied for jobs across three separate decades, which means I’ve seen some rejection letters in my time. They used to be short, sometimes brutally so. Sometimes I’d never get an answer at all. But over a year since budget cuts snuffed out my government career, the rejection emails have taken on a newly pitiful tone, providing unprompted links to mental health resources, networking tips and suspiciously phrased motivational messages filling my inbox. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T14:00:56+00:00"
-    },
-    {
-      "id": "70ced0257285185d1dfe",
-      "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
-      "summary": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten. But this was no ordinary funeral. Prime ministers from across the region, Ghana’s president, John Dramani Mahama, and the Barbados national hero Rihanna had gathered for the opening of the 60-hectare (147-acre) ancestral memorial . The identities of the enslaved African men, women and children buried there had been lost, but centuries after their deaths they were finally being recognised and honoured. Continue reading...",
-      "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T14:00:55+00:00"
-    },
-    {
-      "id": "65dd4adee4714f180881",
-      "title": "Amerikansk kongetal falder",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/amerikansk-kongetal-falder",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-04T13:58:36+00:00"
-    },
-    {
-      "id": "19f8bac901b97d2c70ef",
-      "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-      "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”. After 134 years in France, the remains of the four men and two women were handed over at a ceremony at Paris’s Musée de l’Homme. The president described the handover as an “act of truth” aimed at recognising the “crimes that were committed”. Agence France-Presse and Associated Press contributed reporting Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T13:55:17+00:00"
     }
   ]
 }
