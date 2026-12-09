@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:08:47.880988+00:00",
+  "updated_at": "2026-12-09T01:28:03.017292+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "801ab7bff6986f3816f9",
+      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+      "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-09T01:21:51+00:00"
+    },
+    {
+      "id": "415450d0837e7781eece",
+      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+      "summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada’s history. Jesse Van Rootselaar, 18, killed her mother and 11-year-old brother in Tumbler Ridge, in northern British Columbia, in February before attacking a nearby secondary school. She killed eight people, including five children and an educational assistant at the school, and wounded 27 before killing herself. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T00:37:21+00:00"
+    },
+    {
+      "id": "6f1bfabc393813c0ab44",
+      "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
+      "summary": "Days earlier, Woolworths' database containing customer details had also been breached.",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T00:33:11+00:00"
+    },
+    {
+      "id": "4cea7a8abcd32815778e",
+      "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
+      "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email , free app or daily news podcast Heavy menstrual bleeding was the primary reason for almost 35,000 hospitalisations of 10- to 54-year-olds in Australia over a single year, a new report shows. One quarter of women in their 50s said menopause symptoms made it difficult to work or study, while more than half of women aged under 54 found it difficult to carry out regular tasks while experiencing period symptoms. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T00:32:15+00:00"
+    },
+    {
+      "id": "44a950f3760de5de5c67",
+      "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+      "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto ruler has said it would match any Iranian bomb. An effort to take up a joint resolution blocking the 30-year agreement failed to win a simple majority in the 100-member chamber. Republican senators Susan Collins of Maine, John Kennedy of Louisiana and Rand Paul of Kentucky joined Democrats in supporting the motion, known as a joint resolution of disapproval. Democratic senator Chris Murphy, who is recovering from a stroke, did not vote. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T00:07:34+00:00"
+    },
     {
       "id": "977a6aca51c18642386b",
       "title": "A resurgence for the soap that grows on trees",
@@ -139,7 +184,7 @@
     {
       "id": "5011fb85a6b8335a08f4",
       "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-      "summary": "Home delivery and direct-to-boot shopping services suspended as grocer giant ‘rapidly’ investigates hack and website remains down Get our breaking news email , free app or daily news podcast Woolworths’ website and apps remain offline and customers are being refunded for their online orders after the grocery giant reported a second cyber-attack this month. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
+      "summary": "Home delivery and direct-to-boot shopping services suspended and website remains down as grocery giant ‘rapidly’ investigates hack Get our breaking news email , free app or daily news podcast Woolworths’ website and apps remain offline and customers are being refunded for their online orders after the grocery giant reported a second cyber-attack this month. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
       "source": "The Guardian World",
       "category": "International politik",
@@ -693,15 +738,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-08T13:25:08+00:00"
-    },
-    {
-      "id": "4cea7a8abcd32815778e",
-      "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
-      "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email , free app or daily news podcast Heavy menstrual bleeding was the primary reason for almost 35,000 hospitalisations of 10- to 54-year-olds in Australia over a single year, a new report shows. One quarter of women in their 50s said menopause symptoms made it difficult to work or study, while more than half of women aged under 54 found it difficult to carry out regular tasks while experiencing period symptoms. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T13:01:39+00:00"
     },
     {
       "id": "2a645e3b69b52e178cc7",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-04T13:55:17+00:00"
-    },
-    {
-      "id": "1d117f868597a633b869",
-      "title": "Remains of another 21 infants found at former mother-and-baby home",
-      "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T13:37:02+00:00"
-    },
-    {
-      "id": "270f2503c36147f274d7",
-      "title": "Wall Street to launch all-night share trading",
-      "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T13:26:00+00:00"
-    },
-    {
-      "id": "0fe5c81da22d2359201b",
-      "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
-      "summary": "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda Even as some AI safety researchers call unrestricted artificial intelligence development an existential threat to humanity, the posture of the Trump administration has been to fight regulation. In the name of AI development, Donald Trump scuttled the firing of Jensen Huang, Nvidia’s CEO, despite open questions about whether he had given an alleged Chinese spy access to restricted technology. Congress has not passed a single piece of legislation to mitigate the risks of AI development by American firms. And even if it did, given Trump’s views, that legislation would be vetoed. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T13:06:12+00:00"
-    },
-    {
-      "id": "bee597fd75e74ad5b68d",
-      "title": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
-      "summary": "Microsoft says it is working on a resolution for this problem that will be coming in the near future.",
-      "url": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T12:53:18+00:00"
     }
   ]
 }
