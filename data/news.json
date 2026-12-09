@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:59:42.733451+00:00",
+  "updated_at": "2026-12-09T11:48:32.685448+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 34,
+      "count": 35,
       "status": "ok"
     },
     {
@@ -56,22 +56,139 @@
   ],
   "articles": [
     {
+      "id": "02a7b36b942344427ad3",
+      "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
+      "summary": "Simple commerce.",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-09T11:28:40+00:00"
+    },
+    {
+      "id": "f0cb32ffddcdc568e66e",
+      "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+      "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat Ukraine is aiming to produce several times as many long-range strike drones ⁠in 2027, defence minister Yevhen Khmara said , as Kyiv seeks to turn up the pressure on Moscow to ⁠end its invasion ⁠by ​striking deep inside Russia. “ Ukraine’s task is to build up its own capabilities in advance, taking into account the ⁠enemy’s potential actions, including the possibility that it will carry out additional mobilisation,” Khmara told reporters in comments reported by Reuters. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T11:27:45+00:00"
+    },
+    {
+      "id": "e7659e0547650a4f8aae",
+      "title": "Tiny footprints lead to new nests of the elusive dormouse",
+      "summary": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-09T11:25:28+00:00"
+    },
+    {
+      "id": "53e9b36bb23328438062",
+      "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
+      "summary": "I don't know about you, but I want the full list.",
+      "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-09T11:13:59+00:00"
+    },
+    {
+      "id": "9c48e4c91b4fcdf00b51",
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T11:01:36+00:00"
+    },
+    {
+      "id": "bf310184502b1060d4a8",
+      "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
+      "summary": "Human rights experts raised alarms over Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo This story was supported by the Pulitzer Center . Harvard University has for years been warned by experts that one of its managers has used social media and other outlets to champion a sanctioned rebel movement that is backed by Rwanda and accused of war crimes in the eastern Democratic Republic of the Congo , a Guardian investigation found. Continue reading...",
+      "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T11:00:38+00:00"
+    },
+    {
+      "id": "ad7f734716d094de9983",
+      "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+      "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national interests, warning that the country faces becoming a global security risk as a “failed state”. Abdalla Hamdok, who was ousted from office in a 2021 coup d’état , attacked all sides in the country’s war as caring nothing for people’s lives and said that to talk of peace in Sudan at the moment is akin “to treason”. Continue reading...",
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T11:00:37+00:00"
+    },
+    {
+      "id": "7462f04a9ff79f2cf3a0",
+      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+      "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses, in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel. The one-day nationwide shutdown on Wednesday was linked to a public holiday, and is likely to be the first of many emergency measures this winter as energy consumption rises. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T10:56:29+00:00"
+    },
+    {
       "id": "dbb67e0c2b1ee3e973ab",
       "title": "Hacking suspects face online curbs in UK cyber crime action plan",
       "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
       "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-09T09:55:25+00:00"
+      "published": "2026-12-09T10:44:41+00:00"
     },
     {
-      "id": "f0cb32ffddcdc568e66e",
-      "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
-      "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat The installation of the AfD’s Ulrich Siegmund as premier of Saxony-Anhalt marks the first time the far right has taken power in a German state since the second world war , in what Chancellor Friedrich Merz called a “profound turning point” for the country. We would like to hear from people living in Germany and other countries in Europe about your thoughts on this moment. What impact do you think it will have? Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-      "source": "The Guardian World",
+      "id": "168b07007d8d5ae174a2",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-09T09:51:36+00:00"
+      "published": "2026-12-09T10:33:42+00:00"
+    },
+    {
+      "id": "03cfbbfa83b068c5e834",
+      "title": "Dele af Netanyahus omstridte retsreform tilbagerulles",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/dele-af-netanyahus-omstridte-retsreform-tilbagerulles",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T10:33:40+00:00"
+    },
+    {
+      "id": "300df49a93d0577a3bd7",
+      "title": "NGO melder om færre drab på journalister",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ngo-melder-om-faerre-drab-paa-journalister",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T10:25:35+00:00"
+    },
+    {
+      "id": "a753af5c5c67479dc260",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "summary": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T10:23:58+00:00"
+    },
+    {
+      "id": "3d742888440d7414d4c7",
+      "title": "Ni kommuner udpeget: Aftale giver millioner til skoler med højt fravær",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ni-kommuner-udpeget-aftale-giver-millioner-til-skoler-med-hoejt-fravaer",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T10:07:49+00:00"
+    },
+    {
+      "id": "37ae69fe346f306c0119",
+      "title": "Mand sigtet for spionage for Iran i Storbritannien",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-sigtet-spionage-iran-i-storbritannien",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-09T10:05:21+00:00"
     },
     {
       "id": "df6ebe13072f3d78a443",
@@ -119,15 +236,6 @@
       "published": "2026-12-09T09:05:25+00:00"
     },
     {
-      "id": "7462f04a9ff79f2cf3a0",
-      "title": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies",
-      "summary": "Despite being a main gas producer officials have warned of natural gas shortfalls in sanctions-hit Iran Government offices and public facilities were closed across Iran on Wednesday after authorities declared a public holiday to conserve fuel amid energy shortages exacerbated by the war with the United States and Israel. The measure, which has been taken in previous winters, comes as officials warned of natural gas shortfalls in sanctions-hit Iran, which has long suffered shortages despite being a main gas producer. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T08:59:19+00:00"
-    },
-    {
       "id": "70878bfb6f55cb580bb3",
       "title": "Politi efterlyser videoer efter skudepisode i Fredericia",
       "summary": "",
@@ -146,18 +254,9 @@
       "published": "2026-12-09T08:28:05+00:00"
     },
     {
-      "id": "168b07007d8d5ae174a2",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T08:23:34+00:00"
-    },
-    {
       "id": "b6f7d6d4d5f93ecb2040",
       "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.",
+      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -192,8 +291,8 @@
     },
     {
       "id": "9d37f6b23161d5247f65",
-      "title": "NAB internet banking partially restored after customers locked out of online accounts",
-      "summary": "Customers initially told internet banking unavailable on Wednesday night, while banking app appeared to also not be working Get our breaking news email , free app or daily news podcast National Australia Bank (NAB) online banking services appear to have been at least partially restored after an outage lasting more than four hours, leaving customers unable to access their accounts. Users first reported issues shortly after 4pm AEDT, according to the network outage monitoring website Downdetector. The number of reports rose to about 2,000 by the end of the hour. Continue reading...",
+      "title": "NAB internet banking access being restored after customers locked out of online accounts",
+      "summary": "Customers initially told internet banking unavailable on Wednesday night, while banking app appeared to also not be working Get our breaking news email , free app or daily news podcast National Australia Bank (NAB) online banking and app services are being gradually restored after an outage lasting for a number of hours, leaving customers unable to access their accounts. Users first reported issues shortly after 4pm AEDT on Wednesday, according to the network outage monitoring website Downdetector. The number of reports rose to about 2,000 by the end of the hour. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4455,105 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-04T21:12:07+00:00"
-    },
-    {
-      "id": "7de95de3e09f202aba8c",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T20:37:49+00:00"
-    },
-    {
-      "id": "84d93882f8e627c232dd",
-      "title": "Mindst 23 mennesker omkommet i forlis ud for Tunesien",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mindst-23-mennesker-omkommet-i-forlis-ud-tunesien",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-04T20:32:48+00:00"
-    },
-    {
-      "id": "633a73f73a90c09653c8",
-      "title": "Chrome will stop trusting popular HTTPS certificates in March",
-      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
-      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T20:09:20+00:00"
-    },
-    {
-      "id": "2d5db39382855437ede3",
-      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-      "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T20:03:12+00:00"
-    },
-    {
-      "id": "a473d58a766380186cab",
-      "title": "Højesteret afviser at udskyde henrettelsen af manden bag Fort Hood-massakren",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/hoejesteret-afviser-udskyde-henrettelsen-af-manden-bag-fort-hood-massakren",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-04T19:50:38+00:00"
-    },
-    {
-      "id": "0d803c11fdaf33dd0f82",
-      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T19:39:23+00:00"
-    },
-    {
-      "id": "e4307d1391e05a3f3994",
-      "title": "Trumps tidligere nationale sikkerhedsrådgiver idømt seks måneders fængsel",
-      "summary": "John Bolton har delt over 1.000 sider med personlige noter med sin familie. Nu er der faldet dom.",
-      "url": "https://www.dr.dk/nyheder/seneste/trumps-tidligere-nationale-sikkerhedsraadgiver-idoemt-seks-maaneders-faengsel",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-04T19:33:56+00:00"
-    },
-    {
-      "id": "7a7c95a3e5122c3b3ef8",
-      "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
-      "summary": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland On Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in Ireland has become the hottest selfie-spot in town. As Trinity College’s Old Library was being transformed into a catwalk venue with seating for 200, the Pygmalion bar and restaurant a few streets away was preparing to host a watch party for the show, while outside the Shelbourne hotel a crowd had gathered hoping for a glimpse of the front-row guest Sabrina Carpenter. Continue reading...",
-      "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T19:14:04+00:00"
-    },
-    {
-      "id": "e72d38cd80364e8e39f3",
-      "title": "Putin deltager ikke i G20-topmøde i USA",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/putin-deltager-ikke-i-g20-topmoede-i-usa",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-04T19:09:39+00:00"
-    },
-    {
-      "id": "ed455f8c40fcd36ac886",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T19:02:19+00:00"
-    },
-    {
-      "id": "d058b364ea31b1225367",
-      "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
-      "summary": "\"There's a lot of responsibility to making a really good Meltagun.\"",
-      "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T19:00:00+00:00"
     }
   ]
 }
