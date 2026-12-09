@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:22:57.885546+00:00",
+  "updated_at": "2026-12-09T05:43:10.965180+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "e6da129e052f6816e557",
+      "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
+      "summary": "House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the condition’s cause A US House committee has said an investigation into the government’s handling of Havana syndrome found that intelligence officials continuously downplayed the unexplained neurological condition reported by hundreds US government employees overseas. The Republican-led intelligence committee said agencies – including the CIA – dismissed findings of medical experts on brain injuries, gave outsized weight to a government study and mocked victims of the mysterious ailment. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T05:03:03+00:00"
+    },
+    {
+      "id": "371a7a92c0da55b6e6a8",
+      "title": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",
+      "summary": "A clinical trial found that chewable fish oil supplements delivered 25% greater overall omega-3 absorption and 50% higher peak blood levels than conventional soft-gel capsules. The findings suggest that a simple change in supplement format could help the body absorb omega-3s faster and more efficiently.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-09T04:48:25+00:00"
+    },
+    {
+      "id": "f1aaef7010979b834c90",
+      "title": "New York øger sikkerheden i metroen efter drab",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/new-york-oeger-sikkerheden-i-metroen-efter-drab",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T04:41:50+00:00"
+    },
+    {
+      "id": "ec6eca66b23df6926b21",
+      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+      "summary": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled. The New Zealand government has a legal obligation to reduce emissions and the case - the first litigation of its kind - found that the coalition’s plan to do so was “insufficient.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T04:31:29+00:00"
+    },
+    {
+      "id": "7f744cb9ef18cf69cef8",
+      "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+      "summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing mechanisms.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-09T04:22:14+00:00"
+    },
+    {
+      "id": "86108dc0508ab8de06ed",
+      "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+      "summary": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-09T03:53:33+00:00"
+    },
+    {
+      "id": "d3659b8bfe8fd5b5fb57",
+      "title": "Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says",
+      "summary": "Crown tells trial messages from veteran broadcaster appear to be ‘implicit invitation to sexual activity’ Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s free weekly media newsletter here Alan Jones’s graphic texts about the genitals of a man he allegedly indecently assaulted are not banter but a sign of sexual attraction, prosecutors have argued. The former top-rating radio host, 85, is accused of acting on sexual interest in men significantly younger than himself by kissing and groping them without invitation or consent. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T03:51:07+00:00"
+    },
+    {
       "id": "a2887e87560c79df9536",
       "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
       "summary": "Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Iran-aligned ⁠group on a Saudi landmark. Thirteen people ⁠were injured when a ​projectile launched by Yemen’s Houthis struck the tower in Riyadh, Saudi Arabia’s civil defence authority said in the early hours of Wednesday. Continue reading...",
@@ -92,6 +155,15 @@
       "published": "2026-12-09T02:51:16+00:00"
     },
     {
+      "id": "64de3adae31dbddd6510",
+      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+      "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of quantum “anti-memory” that works against the formation of a concentrated beam. The findings expose unexpected limits to what quantum physics can achieve.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-09T02:50:20+00:00"
+    },
+    {
       "id": "6f1bfabc393813c0ab44",
       "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
       "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
@@ -121,7 +193,7 @@
     {
       "id": "5011fb85a6b8335a08f4",
       "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-      "summary": "Minister for cyber security says it used to take years for bad actors to find and exploit vulnerabilities, but now it can be done in just 31 minutes Get our breaking news email , free app or daily news podcast Tony Burke has warned cyber-attackers have access to tools that were previously “unheard of” as Woolworths’ website and apps remain offline from a second cyber-attack in less than a week. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
+      "summary": "Minister for cybersecurity says it used to take years for bad actors to find and exploit vulnerabilities but now it can be done in just 31 minutes Get our breaking news email , free app or daily news podcast Tony Burke has warned that cyber-attackers have access to tools that were previously “unheard of” as Woolworths’ website and apps remain offline after a second cyber-attack in less than a week. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
       "source": "The Guardian World",
       "category": "International politik",
@@ -245,6 +317,15 @@
       "published": "2026-12-08T23:02:17+00:00"
     },
     {
+      "id": "e82c8c3a486dfa1037ab",
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and the tech industry are growing over whether AI could break critical encryption systems. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T22:37:46+00:00"
+    },
+    {
       "id": "9a238d25fa1752561c36",
       "title": "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
       "summary": "The studio is partnering with Higher Ground Productions and Gina Prince-Bythewood's Undisputed Cinema on the project.",
@@ -294,8 +375,8 @@
       "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
       "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in the affair of the Nvidia CEO, Jensen Huang, with a suspected Chinese spy. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-08T20:05:39+00:00"
     },
     {
@@ -414,6 +495,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T17:51:35+00:00"
+    },
+    {
+      "id": "13e006d46eda07361e55",
+      "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
+      "summary": "Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect children from agentic AI chatbots, Nick Clegg has said, as they are not covered by next year’s under-16 social media ban. The former deputy prime minister cited Meta’s Muse, an AI assistant launched in the UK last month with a cuddly-looking child-friendly avatar, when he warned of harms caused by children and vulnerable adults being fooled into thinking their personal AI is a “living, breathing thing that has got emotions”. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T17:50:08+00:00"
     },
     {
       "id": "a108088d9a5d68a9019f",
@@ -4464,96 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-04T15:44:22+00:00"
-    },
-    {
-      "id": "7c71aad8c7c3fca882fc",
-      "title": "Jysk tilbagekalder asbestholdig pyntenisse",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/jysk-tilbagekalder-asbestholdig-pyntenisse",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-04T15:29:10+00:00"
-    },
-    {
-      "id": "a450530ba644cc7b2d51",
-      "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-      "summary": "Good (or bad) for your health.",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T15:21:24+00:00"
-    },
-    {
-      "id": "7899b99b9d383e210d79",
-      "title": "Israel’s Eisenkot races to form government before Sunday deadline",
-      "summary": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu The Israeli prime ministerial hopeful Gadi Eisenkot has met the president as he races to shore up political alliances before a Sunday deadline to form a coalition government. Eisenkot, whose party Yashar was endorsed by a majority of 67 lawmakers, was tasked by the president , Isaac Herzog, with forming a governing coalition. To create a government, Eisenkot has had to make deals with Arab and Orthodox Jewish parties, an unlikely coalition united by their desire to unseat the caretaker prime minister, Benjamin Netanyahu. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T15:04:53+00:00"
-    },
-    {
-      "id": "a96dc7cd6ecaeb80a602",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "summary": "Economists had expected the economy to add 90,000 in the month.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T14:59:42+00:00"
-    },
-    {
-      "id": "08d8e5f8e69a683d189a",
-      "title": "An unprecedented El Niño is making a bad climate situation worse",
-      "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
-      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T14:59:01+00:00"
-    },
-    {
-      "id": "884aa0fc0e07d291e530",
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T14:55:25+00:00"
-    },
-    {
-      "id": "f09beb440b8053d01d25",
-      "title": "Politiet skal sætte bøder for håndholdt mobil under kørsel på pause",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/politiet-skal-saette-boeder-haandholdt-mobil-under-koersel-paa-pause",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-04T14:53:04+00:00"
-    },
-    {
-      "id": "5edfae8738ebfa0fea1b",
-      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-      "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
-      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-04T14:52:51+00:00"
-    },
-    {
-      "id": "1709a78459e96b59b179",
-      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
-      "summary": "As protests against the technology grow around the globe, here are some of the options for curbing its development Protesters will lead a “march against the machines” in London on Saturday as concerns mount over the impact of powerful AI systems . AI is a contentious political issue and voters are reacting to it, including rising up against the datacentres that are the central nervous systems of the technology. Here we explore ideas for reining in AI development or, as some hope, stopping it outright . Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T14:47:55+00:00"
-    },
-    {
-      "id": "bae5a26810f5d9195d72",
-      "title": "Ekspertgruppes anbefalinger om nye bilafgifter udskudt",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/ekspertgruppes-anbefalinger-om-nye-bilafgifter-udskudt",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-04T14:47:11+00:00"
     }
   ]
 }
