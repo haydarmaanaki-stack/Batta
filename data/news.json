@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:43:10.965180+00:00",
+  "updated_at": "2026-12-09T07:55:30.290640+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 34,
       "status": "ok"
     },
     {
@@ -56,6 +56,159 @@
   ],
   "articles": [
     {
+      "id": "cbb1be6e2288cd33ebef",
+      "title": "Påvirket spøgelsesbilist idømt fængsel",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/paavirket-spoegelsesbilist-idoemt-faengsel",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T07:47:42+00:00"
+    },
+    {
+      "id": "17a3c8ce6e1005a9a872",
+      "title": "Jennifer Lopez skal spille på fynsk festival",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/jennifer-lopez-skal-spille-paa-fynsk-festival",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T07:22:52+00:00"
+    },
+    {
+      "id": "d54dc61e6d78933d6131",
+      "title": "‘People are desperate for truth-telling’: Labor figures urge Albanese to stand by Uluru pledge",
+      "summary": "Exclusive: Linda Burney says ‘there is absolutely a place’ for truth-telling process despite failure of voice referendum Get our daily political email , free app or daily news podcast The former minister Linda Burney says Labor should pursue a truth-telling process with Indigenous Australians , saying “there is absolutely a place” for it despite the failure of the voice referendum, as the government faces growing internal pressure to stand by its commitment to the Uluru statement from the heart. The Labor MP Marion Scrymgour urged her government not to “fob off” truth-telling, as recommended by a parliamentary inquiry this week. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/truth-telling-indigenous-australians-linda-burney-albanese-voice-to-parliament-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T07:19:04+00:00"
+    },
+    {
+      "id": "9d37f6b23161d5247f65",
+      "title": "NAB customers locked out of online accounts as internet banking goes offline",
+      "summary": "Customers told internet banking unavailable on Wednesday night, while banking app appears to also not be working Get our breaking news email , free app or daily news podcast National Australia Bank (NAB) customers have reported being unable to access their accounts after an outage appeared to disrupt online banking services. Users first reported issues shortly after 4pm, according to the network outage monitoring website Downdetector. The number of reports peaked at 2,000 by the end of the hour. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T07:13:24+00:00"
+    },
+    {
+      "id": "68361ac2a332c3372bd0",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T06:45:37+00:00"
+    },
+    {
+      "id": "38b28f8241026bfefd42",
+      "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+      "summary": "The Bengal tiger known as T37, but widely renamed on social media as ‘Tiger Kumar’, slipped out of his enclosure at a Tamil Nadu zoo on Saturday A vast operation to hunt down a man-eating tiger in south India has entered its fourth day as hundreds of personnel, including special ops teams, drones and several elephants, were deployed to capture the 12-year-old male who escaped from a zoo. The Bengal tiger – know officially as T37 but since widely renamed as “Tiger Kumar” on social media – slipped out of his cage at a zoo in Chennai, Tamil Nadu, on Saturday morning, after he managed to break through a rusty lock. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T06:37:56+00:00"
+    },
+    {
+      "id": "df6ebe13072f3d78a443",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T06:36:58+00:00"
+    },
+    {
+      "id": "feeadc18f1e1adf92c9d",
+      "title": "Brændstoflagre fulde igen efter sidste uges store efterspørgsel",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/braendstoflagre-fulde-igen-efter-sidste-uges-store-efterspoergsel",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T06:34:40+00:00"
+    },
+    {
+      "id": "5011fb85a6b8335a08f4",
+      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes Get our breaking news email , free app or daily news podcast Woolworths is unable to say when its online shopping services will return following two cyber-attacks in a week, as Tony Burke warned that attackers have access to tools that were previously “unheard of”. The supermarket chain on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T06:27:21+00:00"
+    },
+    {
+      "id": "6f1bfabc393813c0ab44",
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T06:25:30+00:00"
+    },
+    {
+      "id": "903b3273a21cff3173d2",
+      "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+      "summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-09T06:04:41+00:00"
+    },
+    {
+      "id": "fa00fcf664da5a2e526b",
+      "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
+      "summary": "As it opens an office in Tanzania, Ordo Iuris has issued a ‘hitlist’ survey asking for names of rights organisations across 32 African countries An “extremist” legal organisation from Europe has registered a branch in Tanzania, joining a growing movement of religious conservative groups from the west looking to influence lawmakers across the African continent. As one of its first activities, Ordo Iuris, a Polish thinktank that campaigns against abortion, same-sex relationships and divorce, sent out a questionnaire to contacts in at least 32 African nations asking people to name the “most active” organisations in LGBTQ+, abortion and sexual and reproductive rights advocacy, or those that “harm the family’s wellbeing in a broad sense”. One question asked for the surnames of those associated with any legal framework related to abortion. Continue reading...",
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T06:00:03+00:00"
+    },
+    {
+      "id": "2aeec0aa69128a5f2009",
+      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
+      "summary": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’ The collapse of the key Atlantic current that warms western Europe is an “existential threat” that would “hit almost everything we depend on”, Iceland’s climate minister has said, urging other governments to seriously reckon with its effects. Brutal cold would grip western Europe in winter months if the Atlantic meridional overturning circulation (Amoc) were to shut down , with Iceland on the frontlines of disastrous climatic changes for countries including the UK, Ireland and the Netherlands. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T06:00:02+00:00"
+    },
+    {
+      "id": "f415deb6a9ac9647744f",
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T05:54:58+00:00"
+    },
+    {
+      "id": "168b07007d8d5ae174a2",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T05:46:52+00:00"
+    },
+    {
+      "id": "857318a1d7817381ce3a",
+      "title": "Australia’s top Google searches of 2026 laid bare: Fifa, the Epstein files, negative gearing and GTA VI",
+      "summary": "Tech giant’s annual round-up paints a picture of a sports-mad nation with a thing for news – and rooftop restaurants with a view Get our breaking news email , free app or daily news podcast From international wars to Grand Theft Auto VI to niche browser games, Australians’ 2026 Google searches painted a picture of a country keen to “stay ahead of the curve”, according to the tech company. The company has released its annual Year in Search recap, revealing the most popular searches between 1 January and 23 November 2026. For Australians, sport dominated, making up half of the top 10 searches this year. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/australia-top-google-search-year-in-searches-2026",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T05:37:43+00:00"
+    },
+    {
+      "id": "b6f7d6d4d5f93ecb2040",
+      "title": "Iran declares public shutdown over flu outbreak and gas shortages",
+      "summary": "Wednesday's shutdown comes ahead of a winter Iran says will be worse because of US attacks on its gas infrastructure.",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T05:21:32+00:00"
+    },
+    {
       "id": "e6da129e052f6816e557",
       "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
       "summary": "House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the condition’s cause A US House committee has said an investigation into the government’s handling of Havana syndrome found that intelligence officials continuously downplayed the unexplained neurological condition reported by hundreds US government employees overseas. The Republican-led intelligence committee said agencies – including the CIA – dismissed findings of medical experts on brain injuries, gave outsized weight to a government study and mocked victims of the mysterious ailment. Continue reading...",
@@ -63,6 +216,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-09T05:03:03+00:00"
+    },
+    {
+      "id": "2463de7ffa7b89f2464f",
+      "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
+      "summary": "ASA says promotions did not make clear they were advertising and made misleading claims about exam results A series of influencer adverts on TikTok promoting AI study tools for students have been banned for making extravagant promises about dramatic improvements in exam results. The nine ads featured young influencers promoting AI-powered revision tools to GCSE and A-level students. They form part of a wider trend known as “study tok” where social media influencers share tips, revision advice and other content targeting students. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T05:00:04+00:00"
     },
     {
       "id": "371a7a92c0da55b6e6a8",
@@ -164,15 +326,6 @@
       "published": "2026-12-09T02:50:20+00:00"
     },
     {
-      "id": "6f1bfabc393813c0ab44",
-      "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
-      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T02:45:21+00:00"
-    },
-    {
       "id": "1b7efb99843918ac4e3b",
       "title": "Nancy Pelosi takker af efter næsten 40 år i den amerikanske kongres",
       "summary": "",
@@ -191,15 +344,6 @@
       "published": "2026-12-09T02:23:59+00:00"
     },
     {
-      "id": "5011fb85a6b8335a08f4",
-      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-      "summary": "Minister for cybersecurity says it used to take years for bad actors to find and exploit vulnerabilities but now it can be done in just 31 minutes Get our breaking news email , free app or daily news podcast Tony Burke has warned that cyber-attackers have access to tools that were previously “unheard of” as Woolworths’ website and apps remain offline after a second cyber-attack in less than a week. Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T02:18:19+00:00"
-    },
-    {
       "id": "55a6cdd3cd3c5a46baa7",
       "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
       "summary": "Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase Get our breaking news email , free app or daily news podcast The Australian man accused of murdering a Thai teenager found dumped in a suitcase has voiced deep concerns about his defence case, arguing with his lawyers in court and asking a translator to change parts of his statement. Simon Peter Carman, from Perth, appeared confused by the case and started delivering his version of events from the sidelines of his three-day trial in Pattaya provincial court on Tuesday. Continue reading...",
@@ -207,15 +351,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-09T02:14:23+00:00"
-    },
-    {
-      "id": "df6ebe13072f3d78a443",
-      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T01:52:49+00:00"
     },
     {
       "id": "801ab7bff6986f3816f9",
@@ -279,15 +414,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-08T23:27:28+00:00"
-    },
-    {
-      "id": "68361ac2a332c3372bd0",
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T23:21:10+00:00"
     },
     {
       "id": "3006b7137924af4ceb0d",
@@ -4428,132 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-04T17:29:48+00:00"
-    },
-    {
-      "id": "452835227a4bd20ec11f",
-      "title": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else",
-      "summary": "Earth's done. We need a new planet to click.",
-      "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T17:22:08+00:00"
-    },
-    {
-      "id": "9a43202cc411b56842fc",
-      "title": "Chris Hemsworth charged at by man at Avengers event",
-      "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T17:17:58+00:00"
-    },
-    {
-      "id": "5519b25f94c18aed344b",
-      "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
-      "summary": "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-year plan to include more policy on artificial intelligence after a week in which the prime minister warned the world was at a “tipping point” on AI safety and King Charles said we had “little time to lose”. Sources have told the Guardian that those close to the drafting process have been adding in last-minute changes to boost the government’s policies, particularly when it comes to building domestic AI capability in the UK. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T17:12:59+00:00"
-    },
-    {
-      "id": "e490825f35ba207f21cd",
-      "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
-      "summary": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London Nan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at the Hayward Gallery as “outrageous and unnecessary”. The 73-year-old American photographer and activist said she was “upset” that the disclaimer was prominently displayed while her own statement about the work had been placed inside the screening room. Continue reading...",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T17:11:00+00:00"
-    },
-    {
-      "id": "acd8f455efb8717f9b4d",
-      "title": "Research roundup: 6 cool science stories we almost missed",
-      "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
-      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T17:10:18+00:00"
-    },
-    {
-      "id": "ff8fec88636ee0d5982d",
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T16:52:39+00:00"
-    },
-    {
-      "id": "70d08c3807d13bb3d336",
-      "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
-      "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-04T16:48:15+00:00"
-    },
-    {
-      "id": "9bc78e826de42435b29b",
-      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-      "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T16:16:49+00:00"
-    },
-    {
-      "id": "0ff6dc23c0a4b41d3487",
-      "title": "AMD says neural rendering is in the works to match Nvidia—and of backporting FSR, 'we did it for love'",
-      "summary": "Soon you won't need to inject DLSS 5 into games with third-party mods.",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T16:10:04+00:00"
-    },
-    {
-      "id": "f4b8767f25677a7b697c",
-      "title": "Five killed in fire at Russian nuclear research centre",
-      "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s central Nizhny ⁠Novgorod region, emergency services have said. The emergency situations ‌ministry said there was no threat to the public or environment from the incident. The Russian ​Federal Nuclear Centre said investigators had attributed the fire to ​a powder charge at a manufacturing facility for conventional ammunition that had spontaneously detonated and that the incident had been contained. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T16:07:39+00:00"
-    },
-    {
-      "id": "c3c3cd3ede0654f8c6b2",
-      "title": "We tested thousands of holiday gifts. These 150 made the cut",
-      "summary": "The holidays are here. Our team spent a year testing products, and the last few months obsessively testing gifts of all kinds Nothing says holiday cheer quite like panic-browsing websites and p between 47 open tabs in market of the perfect gift . But finding an item that elicits delight is one of the best parts of this time of year, when you have a little help. So we’ve curated 145 presents to reclaim holiday shopping as a joyous activity. For months, we cooked, ate, traveled, hiked, ran, showered and slept with test products by our side. Our comprehensive list spans safe bets (who doesn’t like chocolate ?) to odd gems ( butter-shaped candle , anyone?). You’ll find a range of prices from a $6 cleaning cloth for a notoriously dirty laptop owner to a sophisticated trenchcoat for your stylish sister. Happy gifting. Our 2026 ultimate holiday gift guide (You’re here!) Gift ideas our readers love Gifts under $50 Gifts under $10 Best low-tech gifts Global gifts for Americans Gifts you can personalize Gifts for perpetually cold people Gifts for a regular dinner party host Gifts for stylish home decorating Gifts for a hard-to-gift person Unique gifts from indie retailers Advent calendars: T",
-      "url": "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T16:04:08+00:00"
-    },
-    {
-      "id": "683f50580c8c4dd88d9c",
-      "title": "How deadly riots in Indonesia's Papua region unfolded",
-      "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-      "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T16:00:32+00:00"
-    },
-    {
-      "id": "63c2a6ab36bf6746ad90",
-      "title": "Russia threatens Britain, France with ‘retaliatory actions’ over false transcript of Burnham and Macron call – as it happened",
-      "summary": "This blog is now closed Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot again in the next hour as they will be holding a press conference in Paris. We will bring you that when it happens. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T15:53:09+00:00"
-    },
-    {
-      "id": "28620c9836fd41a54e5d",
-      "title": "Hungary’s prime minister says spying on critics was rife during Orbán’s tenure",
-      "summary": "Péter Magyar says intelligence agency must be rebuilt after review finds it illegally gathered information on public figures Hungary’s prime minister, Péter Magyar, has said the country’s intelligence agency will need to be rebuilt after an internal review found it had been used to spy on government critics and political opponents during Viktor Orbán’s time in power. Magyar and his Tisza party are scrambling to dismantle the legacy of Orbán’s 16 years as prime minister, with one official warning that a failure to do so could allow Hungary to slide back into “autocracy”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/peter-magyar-viktor-orban-hungary-intelligence-agency",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T15:44:22+00:00"
     }
   ]
 }
