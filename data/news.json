@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:40:07.153390+00:00",
+  "updated_at": "2026-12-09T19:11:06.068846+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -62,12 +62,129 @@
       "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-09T17:34:16+00:00"
+      "published": "2026-12-09T19:05:08+00:00"
+    },
+    {
+      "id": "a2887e87560c79df9536",
+      "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+      "summary": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom. Thirteen people ⁠were injured when a ​projectile launched by the Iran-aligned Yemeni group struck the tower, Saudi Arabia’s civil defence authority said in the early hours of Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T18:59:24+00:00"
+    },
+    {
+      "id": "f9e09f50a23d32d3ef36",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T18:53:01+00:00"
+    },
+    {
+      "id": "667a1a84cbaad48c41c0",
+      "title": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died",
+      "summary": "\"Bliss\" is believed by some to be the most-viewed photograph of all time.",
+      "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-09T18:42:19+00:00"
+    },
+    {
+      "id": "a1d906592cfdb247e096",
+      "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
+      "summary": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state Who’s who in the new cabinet in Saxony-Anhalt? Germany’s chancellor, Friedrich Merz, has furiously rejected the charge that members of his own party helped put the country’s first far-right state leader since the Nazi era into office. In a stormy session of parliament, Merz said there was “no evidence whatsoever” that members of the Christian Democrats (CDU) had given any or all of the five votes to Alternative für Deutschland’s Ulrich Siegmund, putting him into the state premier role in the eastern state of Saxony-Anhalt. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T18:31:33+00:00"
+    },
+    {
+      "id": "2e67fd5e95eae99a401e",
+      "title": "To danske film er udtaget til Sundance Film Festival 2027",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/danske-film-er-udtaget-til-sundance-film-festival-2027",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T18:20:43+00:00"
+    },
+    {
+      "id": "df052e402d2222a1a72e",
+      "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
+      "summary": "Here are some of the most prominent figures in the far-right party who’ll be running the German state Alternative für Deutschland’s Ulrich Siegmund, the first far-right politician to lead a German state since 1945 , has appointed an all-male, eight-member cabinet in Saxony-Anhalt. Here are six of the most prominent cabinet members. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T18:14:41+00:00"
+    },
+    {
+      "id": "b1e3fe24fc008abf40dd",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "summary": "The late princess wore the strapless evening dress to a dinner hours after the then-Prince Charles publicly admitted to an affair during their marriage.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T18:09:28+00:00"
+    },
+    {
+      "id": "d8f0ed00430fd8ce7f0c",
+      "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
+      "summary": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’ Nigel Farage has said he would speak to Germany’s far-right Alternative für Deutschland party and so should Andy Burnham, claiming it was attracting voters who felt they were “not allowed to have their own German identity”. His comments after an AfD leader was elected as the premier of Saxony-Anhalt – the first time the far right has won control of a regional government since the Nazis were in power – mark a shift in Farage’s view of the party. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T18:07:39+00:00"
+    },
+    {
+      "id": "b8352cb416c523c21910",
+      "title": "‘Disturbing’ debt collection tactics see Australians pursued at work and threatened with homelessness, report says",
+      "summary": "One debt collector even threatened to sell someone’s car despite them living in it, Asic finds In one regional town, a debt collector repeatedly phoned a borrower’s workplace and even businesses nearby to leave them messages, despite having their contact details. Another case saw a borrower’s outstanding balance grow by nearly $10,000 despite making repayments for years. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T18:00:05+00:00"
+    },
+    {
+      "id": "72e165393e798c770aeb",
+      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+      "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
+      "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T17:57:19+00:00"
+    },
+    {
+      "id": "505938985f46da939780",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+      "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T17:56:54+00:00"
+    },
+    {
+      "id": "3384cf8dfb97ae8406df",
+      "title": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
+      "summary": "It is happening again.",
+      "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-09T17:56:40+00:00"
+    },
+    {
+      "id": "cb47a0395a2aefc6a6f3",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T17:45:48+00:00"
     },
     {
       "id": "f4d3e91b77ebed2f6cdf",
       "title": "Knesset to vote on installing new Israeli government on Thursday",
-      "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s reforms attacking independence of judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for 2pm (local time) on Thursday. Prime minister-in-waiting Gadi Eisenkot sealed his path to power by persuading an ultra-Orthodox party to break its long-term alliance with Netanyahu, in a deal finalised on Wednesday. Continue reading...",
+      "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for 2pm (12 noon GMT) on Thursday. Prime minister-in-waiting Gadi Eisenkot sealed his path to power by persuading an ultra-Orthodox party to break its long-term alliance with Netanyahu, in a deal finalised on Wednesday. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
       "source": "The Guardian World",
       "category": "International politik",
@@ -117,24 +234,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-09T17:07:20+00:00"
-    },
-    {
-      "id": "a1d906592cfdb247e096",
-      "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
-      "summary": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state Friedrich Merz furiously rejected the charge on Wednesday that members of his own party had helped ease the country’s first far-right state leader into office since the Nazi era. In a stormy session of parliament, Merz said there was “no evidence whatsoever” that members of theChristian Democrats (CDU) had given any or all of the five votes to Ulrich Siegmund, putting him into the state premier role in the eastern state of Saxony-Anhalt. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T17:01:12+00:00"
-    },
-    {
-      "id": "505938985f46da939780",
-      "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
-      "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T16:59:42+00:00"
     },
     {
       "id": "2a9d5ea791951a7cffcb",
@@ -209,24 +308,6 @@
       "published": "2026-12-09T15:45:58+00:00"
     },
     {
-      "id": "f9e09f50a23d32d3ef36",
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T15:39:22+00:00"
-    },
-    {
-      "id": "d8f0ed00430fd8ce7f0c",
-      "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
-      "summary": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’ Nigel Farage has said he would speak to Germany’s far-right Alternative für Deutschland party and so should Andy Burnham, claiming it was attracting voters who felt they were “not allowed to have their own German identity”. His comments after an AfD leader was elected as the premier of Saxony-Anhalt – the first time the far right has won control of a regional government since the Nazis were in power – mark a shift in Farage’s view of the party. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T15:35:10+00:00"
-    },
-    {
       "id": "a7de41753c3d4226ffda",
       "title": "​The AfD’s victory in Germany has sent shockwaves across the continent",
       "summary": "​The election of Germany’s first far-right state premier since the second world war has repercussions far beyond its borders • Don’t get This Is Europe delivered to your inbox? Sign up here In April 1932, Germany elected its first Nazi-led state government after a breakthrough in the region that now makes up Saxony-Anhalt. Little wonder that Tuesday’s ascent to power in Saxony-Anhalt, of the first far-right state premier since the defeat of the Nazis, carried such a chilling echo of history. Continue reading...",
@@ -299,6 +380,15 @@
       "published": "2026-12-09T14:30:21+00:00"
     },
     {
+      "id": "18a75afeba8ba8886ced",
+      "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+      "summary": "Music streaming company says it is trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring Spotify said on Wednesday it was trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring as the music industry faces new challenges with generative AI raising piracy concerns. The Swedish music streaming ⁠company also proposed ⁠changes in some ​countries that could affect about 250 roles in 2027, co-CEOs Alex Norström and Gustav Söderström said in a ⁠message to employees that the company later shared in a press release. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T14:30:17+00:00"
+    },
+    {
       "id": "6cca74f4e20c6d5854b7",
       "title": "Krisepjece sendt til unge mellem 15 og 17 år ved en fejl",
       "summary": "",
@@ -324,6 +414,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-09T14:01:40+00:00"
+    },
+    {
+      "id": "dee801f4a980d894af79",
+      "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+      "summary": "Communications minister Anika Wells says ban having ‘real impact’, but for some teenagers the change has barely registered Addison Grant hasn’t thought about Australia’s under-16s social media ban in the past few months. “These days I don’t really think about it that much because it hasn’t really affected me,” the 14-year-old from Perth said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T14:00:42+00:00"
     },
     {
       "id": "5b8fed2d71ed02e048a3",
@@ -864,15 +963,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-09T03:51:07+00:00"
-    },
-    {
-      "id": "a2887e87560c79df9536",
-      "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
-      "summary": "Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Iran-aligned ⁠group on a Saudi landmark. Thirteen people ⁠were injured when a ​projectile launched by Yemen’s Houthis struck the tower in Riyadh, Saudi Arabia’s civil defence authority said in the early hours of Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T03:08:29+00:00"
     },
     {
       "id": "8e959b660b7ea589a3c8",
@@ -4464,96 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-05T11:00:24+00:00"
-    },
-    {
-      "id": "bf7e44cba3785cad0ec7",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-05T10:59:40+00:00"
-    },
-    {
-      "id": "56bb0e950f8f5415d5d4",
-      "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-      "summary": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
-      "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-05T10:09:33+00:00"
-    },
-    {
-      "id": "4148ddd94ea90e07e135",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T10:04:08+00:00"
-    },
-    {
-      "id": "0ad1a983b384c2eee18f",
-      "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
-      "summary": "City ‘is called the capital of resilience in Ukraine’, says its mayor, though about 160,000 residents have lost their homes In the east of Kharkiv, 20 miles from the Russian border, the impact of the previous night’s bombing is all too evident. The first snow of the winter is falling, the mercury at zero. People line up to collect blankets and sheeting from the Red Cross; workers board up shattered windows in the apartments behind. The previous evening, a Russian jet drone hit the corner of a kindergarten, mercifully disused, in the heart of a housing estate. Casualties were light – four were reported wounded – but the damage was not. The blast wave from the explosive impact shattered nearly 100 windows: a typical night in the city of broken glass. The damaged kindergarten building in north Kharkiv. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-05T10:00:24+00:00"
-    },
-    {
-      "id": "06f4410ac3aca3582056",
-      "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
-      "summary": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger. When the artificial intelligence (AI) billionaire Jensen Huang made a surprise appearance this week at an Nvidia conference in Washington, he was sporting blue cotton Christian Dior and an air of invincibility. Huang’s adoring audience, just a block from the White House, offered welcome respite from his gruelling appearances on Capitol Hill , where he was questioned in excruciating detail about extramarital affairs – one with a suspected Chinese spy, another with a subordinate Nvidia employee – that only briefly cost him his job. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-05T10:00:24+00:00"
-    },
-    {
-      "id": "bcfbed0c4c229a7cefad",
-      "title": "Midlertidige botilbud skal løse problem med ulovlige ventelister",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/midlertidige-botilbud-skal-loese-problem-med-ulovlige-ventelister",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-05T09:31:03+00:00"
-    },
-    {
-      "id": "e4b76c62bde271b9e330",
-      "title": "Anthropic investor warns of 'human extinction' threat from AI",
-      "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
-      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-05T09:14:54+00:00"
-    },
-    {
-      "id": "f0a7745034d912d2b9ce",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T08:54:40+00:00"
-    },
-    {
-      "id": "e18967bdf505f0149f82",
-      "title": "Brand i kinesisk motorvejstunnel har kostet 26 mennesker livet",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/brand-i-kinesisk-motorvejstunnel-har-kostet-26-mennesker-livet",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-05T08:03:30+00:00"
-    },
-    {
-      "id": "397bd2d99a7e2e704e05",
-      "title": "Meet the face behind a viral AI chatbot",
-      "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
-      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-05T07:48:33+00:00"
     }
   ]
 }
