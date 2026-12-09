@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T07:55:30.290640+00:00",
+  "updated_at": "2026-12-09T09:59:42.733451+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -25,7 +25,7 @@
     },
     {
       "source": "The Guardian Technology",
-      "count": 31,
+      "count": 32,
       "status": "ok"
     },
     {
@@ -56,6 +56,114 @@
   ],
   "articles": [
     {
+      "id": "dbb67e0c2b1ee3e973ab",
+      "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+      "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T09:55:25+00:00"
+    },
+    {
+      "id": "f0cb32ffddcdc568e66e",
+      "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+      "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat The installation of the AfD’s Ulrich Siegmund as premier of Saxony-Anhalt marks the first time the far right has taken power in a German state since the second world war , in what Chancellor Friedrich Merz called a “profound turning point” for the country. We would like to hear from people living in Germany and other countries in Europe about your thoughts on this moment. What impact do you think it will have? Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T09:51:36+00:00"
+    },
+    {
+      "id": "df6ebe13072f3d78a443",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T09:49:37+00:00"
+    },
+    {
+      "id": "dd79db1d4a28682a132b",
+      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+      "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+      "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T09:31:05+00:00"
+    },
+    {
+      "id": "ad86f14b388c4c97907c",
+      "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
+      "summary": "Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest Get our daily political email , free app or daily news podcast Labor’s plans to wind back energy and accessibility regulations for Australia’s housing stock would benefit developer profit margins and leave renters worse off in extreme weather, campaigners have warned. The Albanese government is preparing to begin consultation on changes to the National Construction Code (NCC) as soon as next week, asking for feedback on proposals to streamline, standardise and simplify rules for new builds. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T09:25:32+00:00"
+    },
+    {
+      "id": "2f61ee353822d57da60f",
+      "title": "Mette Frederiksen besøger danske soldater i Letland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-besoeger-danske-soldater-i-letland",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T09:13:28+00:00"
+    },
+    {
+      "id": "fd589c05354417fc698b",
+      "title": "Iran-krigen presser regnskab hos rejsegigant",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/iran-krigen-presser-regnskab-hos-rejsegigant",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-09T09:05:25+00:00"
+    },
+    {
+      "id": "7462f04a9ff79f2cf3a0",
+      "title": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies",
+      "summary": "Despite being a main gas producer officials have warned of natural gas shortfalls in sanctions-hit Iran Government offices and public facilities were closed across Iran on Wednesday after authorities declared a public holiday to conserve fuel amid energy shortages exacerbated by the war with the United States and Israel. The measure, which has been taken in previous winters, comes as officials warned of natural gas shortfalls in sanctions-hit Iran, which has long suffered shortages despite being a main gas producer. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T08:59:19+00:00"
+    },
+    {
+      "id": "70878bfb6f55cb580bb3",
+      "title": "Politi efterlyser videoer efter skudepisode i Fredericia",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-videoer-efter-skudepisode-i-fredericia",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T08:30:28+00:00"
+    },
+    {
+      "id": "9908c2a5cd92bdde4ccb",
+      "title": "To personer sigtet for russisk spionage i Letland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/personer-sigtet-russisk-spionage-i-letland",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T08:28:05+00:00"
+    },
+    {
+      "id": "168b07007d8d5ae174a2",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T08:23:34+00:00"
+    },
+    {
+      "id": "b6f7d6d4d5f93ecb2040",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T07:55:55+00:00"
+    },
+    {
       "id": "cbb1be6e2288cd33ebef",
       "title": "Påvirket spøgelsesbilist idømt fængsel",
       "summary": "",
@@ -84,8 +192,8 @@
     },
     {
       "id": "9d37f6b23161d5247f65",
-      "title": "NAB customers locked out of online accounts as internet banking goes offline",
-      "summary": "Customers told internet banking unavailable on Wednesday night, while banking app appears to also not be working Get our breaking news email , free app or daily news podcast National Australia Bank (NAB) customers have reported being unable to access their accounts after an outage appeared to disrupt online banking services. Users first reported issues shortly after 4pm, according to the network outage monitoring website Downdetector. The number of reports peaked at 2,000 by the end of the hour. Continue reading...",
+      "title": "NAB internet banking partially restored after customers locked out of online accounts",
+      "summary": "Customers initially told internet banking unavailable on Wednesday night, while banking app appeared to also not be working Get our breaking news email , free app or daily news podcast National Australia Bank (NAB) online banking services appear to have been at least partially restored after an outage lasting more than four hours, leaving customers unable to access their accounts. Users first reported issues shortly after 4pm AEDT, according to the network outage monitoring website Downdetector. The number of reports rose to about 2,000 by the end of the hour. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
       "source": "The Guardian World",
       "category": "International politik",
@@ -110,15 +218,6 @@
       "published": "2026-12-09T06:37:56+00:00"
     },
     {
-      "id": "df6ebe13072f3d78a443",
-      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T06:36:58+00:00"
-    },
-    {
       "id": "feeadc18f1e1adf92c9d",
       "title": "Brændstoflagre fulde igen efter sidste uges store efterspørgsel",
       "summary": "",
@@ -130,7 +229,7 @@
     {
       "id": "5011fb85a6b8335a08f4",
       "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-      "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes Get our breaking news email , free app or daily news podcast Woolworths is unable to say when its online shopping services will return following two cyber-attacks in a week, as Tony Burke warned that attackers have access to tools that were previously “unheard of”. The supermarket chain on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
+      "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes Get our breaking news email , free app or daily news podcast Woolworths is unable to say when its online shopping services will return after two cyber-attacks in a week, as Tony Burke warned that attackers have access to tools that were previously “unheard of”. The supermarket chain on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday. Sign up for the Breaking News Australia email Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
       "source": "The Guardian World",
       "category": "International politik",
@@ -153,6 +252,24 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-09T06:04:41+00:00"
+    },
+    {
+      "id": "16bdf5e1fb9b378d9dc4",
+      "title": "Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself",
+      "summary": "The frequency of data breaches is increasing, with Woolworths, Australia Post and Monash IVF all hacked in quick succession Get our breaking news email , free app or daily news podcast Two major cyber-attacks in the past week have resulted in millions of Australians’ data being stolen. Supermarket Woolworths shut down its online shopping services on Tuesday after 14 million customer records were compromised in two cyber-attacks over a matter of days, while Australia Post says 5 million customers’ personal details have been affected in a separate incident this week. Australians may be forgiven for becoming frustrated by the frequency of data breaches. In July, hackers accessed the data of more than 900,000 current and former customers of energy retailer Origin Energy. In 2022, up to 10 million customers of Optus were affected in a data breach that was at the time the biggest in Australian history, and included sensitive personal information including passports and driver’s licence details. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T06:01:24+00:00"
+    },
+    {
+      "id": "9dc8b6aace935cc7b867",
+      "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+      "summary": "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040 Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040, newly unearthed analysis by Scotland’s national economic development agency indicates. The analysis of a previously unseen Scottish Enterprise impact evaluation from 2025 raises fresh questions about the direct local benefit from artificial intelligence infrastructure, as the Scottish government launched a 26-week consultation on its proposed definition of a green datacentre . Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T06:00:05+00:00"
     },
     {
       "id": "fa00fcf664da5a2e526b",
@@ -182,15 +299,6 @@
       "published": "2026-12-09T05:54:58+00:00"
     },
     {
-      "id": "168b07007d8d5ae174a2",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T05:46:52+00:00"
-    },
-    {
       "id": "857318a1d7817381ce3a",
       "title": "Australia’s top Google searches of 2026 laid bare: Fifa, the Epstein files, negative gearing and GTA VI",
       "summary": "Tech giant’s annual round-up paints a picture of a sports-mad nation with a thing for news – and rooftop restaurants with a view Get our breaking news email , free app or daily news podcast From international wars to Grand Theft Auto VI to niche browser games, Australians’ 2026 Google searches painted a picture of a country keen to “stay ahead of the curve”, according to the tech company. The company has released its annual Year in Search recap, revealing the most popular searches between 1 January and 23 November 2026. For Australians, sport dominated, making up half of the top 10 searches this year. Sign up for the Breaking News Australia email Continue reading...",
@@ -198,15 +306,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-09T05:37:43+00:00"
-    },
-    {
-      "id": "b6f7d6d4d5f93ecb2040",
-      "title": "Iran declares public shutdown over flu outbreak and gas shortages",
-      "summary": "Wednesday's shutdown comes ahead of a winter Iran says will be worse because of US attacks on its gas infrastructure.",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T05:21:32+00:00"
     },
     {
       "id": "e6da129e052f6816e557",
@@ -470,6 +569,15 @@
       "published": "2026-12-08T22:19:30+00:00"
     },
     {
+      "id": "72e7b3cb4a532606b3ea",
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
+      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T22:09:55+00:00"
+    },
+    {
       "id": "ef92bfbe97b94156bacc",
       "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
       "summary": "Grinding Gear Games is preparing the action RPG to finally leave early access later this week.",
@@ -477,6 +585,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-08T21:46:07+00:00"
+    },
+    {
+      "id": "27a300c7270482f457b8",
+      "title": "What AOC's Senate run could mean for her political future",
+      "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
+      "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T21:24:03+00:00"
     },
     {
       "id": "dd9cfb5911699e25eaa3",
@@ -756,6 +873,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-08T16:42:33+00:00"
+    },
+    {
+      "id": "b096552947a5dfaa5774",
+      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+      "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T16:34:44+00:00"
     },
     {
       "id": "d017b39c52ca5a91fe09",
@@ -1503,6 +1629,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T02:25:18+00:00"
+    },
+    {
+      "id": "24c743fc6882a79877ed",
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T02:05:35+00:00"
     },
     {
       "id": "0aede00891e83ba107a0",
@@ -2535,8 +2670,8 @@
       "title": "India wants to be a chip powerhouse. What's standing in its way?",
       "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
       "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
+      "source": "BBC World",
+      "category": "International politik",
       "published": "2026-12-07T00:28:13+00:00"
     },
     {
@@ -4419,141 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-04T19:00:00+00:00"
-    },
-    {
-      "id": "69d5da762c1430f9843b",
-      "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
-      "summary": "\"Allies hit by your Neural Whip are gently encouraged.\"",
-      "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T19:00:00+00:00"
-    },
-    {
-      "id": "cbf1dfb2cea05e89e325",
-      "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-      "summary": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supposed leaked phone call it claimed showed them plotting to seize Kaliningrad. Downing Street and the Élysée Palace published a joint statement saying they vehemently deny the existence of any such call. They described it as a “new low for the Kremlin and clearly a tactic to distract from our efforts to secure a just and lasting peace in Ukraine and Russia’s ongoing attacks on Ukrainian civilians”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T18:49:14+00:00"
-    },
-    {
-      "id": "323921e51bd25cbab2f4",
-      "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
-      "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and rechargeable fans ⁠after a container ship sank 3 miles (4.8km) off Cuba’s north coast. The Cuban government announced on Thursday last week that Halima, carrying 208 containers and 16 crew members from Egypt and Indonesia, had been wrecked in a storm west of Mariel, the country’s largest container port ⁠and a hub for ⁠cargo entering Cuba. Two crew members are known to have died and one is missing. The cause of the wreck is under investigation. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T18:38:47+00:00"
-    },
-    {
-      "id": "70e043270dd2b4587a26",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T18:34:47+00:00"
-    },
-    {
-      "id": "dccf6232dcdc58fa50bd",
-      "title": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
-      "summary": "Revealed at the Devolver Direct 2026 showcase, North Shore promises \"authentic\" skating mechanics and a world filled with beauty, wonder, and danger.",
-      "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T18:34:37+00:00"
-    },
-    {
-      "id": "4c37d55dc38cedf6a562",
-      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-04T18:28:02+00:00"
-    },
-    {
-      "id": "857d78fd387b4d7be601",
-      "title": "The European Space Agency is seeking its own human spaceflight program",
-      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T18:27:06+00:00"
-    },
-    {
-      "id": "cc7f860d4f430a89796e",
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T18:26:00+00:00"
-    },
-    {
-      "id": "eed61d06ca0882ed1737",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-04T18:19:52+00:00"
-    },
-    {
-      "id": "a95f4778ba005635a79c",
-      "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
-      "summary": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he read something that stopped him in his tracks. As he made his way from Heathrow to the first in a series of constituency events across the country, the AI minister read a report from the UK’s AI Safety Institute (AISI) that made it clear the technology was developing far more quickly than expected. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T18:12:21+00:00"
-    },
-    {
-      "id": "5870fd6e76ab13bfcb97",
-      "title": "Scientists discover fish from the 1800s still swimming in an American river",
-      "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-04T17:53:21+00:00"
-    },
-    {
-      "id": "82177ef5a4b731183645",
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T17:37:42+00:00"
-    },
-    {
-      "id": "7983912b8eb5ae9d6d1c",
-      "title": "Reform deputy calls for transparency after zoo award",
-      "summary": "He is calling for information on the grant approval process and a potential conflict of interest.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-04T17:37:23+00:00"
-    },
-    {
-      "id": "bfa6fdc03faaa1201035",
-      "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
-      "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been expelled from France after being detained overnight by authorities in Paris. The French interior minister, Laurent Nuñez, said Malm, who was due to speak at an academic conference on Friday, had been banned from entering the country because he was “likely to pose a threat to public order or … harm France’s interests”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T17:33:32+00:00"
-    },
-    {
-      "id": "4ef6f31e3d23cde56026",
-      "title": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
-      "summary": "Adjustable actuation on a mechanical keyboard...",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T17:29:48+00:00"
     }
   ]
 }
