@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:07:40.670727+00:00",
+  "updated_at": "2026-12-09T00:08:47.880988+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "977a6aca51c18642386b",
+      "title": "A resurgence for the soap that grows on trees",
+      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-09T00:00:08+00:00"
+    },
+    {
+      "id": "0bf48e965c5c51475bd6",
+      "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
+      "summary": "The suit says Huang and the Nvidia board breached their fiduciary duty by lying about his affair with a suspected Chinese intelligence asset, and then hiring him back without a proper investigation.",
+      "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-08T23:51:19+00:00"
+    },
+    {
+      "id": "ca0eafd2e08868a82ece",
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+      "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T23:27:28+00:00"
+    },
+    {
+      "id": "68361ac2a332c3372bd0",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T23:21:10+00:00"
+    },
+    {
+      "id": "3006b7137924af4ceb0d",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-08T23:10:52+00:00"
+    },
+    {
+      "id": "176f8f92eb0bc63c386f",
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "summary": "Microsoft hands migration control to IT administrators.",
+      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-08T23:09:00+00:00"
+    },
+    {
       "id": "6e3716602c5896139555",
       "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
       "summary": "\"I tap Tatooine and play High Ground on Biddy Blas.\"",
@@ -99,15 +153,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-08T21:46:07+00:00"
-    },
-    {
-      "id": "3006b7137924af4ceb0d",
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T21:42:10+00:00"
     },
     {
       "id": "dd9cfb5911699e25eaa3",
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-04T12:53:18+00:00"
-    },
-    {
-      "id": "829736efbbbddf21bf34",
-      "title": "Bonhams withdraws ancient Greek object from London auction after looting claims",
-      "summary": "Exclusive: Auction house originally refused to cancel sale of marble grave stele estimated at between £25,000 and £30,000 Bonhams has withdrawn an ancient Greek antiquity from a London auction amid claims that it may have been looted. The auction house had initially refused to cancel the sale of lot 54, a fourth-century BC marble grave stele , which had been estimated at between £25,000 and £30,000. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/04/bonhams-withdraws-ancient-greek-object-london-auction-looting-claims",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-04T12:48:12+00:00"
-    },
-    {
-      "id": "318a1a201e8854b91cc1",
-      "title": "Tre personer varetægtsfængslet efter fund af stoffer for flere millioner",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/tre-personer-varetaegtsfaengslet-efter-fund-af-stoffer-flere-millioner",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-04T12:43:07+00:00"
-    },
-    {
-      "id": "45661b8941e1b12706b6",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-04T12:41:08+00:00"
-    },
-    {
-      "id": "47080dc1184bd5b0f19b",
-      "title": "One of Thief's most beloved fan-expansions is all spruced up and ready to go for Nightdive's remaster",
-      "summary": "Don't mind if I do.",
-      "url": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T12:19:34+00:00"
-    },
-    {
-      "id": "faa39ce51bbbca90d4b7",
-      "title": "All Genshin Impact 7.3 livestream codes",
-      "summary": "Grab the latest Primogems from the special program.",
-      "url": "https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-04T12:08:02+00:00"
     }
   ]
 }
