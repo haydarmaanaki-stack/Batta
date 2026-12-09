@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:30:31.866661+00:00",
+  "updated_at": "2026-12-09T22:20:37.698042+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -25,7 +25,7 @@
     },
     {
       "source": "The Guardian Technology",
-      "count": 32,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,6 +56,114 @@
   ],
   "articles": [
     {
+      "id": "fc07fa52bbb44aad00ce",
+      "title": "Froholdt og Porto i stor comebacksejr mod Liverpool",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13010972#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T22:07:41+00:00"
+    },
+    {
+      "id": "5bcad1302d9746105f45",
+      "title": "Mbappé slår Messis rekord i vanvidshalvleg mod Arsenal",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13011017#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-09T22:03:23+00:00"
+    },
+    {
+      "id": "9357f264ee676f52c5c5",
+      "title": "Lucasfilm Games veteran Hal Barwood has died",
+      "summary": "After helping George Lucas launch his film career, Barwood made the move to Lucasfilm Games where he headed up Indiana Jones and the Fate of Atlantis.",
+      "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-09T21:52:13+00:00"
+    },
+    {
+      "id": "d9f63f834e6821935c58",
+      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T21:49:28+00:00"
+    },
+    {
+      "id": "f9e09f50a23d32d3ef36",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T21:41:34+00:00"
+    },
+    {
+      "id": "9828fffcb5442a46093a",
+      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+      "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.",
+      "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T21:29:30+00:00"
+    },
+    {
+      "id": "db5fbd816b9fb424f3b4",
+      "title": "Tony Burke warns of ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day",
+      "summary": "Cybersecurity minister says businesses need to provide ‘security over service’ as ‘pretty much everybody’ has had data compromised over past decade Get our breaking news email , free app or daily news podcast Tony Burke says Australia is in a new era of “constant” cyber-attacks that will demand businesses and citizens take steps to protect themselves, his latest warnings as Woolworths’ website and apps remain offline due to a major security breach. The federal cybersecurity minister spoke to RN Breakfast on Thursday, saying “pretty much everybody now has had some part of their data compromised in some way over the last decade”. Businesses like Woolworths, he said, had done the right thing by prioritising “security over service” and going offline. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T21:27:24+00:00"
+    },
+    {
+      "id": "602e2687e6bc14b6be18",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T21:15:28+00:00"
+    },
+    {
+      "id": "f431fed8952860d39d39",
+      "title": "Australian on trial for murder in Thailand says teen victim died during struggle and ‘fell’ into suitcase",
+      "summary": "Simon Peter Carman, 46, denied he murdered Tunchanok Donhomla at his trial on Wednesday Get our breaking news email , free app or daily news podcast An Australian man on trial for murder in Thailand says a teenager died as he tried to fight her off before he rolled her body into a suitcase and dumped it. Simon Peter Carman, 46, testified at his trial on Wednesday, denying he murdered Tunchanok Donhomla after picking her up from a coastal strip about 150km south-east of Bangkok in late June. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-09T21:04:15+00:00"
+    },
+    {
+      "id": "dba091e26113d8868c24",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T21:02:37+00:00"
+    },
+    {
+      "id": "8929f90f1c57e8480fee",
+      "title": "Google will spin up quantum computer at MIT in 2028",
+      "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T20:36:12+00:00"
+    },
+    {
+      "id": "c81c8168a868ea245f30",
+      "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
+      "summary": "The Archives of Trevosa makes it so fun seeing my own \"king???\" appear in a bunch of mysterious documents.",
+      "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-09T20:25:38+00:00"
+    },
+    {
       "id": "d8537fa3d5f5f898dfeb",
       "title": "Norges dronning Sonja må melde fra til Nobel-fest",
       "summary": "",
@@ -66,7 +174,7 @@
     },
     {
       "id": "67e604f6a0536142b801",
-      "title": "SCOTUS adopts broad definition of \"consumer,\" making it easier to sue video firms",
+      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
       "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
       "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
       "source": "Ars Technica",
@@ -173,15 +281,6 @@
       "published": "2026-12-09T19:00:14+00:00"
     },
     {
-      "id": "f9e09f50a23d32d3ef36",
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T18:53:01+00:00"
-    },
-    {
       "id": "667a1a84cbaad48c41c0",
       "title": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died",
       "summary": "\"Bliss\" is believed by some to be the most-viewed photograph of all time.",
@@ -215,7 +314,7 @@
       "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-09T18:14:41+00:00"
+      "published": "2026-12-09T18:14:40+00:00"
     },
     {
       "id": "d8f0ed00430fd8ce7f0c",
@@ -490,7 +589,7 @@
     {
       "id": "20faf29c42760945335f",
       "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
-      "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My Brilliant Career has picked up 16 nominations at the 2027 Australian Academy of Cinema and Television Arts (Aacta) awards, scoring the most nods across all the television categories this year. Mountaineering biopic Tenzing , directed by Australian Jennifer Peedom, and horror flick Leviticus , have dominated the film categories with 16 and 14 nominations each respectively. Continue reading...",
+      "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My Brilliant Career has picked up 16 nominations at the 2027 Australian Academy of Cinema and Television Arts (Aacta) awards, scoring the most nods across all the television categories this year. Mountaineering biopic Tenzing , directed by Australian Jennifer Peedom, and horror flick Leviticus have dominated the film categories with 16 and 14 nominations each respectively. Continue reading...",
       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
       "source": "The Guardian World",
       "category": "International politik",
@@ -499,7 +598,7 @@
     {
       "id": "dee801f4a980d894af79",
       "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
-      "summary": "Communications minister Anika Wells says ban having ‘real impact’, but for some teenagers the change has barely registered Addison Grant hasn’t thought about Australia’s under-16s social media ban in the past few months. “These days I don’t really think about it that much because it hasn’t really affected me,” the 14-year-old from Perth said. Continue reading...",
+      "summary": "Communications minister Anika Wells says ban is having ‘real impact’, but for some teenagers the change has barely registered Addison Grant hasn’t thought about Australia’s under-16s social media ban in the past few months. “These days I don’t really think about it that much because it hasn’t really affected me,” the 14-year-old from Perth said. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -507,8 +606,8 @@
     },
     {
       "id": "5b8fed2d71ed02e048a3",
-      "title": "‘I can’t believe you fell for that’: how to protect a vulnerable loved one from scams",
-      "summary": "Scammers are everywhere and targeting everyone, experts say – and thinking ‘it won’t happen to me’ is a major risk factor “Mum, I can’t believe you fell for that!” I had nearly transferred more than $1,000 to an unknown bank account thinking it was for my daughter. It all started with a text message that had me at “Hey mum”. Fortunately, I snapped out of my trance after security questions from the bank prompted me to call her on the phone that was supposedly out of action. Most of us can be caught out by scams, according to Catriona Lowe , a deputy chair of the Australian Competition and Consumer Commission, which runs Scamwatch . “In addition to being very, very expert users of technology, scammers are excellent users of psychology, so they know how to push people’s buttons.” Continue reading...",
+      "title": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
+      "summary": "Scammers are everywhere and targeting everyone, experts say – and thinking ‘it won’t happen to me’ is a major risk factor “Mum, I can’t believe you fell for that!” I had nearly transferred more than $1,000 to an unknown bank account thinking it was for my daughter. It all started with a text message that had me at “Hey mum”. Fortunately, I snapped out of my trance after security questions from the bank prompted me to call her on the phone that was supposedly out of action. Most of us can be caught out by scams, according to Catriona Lowe , a deputy chair of the Australian Competition and Consumer Commission, which runs Scamwatch . “In addition to being very, very expert users of technology, scammers are excellent users of psychology, so they know how to push people’s buttons.” Have you been impacted by the Woolworths outage? Contact nick.visser@theguardian.com Continue reading...",
       "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4455,105 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-05T16:59:38+00:00"
-    },
-    {
-      "id": "ab32c7124ee061a4cf6d",
-      "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
-      "summary": "Police investigation has begun, officials say, into death of child who was Turkish national A girl has died after an incident on a small boat crossing the Channel. Kent police confirmed on Saturday the child was 11 years old and a Turkish national. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-05T16:49:57+00:00"
-    },
-    {
-      "id": "4c6ddfd85efd5631365d",
-      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
-      "summary": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the treasure the lock once protected and the meaning behind its code.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-05T16:49:51+00:00"
-    },
-    {
-      "id": "9a8136735f1db1e2d250",
-      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-      "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% and is subject to UN inspection. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-05T16:23:16+00:00"
-    },
-    {
-      "id": "77f2244bedc1a176eae1",
-      "title": "The great RPG debate: Should we give crafting in RPGs the boot?",
-      "summary": "Or is crafting a +1 longsword a critical part of the adventure?",
-      "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-05T16:00:00+00:00"
-    },
-    {
-      "id": "db818bfad322944c8ae4",
-      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
-      "summary": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo Russian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia’s main square, injuring five including two young children. Video footage of the attack showed a group posing for pictures with Ukrainian flags in front of the 20-metre tall tree as the drone struck and then exploded, in the latest Russian strike on a civilian target. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-05T15:56:01+00:00"
-    },
-    {
-      "id": "74e4fe924f25e935a115",
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T15:55:50+00:00"
-    },
-    {
-      "id": "3f5315014a036e7091c5",
-      "title": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
-      "summary": "Offline modes will still be playable for those who own nWay's fighter.",
-      "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-05T15:36:54+00:00"
-    },
-    {
-      "id": "afb66010a69b4d663bad",
-      "title": "Tysker mistænkes for langvarig kidnapning af barn",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/tysker-mistaenkes-langvarig-kidnapning-af-barn",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-05T15:35:30+00:00"
-    },
-    {
-      "id": "088e084722239356e71d",
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming together to pressure the government to act on AI. Rather than darts or raffles, pubs and community centres are hosting heated debates on job-stealing chatbots and the loud hum of datacentres. While sharing different politics, jobs and economic backgrounds, concerned Britons are joining forces against the unregulated technology. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-05T15:20:27+00:00"
-    },
-    {
-      "id": "11e87ac1b360f3d479eb",
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T15:11:37+00:00"
-    },
-    {
-      "id": "d292bc4cea68fe74e617",
-      "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
-      "summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said. For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and 677 bone fragments, were thought to be lost. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-05T14:07:48+00:00"
     }
   ]
 }
