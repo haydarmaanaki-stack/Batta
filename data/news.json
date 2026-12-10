@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:12:20.391811+00:00",
+  "updated_at": "2026-12-10T11:53:00.371714+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,177 @@
   ],
   "articles": [
     {
+      "id": "028811dd6a3d04156a07",
+      "title": "Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices",
+      "summary": "Or else someone out there can do an excellent Raphael Sbarge impression.",
+      "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T11:42:33+00:00"
+    },
+    {
+      "id": "cecdaf55666ec3fc56de",
+      "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+      "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&amp;A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one of Russia’s ​best-known ‌investigative ​outlets. “Before you threaten us, … you should compare the potentials. Otherwise it looks like layman conversation who are dragging their countries and nations into a destructive war without any reason a foundation for that, because we’re not going to attack Europe. Everyone should think about that.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T11:39:32+00:00"
+    },
+    {
+      "id": "5e2950b1b8aaf4eeb66e",
+      "title": "WoW: Forever players are being very normal about these pants, which are less useful if you're a morning person",
+      "summary": "A night and day difference.",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-players-are-being-very-normal-about-these-pants-which-are-less-useful-if-youre-a-morning-person/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T11:36:43+00:00"
+    },
+    {
+      "id": "3f08ea56340f00da630a",
+      "title": "Gina Rinehart claims victory after eldest children drop claim for mine royalties",
+      "summary": "Court moves to drop a claim by John Hancock and Bianca Rinehart on Hope Downs, ending a long-running battle with Australia’s richest woman Get our breaking news email , free app or daily news podcast A court has moved to drop a claim by Gina Rinehart’s children to part of her iron ore royalties in a significant legal win for Australia’s richest person in a long-running family feud. John Hancock and Bianca Rinehart, the billionaire’s estranged eldest children, had made an appeal for rights to the mammoth Hope Downs iron ore project. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/10/gina-rinehart-claims-victory-after-eldest-children-drop-claim-for-mine-royalties",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T11:34:51+00:00"
+    },
+    {
+      "id": "37917bb1d3292ede8c2a",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T11:32:50+00:00"
+    },
+    {
+      "id": "d44ff697ad79f2f693c3",
+      "title": "Chalmers says Myefo will be ‘most responsible’ ever as Labor looks to reset political narrative",
+      "summary": "Treasurer’s mid-year economic and fiscal outlook will contain more than $13bn of government savings in effort to fight inflation Get our breaking news email , free app or daily news podcast Jim Chalmers has boasted he will deliver “the most responsible mid-year budget update ever”, as he prepares to unveil net savings worth more than $13bn as part of a series of decisions to improve the budget bottom line in every financial year out to 2030. With federal Labor riding low in the polls and after a historic defeat at the state level in Victoria, the mid-year economic and fiscal outlook will be the Albanese government’s best and last chance to reset the political narrative heading into the summer holidays. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/chalmers-says-myefo-will-be-most-responsible-ever-as-labor-looks-to-reset-political-narrative",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T11:30:26+00:00"
+    },
+    {
+      "id": "6faae286879387dd007a",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T11:25:53+00:00"
+    },
+    {
+      "id": "00aaa0d46c53d82c7680",
+      "title": "2027 already predicted to be world's hottest on record, Met Office warns",
+      "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-10T11:22:42+00:00"
+    },
+    {
+      "id": "018934fe10bb2003f40a",
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T11:20:41+00:00"
+    },
+    {
+      "id": "14b7715b6ea730d96296",
+      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+      "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T11:18:16+00:00"
+    },
+    {
+      "id": "705de36348efa66947ff",
+      "title": "Tax rebates to help councils clear up illegal waste sites",
+      "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
+      "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-10T11:10:54+00:00"
+    },
+    {
+      "id": "d6f1a122bc91900408d2",
+      "title": "Bad cold, flu, Covid or mystery virus? Why are so many Britons getting sick?",
+      "summary": "Record England hospital flu cases and high rates of different respiratory viruses circulating at same time are creating winter health storm UK politics live – latest updates Headaches, fever, blocked ears, a cough that won’t clear up and lots of mucus – everyone seems to be ill. Are we in the grips of a mystery virus or is this just a particularly nasty winter bug season? Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/10/bad-cold-flu-covid-or-mystery-virus-why-are-so-many-britons-getting-sick",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T11:07:07+00:00"
+    },
+    {
+      "id": "99f449add434cd86bdce",
+      "title": "Politiet advarer mod farligt hærværk på stilladser",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/politiet-advarer-mod-farligt-haervaerk-paa-stilladser",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-10T11:04:24+00:00"
+    },
+    {
+      "id": "bd07a4e72ff44e9d4947",
+      "title": "Labour party confirms its systems were hit by ‘cyber incident’",
+      "summary": "Incident comes as UK’s National Cyber Security Centre warns organisations to take action over ‘critical vulnerability’ in a Microsoft service The Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools. A spokesperson for the party confirmed on Wednesday that it was investigating a “cyber incident affecting some of our systems and have taken steps to contain it”. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T11:01:11+00:00"
+    },
+    {
+      "id": "343d391f454c9fed740d",
+      "title": "Chileans turn on far-right president who took power after election landslide",
+      "summary": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency. Chileans across the political spectrum appear to be turning against their most rightwing president since Augusto Pinochet’s brutal dictatorship. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T11:00:26+00:00"
+    },
+    {
+      "id": "e4579d18771bc31a32c3",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T10:55:51+00:00"
+    },
+    {
+      "id": "01b645e860bab07636dd",
+      "title": "Nye uddannelser på vej: Snart kan man læse cybersikkerhed i Esbjerg",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/nye-uddannelser-paa-vej-snart-kan-man-laese-cybersikkerhed-i-esbjerg",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-10T10:28:10+00:00"
+    },
+    {
+      "id": "943706d8d23cc0fcdbb8",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T10:27:49+00:00"
+    },
+    {
+      "id": "87316a6794ea4314a52f",
+      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T10:18:59+00:00"
+    },
+    {
       "id": "29b07a9029c8bee24378",
       "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
       "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
@@ -65,6 +236,15 @@
       "published": "2026-12-10T10:10:25+00:00"
     },
     {
+      "id": "ece669f8ab159ea1b648",
+      "title": "Jensen Huang to testify before the House intelligence committee",
+      "summary": "This will be the CEO’s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China Nvidia CEO Jensen Huang will appear before a classified hearing in Washington DC on Thursday amid intense scrutiny after becoming embroiled in what US intelligence believes to be an international espionage scandal. Huang will take questions before a closed-door session of the intelligence committee in the US House of Representatives as lawmakers attempt to glean information on Nvidia’s security protocols and how the company protects its technology from foreign espionage. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T10:00:24+00:00"
+    },
+    {
       "id": "8759f958d07b9f3608c0",
       "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
       "summary": "It uses 'Frame Warp', which sounds sci-fi enough for me.",
@@ -72,15 +252,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-10T10:00:00+00:00"
-    },
-    {
-      "id": "cecdaf55666ec3fc56de",
-      "title": "Vladimir Putin holds annual televised news conference – Europe live",
-      "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&amp;A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one of Russia’s ​best-known ‌investigative ​outlets. “Before you threaten us, … you should compare the potentials. Otherwise it looks like layman conversation who are dragging their countries and nations into a destructive war without any reason a foundation for that, because we’re not going to attack Europe. Everyone should think about that.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T09:57:58+00:00"
     },
     {
       "id": "4e0a54ff9c68eb048016",
@@ -105,8 +276,8 @@
       "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
       "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Get our breaking news email , free app or daily news podcast At least 15 Australian companies and one government department have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the federal government urging people to protect themselves in a new era of “constant” breaches. Late on Thursday, hardware chain Bunnings became the latest victim, with parent company Wesfarmers telling the Australian Stock Exchange 70,000 customer and supplier records had been accessed in a cybersecurity incident. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-10T09:28:31+00:00"
     },
     {
@@ -210,7 +381,7 @@
     },
     {
       "id": "30168ee06bd832857d5e",
-      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
       "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
       "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -396,15 +567,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T01:27:58+00:00"
-    },
-    {
-      "id": "bd07a4e72ff44e9d4947",
-      "title": "Labour investigating after ‘cyber incident’ hits party systems",
-      "summary": "Spokesperson says some member systems and campaigning tools taken offline while party finds out if personal information affected The Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools. A spokesperson for the party confirmed on Wednesday that it was investigating a “cyber incident affecting some of our systems and have taken steps to contain it”. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T01:10:36+00:00"
     },
     {
       "id": "799f9725d9e14258400a",
@@ -2241,6 +2403,15 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-08T15:39:33+00:00"
+    },
+    {
+      "id": "81188129f61d2aa26547",
+      "title": "Wales drops green power target as part of new energy strategy",
+      "summary": "The Welsh government says that by 2040 it wants to have \"substantially expanded renewable energy generation\".",
+      "url": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-08T15:38:14+00:00"
     },
     {
       "id": "53d4024b4391aef3c678",
@@ -4383,177 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-06T13:22:16+00:00"
-    },
-    {
-      "id": "05dfc9c5994350dfdc29",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
-      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T13:04:25+00:00"
-    },
-    {
-      "id": "fa74c9aaec645d286a87",
-      "title": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
-      "summary": "\"Everything you see, touch and play was made by talented human hands.\"",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-06T13:03:57+00:00"
-    },
-    {
-      "id": "9e64cf841a7378976483",
-      "title": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
-      "summary": "People who remarry after divorcing abroad could face prosecution in India if their divorce is not recognised under Indian law Arjun* has been married to his second wife for longer than he even knew his first wife. But he is now worried that could be prosecuted for bigamy – and could face a long prison term if he returns to India. The cause of Arjun’s concern is a recent ruling by India’s supreme court that could leave Indians who divorce and remarry abroad facing prosecution for bigamy and criminal conspiracy, and possible prison sentences of up to seven years. Continue reading...",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T13:00:57+00:00"
-    },
-    {
-      "id": "a91a173e5daa5cd698cb",
-      "title": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
-      "summary": "Exclusive: Campaigners claim local council erred by failing to carry out environmental impact assessment Plans for a major datacentre near the M1 in Bedfordshire are facing a legal challenge from campaigners who claim it could blow a large hole in Britain’s carbon dioxide budget. Consent for the Houghton Regis datacentre was granted in October and the facility is expected to be used by Amazon, one of the world’s largest providers of computing power, data storage and cloud services. But anti-datacentre campaigners are seeking a judicial review of the decision, claiming the local council failed to assess the project’s greenhouse gas emissions. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-06T13:00:55+00:00"
-    },
-    {
-      "id": "ac084a8ecbdc96f84c6c",
-      "title": "Fund af 1,3 kilo amfetamin fører til varetægtsfængsling",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/fund-af-1-3-kilo-amfetamin-foerer-til-varetaegtsfaengsling",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-06T12:47:25+00:00"
-    },
-    {
-      "id": "816ac2542683da9b7b36",
-      "title": "One in five cancers may share the same hidden weakness",
-      "summary": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth. Removing the protein reversed these harmful effects in animal models. The discovery could open the door to new treatments for multiple types of cancer.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-06T12:31:54+00:00"
-    },
-    {
-      "id": "a3442e871461726fdd00",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T12:17:02+00:00"
-    },
-    {
-      "id": "5211b32952c28a8174f8",
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-06T12:15:42+00:00"
-    },
-    {
-      "id": "a77bafeba14f6b47ce63",
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T12:09:52+00:00"
-    },
-    {
-      "id": "e41ff235994ec06f8efa",
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "summary": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet.",
-      "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T12:09:25+00:00"
-    },
-    {
-      "id": "531fad452c9b3086430e",
-      "title": "3,2 milliarder i kontanter vurderes som værdiløse",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/3-2-milliarder-i-kontanter-vurderes-som-vaerdiloese",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-06T11:40:32+00:00"
-    },
-    {
-      "id": "48e1c8e39b30d40fc267",
-      "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
-      "summary": "\"You can actually call yourself on the phone. It’s very weird.\"",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-06T11:39:09+00:00"
-    },
-    {
-      "id": "6437d5e7aca8f3384da9",
-      "title": "Mand truet med kniv i pirattaxa efter julefrokost",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mand-truet-med-kniv-i-pirattaxa-efter-julefrokost",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-06T10:56:54+00:00"
-    },
-    {
-      "id": "01e7f5ae70206ba27de9",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T10:51:18+00:00"
-    },
-    {
-      "id": "49bafcd74f2a11b823e4",
-      "title": "UK business secretary rejects calls for new law to regulate AI",
-      "summary": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing. Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British access to cutting-edge technology being developed abroad at risk. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-06T10:28:41+00:00"
-    },
-    {
-      "id": "f9b95ca91ed5c70dfc5d",
-      "title": "København ser ud til at blive en gågade rigere",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/koebenhavn-ser-ud-til-blive-en-gaagade-rigere",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-06T10:19:45+00:00"
-    },
-    {
-      "id": "854ff28b59ce9c279318",
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-06T10:17:43+00:00"
-    },
-    {
-      "id": "32feb1bea37d4e7410c6",
-      "title": "JTX Sprint-9 Pro review: a powerful, easy-to-use treadmill – with punishing programmes",
-      "summary": "What this running machine lacks in entertainment and touchscreens, it makes up for in power • The best treadmills for your home JTX has long offered reasonably priced home fitness equipment that combines features from its commercial kit with designs better suited to home gyms and living rooms. The Sprint-9 Pro sits at the very top of the company’s domestic treadmill range. It shares many of the features of its Club-Pro commercial treadmill , but reduces some of the bulk with a narrower belt and lighter frame, which also help keep costs down. The DC motor offers the same 4-horsepower (hp) max output as the Club-Pro’s AC unit, but is quieter and lighter – although not designed to handle continuous 10-16-hour daily operation like a commercial model. Continue reading...",
-      "url": "https://www.theguardian.com/thefilter/2026/dec/06/jtx-sprint-9-pro-treadmill-review",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-06T10:00:52+00:00"
-    },
-    {
-      "id": "856d54ac13081c20a3f7",
-      "title": "Five celestial events to look out for this winter",
-      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
-      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-06T09:49:06+00:00"
     }
   ]
 }
