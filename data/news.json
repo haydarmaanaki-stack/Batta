@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:53:00.371714+00:00",
+  "updated_at": "2026-12-10T13:56:30.199301+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,168 @@
   ],
   "articles": [
     {
+      "id": "cecdaf55666ec3fc56de",
+      "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+      "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&amp;A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one of Russia’s ​best-known ‌investigative ​outlets. “Before you threaten us, … you should compare the potentials. Otherwise it looks like layman conversation who are dragging their countries and nations into a destructive war without any reason a foundation for that, because we’re not going to attack Europe. Everyone should think about that.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T13:37:00+00:00"
+    },
+    {
+      "id": "52d81c49b0913cf24f70",
+      "title": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+      "summary": "The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately What lies behind Gadi Eisenkot’s rise from military chief to potential political heavyweight? As our senior international correspondent Peter Beaumont reports in his profile of Eisenkot , he is “unpolished where Netanyahu is slick”. To Israelis he is both menschy (decent) and schlumpy (unkempt), his crumpled appearance contrasting with Netanyahu’s hair rinse, makeup and obsessive need to control his media depiction. In the Israeli commentator Anshel Pfeffer’s framing, he is the anti-Bibi among a roster of wanna-Bibis. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T13:31:44+00:00"
+    },
+    {
+      "id": "deb2db0c6c74a348644f",
+      "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+      "summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher estimated health risks than a comparable conventional car under specific driving conditions.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T13:30:51+00:00"
+    },
+    {
+      "id": "aa3adc68ffce41f04c6e",
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T13:26:22+00:00"
+    },
+    {
+      "id": "019dcdebbbacef217a58",
+      "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
+      "summary": "Scientists have discovered a surprising way to kill cancer cells by forcing them to break down more sugar while blocking their ability to use fat for energy. The experimental drug showed remarkable potential against multiple types of cancer cells and aggressive melanoma in mice while largely sparing healthy cells.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T13:07:21+00:00"
+    },
+    {
+      "id": "0ebf59bf5a5770be7a3b",
+      "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
+      "summary": "I'll drink to that.",
+      "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T13:00:25+00:00"
+    },
+    {
+      "id": "ccf8c844d370046a4db1",
+      "title": "Astronomers discover the first known “disappearing planet”",
+      "summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T12:52:44+00:00"
+    },
+    {
+      "id": "c30ea1448ae683a43588",
+      "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
+      "summary": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest dietary shifts toward whole foods may help support healthier emotional and behavioral development.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T12:43:24+00:00"
+    },
+    {
+      "id": "50ef0b53d845c8ca0b03",
+      "title": "Intel VP seems to confirm upcoming Nova Lake's compute tiles will use the latest 18A-P process – not long to wait now, folks",
+      "summary": "The process is said to allow for 9% better performance for the same power.",
+      "url": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T12:40:05+00:00"
+    },
+    {
+      "id": "a653c1ba93308a649a0a",
+      "title": "The secret to better brain stimulation may be all in the timing",
+      "summary": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation. Timing stimulation to specific brain activity patterns could make treatments significantly more consistent and precise.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T12:34:34+00:00"
+    },
+    {
+      "id": "5c4183ef45909adb8950",
+      "title": "‘He radiated power, knowledge, and cool’: the final work of a legendary video game artist",
+      "summary": "The late Viktor Antonov was the artist behind the extraordinary video game cities of Dishonored and Half-Life 2. On the release of his final game Guns of Eschaton, an apocalyptic Western, collaborators and friends pay tribute to a groundbreaking worldbuilder You emerge blinking from dingy, carcass-filled confines into hot desert sun. A classic wild west town stretches out in front of you, an enclave of higgledy-piggledy white buildings around which a strange creature has wrapped itself: a supersized sandworm. At first glance, the beast’s shiny, charcoal-coloured body appears less organic than industrial, like sci-fi tubing. And at the end of its miles-long body sits a gigantic, glowering Dalí-esque eye, watching your every move. This scene, part of the opening moments of Guns of Eschaton, is the creation of famed video game artist Viktor Antonov. If you don’t know his name then perhaps you are familiar with his worlds: City 17 in 2004’s Half-Life 2, and Dunwall of 2012’s Dishonored. Each is lauded for its striking sense of spatial verisimilitude: their architecture is as convincing as a lived-in space, while suggesting an expanse of imagined history. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/10/he-radiated-power-knowledge-and-cool-the-final-work-of-a-legendary-video-game-artist",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T12:20:27+00:00"
+    },
+    {
+      "id": "2cadc5fabd59c64d8b8e",
+      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+      "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring perspective on our modern obsession with perfect sleep.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T12:14:59+00:00"
+    },
+    {
+      "id": "a4a561e37f9fe94f3ea2",
+      "title": "Nvidia reveals it has cut CEO Jensen Huang's salary to $1 and warns of potential risk of export fines in its SEC filings",
+      "summary": "The Nvidia chief has also forfeited equity awards worth $189 million.",
+      "url": "https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T12:14:28+00:00"
+    },
+    {
+      "id": "26abb10f7a444c483c35",
+      "title": "Nigeria demands justice after citizen is shot dead by South African police",
+      "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T12:14:04+00:00"
+    },
+    {
+      "id": "c2561feedc71078bbdc7",
+      "title": "Second terminal to reopen at Holyhead Port in the new year",
+      "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
+      "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-10T12:09:06+00:00"
+    },
+    {
+      "id": "2e18daf440123a75e1d6",
+      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial life.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T12:01:33+00:00"
+    },
+    {
+      "id": "367ab0ba484bc858284f",
+      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+      "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages. But it says their paramilitary enemies – the Rapid Support Forces – are even more guilty. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T12:00:27+00:00"
+    },
+    {
+      "id": "329c0f9852a1a2d92214",
+      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? UK politics live – latest updates All Eritreans have been banned from visiting the UK in an unprecedented move by a UK government, prompting concern from a refugee organisation. The Home Office said it was the first time visas had been suspended for an entire country and follows the Eritrean government’s refusal to take back criminals and those whose applications for refuge have been dismissed. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T11:52:03+00:00"
+    },
+    {
       "id": "028811dd6a3d04156a07",
       "title": "Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices",
       "summary": "Or else someone out there can do an excellent Raphael Sbarge impression.",
@@ -65,15 +227,6 @@
       "published": "2026-12-10T11:42:33+00:00"
     },
     {
-      "id": "cecdaf55666ec3fc56de",
-      "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
-      "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&amp;A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one of Russia’s ​best-known ‌investigative ​outlets. “Before you threaten us, … you should compare the potentials. Otherwise it looks like layman conversation who are dragging their countries and nations into a destructive war without any reason a foundation for that, because we’re not going to attack Europe. Everyone should think about that.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T11:39:32+00:00"
-    },
-    {
       "id": "5e2950b1b8aaf4eeb66e",
       "title": "WoW: Forever players are being very normal about these pants, which are less useful if you're a morning person",
       "summary": "A night and day difference.",
@@ -81,6 +234,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-10T11:36:43+00:00"
+    },
+    {
+      "id": "a79747e79af8e1008b93",
+      "title": "A popular superfood could help fight vitamin B12 deficiency",
+      "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T11:35:19+00:00"
     },
     {
       "id": "3f08ea56340f00da630a",
@@ -120,7 +282,7 @@
     },
     {
       "id": "00aaa0d46c53d82c7680",
-      "title": "2027 already predicted to be world's hottest on record, Met Office warns",
+      "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
       "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
       "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -317,15 +479,6 @@
       "published": "2026-12-10T07:58:30+00:00"
     },
     {
-      "id": "26abb10f7a444c483c35",
-      "title": "Nigeria demands justice after citizen is shot dead by South African police",
-      "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
-      "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T07:52:24+00:00"
-    },
-    {
       "id": "61f8fca857426e7a0910",
       "title": "EU indgår aftale om ny digital euro",
       "summary": "",
@@ -479,6 +632,24 @@
       "published": "2026-12-10T04:52:41+00:00"
     },
     {
+      "id": "6aa18185a8cd8d90b9ee",
+      "title": "The next big weight-loss drug is already raising unexpected safety questions",
+      "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern of reported symptoms that differs from findings in clinical trials.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T04:49:17+00:00"
+    },
+    {
+      "id": "63d3859f9e8c56da7183",
+      "title": "Tiny magnets implanted in muscles could make prosthetic hands feel real",
+      "summary": "Scientists have uncovered a surprising way the brain processes movement, revealing that it interprets muscle sensations as coordinated patterns rather than isolated signals. The discovery could help create prosthetic limbs that feel and move more naturally.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T04:01:19+00:00"
+    },
+    {
       "id": "b793a221c38bd3ffc3da",
       "title": "Midwives attending homebirths win fight over insurance after government backdown",
       "summary": "Mark Butler has scrapped insurance plans that would have meant only about 5% of registered midwives could attend homebirths Get our breaking news email , free app or daily news podcast All private midwives attending homebirths will be covered by government insurance after a backdown by the health minister. On Thursday, Mark Butler announced the federal government would extend professional indemnity insurance for midwives, scrapping controversial plans that would have from 2027 limited insurance for homebirths to midwives who met higher professional standards. Continue reading...",
@@ -486,6 +657,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T03:23:32+00:00"
+    },
+    {
+      "id": "3af353b1369ca239f7ad",
+      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+      "summary": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T03:10:07+00:00"
     },
     {
       "id": "9c48e4c91b4fcdf00b51",
@@ -504,6 +684,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-10T03:00:00+00:00"
+    },
+    {
+      "id": "a7bc57b0c15210482f17",
+      "title": "Scientists discover a hidden switch that could shut down arthritis pain",
+      "summary": "Scientists have discovered that a protein responsible for sensing harmless warmth also acts as a powerful switch for chronic pain. Blocking this protein with a single injection completely reversed arthritis pain in mice for two days, revealing a promising new avenue for pain relief without suppressing the immune system.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060255.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T02:39:21+00:00"
     },
     {
       "id": "bc99c10728e0bec6ebf4",
@@ -526,7 +715,7 @@
     {
       "id": "25770a92abe6820f7462",
       "title": "AI attacks targeted at least 17 US states’ unemployment systems",
-      "summary": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported Wednesday. An official in an affected state who was not authorized to speak publicly about the situation told the AP the US Department of Labor was told in a meeting with states on Wednesday about the attacks, which began Friday. Continue reading...",
+      "summary": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported on Wednesday. An official in an affected state who was not authorized to speak publicly about the situation told the AP the US Department of Labor was told in a meeting with states on Wednesday about the attacks, which began on Friday. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -567,6 +756,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T01:27:58+00:00"
+    },
+    {
+      "id": "54074009d07fd1ccd760",
+      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+      "summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented in clinical trials and official safety documents. Fatigue was also surprisingly common, ranking as the second most frequently reported complaint.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-10T01:15:44+00:00"
     },
     {
       "id": "799f9725d9e14258400a",
@@ -687,7 +885,7 @@
     },
     {
       "id": "8daffbfec861922eaf2d",
-      "title": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
+      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
       "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
       "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4356,204 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-06T18:04:33+00:00"
-    },
-    {
-      "id": "d9d7ff00c41bd3a34bb3",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T18:02:44+00:00"
-    },
-    {
-      "id": "a35d2eecd4bbf9365135",
-      "title": "What's your go-to cosy gaming soundtrack for the winter months?",
-      "summary": "The cold demands nostalgic videogame music.",
-      "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-06T18:00:00+00:00"
-    },
-    {
-      "id": "06f38186000dc5ea4d68",
-      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
-      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-06T17:29:12+00:00"
-    },
-    {
-      "id": "8c133c31756384a8342f",
-      "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
-      "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements, although a direct causal link remains unproven.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-06T17:27:17+00:00"
-    },
-    {
-      "id": "e62fb43ae96eaa5437b9",
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
-      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T17:18:09+00:00"
-    },
-    {
-      "id": "49da557deb91c6cbf541",
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T17:18:08+00:00"
-    },
-    {
-      "id": "3381c8e94770755d14a3",
-      "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
-      "summary": "\"It just had this weird thing of: you get an experience every time you play a game, a story every time you play a game.\"",
-      "url": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "id": "65adb5a8ff3a5d2e0aa0",
-      "title": "Brøndby redder et point i vital kamp om top-seks",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12992121#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-06T16:57:58+00:00"
-    },
-    {
-      "id": "8506ae9e444a904e1960",
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T16:45:42+00:00"
-    },
-    {
-      "id": "f306904b7522873a4b7c",
-      "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
-      "summary": "If early access means well-designed updates like this, I'm all for it.",
-      "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-06T16:00:00+00:00"
-    },
-    {
-      "id": "e109362d61bac8ce5199",
-      "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
-      "summary": "There is anxiety that US divisions may reassure Tehran’s hardliners as blockade makes oil exports impossible Gulf mediators have urged US Democrats not to oppose the Iran war in a way that allows Tehran to believe internal political divisions in Washington are lifting the pressure to reach a diplomatic settlement. The US Democrats have threatened to defund the war in the incoming Congress, including by refusing to provide finances to maintain the naval blockade of Iran’s oil exports in the strait of Hormuz. The blockade is making it impossible for Tehran to export its oil, putting intense pressure on the country’s economy, and some of the Gulf mediators are anxious that internal US divisions will reassure hardliners. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T15:40:50+00:00"
-    },
-    {
-      "id": "5b4ad35c45830230381c",
-      "title": "The 47 best gift ideas for tweens and teens in 2026 – picked by actual tweens and teens in the US",
-      "summary": "Uggs are still in, and you can’t go wrong with Olivia Rodrigo Legos, Lululemon, Roblox or a Lola blanket The best gifts under $50 and best gifts under $10 How do I find the perfect holiday gift? We’re here to help – ask us Get inspired by our full array of guides , including a gift guide for the person who has everything and a guide to cozy gifts . Holiday shopping for a tween or teen forces us to confront a harsh reality: we aren’t cool any more. Our 2026 ultimate holiday gift guide Gift ideas our readers love Gifts under $50 Gifts under $10 Best low-tech gifts Gifts you can personalize Gifts for a regular dinner party host Gifts for stylish home decorating Gifts for a hard-to-gift person Unique gifts from indie retailers Continue reading...",
-      "url": "https://www.theguardian.com/thefilter-us/2026/dec/06/best-gift-ideas-tweens-teens",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-06T15:15:58+00:00"
-    },
-    {
-      "id": "1877150f58753f67cf61",
-      "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
-      "summary": "\"We learned a lot about the fundamentals of the engine from System Shock 2.\"",
-      "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-06T15:04:07+00:00"
-    },
-    {
-      "id": "ea1cd4669ccede764a74",
-      "title": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
-      "summary": "Those geese are going to be the death of me.",
-      "url": "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-06T15:00:00+00:00"
-    },
-    {
-      "id": "c19375e3d6e82d57cf93",
-      "title": "Over 800 migranter ankom lørdag til Storbritannien i små både",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/over-800-migranter-ankom-loerdag-til-storbritannien-i-smaa-baade",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-06T14:11:42+00:00"
-    },
-    {
-      "id": "5ca97fd2359d7df06cf6",
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T14:08:35+00:00"
-    },
-    {
-      "id": "b2ccc129ac3859b1b233",
-      "title": "Australia lags behind Asian trading partners in electrification, report finds",
-      "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports are electrifying at a faster rate than Australia, leaving Australian households and the national economy vulnerable as markets for coal and gas exports threaten to dry up, according to a new analysis. Nine of Australia’s main fossil fuel customers – China, Japan, South Korea, India, Vietnam, Taiwan, Singapore, Thailand and the Philippines – have increased their reliance on electricity compared with other forms of energy by between 2.5% and 13.9% since 2010 while Australia lagged on 0.7%, the report by WWF-Australia found. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T14:01:00+00:00"
-    },
-    {
-      "id": "c2314ae85674ae98cddf",
-      "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
-      "summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data Get our daily political email , free app or daily news podcast For a second week running, Sydney’s auctions have recorded their worst results since the Covid pandemic lockdowns, with the Reserve Bank expected to keep interest rates at 18-year highs on Tuesday. Australia’s housing downturn continued into December with more than half of properties auctioned in the week ending Sunday failing to sell, taking the national clearance rate to 44.4%, according to property data firm Cotality. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T14:00:59+00:00"
-    },
-    {
-      "id": "71e415a1037ff2b0eb83",
-      "title": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
-      "summary": "Exclusive : Benzene is a known carcinogen associated with leukaemia and other blood cancers, for which the World Health Organization states ‘no safe level of exposure can be recommended’ Get our breaking news email , free app or daily news podcast Environmental regulators have raised “serious concerns” about the “systemic underreporting” of a carcinogenic air pollutant from gas facilities across Australia, warning that the country’s system for tracking industrial pollution is “no longer fit for purpose”, documents released under freedom of information laws reveal. The head of the Northern Territory Environment Protection Authority (EPA) warned the federal environment department in March that the underreporting of benzene emissions from Inpex’s Darwin gas facility was likely “not an isolated incident”, correspondence obtained by the advocacy group Climate Integrity shows. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T14:00:58+00:00"
-    },
-    {
-      "id": "09d319bee7ebb24973ae",
-      "title": "Velankanni faces a $10,000 bill to stay in Australia while studying. Are Labor’s visa changes an overcorrection?",
-      "summary": "Migration Institute chief says ‘increasingly harsh’ policies could go too far and deter too many migrants Get our breaking news email , free app or daily news podcast International students are warning the government will lose “genuine talent and research capabilities” in its campaign to curb migration, as experts say the new rules could lead to an overcorrection. Velankanni Jesika Nadar, a biotechnology master’s student, is facing a bill of more than $10,000 to stay in Australia to complete her studies and work in her field. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T14:00:58+00:00"
-    },
-    {
-      "id": "9d250f0c64fef8b3e114",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "summary": "Police identified the surfer as 22-year-old Phillip Davies.",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T13:24:41+00:00"
-    },
-    {
-      "id": "7a7379929327855ba4ea",
-      "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
-      "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to meet a self-imposed Sunday deadline to form a coalition. Eisenkot, a former head of Israel’s military, is trying to broker a deal with ultra-Orthodox lawmakers because several members of his own Jewish opposition bloc refuse to join a government that relies on votes from Palestinian-led parties. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T13:22:16+00:00"
     }
   ]
 }
