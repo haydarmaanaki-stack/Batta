@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:02:44.775714+00:00",
+  "updated_at": "2026-12-10T10:12:20.391811+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,105 @@
   ],
   "articles": [
     {
+      "id": "29b07a9029c8bee24378",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T10:10:25+00:00"
+    },
+    {
+      "id": "8759f958d07b9f3608c0",
+      "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
+      "summary": "It uses 'Frame Warp', which sounds sci-fi enough for me.",
+      "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "id": "cecdaf55666ec3fc56de",
+      "title": "Vladimir Putin holds annual televised news conference – Europe live",
+      "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&amp;A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one of Russia’s ​best-known ‌investigative ​outlets. “Before you threaten us, … you should compare the potentials. Otherwise it looks like layman conversation who are dragging their countries and nations into a destructive war without any reason a foundation for that, because we’re not going to attack Europe. Everyone should think about that.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T09:57:58+00:00"
+    },
+    {
+      "id": "4e0a54ff9c68eb048016",
+      "title": "Elephants join search for Indian tiger on the loose for six days",
+      "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+      "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-10T09:53:36+00:00"
+    },
+    {
+      "id": "bf7f3127edbc5d2f997a",
+      "title": "Tidligere DF og DD-politiker bliver talerør for benzinforhandlere",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tidligere-df-og-dd-politiker-bliver-taleroer-benzinforhandlere",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-10T09:47:58+00:00"
+    },
+    {
+      "id": "db5fbd816b9fb424f3b4",
+      "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
+      "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Get our breaking news email , free app or daily news podcast At least 15 Australian companies and one government department have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the federal government urging people to protect themselves in a new era of “constant” breaches. Late on Thursday, hardware chain Bunnings became the latest victim, with parent company Wesfarmers telling the Australian Stock Exchange 70,000 customer and supplier records had been accessed in a cybersecurity incident. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T09:28:31+00:00"
+    },
+    {
+      "id": "dfb103d29430c9b066e9",
+      "title": "Mette F. er ikke længere i top på international magtliste",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mette-f-er-ikke-laengere-i-top-paa-international-magtliste",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-10T09:06:15+00:00"
+    },
+    {
+      "id": "5a5190938d0c63a6407b",
+      "title": "Firma får bøde for falske bedst i test-hjemmesider",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/firma-faar-boede-falske-bedst-i-test-hjemmesider",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-10T08:42:09+00:00"
+    },
+    {
+      "id": "cc280349f52849c2e21c",
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T08:18:07+00:00"
+    },
+    {
+      "id": "ce369ee63413af253042",
+      "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
+      "summary": "Chancellor announces £500m of trade and investment during visit to Delhi as delegation seeks more deals in India More than 2,600 jobs will be created in the UK by Indian companies after John Healey’s trade trip to Delhi, the British government has said. The chancellor is in India for an economic and financial dialogue with his counterpart, bringing a business delegation seeking to do more deals in the country. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T07:58:30+00:00"
+    },
+    {
+      "id": "26abb10f7a444c483c35",
+      "title": "Nigeria demands justice after citizen is shot dead by South African police",
+      "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T07:52:24+00:00"
+    },
+    {
       "id": "61f8fca857426e7a0910",
       "title": "EU indgår aftale om ny digital euro",
       "summary": "",
@@ -83,6 +182,15 @@
       "published": "2026-12-10T07:27:46+00:00"
     },
     {
+      "id": "e866c8ffffdc900edb65",
+      "title": "Indian state races to fight spread of deadly Nipah virus",
+      "summary": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T07:08:53+00:00"
+    },
+    {
       "id": "33cfa0a18b9e4054b77a",
       "title": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
       "summary": "In today’s newsletter: The AfD’s victory in Saxony-Anhalt has exposed the weakness in Germany’s frontier against the far right, and the rise of populism across Europe Good morning. Ulrich Siegmund, Germany’s first far-right state premier since the second world war, made clear yesterday his plans to forge ahead with a 100 day, 10-point programme that will slash asylum seeker benefits, cut funding to the regional public broadcaster citing its liberal bias and start a deportation offensive, after tens of thousands of citizens took to the streets across the country to protest against the rise of Alternative für Deutschland (AfD). Siegmund, who has elected an all-male cabinet , was elected to the role of state premier on Tuesday, after the nativist party, classified as extremist by Germany’s security services, triumphed with 44% of the vote in elections in the eastern German state of Saxony-Anhalt this September. UK news | Women and girls are being increasingly “targeted, controlled and abused” by AI and tech devices, the attorney general has said. BBC | The BBC will “cease to exist” in its current form in just a few years without serious reform to its licence fee, the culture secretary",
@@ -99,6 +207,24 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T06:18:46+00:00"
+    },
+    {
+      "id": "30168ee06bd832857d5e",
+      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+      "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T06:07:39+00:00"
+    },
+    {
+      "id": "fcbcf6da4527c12537e5",
+      "title": "As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now?",
+      "summary": "Businesses from Woolworths to Australia Post are battling hacks. Here’s everything we know about how and why this is happening At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat Get our breaking news email , free app or daily news podcast Australia has experienced an unprecedented number of cyber-attacks on businesses this week, with Woolworths’ online shopping still offline days after the supermarket giant suffered an initial attack. The government held two crisis meetings after at least 15 Australian companies were attacked this week including Australia Post, Bunnings, Monash IVF, hotels, health companies and a number of other businesses. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/australia-cyber-attack-woolworths-auspost-explained",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T06:07:25+00:00"
     },
     {
       "id": "ddfaa3eb90a0233f27da",
@@ -135,15 +261,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-10T05:49:20+00:00"
-    },
-    {
-      "id": "db5fbd816b9fb424f3b4",
-      "title": "At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat",
-      "summary": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast At least 14 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the government urging people to protect themselves in a new era of “constant” breaches. Woolworths’ website and app remain down for a third day on Thursday, as the grocery giant faces the threat of a class action amid growing calls to cut back on data collection. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T05:49:13+00:00"
     },
     {
       "id": "f691e9ea017127e128df",
@@ -189,15 +306,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T04:52:41+00:00"
-    },
-    {
-      "id": "29b07a9029c8bee24378",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T03:59:52+00:00"
     },
     {
       "id": "b793a221c38bd3ffc3da",
@@ -290,6 +398,15 @@
       "published": "2026-12-10T01:27:58+00:00"
     },
     {
+      "id": "bd07a4e72ff44e9d4947",
+      "title": "Labour investigating after ‘cyber incident’ hits party systems",
+      "summary": "Spokesperson says some member systems and campaigning tools taken offline while party finds out if personal information affected The Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools. A spokesperson for the party confirmed on Wednesday that it was investigating a “cyber incident affecting some of our systems and have taken steps to contain it”. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T01:10:36+00:00"
+    },
+    {
       "id": "799f9725d9e14258400a",
       "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
       "summary": "Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20 China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a move that comes before President Donald Trump is expected to meet Chinese leader Xi Jinping next week. Youlin Chen , who has researched how to detect underground nuclear tests using seismological data, “had a one-day secret trial” on 20 October, his wife, Yufang Rong, said in a statement shared with AFP on Wednesday. Continue reading...",
@@ -335,6 +452,15 @@
       "published": "2026-12-10T00:28:17+00:00"
     },
     {
+      "id": "aeec1831112c923a84f2",
+      "title": "Militarised and fractured: 20 years of Mexico's drug war",
+      "summary": "Joint Operation Michoacán was meant to crush Mexico’s violent organised crime gangs - but two decades later, the killings continue.",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T00:27:48+00:00"
+    },
+    {
       "id": "be51487969c25babe12b",
       "title": "Why this super El Niño is raising new questions about our changing climate",
       "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
@@ -345,7 +471,7 @@
     },
     {
       "id": "5804e4078845e5f9b9b7",
-      "title": "What can Germany's far-right AfD do with its new power in the east?",
+      "title": "What can Germany's far-right AfD do with its new power in east?",
       "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
       "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -360,6 +486,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T00:01:12+00:00"
+    },
+    {
+      "id": "9a82fa44ee0ede008170",
+      "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
+      "summary": "Quarterly report reveals new pay structure for CEO and retention bonuses for executives handling the scandal Nvidia filed its delayed quarterly report with the US securities regulator on Wednesday, meeting an extended deadline. The filings reveal a new pay structure for Jensen Huang and list several known government investigations into the company, after revelations that the CEO had an affair with a woman that US intelligence believes is a Chinese spy. The report says that Huang will now be paid $1 annually after relinquishing unvested equity awards valued at $189m. (Bloomberg estimates Huang’s net worth at $111bn.) Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-09T23:38:18+00:00"
     },
     {
       "id": "804720e41852a386f1ab",
@@ -390,7 +525,7 @@
     },
     {
       "id": "8daffbfec861922eaf2d",
-      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "title": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
       "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
       "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4419,141 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-06T09:49:06+00:00"
-    },
-    {
-      "id": "88f34cbd7017dae08f59",
-      "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-      "summary": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Former Australian army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T09:43:22+00:00"
-    },
-    {
-      "id": "f7496f01394a892e6d84",
-      "title": "Mand dræbt i hajangreb i Australien",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mand-draebt-i-hajangreb-i-australien",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-06T09:25:37+00:00"
-    },
-    {
-      "id": "e61facfc5dd1f3e097f1",
-      "title": "Bilist sigtes for at stikke af fra hjælpeløs mand",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/bilist-sigtes-stikke-af-fra-hjaelpeloes-mand",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-06T09:13:27+00:00"
-    },
-    {
-      "id": "946189aeb8910b44afcc",
-      "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
-      "summary": "Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’ A long-forgotten 18th-century palace in Madrid whose walls once heaved with works by Francisco de Goya , and whose elegant salons fizzed with the ideas, debates and passions of the Spanish Enlightenment , has opened to the public for the first time after being painstakingly reclaimed from ruin. The neoclassical Palacio del Capricho, which was completed in 1798 and now sits in a quiet north-eastern suburb not far from Barajas airport, was the summer residence of the Duke and Duchess of Osuna. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T09:00:50+00:00"
-    },
-    {
-      "id": "cc96f4e0924db41373b6",
-      "title": "'Cutting contact with my family was devastating, but I found peace'",
-      "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T08:58:29+00:00"
-    },
-    {
-      "id": "5a62d15f667988d99117",
-      "title": "British businessman released after 18 years’ imprisonment in Dubai",
-      "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was convicted in 2011 along with three others, including his business partner Charles Ridley, of defrauding Dubai Islamic Bank (DIB). Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T08:26:16+00:00"
-    },
-    {
-      "id": "a945f56ff4ee872070e1",
-      "title": "Israel har udført målrettet angreb mod Hamas-leder",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/israel-har-udfoert-maalrettet-angreb-mod-hamas-leder",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-06T08:19:12+00:00"
-    },
-    {
-      "id": "c936d047427187dd8c91",
-      "title": "Meet the goats soft-launching Scottish-grown cashmere",
-      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-06T08:02:46+00:00"
-    },
-    {
-      "id": "e137c1567fe946a3c6ff",
-      "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
-      "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train AI models. The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new AI policy. Continue reading...",
-      "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-06T08:00:50+00:00"
-    },
-    {
-      "id": "6e495723510da6fa8c0c",
-      "title": "The same physics that holds matter together could be driving the universe apart",
-      "summary": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-06T07:34:35+00:00"
-    },
-    {
-      "id": "3649ba812c44ce682816",
-      "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
-      "summary": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast A local surfer has been identified as the young man killed in a shark attack in front of onlookers at an isolated New South Wales beach. Partial human remains and a broken board were earlier found in the search for Phillip Davies, a 22-year-old surfer who went missing from Handkerchief beach on Sunday morning. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T07:27:39+00:00"
-    },
-    {
-      "id": "f13c5dc16af0079124e2",
-      "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
-      "summary": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a recent judgment by the world’s highest court that found the south-east Asia country guilty of genocide, a human rights campaigner has warned. The former ambassador is on trial over trespassing charges for refusing to leave a London diplomatic residence in 2021. He was locked out of the embassy for declaring his loyalty to the deposed civilian leader Aung San Suu Kyi as Myanmar’s military seized power, triggering mass protests that spiralled into a civil war. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T07:00:49+00:00"
-    },
-    {
-      "id": "b2e3071b2eafca814314",
-      "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
-      "summary": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-06T06:39:56+00:00"
-    },
-    {
-      "id": "4d1b13d4710dfd9157aa",
-      "title": "Digital svindel får selskaber til at tilbyde ny forsikring",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/digital-svindel-faar-selskaber-til-tilbyde-ny-forsikring",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-06T06:35:56+00:00"
-    },
-    {
-      "id": "37a3320625c1a7b1ff0c",
-      "title": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
-      "summary": "South Australia endured temperatures as high as 46C on Sunday ahead of an expected cool change Get our breaking news email , free app or daily news podcast Australia’s south-east is facing heightened bushfire risk as high winds combine with scorching temperatures ahead of a cool change expected to bring relief to heatwave-affected areas. On Sunday, the Bureau of Meteorology forecast heatwaves to intensify in Australia’s north and west, with extreme heat expected across the Pilbara and in Queensland’s north on Tuesday and Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T06:33:20+00:00"
     }
   ]
 }
