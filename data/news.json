@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T17:44:38.466799+00:00",
+  "updated_at": "2026-12-10T19:34:51.314857+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "342555e1378af88f8ce6",
+      "title": "Von der Leyen planlægger at stoppe i 2029 - vil bruge mere tid med børnene",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/von-der-leyen-planlaegger-stoppe-i-2029-vil-bruge-mere-tid-med-boernene",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-10T19:31:51+00:00"
+    },
+    {
+      "id": "52d81c49b0913cf24f70",
+      "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
+      "summary": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T19:29:58+00:00"
+    },
+    {
+      "id": "89a42b61df3f458f224f",
+      "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
+      "summary": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests. Scientists have found that people who reported drinking more beer or sharing their bed with others at such events were more attractive to mosquitoes. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T19:24:11+00:00"
+    },
+    {
+      "id": "beb27a62ed32c1c428af",
+      "title": "Best 10 gift ideas for people who are impossible to shop for – inspired by our own carts",
+      "summary": "Household upgrades, frozen treats, a red light therapy mask and other gifts we’re giving the trickiest people in our lives The nine best personalized gifts The best gifts for minimalists We all have that frustrating (but beloved) person in our lives who is impossible to shop for. Maybe they insist they don’t need anything or have a very particular taste . As shopping editors who have spent the better part of this year thinking about gifts – we have the gift guides to prove it – we’re sharing what we’re buying for the trickiest people on our own lists. A few strategies we recommend: upgrade a practical household item they wouldn’t splurge on themselves, go for a treat they can eat rather than store, make it personalized, and give something that supports a good cause. And when all else fails, there’s always the regiftable gift. Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and gifts under $50 . Continue reading...",
+      "url": "https://www.theguardian.com/thefilter-us/2026/dec/10/hard-to-buy-for-christmas-gift-ideas",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T19:15:35+00:00"
+    },
+    {
+      "id": "1b6ca158b05a965b0c5a",
+      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+      "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T19:06:48+00:00"
+    },
+    {
+      "id": "0d64c2ee17ee5830f42f",
+      "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+      "summary": "State-owned utility committed to investing in first phase of six nuclear power plants to operate from 2038 Europe’s biggest nuclear power renaissance of this century is to move ahead as France prepares to spend €100bn (£83bn) on the first phase of its most ambitious atomic programme of the last two decades. The French state-owned utility EDF committed on Thursday to investing in six nuclear power plants that will start operating from 2038, launching Emmanuel Macron’s plans for an ambitious decades-long nuclear revival. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T18:59:41+00:00"
+    },
+    {
+      "id": "33560fc84faa383a9e3c",
+      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
+      "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T18:41:42+00:00"
+    },
+    {
+      "id": "a2e0a76a97928bcc25b2",
+      "title": "Here's the Path of Exile 2 release time for your region",
+      "summary": "The jam-packed free-to-play action RPG is finally leaving early access.",
+      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T18:37:05+00:00"
+    },
+    {
+      "id": "329c0f9852a1a2d92214",
+      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed. The picture on this article was changed on 10 December 2026 to better reflect the details of the story. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T17:42:51+00:00"
+    },
+    {
       "id": "d22c44bfa5dd632a1370",
       "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
       "summary": "If you're not sure whether Control Resonant is the sequel you really wanted, here's your opportunity to find out.",
@@ -72,15 +153,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-10T17:31:39+00:00"
-    },
-    {
-      "id": "52d81c49b0913cf24f70",
-      "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
-      "summary": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T17:29:00+00:00"
     },
     {
       "id": "446eb411de6aa7c5f2d9",
@@ -103,7 +175,7 @@
     {
       "id": "4e822d787a08d76857a8",
       "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
-      "summary": "Other state leaders at odds over how to interact with the new far-right premier of Saxony-Anhalt at gathering in Berlin The newly elected state leader of Saxony-Anhalt, the first far-right head of a German state since 1945, said his presence at a gathering of the country’s 16 state premiers on Thursday was an “important and historic symbol of democracy”. Having been sworn into office on Tuesday, Ulrich Siegmund’s presence in Berlin marks the first time the anti-immigrant Alternative für Deutschland has participated at the meeting to discuss wide-ranging federal policies. It was called by the chancellor, Friedrich Merz, who was encountering Siegmund for the first time. Continue reading...",
+      "summary": "Other premiers at odds over how to interact with the new far-right leader of Saxony-Anhalt at gathering in Berlin The newly elected state leader of Saxony-Anhalt, the first far-right head of a German state since 1945, said his presence at a gathering of the country’s 16 state premiers on Thursday was an “important and historic symbol of democracy”. Having been sworn into office on Tuesday, Ulrich Siegmund’s presence in Berlin marks the first time the anti-immigrant Alternative für Deutschland has participated at the meeting to discuss wide-ranging federal policies. It was called by the chancellor, Friedrich Merz, who was encountering Siegmund for the first time. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
       "source": "The Guardian World",
       "category": "International politik",
@@ -111,8 +183,8 @@
     },
     {
       "id": "398333e8e440f373f196",
-      "title": "‘I regret nothing’: man who slapped French billionaire insists it was not planned",
-      "summary": "Michel Bosio has been locked in decades-long dispute with industrialist Vincent Bolloré A man who slapped the conservative French billionaire Vincent Bolloré in the face as as he entered a Paris courtroom to stand trial on corruption charges has said he does not regret it, despite now facing charges of premeditated assault himself. Michel Bosio, a railway engineer, has been locked in a decades-long dispute with Bolloré over allegations that the 74-year-old tycoon hijacked a vast west African rail project that Bosio was developing with former ‌prime minister Michel Rocard. Continue reading...",
+      "title": "Man who slapped French billionaire says: ‘Je ne regrette rien’",
+      "summary": "Michel Bosio has been locked in decades-long dispute with industrialist Vincent Bolloré A man who slapped the conservative French billionaire Vincent Bolloré in the face as he entered a Paris courtroom to stand trial on corruption charges has said he does not regret it, despite now facing charges of premeditated assault. Michel Bosio, a railway engineer, has been locked in a decades-long dispute with Bolloré over allegations that the 74-year-old tycoon hijacked a vast west African rail project that Bosio was developing with former ‌French prime minister Michel Rocard. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
       "source": "The Guardian World",
       "category": "International politik",
@@ -414,15 +486,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T12:00:27+00:00"
-    },
-    {
-      "id": "329c0f9852a1a2d92214",
-      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? UK politics live – latest updates All Eritreans have been banned from visiting the UK in an unprecedented move by a UK government, prompting concern from a refugee organisation. The Home Office said it was the first time visas had been suspended for an entire country and follows the Eritrean government’s refusal to take back criminals and those whose applications for refuge have been dismissed. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T11:52:03+00:00"
     },
     {
       "id": "028811dd6a3d04156a07",
@@ -4491,69 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-07T01:20:04+00:00"
-    },
-    {
-      "id": "a677ba5900d56ab68f90",
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T00:28:13+00:00"
-    },
-    {
-      "id": "65a596e2081ef588aeb3",
-      "title": "Genforeningsvenligt parti bliver størst ved valg i Nordcypern",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/genforeningsvenligt-parti-bliver-stoerst-ved-valg-i-nordcypern",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-07T00:25:11+00:00"
-    },
-    {
-      "id": "a0c6843090948d23a1d6",
-      "title": "NSW man with possible Ebola transported to biocontainment facility for testing",
-      "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast A New South Wales man with a possible Ebola infection will undergo testing at a biocontainment facility in Sydney after returning from the epicentre of a deadly outbreak. The man had recently returned from a work trip to the Democratic Republic of the Congo when he reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”, NSW Health said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T23:53:31+00:00"
-    },
-    {
-      "id": "266126b3a9b22852fdb8",
-      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-      "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T23:44:08+00:00"
-    },
-    {
-      "id": "9be00a14927fddf9de3f",
-      "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
-      "summary": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
-      "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-06T23:17:36+00:00"
-    },
-    {
-      "id": "f9c8c9fcfd16c2ca1497",
-      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
-      "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an emergency ejection. A full investigation was still underway, according to the post. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T23:12:36+00:00"
-    },
-    {
-      "id": "dd7698eb15b3566471d2",
-      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
-      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next step toward forming a new Israeli governing coalition, announcing that he has the votes needed to be sworn into office later this week.” “As we await the Knesset vote, any new government will require time and space to set its own direction for the future of Israel. American decision-makers should respect Israel’s democratic process and continue to help forge a path for deeper cooperation between the two allies.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T23:04:10+00:00"
     }
   ]
 }
