@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:49:48.669931+00:00",
+  "updated_at": "2026-12-10T05:51:47.009897+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -58,11 +58,74 @@
     {
       "id": "847185c1218f49949bc2",
       "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
-      "summary": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
+      "summary": "Woolworths website and apps remain offline due to security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
       "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-10T03:34:22+00:00"
+      "published": "2026-12-10T05:42:59+00:00"
+    },
+    {
+      "id": "f691e9ea017127e128df",
+      "title": "Lejlighedspriser i København er faldet for fjerde måned i træk",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/lejlighedspriser-i-koebenhavn-er-faldet-fjerde-maaned-i-traek",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-10T05:28:54+00:00"
+    },
+    {
+      "id": "4fbd05d1c6311cf021b0",
+      "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
+      "summary": "Storms Kaani and Bertrand are swirling in opposite directions on either side of the equator above the Indian ocean. They are just 980km apart Get our breaking news email , free app or daily news podcast Looking like giant interlocked cogs, a phenomenon of “twinned” tropical storms is straddling the equator and putting cyclone experts and meteorologists in a spin. The reason? Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T05:19:46+00:00"
+    },
+    {
+      "id": "79785395bb6b9d845bb5",
+      "title": "Looks like Injustice 3 has leaked right before The Game Awards",
+      "summary": "The new Batsuit looks quite decent.",
+      "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T05:00:46+00:00"
+    },
+    {
+      "id": "6f1f858577e51c9ccc0c",
+      "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
+      "summary": "Planned attacks in Netherlands, Sweden and UK suggest Tehran’s campaign of violence may extend further than once thought Arrests and court proceedings in Europe have revealed further details about clandestine Iranian networks across the continent, deepening concerns about the extent of Tehran’s secret campaign of sabotage and violence. Sweden’s prosecution authority on Tuesday charged a 26-year-old Iraqi citizen living in Belgium with plotting attacks against synagogues in Cologne, Germany and Malmö, Sweden on behalf of a pro-Iranian “terrorist organisation”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T05:00:18+00:00"
+    },
+    {
+      "id": "2d134ee1186c96067eaf",
+      "title": "First gas exploration licence in more than a decade approved by NSW government",
+      "summary": "Achilles Energy to explore 8,800 sq km area in state’s far west, a move criticised as a ‘major threat’ to land, water and communities Get our breaking news email , free app or daily news podcast The New South Wales government has approved the first gas exploration licence in the state in more than a decade, in a controversial move previously ruled out by the former Coalition government in 2021. The minister for resources, Courtney Houssos, announced on Thursday that Achilles Energy had been granted an approval for exploration over an area of more than 8,800 sq km in the state’s far west, in the Bancannia and Pondie Range troughs. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T04:52:41+00:00"
+    },
+    {
+      "id": "db5fbd816b9fb424f3b4",
+      "title": "At least 14 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
+      "summary": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Live: Australia cyber-attacks – latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast At least 14 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the government urging people to protect themselves in a new era of “constant” breaches. Woolworths’ website and app remain down for a third day on Thursday, as the grocery giant works to restore access. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T04:31:44+00:00"
+    },
+    {
+      "id": "29b07a9029c8bee24378",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T03:59:52+00:00"
     },
     {
       "id": "b793a221c38bd3ffc3da",
@@ -90,24 +153,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-10T03:00:00+00:00"
-    },
-    {
-      "id": "29b07a9029c8bee24378",
-      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T02:58:01+00:00"
-    },
-    {
-      "id": "db5fbd816b9fb424f3b4",
-      "title": "At least 11 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
-      "summary": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ LIVE: Australia cyber-attacks –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast At least 11 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the government urging people to protect themselves in a new era of “constant” breaches. Woolworths’ website and app remain down for a third day on Thursday, as the grocery giant works to restore access. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T02:57:11+00:00"
     },
     {
       "id": "bc99c10728e0bec6ebf4",
@@ -200,6 +245,24 @@
       "published": "2026-12-10T00:31:09+00:00"
     },
     {
+      "id": "a3131b93453785da3995",
+      "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+      "summary": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T00:30:51+00:00"
+    },
+    {
+      "id": "196bf8aeeef7433ea667",
+      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+      "summary": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T00:28:17+00:00"
+    },
+    {
       "id": "be51487969c25babe12b",
       "title": "Why this super El Niño is raising new questions about our changing climate",
       "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
@@ -207,6 +270,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-10T00:27:23+00:00"
+    },
+    {
+      "id": "5804e4078845e5f9b9b7",
+      "title": "What can Germany's far-right AfD do with its new power in the east?",
+      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T00:26:50+00:00"
     },
     {
       "id": "f76d7046b7a78ca737cf",
@@ -234,6 +306,24 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-09T23:29:12+00:00"
+    },
+    {
+      "id": "74e7473317abc77f63d9",
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "summary": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
+      "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T23:09:13+00:00"
+    },
+    {
+      "id": "8daffbfec861922eaf2d",
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-09T23:05:22+00:00"
     },
     {
       "id": "850204c7f1439894e47d",
@@ -4464,96 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-06T03:55:29+00:00"
-    },
-    {
-      "id": "b1df9eba043efe752777",
-      "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
-      "summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people India’s southernmost state has deployed commandos, thermal drones and even goats in a bid to find a tiger that escaped from its zoo enclosure. The tiger, named T37, was found to be missing from its cage at the Arignar Anna zoological park, also known as the Vandalur zoo, in Tamil Nadu state on Saturday morning, state forest minister RV Ranjithkumar said. “Search operations to locate the tiger that went missing ... are being carried out intensively,” he said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T03:26:31+00:00"
-    },
-    {
-      "id": "29736c0cc5db0efa5605",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T03:21:21+00:00"
-    },
-    {
-      "id": "50fb741a5f0be0586b4a",
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
-      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T02:39:16+00:00"
-    },
-    {
-      "id": "26b5aaa6329a3b4b9c56",
-      "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
-      "summary": "Which will make the people who hate Pierre happy.",
-      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-06T02:39:00+00:00"
-    },
-    {
-      "id": "4fd6eb900d84819f2138",
-      "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
-      "summary": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update Get our daily political email , free app or daily news podcast Anthony Albanese says he will “definitely” contest the next federal election after murmurs of leadership speculation in the wake of Labor’s wipeout at the Victorian state election. As inflation surged to 4.9% in the year to October, and the Liberals achieved a thumping win to bring Labor’s 12-year reign in Victoria to an end, the prime minister remained defiant that he would lead the federal government to a 2028 election. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T01:39:25+00:00"
-    },
-    {
-      "id": "6706288ddad515d334dc",
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T01:04:36+00:00"
-    },
-    {
-      "id": "ec33efdae55bcb9180da",
-      "title": "I let an AI agent organise my life and it became weirdly protective of me",
-      "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T00:28:18+00:00"
-    },
-    {
-      "id": "4313aadce91744b19aa9",
-      "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
-      "summary": "That's 138 times he did not know something and 122 he did not recall.",
-      "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-06T00:14:51+00:00"
-    },
-    {
-      "id": "bc5772aea59960caca20",
-      "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
-      "summary": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these abnormalities earlier, potentially preventing heart attacks, strokes, and other serious health problems.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-05T23:50:41+00:00"
-    },
-    {
-      "id": "25d54f152841e737329b",
-      "title": "Scientists discover a hidden world of microbial activity on your skin",
-      "summary": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The breakthrough could reshape our understanding of skin health and lead to more targeted treatments for acne, eczema, and psoriasis.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-05T23:42:20+00:00"
     }
   ]
 }
