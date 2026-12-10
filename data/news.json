@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T05:51:47.009897+00:00",
+  "updated_at": "2026-12-10T08:02:44.775714+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,94 @@
   ],
   "articles": [
     {
+      "id": "61f8fca857426e7a0910",
+      "title": "EU indgår aftale om ny digital euro",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/eu-indgaar-aftale-om-ny-digital-euro",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-10T07:50:10+00:00"
+    },
+    {
+      "id": "ae9a032f6b9dd8a8e05e",
+      "title": "Høje strømpriser bidrager til stigende inflation",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/hoeje-stroempriser-bidrager-til-stigende-inflation",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-10T07:43:47+00:00"
+    },
+    {
+      "id": "779377ed68bb2507ac8a",
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T07:27:46+00:00"
+    },
+    {
+      "id": "33cfa0a18b9e4054b77a",
+      "title": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
+      "summary": "In today’s newsletter: The AfD’s victory in Saxony-Anhalt has exposed the weakness in Germany’s frontier against the far right, and the rise of populism across Europe Good morning. Ulrich Siegmund, Germany’s first far-right state premier since the second world war, made clear yesterday his plans to forge ahead with a 100 day, 10-point programme that will slash asylum seeker benefits, cut funding to the regional public broadcaster citing its liberal bias and start a deportation offensive, after tens of thousands of citizens took to the streets across the country to protest against the rise of Alternative für Deutschland (AfD). Siegmund, who has elected an all-male cabinet , was elected to the role of state premier on Tuesday, after the nativist party, classified as extremist by Germany’s security services, triumphed with 44% of the vote in elections in the eastern German state of Saxony-Anhalt this September. UK news | Women and girls are being increasingly “targeted, controlled and abused” by AI and tech devices, the attorney general has said. BBC | The BBC will “cease to exist” in its current form in just a few years without serious reform to its licence fee, the culture secretary",
+      "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T06:43:48+00:00"
+    },
+    {
       "id": "847185c1218f49949bc2",
-      "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
-      "summary": "Woolworths website and apps remain offline due to security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
+      "title": "Law firm flags class action over Woolworths breach as hacking crisis expands – as it happened",
+      "summary": "This blog is now closed Report: At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat Explainer: As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
       "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-10T05:42:59+00:00"
+      "published": "2026-12-10T06:18:46+00:00"
+    },
+    {
+      "id": "ddfaa3eb90a0233f27da",
+      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T06:00:20+00:00"
+    },
+    {
+      "id": "147127eda4b889054f33",
+      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored. Continue reading...",
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T06:00:20+00:00"
+    },
+    {
+      "id": "f263b0e35a2d6195c9ce",
+      "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+      "summary": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of south-western Africa. And it loves fog. At night during foggy weather, toktokkies climb up sand dunes and stand on their forelegs, hence “head-stander”. Fog-basking behaviour is seen in only two species, both endemic to the region. Tiny droplets of water from the fog accumulate on the surface of the beetle’s back. As the droplets grow, they run down channels into the beetle’s mouth. Continue reading...",
+      "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T06:00:19+00:00"
+    },
+    {
+      "id": "3b054753dc36460bc6fb",
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T05:49:20+00:00"
+    },
+    {
+      "id": "db5fbd816b9fb424f3b4",
+      "title": "At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat",
+      "summary": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast At least 14 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the government urging people to protect themselves in a new era of “constant” breaches. Woolworths’ website and app remain down for a third day on Thursday, as the grocery giant faces the threat of a class action amid growing calls to cut back on data collection. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T05:49:13+00:00"
     },
     {
       "id": "f691e9ea017127e128df",
@@ -108,15 +189,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T04:52:41+00:00"
-    },
-    {
-      "id": "db5fbd816b9fb424f3b4",
-      "title": "At least 14 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
-      "summary": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Live: Australia cyber-attacks – latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast At least 14 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the government urging people to protect themselves in a new era of “constant” breaches. Woolworths’ website and app remain down for a third day on Thursday, as the grocery giant works to restore access. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T04:31:44+00:00"
     },
     {
       "id": "29b07a9029c8bee24378",
@@ -4482,78 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-06T06:33:20+00:00"
-    },
-    {
-      "id": "12de917f64e1ef17bde7",
-      "title": "Rare butterfly's future 'can't be taken for granted'",
-      "summary": "Experts warn the survival of Britain's swallowtail butterfly is under threat.",
-      "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-06T06:30:24+00:00"
-    },
-    {
-      "id": "6d47fb2250fb6ee20817",
-      "title": "Cheetah cubs born as part of zoo breeding programme",
-      "summary": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo.",
-      "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-06T06:29:25+00:00"
-    },
-    {
-      "id": "21498ff22f6a0260d113",
-      "title": "'An extraordinary year' for UK weather",
-      "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
-      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-06T06:25:01+00:00"
-    },
-    {
-      "id": "6190db6f0ad156db0034",
-      "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
-      "summary": "Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’ More than 1.5m Facebook and Instagram accounts used by under-16s have been removed over the past year, Meta says, as investigations into the social media sites by the online safety watchdog continue for potential non-compliance. The fresh data comes as the social media ban for young people nears its first anniversary with the global tech company revealing it had doubled the number of account removals in the five months since its last update. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T06:00:48+00:00"
-    },
-    {
-      "id": "aedcb89c0ee25b571a5f",
-      "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
-      "summary": "In a tiny village in Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhere Auchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy. Its estimated population is 635, and it has its own primary school. Though a recently closed chemical works – which may be turned into a weapons factory – sits a little more than three miles away and the village nudges a clump of industrial-scale batteries near local wind turbines, Auchtertool is surrounded by the kind of rolling fields where people walk their dogs and while away summer evenings. There are nearby woods and copses, along with the small Camilla Loch; sight unseen, you would never know you were half an hour’s drive from Edinburgh. Now, however, this once-quiet place is suddenly full of angry noise. The Scottish company Intelligent Land Investments ( ILI ) has plans for a datacentre – the size of 40 football pitches – that will, to quote a recent BBC story , “run round-the-clock to support artificial intelligence”. Running at full capacity, it will consume every year the same amount of electricity as 1.6m typica",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-06T06:00:48+00:00"
-    },
-    {
-      "id": "dc1eeeabc622d3ffcfda",
-      "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
-      "summary": "Foreign secretary urged to bring in general ban on financing of settlements instead of sanctions on individual entities The UK’s flagship plans to deter Israeli settlement expansion in the West Bank will not have the intended impact and need to be redrafted, pro-Palestinian sanctions experts have told the foreign secretary. Ed Miliband announced the groundbreaking sanctions on unlawful settlements in September when he said the UK government accepted a 2024 international court of justice ruling that the Israel occupation of Palestine was unlawful. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T06:00:46+00:00"
-    },
-    {
-      "id": "22b7fc955d10b0c99204",
-      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-      "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said. The Kremlin was poised to fight through the winter while Ukraine ⁠holds its ground, ⁠John Ratcliffe said, but Putin might be forced to the negotiating ⁠table as more Russians see Ukraine’s longer-range strikes hitting targets in Moscow and St Petersburg. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T05:15:15+00:00"
-    },
-    {
-      "id": "9d9dc2e363dc20bcf80a",
-      "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
-      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Get our daily political email , free app or daily news podcast Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction. Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest of the proposed loop. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T03:55:29+00:00"
     }
   ]
 }
