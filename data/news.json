@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:59:21.608127+00:00",
+  "updated_at": "2026-12-10T03:49:48.669931+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,103 @@
   ],
   "articles": [
     {
+      "id": "847185c1218f49949bc2",
+      "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
+      "summary": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
+      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T03:34:22+00:00"
+    },
+    {
+      "id": "b793a221c38bd3ffc3da",
+      "title": "Midwives attending homebirths win fight over insurance after government backdown",
+      "summary": "Mark Butler has scrapped insurance plans that would have meant only about 5% of registered midwives could attend homebirths Get our breaking news email , free app or daily news podcast All private midwives attending homebirths will be covered by government insurance after a backdown by the health minister. On Thursday, Mark Butler announced the federal government would extend professional indemnity insurance for midwives, scrapping controversial plans that would have from 2027 limited insurance for homebirths to midwives who met higher professional standards. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T03:23:32+00:00"
+    },
+    {
+      "id": "9c48e4c91b4fcdf00b51",
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T03:04:24+00:00"
+    },
+    {
+      "id": "d4e14d4c9cfb33c20cb1",
+      "title": "When does Silksong: Sea of Sorrow release?",
+      "summary": "We've got a pretty good idea.",
+      "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T03:00:00+00:00"
+    },
+    {
       "id": "29b07a9029c8bee24378",
       "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
       "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
       "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-10T01:58:02+00:00"
+      "published": "2026-12-10T02:58:01+00:00"
+    },
+    {
+      "id": "db5fbd816b9fb424f3b4",
+      "title": "At least 11 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
+      "summary": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ LIVE: Australia cyber-attacks –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast At least 11 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the government urging people to protect themselves in a new era of “constant” breaches. Woolworths’ website and app remain down for a third day on Thursday, as the grocery giant works to restore access. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T02:57:11+00:00"
+    },
+    {
+      "id": "bc99c10728e0bec6ebf4",
+      "title": "NSW firefighter dies after ‘driving car full of accelerants’ into Gold Coast unit block in domestic violence attack",
+      "summary": "Christopher Sherring targeted building that had two women and children known to him inside, police say Get our breaking news email , free app or daily news podcast A firefighter has died after driving a car full of accelerants into an apartment complex in what police say was an act of domestic violence. Christopher Sherring, 37, was taken to hospital with serious injuries after the crash at 4am on Wednesday in the Gold Coast suburb of Tugun. He died later that day. In Australia, the crisis support service Lifeline is on 13 11 14 and the national family violence counselling service is on 1800 737 732 Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T02:28:40+00:00"
+    },
+    {
+      "id": "a32ba2c096fcc50b4410",
+      "title": "Media mogul Antony Catalano admits to falsely imprisoning wife",
+      "summary": "In deal with prosecutors, Catalano pleads guilty to single charge of false imprisonment with all other charges withdrawn Get our breaking news email , free app or daily news podcast Media mogul Antony Catalano has admitted to falsely imprisoning his wife but has had several serious assault charges dropped after striking a plea deal. The former chief executive of property portal Domain, 59, entered a guilty plea to the single charge in Melbourne magistrates court on Thursday. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/10/media-mogul-antony-catalano-pleads-guilty-falsely-imprisoning-wife-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T02:20:20+00:00"
+    },
+    {
+      "id": "25770a92abe6820f7462",
+      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "summary": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported Wednesday. An official in an affected state who was not authorized to speak publicly about the situation told the AP the US Department of Labor was told in a meeting with states on Wednesday about the attacks, which began Friday. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T02:11:31+00:00"
+    },
+    {
+      "id": "759dbf9201323dd5b4cf",
+      "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
+      "summary": "Trailers, more trailers, and some trophies too.",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T02:00:00+00:00"
+    },
+    {
+      "id": "28b6571184edf5818520",
+      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "summary": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on display this week at the country’s most important airshow. The event in the southern city of Zhuhai has become a biennial showcase of the People’s Liberation Army (PLA)’s growing modernisation and self-sufficiency. Dizzying aerial demonstrations and the chance to set foot on amphibious assault ships wow local crowds and reinforce state messaging around national pride and strength. While analysts caution the show gives little away about the operational capacity of the world’s largest military, it is watched closely for clues on hardware development. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T01:56:53+00:00"
     },
     {
       "id": "15f4def21807c7214174",
@@ -72,15 +162,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T01:43:39+00:00"
-    },
-    {
-      "id": "847185c1218f49949bc2",
-      "title": "Australia cyber-attacks live updates: Banks and regulators to hold emergency meeting with cybersecurity agency as PM says ‘no indication’ foreign actor behind hacks",
-      "summary": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
-      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T01:41:09+00:00"
     },
     {
       "id": "fc221effb39298349668",
@@ -108,15 +189,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-10T00:41:20+00:00"
-    },
-    {
-      "id": "bc99c10728e0bec6ebf4",
-      "title": "NSW firefighter dies after ‘driving car full of accelerants’ into Gold Coast unit block in domestic violence attack",
-      "summary": "Christopher Sherring targeted building that had two women and children known to him inside, police say Get our breaking news email , free app or daily news podcast A firefighter has died after driving a car full of accelerants into an apartment complex in what police say was an act of domestic violence. Christopher Sherring, 37, was taken to hospital with serious injuries after the crash at 4am on Wednesday in the Gold Coast suburb of Tugun. He died later that day. In Australia, the crisis support service Lifeline is on 13 11 14 and the national family violence counselling service is on 1800 737 732 Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T00:39:58+00:00"
     },
     {
       "id": "b172f35579cb44cdd4b8",
@@ -189,15 +261,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-09T22:39:12+00:00"
-    },
-    {
-      "id": "db5fbd816b9fb424f3b4",
-      "title": "Australians in ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day",
-      "summary": "Cybersecurity minister says businesses need to provide ‘security over service’ as ‘pretty much everybody’ has had data compromised over past decade LIVE: Australia cyber-attacks –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Tony Burke says Australia is in a new era of “constant” cyber-attacks that will demand businesses and citizens take steps to protect themselves, his latest warnings as Woolworths’ website and apps remain offline due to a major security breach. The federal cybersecurity minister spoke to RN Breakfast on Thursday, saying “pretty much everybody now has had some part of their data compromised in some way over the last decade”. Businesses like Woolworths, he said, had done the right thing by prioritising “security over service” and going offline. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T22:39:05+00:00"
     },
     {
       "id": "419a384d697c6c0786aa",
@@ -972,15 +1035,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-09T11:01:58+00:00"
-    },
-    {
-      "id": "9c48e4c91b4fcdf00b51",
-      "title": "TikTok first company to be fined under Australia's social media ban",
-      "summary": "The firm failed to hand over documents as Australia investigates breaches of its law, the government says.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T11:01:36+00:00"
     },
     {
       "id": "bf310184502b1060d4a8",
@@ -4500,60 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-05T23:42:20+00:00"
-    },
-    {
-      "id": "05e9b670ee7a44ab2bc0",
-      "title": "The Pakistani dramas winning fans in India – despite the divide",
-      "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
-      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T23:02:49+00:00"
-    },
-    {
-      "id": "48e074b2ed4502f3b180",
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T22:59:01+00:00"
-    },
-    {
-      "id": "cd044b58a4a1210a099b",
-      "title": "Popular dairy alternatives could leave you short on four essential nutrients",
-      "summary": "Swapping dairy products for plant-based alternatives may come with an overlooked nutritional cost. Researchers from the University of Surrey and Queen’s University Belfast found that even partially replacing milk, yogurt, and cheese with plant-based alternatives could significantly reduce intake of four essential nutrients: iodine, calcium, riboflavin, and vitamin B12.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-05T22:58:13+00:00"
-    },
-    {
-      "id": "ded73d0ba08fe5df8456",
-      "title": "MIT scientists reveal the hidden death toll of America’s data centers",
-      "summary": "MIT researchers estimate that air pollution driven by data center electricity demand contributed to 650 premature deaths across the United States in 2023 alone. Surprisingly, communities hundreds of miles from major data center hubs may face some of the greatest health risks.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-05T22:38:35+00:00"
-    },
-    {
-      "id": "b957c5cd42e58a3e0c5c",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-05T21:48:29+00:00"
-    },
-    {
-      "id": "5e4acc60ea58a5d81482",
-      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-      "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work together to trigger this remarkable transformation.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-05T21:29:51+00:00"
     }
   ]
 }
