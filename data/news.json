@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T15:53:56.720912+00:00",
+  "updated_at": "2026-12-10T17:44:38.466799+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,18 +56,117 @@
   ],
   "articles": [
     {
+      "id": "d22c44bfa5dd632a1370",
+      "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+      "summary": "If you're not sure whether Control Resonant is the sequel you really wanted, here's your opportunity to find out.",
+      "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T17:31:50+00:00"
+    },
+    {
+      "id": "943706d8d23cc0fcdbb8",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T17:31:39+00:00"
+    },
+    {
       "id": "52d81c49b0913cf24f70",
-      "title": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
-      "summary": "The Knesset will vote at 8.30pm local time. If it passes, the new government will be sworn in immediately About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
+      "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
+      "summary": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-10T15:42:45+00:00"
+      "published": "2026-12-10T17:29:00+00:00"
+    },
+    {
+      "id": "446eb411de6aa7c5f2d9",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T17:25:57+00:00"
+    },
+    {
+      "id": "648f70dba856bcbcb4ea",
+      "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
+      "summary": "Leonida is certainly a wild ride.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T17:23:13+00:00"
+    },
+    {
+      "id": "4e822d787a08d76857a8",
+      "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+      "summary": "Other state leaders at odds over how to interact with the new far-right premier of Saxony-Anhalt at gathering in Berlin The newly elected state leader of Saxony-Anhalt, the first far-right head of a German state since 1945, said his presence at a gathering of the country’s 16 state premiers on Thursday was an “important and historic symbol of democracy”. Having been sworn into office on Tuesday, Ulrich Siegmund’s presence in Berlin marks the first time the anti-immigrant Alternative für Deutschland has participated at the meeting to discuss wide-ranging federal policies. It was called by the chancellor, Friedrich Merz, who was encountering Siegmund for the first time. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T17:22:57+00:00"
+    },
+    {
+      "id": "398333e8e440f373f196",
+      "title": "‘I regret nothing’: man who slapped French billionaire insists it was not planned",
+      "summary": "Michel Bosio has been locked in decades-long dispute with industrialist Vincent Bolloré A man who slapped the conservative French billionaire Vincent Bolloré in the face as as he entered a Paris courtroom to stand trial on corruption charges has said he does not regret it, despite now facing charges of premeditated assault himself. Michel Bosio, a railway engineer, has been locked in a decades-long dispute with Bolloré over allegations that the 74-year-old tycoon hijacked a vast west African rail project that Bosio was developing with former ‌prime minister Michel Rocard. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T17:14:40+00:00"
+    },
+    {
+      "id": "f043297380afd2937eab",
+      "title": "How much crime is there on the New York City subway?",
+      "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T16:46:44+00:00"
+    },
+    {
+      "id": "cecdaf55666ec3fc56de",
+      "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+      "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&amp;A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one of Russia’s ​best-known ‌investigative ​outlets. “Before you threaten us, … you should compare the potentials. Otherwise it looks like layman conversation who are dragging their countries and nations into a destructive war without any reason a foundation for that, because we’re not going to attack Europe. Everyone should think about that.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T16:23:31+00:00"
+    },
+    {
+      "id": "5019510f23fb386df06b",
+      "title": "The 2027 Rivian R2 more than lives up to the hype",
+      "summary": "The electric midsize SUV goes right to the head of the pack.",
+      "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T16:19:39+00:00"
+    },
+    {
+      "id": "5804e4078845e5f9b9b7",
+      "title": "What can Germany's far-right AfD do with its new power in east?",
+      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T16:12:12+00:00"
+    },
+    {
+      "id": "37917bb1d3292ede8c2a",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T16:09:02+00:00"
     },
     {
       "id": "a80585e976731ddce72e",
       "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-      "summary": "Russian president claims Moscow is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation Europe live – latest updates Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military presence in the Baltic exclave of Kaliningrad , using his annual televised press conference to reaffirm his territorial ambitions. The Russian president said Moscow held the “strategic initiative” on the battlefield, while offering no timeline for ending the war and leaving open the prospect of further territorial conquests. Continue reading...",
+      "summary": "President claims Russia is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military presence in the Baltic exclave of Kaliningrad , using his annual televised press conference to reaffirm his territorial ambitions. The Russian president said Moscow held the “strategic initiative” on the battlefield, while offering no timeline for ending the war and leaving open the prospect of further territorial conquests. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
       "source": "The Guardian World",
       "category": "International politik",
@@ -101,15 +200,6 @@
       "published": "2026-12-10T15:15:14+00:00"
     },
     {
-      "id": "cecdaf55666ec3fc56de",
-      "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
-      "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&amp;A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one of Russia’s ​best-known ‌investigative ​outlets. “Before you threaten us, … you should compare the potentials. Otherwise it looks like layman conversation who are dragging their countries and nations into a destructive war without any reason a foundation for that, because we’re not going to attack Europe. Everyone should think about that.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T15:09:37+00:00"
-    },
-    {
       "id": "1a0a7c942c5c180756af",
       "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
       "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
@@ -117,15 +207,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-10T15:00:00+00:00"
-    },
-    {
-      "id": "943706d8d23cc0fcdbb8",
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T14:49:33+00:00"
     },
     {
       "id": "5190d941ce4858142b48",
@@ -378,15 +459,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T11:34:51+00:00"
-    },
-    {
-      "id": "37917bb1d3292ede8c2a",
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T11:32:50+00:00"
     },
     {
       "id": "d44ff697ad79f2f693c3",
@@ -936,15 +1008,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-10T00:27:23+00:00"
-    },
-    {
-      "id": "5804e4078845e5f9b9b7",
-      "title": "What can Germany's far-right AfD do with its new power in east?",
-      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T00:26:50+00:00"
     },
     {
       "id": "f76d7046b7a78ca737cf",
@@ -4491,69 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-06T23:04:10+00:00"
-    },
-    {
-      "id": "3955e0a4230080c7e57a",
-      "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
-      "summary": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one another out. Previously demonstrated with light, this extraordinary phenomenon could unlock powerful new ways to manipulate electrons.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-06T22:57:23+00:00"
-    },
-    {
-      "id": "456d0199a2a8b670e3d1",
-      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
-      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T22:51:59+00:00"
-    },
-    {
-      "id": "2b3e2baf402ecc2f01de",
-      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-      "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardian’s website at 2pm on 7 December . Sign up here to be emailed a link when the film is live Continue reading...",
-      "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T22:00:09+00:00"
-    },
-    {
-      "id": "e809073b8bab3ac08ebf",
-      "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
-      "summary": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relations minister will say on Monday, as Labour and the Conservatives draw battle lines over the issue. The Tory leader’s proposal risks “throwing a hand grenade” into the UK’s relationship with the EU, Hamish Falconer will tell MPs, as the Conservatives attempt to block the government’s recent deal with Brussels . Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-06T22:00:06+00:00"
-    },
-    {
-      "id": "2bb11b63dd9f3c4ca0f9",
-      "title": "Watch: Destruction as tornadoes hit southern US states",
-      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
-      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-06T21:27:27+00:00"
-    },
-    {
-      "id": "7adbb89d2db8fd52f269",
-      "title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-06T21:10:02+00:00"
-    },
-    {
-      "id": "4967c5808e500dd770cc",
-      "title": "FCK-cheftræner kalder sit røde kort 'utilgiveligt' og kritiserer dommerpræstationen",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12994266#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-06T20:36:02+00:00"
     }
   ]
 }
