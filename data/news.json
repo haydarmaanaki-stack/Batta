@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:34:51.314857+00:00",
+  "updated_at": "2026-12-10T21:26:46.078207+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,114 @@
   ],
   "articles": [
     {
+      "id": "52d81c49b0913cf24f70",
+      "title": "Gadi Eisenkot becomes Israel’s new prime minister, ousting Benjamin Netanyahu after winning key Knesset vote – live",
+      "summary": "Eisenkot appeared emotional as he read and signed a pledge of allegiance, officially swearing him in as Israel’s 15th prime minister Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T21:14:06+00:00"
+    },
+    {
+      "id": "298dab46f33e680a31dd",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T21:02:53+00:00"
+    },
+    {
+      "id": "7a07e373bcadd721a3a8",
+      "title": "Berlingskes ejer køber sig ind i grønlandsk medie",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/berlingskes-ejer-koeber-sig-ind-i-groenlandsk-medie",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-10T20:43:19+00:00"
+    },
+    {
+      "id": "49e45368bf028cc6fa10",
+      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+      "summary": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four years of far-right rule. On Thursday the former military chief won a confidence vote on his new government in the Knesset by a vote of 58 to 50. Eisenkot’s opponents shouted at lawmakers who voted in favour. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T20:28:53+00:00"
+    },
+    {
+      "id": "ece669f8ab159ea1b648",
+      "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+      "summary": "For the first time, Nvidia CEO confirms he held security clearances in the past, and lawmakers want to understand whether he had access to national security secrets Nvidia CEO Jensen Huang expressed regret as he appeared before a classified hearing in Washington DC on Thursday after becoming embroiled in what US intelligence believes to be an international espionage scandal. “I did not protect [my devices] the way the leader of a company like Nvidia must,” Huang said in his prepared statement before the committee, according to CNBC . “I should have been more careful.” Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T20:24:42+00:00"
+    },
+    {
+      "id": "6d282eb5599538facfad",
+      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu has been ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Israeli politics for three decades, but has spent more than 10 of those years out of government. He has been ousted from the prime minister’s office twice before, in 1999 and 2021 – and after the first of those defeats left politics altogether – but he made comebacks both times. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T20:24:24+00:00"
+    },
+    {
+      "id": "779377ed68bb2507ac8a",
+      "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+      "summary": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T20:21:05+00:00"
+    },
+    {
+      "id": "80b47c859ce7f159305a",
+      "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+      "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda confirmed to the Guardian that they acquired the garment on Wednesday, after Page Six reported that they did so for two reasons: to include it in their permanent collection and also as part of a collaboration with the Musée des Arts Décoratifs in Paris on its upcoming “Diana: The Power of Fashion” exhibition. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T20:13:00+00:00"
+    },
+    {
+      "id": "e173c0ae26611c45be1e",
+      "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+      "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of industrialised democracies without its own foreign spy service. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T20:12:34+00:00"
+    },
+    {
+      "id": "78b729ddf6fb09575fbd",
+      "title": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
+      "summary": "Bonfire Studios announced its closure earlier this week, but now the team is taking one final run at it.",
+      "url": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-10T19:55:01+00:00"
+    },
+    {
+      "id": "e9c384e81abd85a346b2",
+      "title": "US ends temporary protected status for eligible Lebanese people",
+      "summary": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States. On Thursday, Markwayne Mullin, homeland security secretary, announced the decision, saying: “After reviewing conditions in the country and consulting with appropriate US government agencies, I have determined that Lebanon no longer continues to meet the law’s requirements to be designated for Temporary Protected Status.” Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T19:50:03+00:00"
+    },
+    {
+      "id": "2f2294c7a403b140e3aa",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T19:48:22+00:00"
+    },
+    {
       "id": "342555e1378af88f8ce6",
       "title": "Von der Leyen planlægger at stoppe i 2029 - vil bruge mere tid med børnene",
       "summary": "",
@@ -65,13 +173,13 @@
       "published": "2026-12-10T19:31:51+00:00"
     },
     {
-      "id": "52d81c49b0913cf24f70",
-      "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
-      "summary": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-      "source": "The Guardian World",
+      "id": "47012cb6681a5784e77a",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "summary": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-10T19:29:58+00:00"
+      "published": "2026-12-10T19:28:58+00:00"
     },
     {
       "id": "89a42b61df3f458f224f",
@@ -83,9 +191,18 @@
       "published": "2026-12-10T19:24:11+00:00"
     },
     {
+      "id": "1178ce5bc27c266911d0",
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T19:23:11+00:00"
+    },
+    {
       "id": "beb27a62ed32c1c428af",
       "title": "Best 10 gift ideas for people who are impossible to shop for – inspired by our own carts",
-      "summary": "Household upgrades, frozen treats, a red light therapy mask and other gifts we’re giving the trickiest people in our lives The nine best personalized gifts The best gifts for minimalists We all have that frustrating (but beloved) person in our lives who is impossible to shop for. Maybe they insist they don’t need anything or have a very particular taste . As shopping editors who have spent the better part of this year thinking about gifts – we have the gift guides to prove it – we’re sharing what we’re buying for the trickiest people on our own lists. A few strategies we recommend: upgrade a practical household item they wouldn’t splurge on themselves, go for a treat they can eat rather than store, make it personalized, and give something that supports a good cause. And when all else fails, there’s always the regiftable gift. Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and gifts under $50 . Continue reading...",
+      "summary": "Household upgrades, frozen treats, a red light therapy mask and other gifts we’re giving the trickiest people in our lives Send the Filter your holiday shopping questions The nine best personalized gifts The best gifts for minimalists We all have that frustrating (but beloved) person in our lives who is impossible to shop for. Maybe they insist they don’t need anything or have a very particular taste . As shopping editors who have spent the better part of this year thinking about gifts – we have the gift guides to prove it – we’re sharing what we’re buying for the trickiest people on our own lists. A few strategies we recommend: upgrade a practical household item they wouldn’t splurge on themselves, go for a treat they can eat rather than store, make it personalized, and give something that supports a good cause. And when all else fails, there’s always the regiftable gift. Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and gifts under $50 . Continue reading...",
       "url": "https://www.theguardian.com/thefilter-us/2026/dec/10/hard-to-buy-for-christmas-gift-ideas",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -126,6 +243,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-10T18:37:05+00:00"
+    },
+    {
+      "id": "e3cbb0a81d1ae18c9b88",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T18:01:01+00:00"
     },
     {
       "id": "329c0f9852a1a2d92214",
@@ -641,15 +767,6 @@
       "published": "2026-12-10T10:10:25+00:00"
     },
     {
-      "id": "ece669f8ab159ea1b648",
-      "title": "Jensen Huang to testify before House intelligence committee",
-      "summary": "This will be the CEO’s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China The Nvidia CEO, Jensen Huang, will appear before a classified hearing in Washington DC on Thursday amid intense scrutiny after becoming embroiled in what US intelligence believes to be an international espionage scandal. Huang will take questions before a closed-door session of the intelligence committee in the US House of Representatives as lawmakers attempt to glean information on Nvidia’s security protocols and how the company protects its technology from foreign espionage. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T10:00:24+00:00"
-    },
-    {
       "id": "8759f958d07b9f3608c0",
       "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
       "summary": "It uses 'Frame Warp', which sounds sci-fi enough for me.",
@@ -738,15 +855,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-10T07:43:47+00:00"
-    },
-    {
-      "id": "779377ed68bb2507ac8a",
-      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T07:27:46+00:00"
     },
     {
       "id": "e866c8ffffdc900edb65",
@@ -4446,114 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-07T06:05:10+00:00"
-    },
-    {
-      "id": "9cda5c25ca6835e408c3",
-      "title": "Australia’s unemployment rate to creep only slightly higher, Myefo predicts – despite ‘pretty soft’ economy",
-      "summary": "Jim Chalmers flags ‘focus on savings’ to fight inflation in mid-year budget update, as Chris Minns says NSW is ‘open to taking a haircut’ Get our daily political email , free app or daily news podcast This week’s mid-year budget update will predict only slightly higher unemployment next year despite a slowing economy, as the New South Wales premier, Chris Minns, says his state is “open to taking a haircut” as part of federal spending cuts to curb high inflation. As the Reserve Bank held its final two-day board meeting for 2026, Jim Chalmers on Monday said “responsible economic management” would be “the defining characteristic” of Friday’s mid-year economic and fiscal outlook , or Myefo. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T06:00:19+00:00"
-    },
-    {
-      "id": "555437c44fd236971eb4",
-      "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
-      "summary": "Worn during the pivotal battle of Marengo in 1800, the iconic blade is being auctioned for only the second time The sabre with its curved and gold-encrusted blade was carried by Napoleon Bonaparte as he galvanised his veteran soldiers, later known as “ les grognards ” (the grumblers), to drive the Austrians out of Italy. The battle of Marengo on 14 June 1800 was a close shave for Napoleon, whose troops were heavily outnumbered. It was his first battle as France’s First Consul after seizing power in a coup the previous year; and very nearly his last. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T06:00:19+00:00"
-    },
-    {
-      "id": "ddf3e6e5b46070531bce",
-      "title": "North Korea calls on its citizens to crowdfund warship construction",
-      "summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy. The footage was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme about public support for education. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T05:58:28+00:00"
-    },
-    {
-      "id": "450aa3579c76deba9449",
-      "title": "Keto diets may trigger weight loss for all the wrong reasons",
-      "summary": "The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics. Researchers discovered that an extremely low-protein keto diet triggered liver stress and inflammation in genetically susceptible mice, suppressing their appetite and causing weight loss. Surprisingly, a modest increase in protein content produced dramatically different results.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-07T04:49:30+00:00"
-    },
-    {
-      "id": "2284b8a5d9d38037d14e",
-      "title": "USA dræber to personer i angreb mod formodet narkobåd",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/usa-draeber-personer-i-angreb-mod-formodet-narkobaad",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-07T04:43:26+00:00"
-    },
-    {
-      "id": "231ded4f4eafcac2cffe",
-      "title": "Shark bite that killed surfer on NSW coast believed to be from juvenile great white",
-      "summary": "It’s the sixth fatal shark attack in Australia this year but the first serious bite ever recorded in the Narooma area Get our breaking news email , free app or daily news podcast Bite marks from a surfboard have been used to identify the type of shark that fatally attacked a 22-year-old surfer in Australia’s south-east. Phillip Davies’ remains were found on Sunday afternoon after reports the surfer had not resurfaced after being attacked by a shark at Handkerchief beach near Narooma on the New South Wales south coast, about 7.45am that morning. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T04:25:08+00:00"
-    },
-    {
-      "id": "db3b63163e0d615ec78d",
-      "title": "Alan Jones’s defence collapsed after five ‘honest, credible’ men gave sexual assault evidence, court told",
-      "summary": "Court hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Listen to the podcast Alan Jones on Trial The sweeping claims made by Alan Jones’s defence team at the start of his four-month trial collapsed after five “honest, credible” men gave evidence that they were indecently assaulted or sexually touched by the former broadcaster, a Sydney court has heard. “Your honour, the defendant’s position in this trial has been that none of these 21 offences occurred,” prosecutor Georgina Wright SC said in her closing arguments on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/alan-jones-trial-case-collapsed-with-credible-evidence-closing-arguments-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T04:16:05+00:00"
-    },
-    {
-      "id": "0f4507fdd34bd1a1f5a1",
-      "title": "Diabetes drug reveals a surprising way to protect against heart attacks and strokes",
-      "summary": "An FDA-approved diabetes drug may have a remarkable ability to protect against heart attacks and strokes. Scientists discovered that sotagliflozin suppresses excessive platelet activation, reducing blood clot formation by approximately 60% in mice. Its unique mechanism sets it apart from other widely prescribed diabetes medications.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201010143.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-07T04:10:33+00:00"
-    },
-    {
-      "id": "b885f29ae75289943a14",
-      "title": "Amerikanske børser åbner for handel 23 timer i døgnet",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/amerikanske-boerser-aabner-handel-23-timer-i-doegnet",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-07T03:45:51+00:00"
-    },
-    {
-      "id": "ac39c5492ff61dfb4790",
-      "title": "Hacked personal data of 10m Woolworths customers offered for sale on dark web",
-      "summary": "Supermarket giant apologises after it ‘identified that a sample of data claimed to relate to our customers’ appeared online Get our breaking news email , free app or daily news podcast A purported hacker on the dark web is offering to sell the personal information of up to 14 million Australians obtained in the Woolworths hack last week , the supermarket giant has confirmed. According to screenshots of the site seen by Guardian Australia, a person known as “KrimCo” claimed they had 93 gigabytes’ worth of personal data of Woolworths customers up for sale. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T03:41:14+00:00"
-    },
-    {
-      "id": "768b791c472e6f88bb71",
-      "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
-      "summary": "Yep, you can play it solo too.",
-      "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T01:41:42+00:00"
-    },
-    {
-      "id": "0848c223f1b11cbc2fec",
-      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
-      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T01:20:04+00:00"
     }
   ]
 }
