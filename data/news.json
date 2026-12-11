@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T23:32:10.604625+00:00",
+  "updated_at": "2026-12-11T01:47:01.205225+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,22 @@
   ],
   "articles": [
     {
-      "id": "1404fd2528955dc1cd99",
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T23:23:00+00:00"
+      "id": "e2c2fd6f4917538cd535",
+      "title": "The next BioShock game, plus 'a complete ground-up remake' of the original, revealed at The Game Awards",
+      "summary": "BioShock: Memento Mori promises \"mature, dark, immersive, and emergent storytelling and gameplay.\"",
+      "url": "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T01:37:23+00:00"
+    },
+    {
+      "id": "25802c4bd2fa4a08ee06",
+      "title": "The Witcher 3 just won its first Game Award in a decade",
+      "summary": "Not bad, old man.",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-3-just-won-its-first-game-award-in-over-a-decade/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T01:33:23+00:00"
     },
     {
       "id": "52d81c49b0913cf24f70",
@@ -71,7 +80,88 @@
       "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-10T23:14:49+00:00"
+      "published": "2026-12-11T01:28:31+00:00"
+    },
+    {
+      "id": "a04e461a99531bbc5117",
+      "title": "Yep, Lady frickin' Gaga is in The Witcher 4",
+      "summary": "CD Projekt Red has once again snagged an A-list megastar.",
+      "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-the-witcher-4/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T01:27:46+00:00"
+    },
+    {
+      "id": "5e313c6a0eb18f9744c2",
+      "title": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real creatives'",
+      "summary": "That's the first big award for Grand Theft Auto 6 of what will probably be many.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T01:26:06+00:00"
+    },
+    {
+      "id": "cec9c04107f330878394",
+      "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+      "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Anthony Albanese has said he will travel to the United States this weekend to meet AI chief executives amid concerns about AI’s role in hacking. Speaking in Sydney, Albanese said he would meet leaders including Anthropic’s Dario Amodei and OpenAI’s Sam Altman. The leaders that I will meet with … this will be a major topic of conversation as well and cooperation, because this is very much a global issue. I’m going to inform them that the Australian government, when it comes to these companies, expects them to ensure that they’re doing what they can as well to not contribute to any of the issues which are there. Continue reading...",
+      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T01:24:51+00:00"
+    },
+    {
+      "id": "bb27b4b9a24838a2dafd",
+      "title": "Chants of Sennaar studio reveals its next game: A puzzle adventure where you'll ensure a city's survival, or seal its downfall",
+      "summary": "The Fall of Sil Myrrha looks a lot like Chants of Sennaar, and there's a reason for that.",
+      "url": "https://www.pcgamer.com/games/puzzle/chants-of-sennaar-studio-reveals-its-next-game-a-puzzle-adventure-where-youll-ensure-a-citys-survival-or-seal-its-downfall/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T01:06:25+00:00"
+    },
+    {
+      "id": "17a7e7f45293e4b61baa",
+      "title": "Besiege Together brings 4-player co-op chaos to the hit medieval destruction simulator",
+      "summary": "The new game from Spiderling Studios was revealed tonight at The Game Awards and is slated to launch in late 2027.",
+      "url": "https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T00:36:15+00:00"
+    },
+    {
+      "id": "1404fd2528955dc1cd99",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T00:11:25+00:00"
+    },
+    {
+      "id": "56ba65643610ce38b0e3",
+      "title": "Why packaging is becoming collectable",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T00:02:31+00:00"
+    },
+    {
+      "id": "6de1e4d8616a8429e75e",
+      "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+      "summary": "Treasurer says attacks across Australia are coming ‘all at once’ but ‘not necessarily from the same place’ LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email , free app or daily news podcast The Woolworths website remains offline as the company continues to investigate a major cyber-attack, while the federal government, which has now also been affected, says a surge in security breaches has added to a sense of “volatility and vulnerability”. Australia is reeling from a spate of online hacks that affected at least 15 companies . The hardware giant Bunnings was the latest victim on Thursday evening. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T23:56:09+00:00"
+    },
+    {
+      "id": "a60bdb57d6c0a5fda2e8",
+      "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
+      "summary": "Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance Myefo 2026 live updates Get our daily political email , free app or daily news podcast Jim Chalmers will delay infrastructure and defence spending into the 2030s, trim home battery subsidies, and move to further curtail disability support as part of an austere midyear budget update aimed squarely at establishing the government’s inflation-fighting credentials. The treasurer said decisions taken in the midyear economic and fiscal outlook (Myefo), released on Friday morning, would improve the budget by $13.2bn over four years , including a modest $300m this financial year. $9.3bn from cancelling 22 major projects and the so-called “reprofiling” of existing road and rail infrastructure plans to beyond the forward estimates. $3.8bn from freezing NDIS price caps and participant plan indexation for one year, and introducing differentiated pricing for services. $3.2bn from stricter rules in the popular cheaper home batteries program. Pushing about $2bn in defence spending to 2030-2031. Another $2bn in savings from consultant and labour h",
+      "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-10T23:25:37+00:00"
     },
     {
       "id": "71e46afd03af4cdf2fbe",
@@ -117,15 +207,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-10T22:16:10+00:00"
-    },
-    {
-      "id": "a60bdb57d6c0a5fda2e8",
-      "title": "Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings",
-      "summary": "Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance Myefo 2026 live updates Get our daily political email , free app or daily news podcast Jim Chalmers will delay infrastructure and defence spending into the 2030s, trim home battery subsidies, and move to further curtail disability support as part of an austere midyear budget update aimed squarely at establishing the government’s inflation-fighting credentials. The treasurer said decisions taken in the midyear economic and fiscal outlook (Myefo), released on Friday morning, would improve the budget by $13.2bn over four years , including a modest $300m this financial year. $9.3bn from cancelling 22 major projects and the so-called “reprofiling” of existing road and rail infrastructure plans to beyond the forward estimates. $3.8bn from freezing NDIS price caps and participant plan indexation for one year, and introducing differentiated pricing for services. $3.2bn from stricter rules in the popular cheaper home batteries program. Pushing about $2bn in defence spending to 2030-2031. Another $2bn in savings from consultant and labour h",
-      "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T21:39:26+00:00"
     },
     {
       "id": "da6d83fb797fb6af9f01",
@@ -229,7 +310,7 @@
     {
       "id": "e9c384e81abd85a346b2",
       "title": "US ends temporary protected status for eligible Lebanese people",
-      "summary": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States. On Thursday, Markwayne Mullin, homeland security secretary, announced the decision, saying: “After reviewing conditions in the country and consulting with appropriate US government agencies, I have determined that Lebanon no longer continues to meet the law’s requirements to be designated for Temporary Protected Status.” Continue reading...",
+      "summary": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States. On Thursday, Markwayne Mullin, the homeland security secretary, announced the decision, saying: “After reviewing conditions in the country and consulting with appropriate US government agencies, I have determined that Lebanon no longer continues to meet the law’s requirements to be designated for Temporary Protected Status.” Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
       "source": "The Guardian World",
       "category": "International politik",
@@ -342,6 +423,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T17:42:51+00:00"
+    },
+    {
+      "id": "2ff127f33968be8b6a42",
+      "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+      "summary": "The magazine says the Anthropic founder has played a ‘historic’ role in artificial intelligence development Time magazine has named Anthropic CEO and founder Dario Amodei its “Person of the Year”, citing his “historic” role in artificial intelligence development. “For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-­defining race, Dario Amodei is TIME’s 2026 Person of the Year,” Sam Jacobs, Time’s editor-in-chief, wrote in a letter to readers. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T17:32:13+00:00"
     },
     {
       "id": "d22c44bfa5dd632a1370",
@@ -479,6 +569,15 @@
       "published": "2026-12-10T15:15:14+00:00"
     },
     {
+      "id": "62da6198e66ed1d75407",
+      "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+      "summary": "Nvidia-backed company’s ‘temporary pause’ at West Virginia site in US adds to fears about AI buildout funds A London-based AI datacentre company has stopped construction work at a key US site, raising fears that an important plank of the global AI buildout is on shaky ground. Nscale, which is backed by the chip firm Nvidia, said it would “temporarily pause” work on a huge datacentre cluster in the hills of West Virginia. The datacentre was to be built for Anthropic, which in August said it would spend up to $45bn using the site to power its AI models. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-10T15:14:45+00:00"
+    },
+    {
       "id": "1a0a7c942c5c180756af",
       "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
       "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
@@ -517,7 +616,7 @@
     {
       "id": "48aa7ecb9a5f7f97eb4e",
       "title": "Your personal information has been stolen in a cyber-attack. Can you sue?",
-      "summary": "With the personal data of millions of Australians exposed after a spate of hacking, an obvious question is what recourse do you have if you’re affected. We ask the experts As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Some of Australia’s biggest companies have been caught up in the recent spate of large-scale cyber-attacks , including Woolworths, NAB and Australia Post, exposing the personal information of millions of Australians. The Woolworths data breach alone involved the personal details of about 14 million customers. Continue reading...",
+      "summary": "With the personal data of millions of Australians exposed after a spate of hacking, an obvious question is what recourse do you have if you’re affected. We ask the experts LIVE: Australia cyber-attacks –latest news and updates As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Some of Australia’s biggest companies,including Woolworths, Bunnings, NAB and Australia Post, have been caught up in the recent spate of large-scale cyber-attacks , exposing millions of people’s personal information. The Woolworths data breach alone involved the personal details of about 14 million customers. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/11/your-personal-information-has-been-stolen-in-a-cyber-attack-can-you-sue",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -876,8 +975,8 @@
     },
     {
       "id": "db5fbd816b9fb424f3b4",
-      "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
-      "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Get our breaking news email , free app or daily news podcast At least 15 Australian companies and one government department have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the federal government urging people to protect themselves in a new era of “constant” breaches. Late on Thursday, hardware chain Bunnings became the latest victim, with parent company Wesfarmers telling the Australian Stock Exchange 70,000 customer and supplier records had been accessed in a cybersecurity incident. Continue reading...",
+      "title": "Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
+      "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ LIVE: Australia cyber-attacks –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks At least 15 Australian companies and one government department have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the federal government urging people to protect themselves in a new era of “constant” breaches. Late on Thursday, hardware chain Bunnings became the latest victim, with parent company Wesfarmers telling the Australian Stock Exchange 70,000 customer and supplier records had been accessed in a cybersecurity incident. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4455,105 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-07T10:47:52+00:00"
-    },
-    {
-      "id": "3fb6d0554d3b1c195bd6",
-      "title": "Mand trængte i weekenden ind i den svenske udenrigsministers hjem",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mand-traengte-i-weekenden-ind-i-den-svenske-udenrigsministers-hjem",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-07T10:32:46+00:00"
-    },
-    {
-      "id": "edca02579da8e8a18778",
-      "title": "Scientists discover a surprising source of protein we’ve been throwing away",
-      "summary": "Common marigold flowers could hold the key to a surprising new source of sustainable plant-based protein. Their remarkable heat resistance, flavor-enhancing potential, and ability to improve food texture could turn discarded flowers into valuable ingredients.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200740.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-07T09:47:47+00:00"
-    },
-    {
-      "id": "77348eeb6a1a2b0350be",
-      "title": "Stretching diamonds unlocks a hidden quantum power",
-      "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-07T09:43:30+00:00"
-    },
-    {
-      "id": "9997d5f2445051e77f65",
-      "title": "A natural antibiotic disarms a deadly fungus without killing it",
-      "summary": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly exhausting its glucose supply, forcing it to return to a less harmful form. Gladiolin also boosts the power of an existing antifungal drug, potentially reducing the need for toxic doses.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-07T09:35:53+00:00"
-    },
-    {
-      "id": "d7cb1ee21da2edb2b571",
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T09:34:52+00:00"
-    },
-    {
-      "id": "8bdc611f5a25d9a9c5e4",
-      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
-      "summary": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of researchers discovered that Neptune’s deep atmosphere appears significantly richer in oxygen than Uranus’s. This surprising chemical difference suggests the two ice giants may not have formed from the same reservoir of cosmic materials as previously believed.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-07T09:28:44+00:00"
-    },
-    {
-      "id": "d9e7646d830c6a251fcd",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T09:27:38+00:00"
-    },
-    {
-      "id": "3e047762d495d6d36d4e",
-      "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
-      "summary": "A pioneering mRNA vaccine reduced the size of neuroblastoma tumors by 70% and delayed their development in preclinical experiments. The innovative technology could open the door to more effective and personalized treatments for some of the hardest-to-treat cancers.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-07T09:20:21+00:00"
-    },
-    {
-      "id": "7494280ee01cbe38e49d",
-      "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
-      "summary": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
-      "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T09:15:47+00:00"
-    },
-    {
-      "id": "e298c5fdaa780e126332",
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T09:09:20+00:00"
-    },
-    {
-      "id": "7338a7bebb1e250094b4",
-      "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
-      "summary": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to achieve perfectly stable blood sugar could create unnecessary stress and limit everyday enjoyment.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-07T08:48:28+00:00"
     }
   ]
 }
