@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:49:36.369170+00:00",
+  "updated_at": "2026-12-11T07:56:08.345804+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 35,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,6 +56,114 @@
   ],
   "articles": [
     {
+      "id": "5dbfadec815cb91dd47d",
+      "title": "Skolebus kørte i grøften",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/skolebus-koerte-i-groeften",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-11T07:21:45+00:00"
+    },
+    {
+      "id": "a50fe13d6ebbb676e10d",
+      "title": "20 mænd sigtet for besiddelse af seksuelt materiale med mindreårige",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/20-maend-sigtet-besiddelse-af-seksuelt-materiale-med-mindreaarige",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-11T07:13:56+00:00"
+    },
+    {
+      "id": "e59bede90fe8c00e9c5e",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T06:46:28+00:00"
+    },
+    {
+      "id": "df6242d88eb294dfd2c1",
+      "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
+      "summary": "Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash Get our daily political email , free app or daily news podcast Last week the New South Wales opposition leader, Kellie Sloane, welcomed 100 days until the state election with breezy confidence: “NSW, I can feel a change in the air,” she told reporters. An email sent to members by the NSW Liberal party on the same day by the campaign director, Mark Neeham, told a different story. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T06:45:24+00:00"
+    },
+    {
+      "id": "0dddbd081a3b6be7533b",
+      "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+      "summary": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve Good morning. The Netanyahu era is over – for now, at least. Last night, after weeks of negotiations, members of the Knesset voted in a new Israeli government. The “change bloc”, led by newly elected prime minister, Gadi Eisenkot, has taken charge. Benjamin Netanyahu, who across three terms has spent almost 20 years in power – making him the longest-serving leader in Israel’s history – has been forced into opposition. Ukraine | Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military presence in the Baltic exclave of Kaliningrad. UK news | The cost of Palantir’s controversial NHS medical data contract has soared to more than triple the original sum, taking its price to more than half a billion pounds. Climate crisis | The UK has suffered its worst harvest since records began , analysis shows, with the summer’s record heat and drought to blame. Immigration | All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee a",
+      "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T06:44:48+00:00"
+    },
+    {
+      "id": "d7a60624fcb2a4be80e6",
+      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel. The operation – dubbed “Dunkirk” by the president – targeted a Gulf Clan camp in the country’s north-west, as part of De la Espriella’s offensive against criminal groups. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T06:23:16+00:00"
+    },
+    {
+      "id": "cec9c04107f330878394",
+      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+      "summary": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested constantly. Whether it be by foreign state actors or organised crime. So the threat is very real. I think the instances that we’ve seen reinforce that everybody faces that threat, and that there are vulnerabilities right across the board. But we don’t stand alone. This is a shared responsibility. Government and business are working together.” We know that there’s pressures on but we’re dealing with it calmly, in a coordinated way, in order to get things done. We’re also doing it strategically, which is why we’re engaged through one of the things that the national coordination mechanism does, [which] is to bring in state and territory governments as well. I’m leaving to do my work. It has the support of the business community, who want me to engage. This is a global issue. The idea that you solve it without engaging is, quite frankly, putting politics before effectiveness. That’",
+      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T06:16:00+00:00"
+    },
+    {
+      "id": "fa14201c568349dc9ca9",
+      "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
+      "summary": "Broadcaster’s barrister says ‘rivalry, treachery, double dealing’ are at heart of indecent assault case Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s free weekly media newsletter here A judge has been urged to find Alan Jones not guilty of indecently assaulting five men driven by “treachery and opportunism”. The former shock jock has pleaded not guilty to 21 charges of indecent assault and sexual touching between 2003 and 2020. Listen to the podcast Alan Jones on Trial Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T06:05:18+00:00"
+    },
+    {
+      "id": "0a81890aea9d1c1e1289",
+      "title": "How to get the Devil's Rope Gauntlet in GTA 6",
+      "summary": "A bulletproof standout based on the Bravado Gauntlet Hellfire.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T06:04:45+00:00"
+    },
+    {
+      "id": "6834d99f252258138410",
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T06:03:06+00:00"
+    },
+    {
+      "id": "164301658bb216480b19",
+      "title": "Isglatte veje flere steder i morgentrafikken",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/isglatte-veje-flere-steder-i-morgentrafikken",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-11T06:03:03+00:00"
+    },
+    {
+      "id": "16703625cb6539df9d38",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-11T06:02:24+00:00"
+    },
+    {
       "id": "c1a7f43e072930428286",
       "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
       "summary": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business Get our daily political email , free app or daily news podcast The treasurer, Jim Chalmers, has handed down the midyear budget update, delivering $13bn in spending cuts and attempting to reset a difficult political reality for the Albanese government. The 300-page economic and fiscal outlook outlined changes to longstanding programs, delays to infrastructure spending and changes to essential services. Here’s everything you need to know. Continue reading...",
@@ -63,24 +171,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-11T05:39:56+00:00"
-    },
-    {
-      "id": "cec9c04107f330878394",
-      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-      "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested constantly. Whether it be by foreign state actors or organised crime. So the threat is very real. I think the instances that we’ve seen reinforce that everybody faces that threat, and that there are vulnerabilities right across the board. But we don’t stand alone. This is a shared responsibility. Government and business are working together.” We know that there’s pressures on but we’re dealing with it calmly, in a coordinated way, in order to get things done. We’re also doing it strategically, which is why we’re engaged through one of the things that the national coordination mechanism does, [which] is to bring in state and territory governments as well. I’m leaving to do my work. It has the support of the business community, who want me to engage. This is a",
-      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T05:36:51+00:00"
-    },
-    {
-      "id": "e59bede90fe8c00e9c5e",
-      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
-      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T05:24:33+00:00"
     },
     {
       "id": "6b534c448a27bd7703d5",
@@ -103,7 +193,7 @@
     {
       "id": "649407d2a723146487bd",
       "title": "Africa's $10bn startup boom in question as firms close shop",
-      "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands without jobs.",
+      "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
       "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -279,6 +369,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-11T02:44:00+00:00"
+    },
+    {
+      "id": "53b1e2d87ee21bc4123f",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T02:42:20+00:00"
     },
     {
       "id": "52d81c49b0913cf24f70",
@@ -560,6 +659,15 @@
       "published": "2026-12-10T22:16:10+00:00"
     },
     {
+      "id": "fdb17a1032126aea53fd",
+      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+      "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+      "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T22:12:55+00:00"
+    },
+    {
       "id": "0ed198983b7d5f8b9003",
       "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
       "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
@@ -747,6 +855,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T18:59:41+00:00"
+    },
+    {
+      "id": "38ff8f972a1dc87d361a",
+      "title": "President Trump is now an FBI Special Agent. What does that mean?",
+      "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+      "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T18:59:39+00:00"
     },
     {
       "id": "33560fc84faa383a9e3c",
@@ -4437,123 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-07T19:16:38+00:00"
-    },
-    {
-      "id": "b9e3fa6b1126c38cad57",
-      "title": "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
-      "summary": "The AI disclosure on Steam is vague to the point of uselessness, but that's probably the point.",
-      "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T19:04:57+00:00"
-    },
-    {
-      "id": "ccd3bcffa5f19053ec66",
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T19:02:43+00:00"
-    },
-    {
-      "id": "ba1847bd51a5da4e4d21",
-      "title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
-      "summary": "\"We want to recapture the unique sense of awe and discovery that the original games gave.\"",
-      "url": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T19:01:15+00:00"
-    },
-    {
-      "id": "ec948d0ec139cda2b0bd",
-      "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-      "summary": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday An investigation has been launched after a woman serving 30 years for the murder of her husband escaped a prison in Belgium by swapping clothes with her daughter. Jessica Lancini, 44, escaped from Haren prison in north Brussels on Sunday by changing places with her daughter, reported to be 15, during a family visit. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T18:30:23+00:00"
-    },
-    {
-      "id": "256a9fb526156fea8216",
-      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination, which Musk had supported. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T18:08:42+00:00"
-    },
-    {
-      "id": "63b47efa381c40291ffe",
-      "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
-      "summary": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areas Gaza has been hit by the most severe weather yet this winter, with high winds and heavy rain flooding or damaging the homes of hundreds of thousands of displaced Palestinians. Local authorities have declared more than 1,000 displacement sites disaster areas, with at least 103,600 tents flooded or damaged in recent days. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T18:07:21+00:00"
-    },
-    {
-      "id": "84b34043b2428b330445",
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T17:52:54+00:00"
-    },
-    {
-      "id": "a86dff05c8527c4baf7b",
-      "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
-      "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coalition-building. “Their internal disputes and which of them ultimately becomes the leader of this regime make no difference to us,” foreign ministry spokesman Esmaeil Baghaei said. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T17:50:13+00:00"
-    },
-    {
-      "id": "dde9af03d58cc21ba129",
-      "title": "Svensk minister var hjemme med sine børn, da mand forsøgte at bryde ind",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/svensk-minister-var-hjemme-med-sine-boern-da-mand-forsoegte-bryde-ind",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-07T17:35:12+00:00"
-    },
-    {
-      "id": "2440ce81155a42dbf825",
-      "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
-      "summary": "Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groups New stained-glass windows that have angered some conservatives and heritage groups were unveiled at Notre Dame Cathedral in Paris on Monday, adding a modern flourish to the beloved 12th-century landmark. The windows were designed by the contemporary French painter Claire Tabouret , depicting a range of Pentecostal scenes in bright hues of turquoise, yellow, pink and red. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T17:33:27+00:00"
-    },
-    {
-      "id": "126f18553159620877d6",
-      "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
-      "summary": "Namin' and shamin' the programs holding you back.",
-      "url": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T17:31:37+00:00"
-    },
-    {
-      "id": "05843487da5e4f9c72cf",
-      "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
-      "summary": "Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the Everglades A Canadian pilot who recently dropped leaflets over Cuba’s capital while flying a small plane on Friday is said to be missing after a crash in the Florida Everglades during a separate trip. However, in an unusual twist, a social media profile linked to the missing pilot, 37-year-old Steven Mylrea, appeared to be active after the reported crash. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T17:22:04+00:00"
-    },
-    {
-      "id": "00436a8cd3bc09cdeb9b",
-      "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
-      "summary": "The 2026 season delivered some good racing despite flawed technical regulations.",
-      "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T17:17:43+00:00"
     }
   ]
 }
