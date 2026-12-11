@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:47:11.459655+00:00",
+  "updated_at": "2026-12-11T05:49:36.369170+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,22 +56,175 @@
   ],
   "articles": [
     {
+      "id": "c1a7f43e072930428286",
+      "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
+      "summary": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business Get our daily political email , free app or daily news podcast The treasurer, Jim Chalmers, has handed down the midyear budget update, delivering $13bn in spending cuts and attempting to reset a difficult political reality for the Albanese government. The 300-page economic and fiscal outlook outlined changes to longstanding programs, delays to infrastructure spending and changes to essential services. Here’s everything you need to know. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T05:39:56+00:00"
+    },
+    {
+      "id": "cec9c04107f330878394",
+      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+      "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested constantly. Whether it be by foreign state actors or organised crime. So the threat is very real. I think the instances that we’ve seen reinforce that everybody faces that threat, and that there are vulnerabilities right across the board. But we don’t stand alone. This is a shared responsibility. Government and business are working together.” We know that there’s pressures on but we’re dealing with it calmly, in a coordinated way, in order to get things done. We’re also doing it strategically, which is why we’re engaged through one of the things that the national coordination mechanism does, [which] is to bring in state and territory governments as well. I’m leaving to do my work. It has the support of the business community, who want me to engage. This is a",
+      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T05:36:51+00:00"
+    },
+    {
+      "id": "e59bede90fe8c00e9c5e",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T05:24:33+00:00"
+    },
+    {
+      "id": "6b534c448a27bd7703d5",
+      "title": "GTA kåret som årets bedste computerspil - lige foran en dansk udfordrer",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/gta-kaaret-som-aarets-bedste-computerspil-lige-foran-en-dansk-udfordrer",
+      "source": "DR",
+      "category": "Gaming",
+      "published": "2026-12-11T05:16:40+00:00"
+    },
+    {
+      "id": "7dd273a0f9c96a64290b",
+      "title": "Burnham expected to be drawn into battle over new UN secretary general",
+      "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week Andy Burhham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Miami next week. The leaders of the permanent members of the security council will try to agree on a candidate at the summit, or agree to appoint a caretaker for an indefinite period. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T05:00:47+00:00"
+    },
+    {
+      "id": "649407d2a723146487bd",
+      "title": "Africa's $10bn startup boom in question as firms close shop",
+      "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands without jobs.",
+      "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T04:57:17+00:00"
+    },
+    {
+      "id": "53097c07c4c4e712917d",
+      "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
+      "summary": "Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence Japan is preparing for Christmas with more “Bah humbug” than “Ho, ho, ho”, as inflationary pressures take the seasonal cheer out of everything from cakes to partying. Surging consumer prices in the world’s fourth-biggest economy are forcing households and workplaces to tighten their belts for what promises to be a more frugal festive season. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T04:54:06+00:00"
+    },
+    {
+      "id": "99495a53732bb454b745",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T04:44:15+00:00"
+    },
+    {
+      "id": "6fd92075158ac3f1b1ed",
+      "title": "BioWare gets tributes from the presenter and the winner of Best RPG at The Game Awards",
+      "summary": "Casey Hudson and Konrad Tomaszkiewicz both had nice things to say about the groundbreaking RPG giant closed by Electronic Arts earlier this year.",
+      "url": "https://www.pcgamer.com/games/mass-effect/bioware-gets-tributes-from-the-presenter-and-the-winner-of-best-rpg-at-the-game-awards/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T04:35:26+00:00"
+    },
+    {
+      "id": "5f23ff9acf32cf763f69",
+      "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
+      "summary": "Here's the full list of winners.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T04:34:23+00:00"
+    },
+    {
+      "id": "1404fd2528955dc1cd99",
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T04:22:31+00:00"
+    },
+    {
+      "id": "b6bd5317662a805bfd9e",
+      "title": "Resident Evil: Veronica is coming fall 2027",
+      "summary": "One of the weirder Resis is finally getting some love.",
+      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T04:17:40+00:00"
+    },
+    {
+      "id": "000e27fe00d2d32fddb3",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T04:17:38+00:00"
+    },
+    {
+      "id": "29fc1e70245a665f908b",
+      "title": "The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo",
+      "summary": "They bagged Warcraft and Pong too.",
+      "url": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T04:07:42+00:00"
+    },
+    {
+      "id": "e4c55d78dfe345db1387",
+      "title": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
+      "summary": "Friday’s ‘do no harm’ mid-year budget was designed to convince voters Albanese government isn’t to blame for high inflation Get our daily political email , free app or daily news podcast Let’s be clear: the mid-year budget won’t make a jot of difference to inflation over the next year or so. But this does not mean that Jim Chalmers has failed. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T03:52:14+00:00"
+    },
+    {
+      "id": "5da86e7a987577ee5733",
+      "title": "'I f**kin' love Johnny Silverhand': Keanu Reeves announces new Cyberpunk anthology on Netflix",
+      "summary": "Night City Stories will feature eight episodes from seven different animation studios.",
+      "url": "https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T03:48:05+00:00"
+    },
+    {
+      "id": "494c7693a47d9e31040c",
+      "title": "Judas is coming in 2027 and tracking your choices with a hand-implanted soul",
+      "summary": "That whole \"new technology\" teaser was part of Judas' in-game world.",
+      "url": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T03:45:24+00:00"
+    },
+    {
+      "id": "6de1e4d8616a8429e75e",
+      "title": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
+      "summary": "Intelligence agency boss says there are ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T03:40:49+00:00"
+    },
+    {
       "id": "ee5f626e346650b646c7",
-      "title": "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil",
+      "title": "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil, 'the largest entry' in the series with 'an all-new branching story' and co-op multiplayer",
       "summary": "Videogames are back, baby.",
       "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/",
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-11T03:36:13+00:00"
-    },
-    {
-      "id": "cec9c04107f330878394",
-      "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
-      "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline PM says ‘pressure is on’ as attacks become as frequent as every six minutes Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. We know that there’s pressures on but we’re dealing with it calmly, in a coordinated way, in order to get things done. We’re also doing it strategically, which is why we’re engaged through one of the things that the national coordination mechanism does, [which] is to bring in state and territory governments as well. I’m leaving to do my work. It has the support of the business community, who want me to engage. This is a global issue. The idea that you solve it without engaging is, quite frankly, putting politics before effectiveness. That’s something I won’t do. I will do my job. My job is to represent Australia and to be a strong advocate for Australia’s national interests. That’s why I engage. Continue",
-      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T03:29:35+00:00"
     },
     {
       "id": "5524055d9d60079db1b2",
@@ -92,13 +245,13 @@
       "published": "2026-12-11T03:12:07+00:00"
     },
     {
-      "id": "e59bede90fe8c00e9c5e",
-      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
-      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T03:02:59+00:00"
+      "id": "9c30a63d7baf2c358d02",
+      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T03:11:04+00:00"
     },
     {
       "id": "5518af712fa515988807",
@@ -308,6 +461,15 @@
       "published": "2026-12-11T00:57:03+00:00"
     },
     {
+      "id": "4522dd864b822d3e7f16",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T00:42:04+00:00"
+    },
+    {
       "id": "17a7e7f45293e4b61baa",
       "title": "Besiege Together brings 4-player co-op chaos to the hit medieval destruction simulator",
       "summary": "The new game from Spiderling Studios was revealed tonight at The Game Awards and is slated to launch in late 2027.",
@@ -326,15 +488,6 @@
       "published": "2026-12-11T00:12:22+00:00"
     },
     {
-      "id": "1404fd2528955dc1cd99",
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T00:11:25+00:00"
-    },
-    {
       "id": "56ba65643610ce38b0e3",
       "title": "Why packaging is becoming collectable",
       "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
@@ -342,15 +495,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-11T00:02:31+00:00"
-    },
-    {
-      "id": "6de1e4d8616a8429e75e",
-      "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
-      "summary": "Treasurer says attacks across Australia are coming ‘all at once’ but ‘not necessarily from the same place’ LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email , free app or daily news podcast The Woolworths website remains offline as the company continues to investigate a major cyber-attack, while the federal government, which has now also been affected, says a surge in security breaches has added to a sense of “volatility and vulnerability”. Australia is reeling from a spate of online hacks that affected at least 17 companies . The hardware giant Bunnings was the latest victim on Thursday evening. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T23:56:09+00:00"
     },
     {
       "id": "ef40cdfebef044712f3e",
@@ -4410,150 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-07T17:17:43+00:00"
-    },
-    {
-      "id": "5ddd62f26005e69810c6",
-      "title": "Former South African football star found murdered in Johannesburg",
-      "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T17:16:57+00:00"
-    },
-    {
-      "id": "1511b46370213547246c",
-      "title": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
-      "summary": "It's a problem with Hyper-Threading, apparently, and there is currently no fix.",
-      "url": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T17:16:56+00:00"
-    },
-    {
-      "id": "8a0b016218ab46cf156f",
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T17:08:23+00:00"
-    },
-    {
-      "id": "22764456b0589adf29a7",
-      "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
-      "summary": "Impossible at first glance, but reveals hidden depths along the way.",
-      "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T16:49:29+00:00"
-    },
-    {
-      "id": "3ab68ed52e49667eaf84",
-      "title": "Smurte afføring på færgens gulv og vægge",
-      "summary": "Politiet efterlyser vidner til hærværk begået på færgen mellem Fanø og Esbjerg, natten til søndag.",
-      "url": "https://www.dr.dk/nyheder/seneste/smurte-affoering-paa-faergens-gulv-og-vaegge",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-07T16:45:00+00:00"
-    },
-    {
-      "id": "98a906e1f5ec5e306be2",
-      "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
-      "summary": "Mainstream parties scrambling to find candidate to stop Ulrich Siegmund winning Saxony-Anhalt ballot The far-right Alternative für Deutschland is on the brink of taking power in a German state for the first time as mainstream parties scramble to find a last-minute candidate capable of attracting enough support to block the anti-immigrant force from taking office. After its victory in Saxony-Anhalt’s parliament election in September, the AfD is determined to get its candidate, Ulrich Siegmund, elected state leader in a secret ballot on Tuesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T16:30:23+00:00"
-    },
-    {
-      "id": "0af444376bc42e2e0246",
-      "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
-      "summary": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wire Israel coalition government – latest updates When Gadi Eisenkot announced he had formed a new Israeli government , he admitted he did not know exactly who would be in it. It was an unprecedented gamble, which Eisenkot defended as a response to an unprecedented threat from the outgoing government of Benjamin Netanyahu. “It is time to pull the emergency brake,” he said in a long statement to voters. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T16:17:37+00:00"
-    },
-    {
-      "id": "bbc8b309c707f57d6188",
-      "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
-      "summary": "Contrary to widespread claims, life is not necessarily better when wetter.",
-      "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T16:08:29+00:00"
-    },
-    {
-      "id": "2ff61715fd97bdc90567",
-      "title": "TSMC's CEO publicly roasts equipment suppliers over chip shortage: 'We have invited all our equipment vendors to come here because they did not give us enough tools. That's why we cannot create enough wafers'",
-      "summary": "'We continue to expand our capacity and actually, they continue to be short of delivery.'",
-      "url": "https://www.pcgamer.com/hardware/tsmcs-ceo-publicly-roasts-equipment-suppliers-over-chip-shortage-we-have-invited-all-our-equipment-vendors-to-come-here-because-they-did-not-give-us-enough-tools-thats-why-we-cannot-create-enough-wafers/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T15:42:45+00:00"
-    },
-    {
-      "id": "f087fe4f6593916dfd46",
-      "title": "Kolding får grønt lys til to nye uddannelser til ingeniør",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/kolding-faar-groent-lys-til-nye-uddannelser-til-ingenioer",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-07T15:23:23+00:00"
-    },
-    {
-      "id": "2dafd6881bd60fba5b03",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T15:21:07+00:00"
-    },
-    {
-      "id": "84bb0216d5c4beecaa26",
-      "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
-      "summary": "The new GT-S is more performance-focused than the Grand Touring.",
-      "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T15:15:45+00:00"
-    },
-    {
-      "id": "ec2f9da61e3ee2009219",
-      "title": "Tre anholdt i Sverige mistænkt for terrorfinansiering",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/tre-anholdt-i-sverige-mistaenkt-terrorfinansiering",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-07T15:13:59+00:00"
-    },
-    {
-      "id": "36eb103e08f0e90d9f77",
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-07T14:50:45+00:00"
-    },
-    {
-      "id": "4a847ae3e58c432282da",
-      "title": "Israel extends detention of Palestinian Hebrew University student",
-      "summary": "Court decision prompts outcry from rights groups who say Mahdi Tounsi’s detention without trial is part of an anti-Arab crackdown An Israeli court has approved a six-month administrative detention order against the Palestinian student activist Mahdi Tounsi, allowing him to remain detained without charges or trial , despite protests from civil society groups who said his detention was linked to a nationwide anti-Arab crackdown. Tounsi, a 26-year-old Hebrew University student from East Jerusalem, is an activist who works on Arab-Jewish coexistence initiatives, including with a group called Standing Together. He was arrested by police last month on suspicion of a connection to a terrorist act. His lawyers say that neither Tounsi nor his legal team have been shown any evidence used to justify his continued detention. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T14:50:17+00:00"
-    },
-    {
-      "id": "4020c0287527fd758496",
-      "title": "A love letter to arcades: How I helped make Arcade Dreams",
-      "summary": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
-      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T14:37:31+00:00"
     }
   ]
 }
