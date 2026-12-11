@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:42:50.321066+00:00",
+  "updated_at": "2026-12-11T13:47:40.875461+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 32,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -56,6 +56,222 @@
   ],
   "articles": [
     {
+      "id": "10ad59d9239c61625ba3",
+      "title": "Cannabis may be ruining your sleep without you even realizing it",
+      "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-11T13:44:59+00:00"
+    },
+    {
+      "id": "0bd9d9e741cdd46d7804",
+      "title": "Iran fortsætter med at lukke dele af samfundet ned",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/iran-fortsaetter-med-lukke-dele-af-samfundet-ned",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-11T13:35:02+00:00"
+    },
+    {
+      "id": "4d90c5641de0eab46475",
+      "title": "Rocket Report: Super Heavy on the way to Florida; Lockheed to test kill vehicle",
+      "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T13:34:23+00:00"
+    },
+    {
+      "id": "72478cf7fc76db5015f5",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "summary": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T13:33:39+00:00"
+    },
+    {
+      "id": "09151f94865f0d7163b0",
+      "title": "French journalist accused of making up visit to North Korea for new book",
+      "summary": "Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and that she did not actually go to the country. Anne-Isabelle Tollet, who has worked for the TV news channel France 24, published the book in October, titled North Korea: A Marathon in a Forbidden Land, with the French publishing house Le Cherche Midi. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T13:29:19+00:00"
+    },
+    {
+      "id": "dfedc909c9b742387930",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T13:18:58+00:00"
+    },
+    {
+      "id": "a595eb5d4b3371fa12f6",
+      "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
+      "summary": "All in on the experimental AI.",
+      "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T13:12:52+00:00"
+    },
+    {
+      "id": "6de1e4d8616a8429e75e",
+      "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+      "summary": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T13:08:44+00:00"
+    },
+    {
+      "id": "724782ca363df4c72fb6",
+      "title": "Senior Ukrainian general killed in Kyiv car explosion, say sources – Europe live",
+      "summary": "Serhiy Sirchenko, deputy commander of ground operations in northern Ukraine, thought to be among four dead Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the Kyiv region,” it said. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T13:06:06+00:00"
+    },
+    {
+      "id": "0731f1c95a5addea8459",
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-11T12:54:29+00:00"
+    },
+    {
+      "id": "e59bede90fe8c00e9c5e",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T12:45:01+00:00"
+    },
+    {
+      "id": "df5ddf18476beefb06e8",
+      "title": "Four killed and one injured in suspected car bombing in central Kyiv",
+      "summary": "Explosion outside a business centre occurred during intense Russian airstrikes on capital and across Ukraine Europe live – latest updates An apparent car bomb in Kyiv has killed four people and injured one as heavy Russian airstrikes continued on Ukraine. The morning explosion outside a business centre in the Shevchenkivskyi district was powerful enough to throw the vehicle dozens of metres, shatter windows for a whole block and leave a crater in the street. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T12:40:48+00:00"
+    },
+    {
+      "id": "4cbea65798a59885d5f9",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T12:32:25+00:00"
+    },
+    {
+      "id": "64f92b35ee5e896b47b7",
+      "title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+      "summary": "Intermittent fasting completely reversed diabetes in mice, even when they continued eating a high-fat diet. University of Michigan researchers found that extended breaks between meals allowed stressed pancreatic cells to recover and improve their ability to store and release insulin. Remarkably, these benefits occurred without additional calorie reduction or weight loss compared with a continuously fed group.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-11T12:32:24+00:00"
+    },
+    {
+      "id": "643d6b900157d887e5e2",
+      "title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
+      "summary": "I'm on the Nice List btw.",
+      "url": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T12:31:23+00:00"
+    },
+    {
+      "id": "c70af7cd6428370e0562",
+      "title": "The seven best video games to play with your kids this Christmas",
+      "summary": "Relive the excitement of Zelda through fresh eyes, build a Pokémon paradise, dance like only your family’s watching and get snap happy with Bluey There’s nothing quite like getting a video game for Christmas; the thrill of putting the disc or cart in for the first time, the anticipation of the digital adventure that awaits. 2026 has been an incredible year for family-friendly gaming, but it’s also been a disastrously expensive one with the rising cost of living. If your festive budget will stretch to just one game this year, here are seven we think your family is sure to enjoy. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/11/the-seven-best-video-games-to-play-with-your-kids-this-christmas",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T12:30:05+00:00"
+    },
+    {
+      "id": "959640d6ed961b098025",
+      "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+      "summary": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T12:20:40+00:00"
+    },
+    {
+      "id": "b1958423a5b2fee6b620",
+      "title": "A simple pill could dramatically improve recovery after a stroke",
+      "summary": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-11T12:20:30+00:00"
+    },
+    {
+      "id": "4f344b30a8235ef77ff8",
+      "title": "Kohberg tilbagekalder rugbrød",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/kohberg-tilbagekalder-rugbroed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-11T12:05:59+00:00"
+    },
+    {
+      "id": "de70dbe690af4c8dcd1b",
+      "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
+      "summary": "The damage was too Hyjal.",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T12:02:40+00:00"
+    },
+    {
+      "id": "da0eafc63e56f27ff2c1",
+      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of president Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement. Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T12:00:06+00:00"
+    },
+    {
+      "id": "1627a07cddf2359e4fcd",
+      "title": "We can’t let billionaire tech CEOs set the rules",
+      "summary": "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves. Nvidia CEO Jensen Huang’s testimony shocked the US. Huang had proudly declared : “We don’t need any new laws. We don’t need new regulations.” But then, when called in front of Congress, he could not even explain how America’s advanced AI chips ended up in China – in violation of our export control laws. AI is making a rigged economy even worse The good news is that we’ve dealt with challenges like this before. Pushing for global standards will not be credible unless we get our own house in order Elizabeth Warren is a US senator and the ranking member of the banking committee. She represents the state of Massachusetts, a seat she’s held since 2013 Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T12:00:06+00:00"
+    },
+    {
+      "id": "5fb9257629958cbf85d6",
+      "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+      "summary": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microchips.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-11T11:50:52+00:00"
+    },
+    {
+      "id": "b0137051745e47962f37",
+      "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+      "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T11:48:18+00:00"
+    },
+    {
       "id": "1404fd2528955dc1cd99",
       "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
@@ -74,6 +290,15 @@
       "published": "2026-12-11T11:39:25+00:00"
     },
     {
+      "id": "add86fb9321e6b15aa7b",
+      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-11T11:19:31+00:00"
+    },
+    {
       "id": "53b1e2d87ee21bc4123f",
       "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
       "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
@@ -84,30 +309,12 @@
     },
     {
       "id": "7e29f61a24e07ddf0fa8",
-      "title": "GTA VI sweeps the board at Video Game Awards 2026 with eight wins",
+      "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
       "summary": "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 There was only likely to be one big winner’s at this year’s Game Awards, and as expected, Grand Theft Auto VI dominated the proceedings, winning in eight categories, including game of the year. The ceremony, taking place at the Peacock theatre in downtown Los Angeles and live streamed to around 1.7 million viewers across multiple digital platforms, began with a live GTA VI musical performance featuring the Weeknd strutting around Vice City, blending into a real-life performance with eerie verisimilitude as Michael McDonald played piano on stage. Continue reading...",
       "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-11T11:14:40+00:00"
-    },
-    {
-      "id": "724782ca363df4c72fb6",
-      "title": "French PM survives no-confidence motions over social security budget plans for 2027 – Europe live",
-      "summary": "Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support Let’s pivot to Ukraine, where the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the Kyiv region,” it said. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T11:10:57+00:00"
-    },
-    {
-      "id": "e59bede90fe8c00e9c5e",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T11:02:30+00:00"
     },
     {
       "id": "4d2b1f44fbdede2e3d72",
@@ -128,13 +335,13 @@
       "published": "2026-12-11T11:00:59+00:00"
     },
     {
-      "id": "6de1e4d8616a8429e75e",
-      "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-      "summary": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department. Sign up for the Breaking News Australia email Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T10:47:02+00:00"
+      "id": "c5300015b48337336ab3",
+      "title": "AI is about to bestow income inequality we’ve never seen before",
+      "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T11:00:04+00:00"
     },
     {
       "id": "01c7d024d3a43a3e5088",
@@ -147,7 +354,7 @@
     },
     {
       "id": "d3851b98103ed3094b41",
-      "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
       "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
       "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -326,6 +533,15 @@
       "published": "2026-12-11T05:39:56+00:00"
     },
     {
+      "id": "61f10ca4640c3d4ce1fa",
+      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+      "summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may have created the debris that Earth encounters every December. Skywatchers need nothing more than dark skies, patience, and their own eyes.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-11T05:25:45+00:00"
+    },
+    {
       "id": "6b534c448a27bd7703d5",
       "title": "GTA kåret som årets bedste computerspil - lige foran en dansk udfordrer",
       "summary": "",
@@ -333,6 +549,15 @@
       "source": "DR",
       "category": "Gaming",
       "published": "2026-12-11T05:16:40+00:00"
+    },
+    {
+      "id": "4c654ed3f3d436c64628",
+      "title": "After eight years in space, two spacecraft make history at Mercury",
+      "summary": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, potentially unlocking secrets about its mysterious magnetic field, hidden water ice, and the origins of rocky planets like Earth.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-11T05:11:18+00:00"
     },
     {
       "id": "7dd273a0f9c96a64290b",
@@ -569,6 +794,15 @@
       "published": "2026-12-11T02:09:10+00:00"
     },
     {
+      "id": "5b7c03d878fd4123cc18",
+      "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+      "summary": "Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and suggest that preventing arterial blockages may be especially important for protecting brain health.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-11T02:08:24+00:00"
+    },
+    {
       "id": "99c828829c0a6417e3aa",
       "title": "Capcom announces a new Dead Rising, the first in 10 years",
       "summary": "Looking good, Frank.",
@@ -677,6 +911,15 @@
       "published": "2026-12-11T01:06:25+00:00"
     },
     {
+      "id": "1a1a7c9b27d0733b679e",
+      "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
+      "summary": "Preparing a home-cooked meal at least once a week was linked to a roughly 25% lower risk of dementia, with the reduction reaching 67% among older adults with limited cooking skills. The findings suggest that the everyday mental and physical challenges of cooking could offer powerful benefits for the aging brain.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-11T00:59:55+00:00"
+    },
+    {
       "id": "b4920b6b231e81163a80",
       "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
       "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
@@ -774,6 +1017,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-10T22:25:22+00:00"
+    },
+    {
+      "id": "5826dd277e5b5c59a55e",
+      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+      "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T22:23:13+00:00"
     },
     {
       "id": "1cef7fee88c17f7b1d5c",
@@ -1021,7 +1273,7 @@
     {
       "id": "329c0f9852a1a2d92214",
       "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed. The picture on this article was changed on 10 December 2026 to better reflect the details of the story. Continue reading...",
+      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4302,258 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T04:59:41+00:00"
-    },
-    {
-      "id": "94f0547ee19363dd67cb",
-      "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
-      "summary": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online South Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many customers believe will bring them wealth. “We have no calendars. We really don’t have any”, read a sign posted on Monday at a branch of NH NongHyup in Incheon, about 30km west of Seoul. “Please don’t get angry.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T04:47:01+00:00"
-    },
-    {
-      "id": "f026ebfcad1e3e8a4ad6",
-      "title": "Popular sweeteners may have hidden effects that last for generations",
-      "summary": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes linked to inflammation and impaired blood sugar regulation, raising questions about its long-term safety in humans.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-08T04:37:14+00:00"
-    },
-    {
-      "id": "fa4f5dfeb8f51d93a8bc",
-      "title": "Jacinta Allan’s knowledge of CFMEU stand-off on Victorian worksite probed at Big Build royal commission",
-      "summary": "Former premier’s staffer says the then transport minister was briefed on Sunbury level crossing removal where work was halted by union Get our breaking news email , free app or daily news podcast Future Victorian premier and then transport minister Jacinta Allan was briefed about a resolution to a standoff between contractors and the CFMEU, a royal commission has heard. However, senior Big Build public servant Matthew Phelan told the inquiry on Tuesday he did not know if Allan knew about the hugely impactful stoush beforehand. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T04:32:39+00:00"
-    },
-    {
-      "id": "a02694a2cf6029766e3e",
-      "title": "North Koreans told to use app to donate for warships",
-      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T04:19:33+00:00"
-    },
-    {
-      "id": "0f039849c5ba89367751",
-      "title": "Anti-Islam onslaught by bacon-wearing Sky News guest breached TV code, Australian media regulator finds",
-      "summary": "Acma finds September 2025 episode of Freya Fires Up included offensive statements about Muslims by Scottish guest Ryan Williams Get our breaking news email , free app or daily news podcast An anti-Islam diatribe by a guest wearing bacon rashers on a Sky After Dark program has breached a television code of practice. The Australian Communications and Media Authority (Acma) said a September 2025 episode of Freya Fires Up included offensive statements about Islam after guest Ryan Williams, a Scottish national, used inflammatory language to link Islam to acts of violence against women and children. Continue reading...",
-      "url": "https://www.theguardian.com/media/2026/dec/08/islam-rant-by-bacon-wearing-sky-news-guest-ryan-williams-breached-tv-code-acma-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T03:29:31+00:00"
-    },
-    {
-      "id": "e89b111f3fbeb8c6676d",
-      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-      "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-08T03:20:21+00:00"
-    },
-    {
-      "id": "60376254b7a26626ac31",
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s capital Sanaa, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead. Saudi Arabia did not immediately comment. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T02:59:17+00:00"
-    },
-    {
-      "id": "b20710ea71e8e4d3bf50",
-      "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
-      "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T02:51:57+00:00"
-    },
-    {
-      "id": "bf4f8c7394ecf5a4a532",
-      "title": "Man charged with domestic violence murder of partner, 23, in Brisbane CBD to remain behind bars",
-      "summary": "Queensland police allege Lim Pedro Molita, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday will remain behind bars. Lim Pedro Molita allegedly attacked his partner on Margaret Street in the Brisbane CBD shortly before 6.40am on Sunday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T02:47:30+00:00"
-    },
-    {
-      "id": "26f9b47b6ddfb4a57187",
-      "title": "Indigenous deaths in custody jump to record level in Australia",
-      "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
-      "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T02:28:45+00:00"
-    },
-    {
-      "id": "d27af4922f422251f99c",
-      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-      "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
-      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T02:25:21+00:00"
-    },
-    {
-      "id": "95b313be85bb9403a280",
-      "title": "Dezi Freeman suspected of trying to create child abuse material before killing two police officers during raid, coroner hears",
-      "summary": "Victoria police suspected sovereign citizen sexually abused child when 10 officers sent to execute search warrant in Porepunkah in 2025 Get our breaking news email , free app or daily news podcast Police suspected Dezi Freeman sexually abused a child and was attempting to involve the alleged victim in the production of child abuse material when they raided his Porepunkah home, leading to the deaths of two officers. The Victorian coroner’s court heard on Tuesday that an inquest into the deaths of Det Leading Sen Const Neal Thompson and Sen Const Vadim de Waart-Hottart, who were killed by Freeman in Victoria’s north-east in August 2025, would not refer to the sovereign citizen by name. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T02:25:18+00:00"
-    },
-    {
-      "id": "24c743fc6882a79877ed",
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
-      "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
-      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T02:05:35+00:00"
-    },
-    {
-      "id": "0aede00891e83ba107a0",
-      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
-      "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest skyscraper and cost more than $900m. The Hanoi finance department documents seen by the AFP news agency outline the project branded with the name of President Donald Trump standing “approximately 360 metres” in the city’s downtown Xuan Dinh ward, with investment capital of 23,866bn dong ($919m). Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T01:19:54+00:00"
-    },
-    {
-      "id": "a2d441f40c2b4fc09f50",
-      "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
-      "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email , free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car drove over a cliff in the Blue Mountains on Monday afternoon. New South Wales police said emergency services were called to the nearby lookout on Hawkesbury Road, Hawkesbury Heights, at 4pm after reports a hatchback had driven over a cliff and crashed about 50m down an embankment. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T00:43:15+00:00"
-    },
-    {
-      "id": "296dadc4441f2f79351e",
-      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-      "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a human hair. The achievement pushes the boundaries of quantum physics and could help scientists finally determine whether gravity obeys quantum rules.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-08T00:42:14+00:00"
-    },
-    {
-      "id": "8d9acbd8877551492444",
-      "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
-      "summary": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature.",
-      "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T00:39:07+00:00"
-    },
-    {
-      "id": "688f42a1bf42572358af",
-      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
-      "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-08T00:25:16+00:00"
-    },
-    {
-      "id": "6e5dcdec3ebe76003de0",
-      "title": "Storbritanniens forbud mod sociale medier for unge træder i kraft i maj",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/storbritanniens-forbud-mod-sociale-medier-unge-traeder-i-kraft-i-maj",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-07T23:40:57+00:00"
-    },
-    {
-      "id": "209837c81e0e69d70901",
-      "title": "How to get the Buckingham Windsor Drop in GTA 6",
-      "summary": "This stately ride is another luxury car on Randy's wishlist.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T23:37:10+00:00"
-    },
-    {
-      "id": "e5d0c559131df144ac29",
-      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
-      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader, Chuck Schumer, on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences. Schumer debuted his plans in a speech on the Senate floor, just over a month after Democrats won decisive victories in the midterm elections, where voters handed them their largest Senate majority in years and their biggest margin in the House of Representatives since the 1990s. It came a day after Schumer, who has faced growing criticism from the Democratic base culminating in an unsuccessful challenge to his role as Senate leader, announced he would not seek re-election in 2028, ending nearly three decades in the upper chamber. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T23:36:26+00:00"
-    },
-    {
-      "id": "536e8443c6cc58afa3dc",
-      "title": "British under-16s may be banned from up to 150 social media sites",
-      "summary": "Restriction expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithm British teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social media restrictions introduced in Australia. A minimum age of 16 for accessing social media sites will be introduced on 26 May and is expected to cover popular platforms such as YouTube, Instagram, TikTok, Facebook, Snapchat and X. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T23:34:29+00:00"
-    },
-    {
-      "id": "984c80dd9eb41b466928",
-      "title": "‘A national shame’: number of Indigenous deaths in custody reaches record level",
-      "summary": "The number of people who died in Australian prisons or police custody was at a record high in 2025-26, amid concerns over tough-on-crime policies Get our breaking news email , free app or daily news podcast The number of Indigenous people dying in Australian prisons is at the highest level since records began, with the total number of deaths in custody also at record highs. Between July 2025 and June 2026, 147 people died in prison or police custody, with 122 of those deaths occurring in prison, which one legal service says is unsurprising given “politicians compete over who can be tougher on crime”. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T23:22:08+00:00"
-    },
-    {
-      "id": "fefe0b29d4076197fcd2",
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-07T23:02:57+00:00"
-    },
-    {
-      "id": "4ab67cad2f0930bb4f7f",
-      "title": "How to get the Pfister Growler in GTA 6",
-      "summary": "Randy wants this car and it's one of the easiest to get.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T22:47:19+00:00"
-    },
-    {
-      "id": "34f3905ab8704c18d970",
-      "title": "Ancient grain packed with iron reveals surprising gut health benefits",
-      "summary": "An ancient grain enriched with nearly three times more iron appears to strengthen the gut's natural defenses without the harmful microbial disruptions associated with iron supplements. The findings suggest that naturally nutrient-rich crops could offer a promising way to combat iron deficiency while supporting gut health.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200735.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-07T22:39:31+00:00"
-    },
-    {
-      "id": "c0922a344408869ae367",
-      "title": "Recovered files expose years of bar exam tampering in Arkansas",
-      "summary": "Alleged tampering went on for 5 years.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T22:30:19+00:00"
-    },
-    {
-      "id": "413914c438e9a3cee8e5",
-      "title": "Social media to be banned for under-16s from May",
-      "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T22:30:03+00:00"
     }
   ]
 }
