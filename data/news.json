@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:56:08.345804+00:00",
+  "updated_at": "2026-12-11T09:56:34.452868+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 32,
       "status": "ok"
     },
     {
@@ -56,6 +56,105 @@
   ],
   "articles": [
     {
+      "id": "1404fd2528955dc1cd99",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T09:53:07+00:00"
+    },
+    {
+      "id": "d3851b98103ed3094b41",
+      "title": "Impact 'very real', says security analyst who says he exploited flaws",
+      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T09:45:23+00:00"
+    },
+    {
+      "id": "724782ca363df4c72fb6",
+      "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
+      "summary": "Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support Meanwhile, I am also monitoring reports of a car explosion near Sophia Square in central Kyiv, and the capital’s mayor Vitaly Klitschko said “preliminary report suggest fatalities”, without providing further details. A Reuters ​witness ‌heard a ‌loud blast and ‌saw two bodies near the burning vehicle. A large cloud of smoke ‌rose from the site as emergency ​workers tackled the fire. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T09:40:21+00:00"
+    },
+    {
+      "id": "e59bede90fe8c00e9c5e",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T09:38:04+00:00"
+    },
+    {
+      "id": "6d689eeee3e1e96e7a47",
+      "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as the Coriolis effect – a consequence of the Earth’s rotation that causes storms to spin – weakens towards the equator, making it much harder for a cyclone to develop and maintain strong rotation at very low latitudes. Cyclones also naturally drift towards the poles. Bertrand’s ability to intensify so close to the equator, despite both of these factors, makes it one of the more remarkable storms of the year. Meanwhile, the winter season in parts of China, Taiwan and Japan took a sabbatical this week, with temperatures soaring to values resembling those typically observed in mid-spring. Conditions in Tokyo reached 21.9C (71.4F) on Tuesday, the third consecutive day in which the Japanese capital exceeded 20C. According to the Japan Meteorological Agency, the last time such a streak occurred du",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T09:37:53+00:00"
+    },
+    {
+      "id": "6de1e4d8616a8429e75e",
+      "title": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
+      "summary": "Intelligence agency boss says there are ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T09:31:48+00:00"
+    },
+    {
+      "id": "90941209c55864ba1845",
+      "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+      "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
+      "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-11T09:28:48+00:00"
+    },
+    {
+      "id": "3586d3c3d606dd43c23c",
+      "title": "Watch: The woman erasing tattoos of her ex's name from her body",
+      "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+      "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T08:58:59+00:00"
+    },
+    {
+      "id": "9efffce75fb4cf6c2b01",
+      "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
+      "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats BAE Systems has been awarded a £3.9bn contract to assist the Royal Air Force with fighter jet maintenance and support, weeks after Britain’s biggest defence contractor announced plans to cut more than 1,000 jobs . The defence secretary, Wes Streeting, said the deal with the UK Ministry of Defence would help make “war less likely” as Europe faces increased threats from Russia and Iran. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T08:53:06+00:00"
+    },
+    {
+      "id": "bc0b1e489d42190d7562",
+      "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+      "summary": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search operation that has gripped the nation. It has been almost a week since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna zoological park, in Tamil Nadu state in southern India. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T08:36:51+00:00"
+    },
+    {
+      "id": "801e61d3358db9db4ce9",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T08:02:42+00:00"
+    },
+    {
       "id": "5dbfadec815cb91dd47d",
       "title": "Skolebus kørte i grøften",
       "summary": "",
@@ -72,15 +171,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-11T07:13:56+00:00"
-    },
-    {
-      "id": "e59bede90fe8c00e9c5e",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T06:46:28+00:00"
     },
     {
       "id": "df6242d88eb294dfd2c1",
@@ -236,15 +326,6 @@
       "published": "2026-12-11T04:34:23+00:00"
     },
     {
-      "id": "1404fd2528955dc1cd99",
-      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T04:22:31+00:00"
-    },
-    {
       "id": "b6bd5317662a805bfd9e",
       "title": "Resident Evil: Veronica is coming fall 2027",
       "summary": "One of the weirder Resis is finally getting some love.",
@@ -297,15 +378,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-11T03:45:24+00:00"
-    },
-    {
-      "id": "6de1e4d8616a8429e75e",
-      "title": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
-      "summary": "Intelligence agency boss says there are ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department. Sign up for the Breaking News Australia email Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T03:40:49+00:00"
     },
     {
       "id": "ee5f626e346650b646c7",
@@ -453,11 +525,11 @@
     },
     {
       "id": "69d277a049d3e0095184",
-      "title": "Revealed: Woolworths cyber-attack far greater than reported, hitting CCTV and hot food systems",
+      "title": "Revealed: Woolworths cyber-attack far greater than reported, with CCTV and checks on hot chickens hit",
       "summary": "Exclusive : Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping services LIVE: Australia cyber-attacks –latest news and updates Australian attorney general’s department hit by cyber-attack as Woolworths remains offline The cyber-attack that shut down Woolworths’ online shopping was far more extensive than previously reported, Guardian Australia can reveal. Hackers not only forced the supermarket giant to take its website offline, but many of its internal systems were also hit following Tuesday’s cyber-attack on the company. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-11T01:56:36+00:00"
     },
     {
@@ -4482,78 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-07T21:41:12+00:00"
-    },
-    {
-      "id": "7adb4eb25263064495d3",
-      "title": "Snubs and surprises from this year's Golden Globe nominations",
-      "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
-      "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T21:19:41+00:00"
-    },
-    {
-      "id": "493b00bdfd78656bd156",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T21:16:30+00:00"
-    },
-    {
-      "id": "ba93798e5fc92a56d3f6",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T20:59:09+00:00"
-    },
-    {
-      "id": "ffac2263cadc3bcb422a",
-      "title": "NSW man tests negative for Ebola after returning from trip to Democratic Republic of Congo with symptoms",
-      "summary": "Health authorities say the man tested positive for malaria and is receiving care Get our breaking news email , free app or daily news podcast Health authorities have confirmed a New South Wales man has malaria, not Ebola, after returning from the Democratic Republic of Congo with symptoms. On Tuesday morning, NSW Health said the patient being treated at the NSW Biocontainment Centre at Westmead had tested negative for Ebola. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/nsw-man-tests-negative-for-ebola-after-returning-from-trip-to-democratic-republic-of-congo-with-symptoms",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T20:41:34+00:00"
-    },
-    {
-      "id": "957c0bbacb8983f682c3",
-      "title": "Nigeria erklæret fri for ebola",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/nigeria-erklaeret-fri-ebola",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-07T19:56:33+00:00"
-    },
-    {
-      "id": "267bb72fcc0cd6b49dfc",
-      "title": "Israel is on the verge of a new government. What next?",
-      "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T19:41:02+00:00"
-    },
-    {
-      "id": "211e73f6b456e8c69d68",
-      "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
-      "summary": "Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violence The Swedish academic Andreas Malm, who was deported last week by French police, has called their claims against him “pure slander and fabrication”. Malm was detained in Paris on Thursday after authorities accused him of being a “proponent of radical ecology” and celebrating Palestinian violence, according to official documents. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T19:22:27+00:00"
-    },
-    {
-      "id": "3a62eebabd74e79ec408",
-      "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-      "summary": "Defence secretary also says missile package for Ukraine is direct response to Putin’s attempts to divide Kyiv’s allies Andy Burnham must be at the G20 despite Donald Trump’s invitation to Vladimir Putin and exclusion of Ukraine, Wes Streeting has said. Speaking after a visit by Volodymyr Zelenskyy to London, the defence secretary said Britain’s announcement of a new missiles package for Ukraine was a “direct response to Putin’s attempt to divide and deter Ukraine’s allies”. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T19:16:38+00:00"
     }
   ]
 }
