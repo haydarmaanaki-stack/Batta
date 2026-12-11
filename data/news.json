@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:47:01.205225+00:00",
+  "updated_at": "2026-12-11T03:47:11.459655+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,204 @@
   ],
   "articles": [
     {
+      "id": "ee5f626e346650b646c7",
+      "title": "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil",
+      "summary": "Videogames are back, baby.",
+      "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T03:36:13+00:00"
+    },
+    {
+      "id": "cec9c04107f330878394",
+      "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+      "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline PM says ‘pressure is on’ as attacks become as frequent as every six minutes Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. We know that there’s pressures on but we’re dealing with it calmly, in a coordinated way, in order to get things done. We’re also doing it strategically, which is why we’re engaged through one of the things that the national coordination mechanism does, [which] is to bring in state and territory governments as well. I’m leaving to do my work. It has the support of the business community, who want me to engage. This is a global issue. The idea that you solve it without engaging is, quite frankly, putting politics before effectiveness. That’s something I won’t do. I will do my job. My job is to represent Australia and to be a strong advocate for Australia’s national interests. That’s why I engage. Continue",
+      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T03:29:35+00:00"
+    },
+    {
+      "id": "5524055d9d60079db1b2",
+      "title": "Resident Evil is getting a wild Animatrix-style animated anthology and new Requiem DLC",
+      "summary": "Weirdly the show is the most exciting news to me.",
+      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T03:15:56+00:00"
+    },
+    {
+      "id": "9d74b095b5a3b3b4b387",
+      "title": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
+      "summary": "The swearing wasn't unexpected. The game was.",
+      "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T03:12:07+00:00"
+    },
+    {
+      "id": "e59bede90fe8c00e9c5e",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T03:02:59+00:00"
+    },
+    {
+      "id": "5518af712fa515988807",
+      "title": "Here comes a singleplayer Ready or Not spinoff where you arrest people as a plain clothes cop",
+      "summary": "Warrants: A Ready or Not Story is coming in 2027.",
+      "url": "https://www.pcgamer.com/games/fps/here-comes-a-singleplayer-ready-or-not-spinoff-where-you-arrest-people-as-a-plain-clothes-cop/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T02:52:08+00:00"
+    },
+    {
+      "id": "99ada49e9dd52fc453fe",
+      "title": "Back 4 Blood 2 is a ferocious follow-up to Turtle Rock's co-op zombie FPS with big maps, bigger bosses, and custom characters",
+      "summary": "Turtle Rock is back with an ambitious follow-up to 2021's co-op zombie FPS.",
+      "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T02:47:13+00:00"
+    },
+    {
+      "id": "390d8cead49f0d1292a5",
+      "title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
+      "summary": "House House co-founder Jake Strasser called for gamers to boycott Xbox during his Games for Impact award acceptance speech.",
+      "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T02:44:00+00:00"
+    },
+    {
+      "id": "52d81c49b0913cf24f70",
+      "title": "World leaders welcome Eisenkot’s election – as it happened",
+      "summary": "This blog is now closed. See our full reports: Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T02:40:37+00:00"
+    },
+    {
+      "id": "8d122bf00b1d17e558c0",
+      "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
+      "summary": "The 2003 open-world game is back.",
+      "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T02:32:12+00:00"
+    },
+    {
+      "id": "1858fd91495a95248602",
+      "title": "CFMEU witness denies feeling intimidated by Mick Gatto’s presence at Big Build inquiry",
+      "summary": "Former Victorian union official Joe Myles tells royal commission of ‘good working relationship’ with underworld figure Get our breaking news email , free app or daily news podcast The presence of an infamous underworld figure at the Big Build royal commission for the second consecutive day has prompted questioning over whether his appearance left a witness intimidated. Mick Gatto sat in the back of the public gallery as the former senior vice-president of the Construction, Forestry and Maritime Employees Union’s (CFMEU) Victorian branch, Joe Myles, continued giving evidence to the hearing into alleged construction sector corruption on Friday. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T02:17:42+00:00"
+    },
+    {
+      "id": "018bf1541c1a3fe48269",
+      "title": "Risiko for droner fik Finland til at begrænse fly- og skibstrafikken",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/finland-indfoerer-midlertidige-restriktioner-fly-og-skibstrafik",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-11T02:12:34+00:00"
+    },
+    {
+      "id": "68d295b6b07cc7de637f",
+      "title": "Everyone's favorite communism-hating robot, Liberty Prime, just appeared in the teaser for Fallout Season 3",
+      "summary": "\"You're not the scariest thing out here anymore.\"",
+      "url": "https://www.pcgamer.com/games/fallout/everyones-favorite-communism-hating-robot-liberty-prime-just-appeared-in-the-teaser-for-fallout-season-3/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T02:12:04+00:00"
+    },
+    {
+      "id": "5a44d0068ec202701c7d",
+      "title": "One of the best Tales games ever is getting a remake 20 years later",
+      "summary": "Tales of the Abyss Reprise will launch in 2027.",
+      "url": "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T02:09:19+00:00"
+    },
+    {
+      "id": "14f54fd6e84db19c57a6",
+      "title": "You can play an hour of Exodus right now on Steam",
+      "summary": "And play as whichever Jun you fancy.",
+      "url": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T02:09:10+00:00"
+    },
+    {
+      "id": "99c828829c0a6417e3aa",
+      "title": "Capcom announces a new Dead Rising, the first in 10 years",
+      "summary": "Looking good, Frank.",
+      "url": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T02:04:45+00:00"
+    },
+    {
+      "id": "69d277a049d3e0095184",
+      "title": "Revealed: Woolworths cyber-attack far greater than reported, hitting CCTV and hot food systems",
+      "summary": "Exclusive : Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping services LIVE: Australia cyber-attacks –latest news and updates Australian attorney general’s department hit by cyber-attack as Woolworths remains offline The cyber-attack that shut down Woolworths’ online shopping was far more extensive than previously reported, Guardian Australia can reveal. Hackers not only forced the supermarket giant to take its website offline, but many of its internal systems were also hit following Tuesday’s cyber-attack on the company. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T01:56:36+00:00"
+    },
+    {
+      "id": "e6817cddd06bb2438b82",
+      "title": "Who is Aurelia Vanderhoff in The Witcher 4?",
+      "summary": "She's no vegetarian, I'll tell you that much.",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-aurelia-vanderhoff/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T01:51:38+00:00"
+    },
+    {
+      "id": "01eaa92f7f3050ec0502",
+      "title": "Who is Iorveth in The Witcher 4?",
+      "summary": "He was The Witcher 2's best character and sadly absent from The Witcher 3, but The Game Awards' trailer revealed he's back.",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-iorveth/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T01:50:09+00:00"
+    },
+    {
+      "id": "e1494d4a939bdcd4f758",
+      "title": "Who is Tankred in The Witcher 4?",
+      "summary": "Once upon a time, Ciri's husband-to-be. Less importantly, king of Kovir.",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-tankred-thyssen/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T01:49:20+00:00"
+    },
+    {
+      "id": "57c05ab7ec9cd2c2a6c1",
+      "title": "Who is Zayin in The Witcher 4?",
+      "summary": "Ciri has a new pal, played by Travis Fimmel.",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-zayin/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T01:48:38+00:00"
+    },
+    {
+      "id": "7d91fd7fa26ab9f1562a",
+      "title": "The Witcher 4 got a new trailer at The Game Awards, revealing new characters, celebrity actors, and a returning fan favourite from The Witcher 2",
+      "summary": "My elf boy is back.",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T01:46:56+00:00"
+    },
+    {
       "id": "e2c2fd6f4917538cd535",
       "title": "The next BioShock game, plus 'a complete ground-up remake' of the original, revealed at The Game Awards",
       "summary": "BioShock: Memento Mori promises \"mature, dark, immersive, and emergent storytelling and gameplay.\"",
@@ -72,15 +270,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-11T01:33:23+00:00"
-    },
-    {
-      "id": "52d81c49b0913cf24f70",
-      "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
-      "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T01:28:31+00:00"
     },
     {
       "id": "a04e461a99531bbc5117",
@@ -101,15 +290,6 @@
       "published": "2026-12-11T01:26:06+00:00"
     },
     {
-      "id": "cec9c04107f330878394",
-      "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
-      "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Anthony Albanese has said he will travel to the United States this weekend to meet AI chief executives amid concerns about AI’s role in hacking. Speaking in Sydney, Albanese said he would meet leaders including Anthropic’s Dario Amodei and OpenAI’s Sam Altman. The leaders that I will meet with … this will be a major topic of conversation as well and cooperation, because this is very much a global issue. I’m going to inform them that the Australian government, when it comes to these companies, expects them to ensure that they’re doing what they can as well to not contribute to any of the issues which are there. Continue reading...",
-      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T01:24:51+00:00"
-    },
-    {
       "id": "bb27b4b9a24838a2dafd",
       "title": "Chants of Sennaar studio reveals its next game: A puzzle adventure where you'll ensure a city's survival, or seal its downfall",
       "summary": "The Fall of Sil Myrrha looks a lot like Chants of Sennaar, and there's a reason for that.",
@@ -119,6 +299,15 @@
       "published": "2026-12-11T01:06:25+00:00"
     },
     {
+      "id": "b4920b6b231e81163a80",
+      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+      "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T00:57:03+00:00"
+    },
+    {
       "id": "17a7e7f45293e4b61baa",
       "title": "Besiege Together brings 4-player co-op chaos to the hit medieval destruction simulator",
       "summary": "The new game from Spiderling Studios was revealed tonight at The Game Awards and is slated to launch in late 2027.",
@@ -126,6 +315,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-11T00:36:15+00:00"
+    },
+    {
+      "id": "30b3e2b9f62f39269705",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T00:12:22+00:00"
     },
     {
       "id": "1404fd2528955dc1cd99",
@@ -148,11 +346,20 @@
     {
       "id": "6de1e4d8616a8429e75e",
       "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
-      "summary": "Treasurer says attacks across Australia are coming ‘all at once’ but ‘not necessarily from the same place’ LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email , free app or daily news podcast The Woolworths website remains offline as the company continues to investigate a major cyber-attack, while the federal government, which has now also been affected, says a surge in security breaches has added to a sense of “volatility and vulnerability”. Australia is reeling from a spate of online hacks that affected at least 15 companies . The hardware giant Bunnings was the latest victim on Thursday evening. Continue reading...",
+      "summary": "Treasurer says attacks across Australia are coming ‘all at once’ but ‘not necessarily from the same place’ LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email , free app or daily news podcast The Woolworths website remains offline as the company continues to investigate a major cyber-attack, while the federal government, which has now also been affected, says a surge in security breaches has added to a sense of “volatility and vulnerability”. Australia is reeling from a spate of online hacks that affected at least 17 companies . The hardware giant Bunnings was the latest victim on Thursday evening. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T23:56:09+00:00"
+    },
+    {
+      "id": "ef40cdfebef044712f3e",
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T23:43:05+00:00"
     },
     {
       "id": "a60bdb57d6c0a5fda2e8",
@@ -207,6 +414,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-10T22:16:10+00:00"
+    },
+    {
+      "id": "0ed198983b7d5f8b9003",
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-10T21:37:53+00:00"
     },
     {
       "id": "da6d83fb797fb6af9f01",
@@ -616,7 +832,7 @@
     {
       "id": "48aa7ecb9a5f7f97eb4e",
       "title": "Your personal information has been stolen in a cyber-attack. Can you sue?",
-      "summary": "With the personal data of millions of Australians exposed after a spate of hacking, an obvious question is what recourse do you have if you’re affected. We ask the experts LIVE: Australia cyber-attacks –latest news and updates As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Some of Australia’s biggest companies,including Woolworths, Bunnings, NAB and Australia Post, have been caught up in the recent spate of large-scale cyber-attacks , exposing millions of people’s personal information. The Woolworths data breach alone involved the personal details of about 14 million customers. Continue reading...",
+      "summary": "With the personal data of millions of Australians exposed after a spate of hacking, an obvious question is what recourse do you have if you’re affected. We ask the experts LIVE: Australia cyber-attacks –latest news and updates As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Some of Australia’s biggest companies, including Woolworths, Bunnings, NAB and Australia Post, have been caught up in the recent spate of large-scale cyber-attacks , exposing millions of people’s personal information. The Woolworths data breach alone involved the personal details of about 14 million customers. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/11/your-personal-information-has-been-stolen-in-a-cyber-attack-can-you-sue",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -2076,8 +2292,8 @@
       "title": "Anthropic tries to block Claude AI from being used to crack security systems",
       "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
       "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
+      "source": "BBC World",
+      "category": "International politik",
       "published": "2026-12-09T13:08:04+00:00"
     },
     {
@@ -4338,222 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-07T14:37:31+00:00"
-    },
-    {
-      "id": "c600d248489b5dcecec3",
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T14:27:44+00:00"
-    },
-    {
-      "id": "7eb9977eaf9f9d1225b3",
-      "title": "Labor MPs warn Woodside gas project decision a test of nature laws amid fears of damage to Scott Reef",
-      "summary": "Murray Watt expected to make a judgment on Browse gas development, off WA’s Kimberley coast, next year Get our daily political email , free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woodside offshore gas development will be a “litmus test” for whether the Albanese government plans to use a revamped national environment law to protect nature. The environment minister, Murray Watt, is expected to make a decision on whether to approve the Browse gas proposal near Scott Reef, about 300km off the Kimberley coast, next year. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T14:00:27+00:00"
-    },
-    {
-      "id": "ae4408d052704ef24d97",
-      "title": "Chevron’s LNG plant in WA burned off six times more gas than expected, FoI reveals",
-      "summary": "Documents show greenhouse gas footprint of Gorgon project off Pilbara coast significantly larger than estimated, while also releasing unburned methane Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A giant Chevron fossil fuel plant in Western Australia has burned off excess gas at a level six times higher than initially expected, substantially adding to its large greenhouse gas footprint, figures obtained using freedom of information laws show. The revelation follows a separate investigation by WA regulators that found Chevron’s Gorgon liquefied natural gas (LNG) development off the Pilbara coast had also been releasing large methane plumes to ease pressure building in its struggling carbon capture and storage (CCS) system. Sign up to get climate and environment editor Adam Morton’s Clear Air column as a free newsletter Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T14:00:27+00:00"
-    },
-    {
-      "id": "439751a227a33045b778",
-      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-      "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T13:43:25+00:00"
-    },
-    {
-      "id": "f3ed2b6f37c9a489f2db",
-      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-      "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
-      "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T13:20:40+00:00"
-    },
-    {
-      "id": "680c72bd4591d9aa540f",
-      "title": "AI is raising concerns over digital security: tell us how you are responding",
-      "summary": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future vulnerabilities in encryption . Areas that are at risk include online shopping, internet banking, email privacy and corporate computer systems. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T13:16:42+00:00"
-    },
-    {
-      "id": "dfee4d64f3fb8dd634c5",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T13:10:26+00:00"
-    },
-    {
-      "id": "8746d5738425dcc63156",
-      "title": "Maono PD200W review",
-      "summary": "Who knew a wireless mic could sound this good? Or be this reasonably priced?",
-      "url": "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T12:45:58+00:00"
-    },
-    {
-      "id": "bf97e32facc2d1d1b091",
-      "title": "Gloom deepens in German car industry as orders slump",
-      "summary": "Fall of nearly 8% month on month in October, while Mercedes has just agreed deal to suspend 35-hour week Why are Europe’s carmakers scrambling to scale back their operations? Business live – latest updates Germany’s car manufacturers suffered a steep slump in orders in October, in the latest sign of gloom for a sector long considered the backbone of the country’s economy. Automotive industry orders fell by 7.9% in October compared with the previous month, according to official data, pulling the wider factory sector down with it, which declined by 3.1% during the same period. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T12:41:43+00:00"
-    },
-    {
-      "id": "98e905e8fa6332bc5d03",
-      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
-      "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
-      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T12:18:49+00:00"
-    },
-    {
-      "id": "e50efdd18e431305e958",
-      "title": "This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs",
-      "summary": "Centuries before social media popularized doomscrolling, Thomas Lupton's \"A Thousand Notable Things\" captivated readers with its short, easily digestible nuggets of wisdom",
-      "url": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-12-07T12:15:00+00:00"
-    },
-    {
-      "id": "d0b496f43d738878bfcc",
-      "title": "WoW: Forever has bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
-      "summary": "\"This is obviously not intended.\"",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T12:00:06+00:00"
-    },
-    {
-      "id": "423c82f667c90a750c73",
-      "title": "New 23-hour-a-day Wall Street trading kicks off",
-      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T11:56:44+00:00"
-    },
-    {
-      "id": "3875bf0db33bb24d4168",
-      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
-      "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
-      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T11:52:50+00:00"
-    },
-    {
-      "id": "23f9bdacd9af3e6f11ee",
-      "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
-      "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T11:52:38+00:00"
-    },
-    {
-      "id": "5422377a89fd65cd07b8",
-      "title": "What do Australian teenagers think of the social media ban one year on?",
-      "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
-      "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T11:51:28+00:00"
-    },
-    {
-      "id": "a0a9a4d2aae2346fad18",
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T11:38:45+00:00"
-    },
-    {
-      "id": "bfca73366898d1f7f361",
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T11:28:46+00:00"
-    },
-    {
-      "id": "a5bfca08671fdec7725e",
-      "title": "One of last WW2 Navajo Code Talkers dies",
-      "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T11:16:10+00:00"
-    },
-    {
-      "id": "6d531166428eb0cec562",
-      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T11:11:22+00:00"
-    },
-    {
-      "id": "6f2f647adf296704b9c3",
-      "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
-      "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive areas. They are one of only two Black families in the 20-flat building. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-07T11:00:24+00:00"
-    },
-    {
-      "id": "aa24c08b32cec109bfdf",
-      "title": "Otters returning to Welsh rivers after 50 years",
-      "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
-      "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-07T10:51:08+00:00"
-    },
-    {
-      "id": "938430b8b3c05172ea3a",
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-07T10:49:32+00:00"
-    },
-    {
-      "id": "1aa0712a85eb8ebd2722",
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T10:47:52+00:00"
     }
   ]
 }
