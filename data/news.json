@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:56:34.452868+00:00",
+  "updated_at": "2026-12-11T11:42:50.321066+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -62,25 +62,43 @@
       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-11T09:53:07+00:00"
+      "published": "2026-12-11T11:40:39+00:00"
     },
     {
-      "id": "d3851b98103ed3094b41",
-      "title": "Impact 'very real', says security analyst who says he exploited flaws",
-      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
-      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T09:45:23+00:00"
+      "id": "63e69167c219302a63f8",
+      "title": "27-årig anholdt i sag om trusler mod politi",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/27-aarig-anholdt-i-sag-om-trusler-mod-politi",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-11T11:39:25+00:00"
+    },
+    {
+      "id": "53b1e2d87ee21bc4123f",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T11:15:53+00:00"
+    },
+    {
+      "id": "7e29f61a24e07ddf0fa8",
+      "title": "GTA VI sweeps the board at Video Game Awards 2026 with eight wins",
+      "summary": "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 There was only likely to be one big winner’s at this year’s Game Awards, and as expected, Grand Theft Auto VI dominated the proceedings, winning in eight categories, including game of the year. The ceremony, taking place at the Peacock theatre in downtown Los Angeles and live streamed to around 1.7 million viewers across multiple digital platforms, began with a live GTA VI musical performance featuring the Weeknd strutting around Vice City, blending into a real-life performance with eerie verisimilitude as Michael McDonald played piano on stage. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T11:14:40+00:00"
     },
     {
       "id": "724782ca363df4c72fb6",
-      "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
-      "summary": "Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support Meanwhile, I am also monitoring reports of a car explosion near Sophia Square in central Kyiv, and the capital’s mayor Vitaly Klitschko said “preliminary report suggest fatalities”, without providing further details. A Reuters ​witness ‌heard a ‌loud blast and ‌saw two bodies near the burning vehicle. A large cloud of smoke ‌rose from the site as emergency ​workers tackled the fire. Continue reading...",
+      "title": "French PM survives no-confidence motions over social security budget plans for 2027 – Europe live",
+      "summary": "Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support Let’s pivot to Ukraine, where the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the Kyiv region,” it said. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-11T09:40:21+00:00"
+      "published": "2026-12-11T11:10:57+00:00"
     },
     {
       "id": "e59bede90fe8c00e9c5e",
@@ -89,7 +107,52 @@
       "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-11T09:38:04+00:00"
+      "published": "2026-12-11T11:02:30+00:00"
+    },
+    {
+      "id": "4d2b1f44fbdede2e3d72",
+      "title": "BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026",
+      "summary": "The return to Rapture and a big Witcher IV reveal asides, a host of millennial-pleasing revivals, the return of Ace Attorney and some intriguing new projects abounded in LA News: GTA VI sweeps the board at Game Awards 2026 The annual Game Awards are often compared to the Oscars, and not just because the ceremony takes place in Los Angeles. It’s a lavish spectacle, drawing in a worldwide audience via digital platforms such as Twitch, YouTube and Disney+. But unlike the Oscars, much of the running time is devoted to announcements and trailers of forthcoming titles. Here are the most exciting revelations from last night’s event. The Simpsons: Hit &amp; Run is back Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-game-awards-2026",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T11:01:55+00:00"
+    },
+    {
+      "id": "3087069858687facca5e",
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T11:00:59+00:00"
+    },
+    {
+      "id": "6de1e4d8616a8429e75e",
+      "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+      "summary": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department. Sign up for the Breaking News Australia email Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T10:47:02+00:00"
+    },
+    {
+      "id": "01c7d024d3a43a3e5088",
+      "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+      "summary": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. Punch, a one-year-old Japanese macaque, died on Friday at a veterinary facility at Ichikawa city zoo after falling ill this week, the zoo said on social media. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T10:32:12+00:00"
+    },
+    {
+      "id": "d3851b98103ed3094b41",
+      "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T09:45:23+00:00"
     },
     {
       "id": "6d689eeee3e1e96e7a47",
@@ -99,15 +162,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-11T09:37:53+00:00"
-    },
-    {
-      "id": "6de1e4d8616a8429e75e",
-      "title": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
-      "summary": "Intelligence agency boss says there are ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department. Sign up for the Breaking News Australia email Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T09:31:48+00:00"
     },
     {
       "id": "90941209c55864ba1845",
@@ -120,7 +174,7 @@
     },
     {
       "id": "3586d3c3d606dd43c23c",
-      "title": "Watch: The woman erasing tattoos of her ex's name from her body",
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
       "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
       "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -171,6 +225,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-11T07:13:56+00:00"
+    },
+    {
+      "id": "b0659e6b4e30259ea9f0",
+      "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+      "summary": "Half of Dublin’s electricity and 23% of Ireland’s is swallowed by the power-hungry tech units, and anger is building Lesley Cowper lives on the craggy Atlantic coastline of County Clare in the west of Ireland. She has a decent job with a good salary, and yet says she can barely afford to make ends meet. “My energy bills are through the roof,” says Cowper, 57. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T07:00:50+00:00"
     },
     {
       "id": "df6242d88eb294dfd2c1",
@@ -441,15 +504,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-11T02:44:00+00:00"
-    },
-    {
-      "id": "53b1e2d87ee21bc4123f",
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T02:42:20+00:00"
     },
     {
       "id": "52d81c49b0913cf24f70",
@@ -4500,60 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-07T22:30:03+00:00"
-    },
-    {
-      "id": "3b0ed87389272b30f241",
-      "title": "BlizzCon won't be back until November 2028",
-      "summary": "After making its big return in 2026, Blizzard's big festival is going to be a no-show in '27.",
-      "url": "https://www.pcgamer.com/games/blizzcon-wont-be-back-until-november-2028/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T22:20:34+00:00"
-    },
-    {
-      "id": "e390ef3394949ae971f2",
-      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
-      "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up to 23.5%.",
-      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T22:07:54+00:00"
-    },
-    {
-      "id": "ad428784235e5ed6d365",
-      "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
-      "summary": "It won't be the same without you.",
-      "url": "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-07T22:07:11+00:00"
-    },
-    {
-      "id": "a7674594eb66e97d3bc7",
-      "title": "This little-known green fruit could help lower blood pressure",
-      "summary": "A six-month clinical trial has revealed an unexpected potential health benefit of feijoa, a fruit packed with biologically active compounds. Although researchers found no meaningful improvements in weight loss or blood sugar control, participants consuming feijoa powder experienced greater reductions in systolic blood pressure.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200729.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-07T21:42:49+00:00"
-    },
-    {
-      "id": "2e2cd65ab04fbb777340",
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-07T21:42:06+00:00"
-    },
-    {
-      "id": "c2166a13eabf6a420192",
-      "title": "California orders wireless carriers to publish accurate signal strength maps",
-      "summary": "AT&#038;T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-07T21:41:12+00:00"
     }
   ]
 }
