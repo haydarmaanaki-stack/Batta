@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:47:40.875461+00:00",
+  "updated_at": "2026-12-11T15:44:34.003443+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 24,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -56,6 +56,96 @@
   ],
   "articles": [
     {
+      "id": "724782ca363df4c72fb6",
+      "title": "Zelenskyy slams ‘savage’ Russian bus strike that killed 20, hours after Ukrainian general killed in Kyiv - Europe live",
+      "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was “deliberate” Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the Kyiv region,” it said. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T15:24:39+00:00"
+    },
+    {
+      "id": "35284842b33da97c95fa",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T15:11:21+00:00"
+    },
+    {
+      "id": "445d77e783a266308017",
+      "title": "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
+      "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T14:55:06+00:00"
+    },
+    {
+      "id": "72478cf7fc76db5015f5",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T14:22:47+00:00"
+    },
+    {
+      "id": "6dea612ff8b50008ee49",
+      "title": "Politikreds sætter jagten ind på pirattaxaer",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/politikreds-saetter-jagten-ind-paa-pirattaxaer",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-11T14:20:36+00:00"
+    },
+    {
+      "id": "0e7cbb61226e162127e8",
+      "title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
+      "summary": "Consumer demand might be dropping but there's no sign of module price drops or an end in AI demand.",
+      "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T14:19:27+00:00"
+    },
+    {
+      "id": "aa31dfec6de5e6afc5bc",
+      "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-11T14:01:54+00:00"
+    },
+    {
+      "id": "94c0b72894e6cb62fc01",
+      "title": "Midtjysk lærer er fængslet for voldtægt af elev",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/midtjysk-laerer-er-faengslet-voldtaegt-af-elev",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-11T13:57:26+00:00"
+    },
+    {
+      "id": "dfedc909c9b742387930",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T13:53:36+00:00"
+    },
+    {
+      "id": "df5ddf18476beefb06e8",
+      "title": "Senior Ukrainian general among four killed in Kyiv car bombing",
+      "summary": "Brig Gen Serhii Sirchenko dies in blast outside business centre during intense Russian airstrikes across Ukraine Europe live – latest updates A car bomb in Kyiv has killed four people including one of Ukraine’s most senior and decorated military officers, as heavy Russian airstrikes continued on Ukraine. Provisionally identified as among the dead, according to sources in Ukraine’s law enforcement agencies, was Brig Gen Serhii Sirchenko, the deputy commander of ground forces in the north of the country and a former commander of 11 Corps. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T13:45:37+00:00"
+    },
+    {
       "id": "10ad59d9239c61625ba3",
       "title": "Cannabis may be ruining your sleep without you even realizing it",
       "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
@@ -75,21 +165,12 @@
     },
     {
       "id": "4d90c5641de0eab46475",
-      "title": "Rocket Report: Super Heavy on the way to Florida; Lockheed to test kill vehicle",
+      "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
       "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
       "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-11T13:34:23+00:00"
-    },
-    {
-      "id": "72478cf7fc76db5015f5",
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "summary": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T13:33:39+00:00"
     },
     {
       "id": "09151f94865f0d7163b0",
@@ -99,15 +180,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-11T13:29:19+00:00"
-    },
-    {
-      "id": "dfedc909c9b742387930",
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T13:18:58+00:00"
     },
     {
       "id": "a595eb5d4b3371fa12f6",
@@ -128,15 +200,6 @@
       "published": "2026-12-11T13:08:44+00:00"
     },
     {
-      "id": "724782ca363df4c72fb6",
-      "title": "Senior Ukrainian general killed in Kyiv car explosion, say sources – Europe live",
-      "summary": "Serhiy Sirchenko, deputy commander of ground operations in northern Ukraine, thought to be among four dead Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the Kyiv region,” it said. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T13:06:06+00:00"
-    },
-    {
       "id": "0731f1c95a5addea8459",
       "title": "AI beats humans at creative writing but has one surprising weakness",
       "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
@@ -153,15 +216,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-11T12:45:01+00:00"
-    },
-    {
-      "id": "df5ddf18476beefb06e8",
-      "title": "Four killed and one injured in suspected car bombing in central Kyiv",
-      "summary": "Explosion outside a business centre occurred during intense Russian airstrikes on capital and across Ukraine Europe live – latest updates An apparent car bomb in Kyiv has killed four people and injured one as heavy Russian airstrikes continued on Ukraine. The morning explosion outside a business centre in the Shevchenkivskyi district was powerful enough to throw the vehicle dozens of metres, shatter windows for a whole block and leave a crater in the street. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T12:40:48+00:00"
     },
     {
       "id": "4cbea65798a59885d5f9",
@@ -282,7 +336,7 @@
     },
     {
       "id": "63e69167c219302a63f8",
-      "title": "27-årig anholdt i sag om trusler mod politi",
+      "title": "27-årig varetægtsfængslet i sag om trusler mod politi",
       "summary": "",
       "url": "https://www.dr.dk/nyheder/seneste/27-aarig-anholdt-i-sag-om-trusler-mod-politi",
       "source": "DR",
@@ -562,7 +616,7 @@
     {
       "id": "7dd273a0f9c96a64290b",
       "title": "Burnham expected to be drawn into battle over new UN secretary general",
-      "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week Andy Burhham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Miami next week. The leaders of the permanent members of the security council will try to agree on a candidate at the summit, or agree to appoint a caretaker for an indefinite period. Continue reading...",
+      "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week Andy Burnham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Miami next week. The leaders of the permanent members of the security council will try to agree on a candidate at the summit, or agree to appoint a caretaker for an indefinite period. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
       "source": "The Guardian World",
       "category": "International politik",
@@ -927,6 +981,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-11T00:57:03+00:00"
+    },
+    {
+      "id": "28783647db167f0290eb",
+      "title": "What to know about the new US ban on popular hemp products",
+      "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T00:50:27+00:00"
     },
     {
       "id": "4522dd864b822d3e7f16",
@@ -4491,69 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-08T07:30:53+00:00"
-    },
-    {
-      "id": "7ee59be5c0622d0a7c0d",
-      "title": "Sonos Beam Ultra review: the best compact soundbar for a serious TV upgrade",
-      "summary": "New bar packs nine speakers into small footprint for crystal clear dialogue, quality music, surpringly powerful bass and all the Dolby Atmos trimmings Sonos’s latest soundbar squeezes nine speakers for superb sound quality into a compact and light package, capable of filling your room with immersive music without taking up half your TV unit. The new Beam Ultra takes the longstanding fan favourite Beam and adds better dialogue from a dedicated centre channel and two speakers in the top for Dolby Atmos height effects. The new model sits alongside the £449 Beam (Gen 2) costing £699 (€699/$699/A$1,099) – a significant price hike but £300 less than the top Arc Ultra model. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/sonos-beam-ultra-review-best-compact-soundbar-tv-upgrade",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T07:00:54+00:00"
-    },
-    {
-      "id": "8dea225cfec6bcadeeb3",
-      "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
-      "summary": "The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspects A planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freedom of information (FoI) laws, civil liberties groups have warned. The government has promised the biggest police overhaul in more than six decades , with a National Police Service (NPS) – previously labelled the British FBI – set to be the jewel in the crown. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T07:00:53+00:00"
-    },
-    {
-      "id": "27813fc1367e972abe59",
-      "title": "Britisk medie har Danmark som verdens ottende bedste hold før VM",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13000199#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-08T06:57:46+00:00"
-    },
-    {
-      "id": "cc014b198b2cabada146",
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T05:53:15+00:00"
-    },
-    {
-      "id": "253eb290b8cbfb8c96d8",
-      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-      "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way. It took Daniel, 25, and his relatives a week to reach Aden after walking hundreds of miles, their only rest given by the occasional lorry driver who would pick up hitchhikers. Once in Aden Daniel was surprised to find there was no work for him – and the friends he knew from Ethiopia were sleeping in the streets. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T05:00:51+00:00"
-    },
-    {
-      "id": "f6ec738f9c9383697552",
-      "title": "More than half of EU residents now face curbs on speech and protest, report finds",
-      "summary": "France, Italy and Germany among countries rated ‘obstructed’ by Civicus Monitor after year of crackdowns in bloc Fundamental democratic freedoms are being eroded across the EU, with more than half the bloc’s population living in countries where the right to protest, speak freely and organise is now significantly restricted, according to a stark global assessment. Portugal and Sweden this year joined a growing list of EU member states sliding backwards on basic civil liberties as mass arrests of demonstrators, police violence and threats against journalists increasingly test the bloc’s record on human rights, the report found. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T05:00:50+00:00"
-    },
-    {
-      "id": "296109f99e18e32d867a",
-      "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears",
-      "summary": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Listen to the podcast Alan Jones on Trial Get our breaking news email , free app or daily news podcast Alan Jones sponsored a young athlete from “No 1 struggle street”, introducing him to luminaries including former prime minister John Howard, but the “unequal” relationship included nine indecent assaults, a Sydney court has heard. Prosecutor Georgina Wright SC said in closing submissions on Tuesday that the court should find the promising sportsman, known as complainant J, did not consent to any sexual contact with the much older man despite returning his declarations of love. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T04:59:41+00:00"
     }
   ]
 }
