@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:41:23.667263+00:00",
+  "updated_at": "2026-12-11T19:30:54.741123+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,105 @@
   ],
   "articles": [
     {
+      "id": "d9680d025abc3315eff4",
+      "title": "Rise of US delivery drones spurs record noise complaints, DIY flight trackers",
+      "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
+      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T19:25:36+00:00"
+    },
+    {
+      "id": "17f1f49b99041513f585",
+      "title": "All Silksong Squib Jig locations",
+      "summary": "Retrieve these strange bugs around the local islands.",
+      "url": "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T19:10:15+00:00"
+    },
+    {
+      "id": "f0026e261d542c885af2",
+      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+      "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T19:05:47+00:00"
+    },
+    {
+      "id": "801e61d3358db9db4ce9",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T18:56:18+00:00"
+    },
+    {
+      "id": "72478cf7fc76db5015f5",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+      "summary": "Ukraine's President Volodymyr Zelensky condemns Russia's actions as \"absolutely insane, savage\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T18:47:24+00:00"
+    },
+    {
+      "id": "07e94ad32eeeb17dcaed",
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T18:41:06+00:00"
+    },
+    {
+      "id": "f63f99c92cef496230a4",
+      "title": "Exodus might not be the Mass Effect successor I'm looking for",
+      "summary": "If only because I really want everyone to stop talking.",
+      "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T18:23:25+00:00"
+    },
+    {
+      "id": "c2c39015b9294e2b3e1d",
+      "title": "How to complete Strength of the Sea in Silksong",
+      "summary": "Ring all four bells across Sharpshoal Reef to solve this riddle.",
+      "url": "https://www.pcgamer.com/games/action/silksong-strength-of-the-sea-riddle-solution/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-11T18:14:57+00:00"
+    },
+    {
+      "id": "a15e849e01896130227d",
+      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+      "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
+      "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T18:13:47+00:00"
+    },
+    {
+      "id": "bc01015389bbd2a546b3",
+      "title": "Plaster på såret på vej til pendlere ramt af togbusser",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/plaster-paa-saaret-paa-vej-til-pendlere-ramt-af-togbusser",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-11T17:52:48+00:00"
+    },
+    {
+      "id": "211d65c707771b01f265",
+      "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+      "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark the 1,000th birthday of William the Conqueror by unearthing what little remains of the man who crossed the Channel in 1066 to become the first Norman king of England. Forensic pathologist Philippe Charlier, who previously examined Adolf Hitler’s teeth to lay to rest persistent rumours that the Nazi leader had survived the second world war, said on Friday the exhumation would take place next March. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-11T17:51:37+00:00"
+    },
+    {
       "id": "cfb73e36973bd84d33b1",
       "title": "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February",
       "summary": "It's finally time to meet the witch.",
@@ -67,7 +166,7 @@
     {
       "id": "fd848c5e62fe18e8ae33",
       "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-      "summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats moved on Friday to expel a once-respected MP and regional leader who has taken up a position in the new government of the far-right populist Ulrich Siegmund. The federal executive committee of the CDU, the party of the chancellor, Friedrich Merz, voted unanimously to exclude Mike Mohring, a former state party chair, after he accepted the invitation from the Alternative für Deutschland’s (AfD) first ever state leader, and the first far-right head in Germany since 1945. Continue reading...",
+      "summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and regional leader after he took up a position in the new government of the far-right populist Ulrich Siegmund. The federal executive committee of the CDU, the party of the chancellor, Friedrich Merz, voted unanimously to exclude Mike Mohring, a former state party chair, after he accepted the invitation from the Alternative für Deutschland’s (AfD) first ever state leader, and the first far-right head in Germany since 1945. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
       "source": "The Guardian World",
       "category": "International politik",
@@ -117,15 +216,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-11T16:54:17+00:00"
-    },
-    {
-      "id": "211d65c707771b01f265",
-      "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-      "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark the 1,000th birthday of William the Conqueror by unearthing what little remains of the man who crossed the Channel in 1066 to become the first Norman king of England. Forensic pathologist Philippe Charlier, who previously examined Adolf Hitler’s teeth to lay to rest persistent rumours that the Nazi leader had survived the second world war, said on Friday the exhumation would take place next March. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T16:51:51+00:00"
     },
     {
       "id": "959640d6ed961b098025",
@@ -254,15 +344,6 @@
       "published": "2026-12-11T14:55:06+00:00"
     },
     {
-      "id": "72478cf7fc76db5015f5",
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T14:22:47+00:00"
-    },
-    {
       "id": "6dea612ff8b50008ee49",
       "title": "Politikreds sætter jagten ind på pirattaxaer",
       "summary": "",
@@ -288,6 +369,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-11T14:01:54+00:00"
+    },
+    {
+      "id": "f2a16235a42ce5f834cb",
+      "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+      "summary": "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services Your personal information has been stolen in a cyber-attack. Can you sue? Last week, hundreds of finance companies organised an urgent meeting with Australia’s top cyber agency to discuss growing concerns about vulnerabilities in encryption . A coalition of US tech companies, including Anthropic, Microsoft and OpenAI, had urged organisations to implement advanced encryption across their systems as soon as possible, following a stark warning from the US National Security Agency that recent discoveries posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-11T14:00:10+00:00"
     },
     {
       "id": "94c0b72894e6cb62fc01",
@@ -444,8 +534,8 @@
     },
     {
       "id": "1627a07cddf2359e4fcd",
-      "title": "We can’t let billionaire tech CEOs set the rules",
-      "summary": "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves. Nvidia CEO Jensen Huang’s testimony shocked the US. Huang had proudly declared : “We don’t need any new laws. We don’t need new regulations.” But then, when called in front of Congress, he could not even explain how America’s advanced AI chips ended up in China – in violation of our export control laws. AI is making a rigged economy even worse The good news is that we’ve dealt with challenges like this before. Pushing for global standards will not be credible unless we get our own house in order Elizabeth Warren is a US senator and the ranking member of the banking committee. She represents the state of Massachusetts, a seat she’s held since 2013 Continue reading...",
+      "title": "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren",
+      "summary": "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves. The testimony of the Nvidia CEO, Jensen Huang, shocked the US. Huang had proudly declared : “We don’t need any new laws. We don’t need new regulations.” But then, when called in front of Congress, he could not even explain how America’s advanced AI chips ended up in China – in violation of our export control laws. The good news is that we’ve dealt with challenges like this before Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -535,7 +625,7 @@
     {
       "id": "c5300015b48337336ab3",
       "title": "AI is about to bestow income inequality we’ve never seen before",
-      "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines. Continue reading...",
+      "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines. Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter Being There on Substack Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -603,15 +693,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-11T08:36:51+00:00"
-    },
-    {
-      "id": "801e61d3358db9db4ce9",
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T08:02:42+00:00"
     },
     {
       "id": "5dbfadec815cb91dd47d",
@@ -1399,7 +1480,7 @@
     {
       "id": "beb27a62ed32c1c428af",
       "title": "Best 10 gift ideas for people who are impossible to shop for – inspired by our own carts",
-      "summary": "Household upgrades, frozen treats, a red light therapy mask and other gifts we’re giving the trickiest people in our lives Q&amp;A: Still need gift ideas for the holidays? The Filter is answering your toughest shopping problems The nine best personalized gifts The best gifts for minimalists We all have that frustrating (but beloved) person in our lives who is impossible to shop for. Maybe they insist they don’t need anything or have a very particular taste . As shopping editors who have spent the better part of this year thinking about gifts – we have the gift guides to prove it – we’re sharing what we’re buying for the trickiest people on our own lists. A few strategies we recommend: upgrade a practical household item they wouldn’t splurge on themselves, go for a treat they can eat rather than store, make it personalized, and give something that supports a good cause. And when all else fails, there’s always the regiftable gift. Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and gifts under $50 . Continue reading...",
+      "summary": "Household upgrades, frozen treats, a red light therapy mask and other gifts we’re giving the trickiest people in our lives Q&amp;A: Stuck on what to gift this holiday season? Your questions answered The nine best personalized gifts The best gifts for minimalists We all have that frustrating (but beloved) person in our lives who is impossible to shop for. Maybe they insist they don’t need anything or have a very particular taste . As shopping editors who have spent the better part of this year thinking about gifts – we have the gift guides to prove it – we’re sharing what we’re buying for the trickiest people on our own lists. A few strategies we recommend: upgrade a practical household item they wouldn’t splurge on themselves, go for a treat they can eat rather than store, make it personalized, and give something that supports a good cause. And when all else fails, there’s always the regiftable gift. Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and gifts under $50 . Continue reading...",
       "url": "https://www.theguardian.com/thefilter-us/2026/dec/10/hard-to-buy-for-christmas-gift-ideas",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4473,87 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-08T12:00:38+00:00"
-    },
-    {
-      "id": "fe07e033c06485b111ab",
-      "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
-      "summary": "Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential files Business live – latest updates Nestlé is investigating a possible “cybersecurity incident”, after reports that hackers have demanded an $80m (£62m) ransom from the biggest food company in the world. The Swiss company came under attack by the hacking group Emperador, according to Cyberattaque.org. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T12:00:31+00:00"
-    },
-    {
-      "id": "2ea096ee42fbf73e16f4",
-      "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
-      "summary": "UIs will be reset to their December 1 state.",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T11:41:53+00:00"
-    },
-    {
-      "id": "c23905bb232b34cc8997",
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T11:35:44+00:00"
-    },
-    {
-      "id": "4142d824e1150ebf13b8",
-      "title": "Xi Jinping vil mere samarbejde med EU",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/xi-jinping-vil-mere-samarbejde-med-eu",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-08T11:30:44+00:00"
-    },
-    {
-      "id": "ab60c0c8552cb73fc5ce",
-      "title": "Scientists discover the body’s hidden “off switch” for inflammation",
-      "summary": "Scientists at University College London have uncovered a natural mechanism that helps the body switch off inflammation, potentially opening the door to safer treatments for arthritis, heart disease, and other chronic conditions. The researchers discovered that tiny fat-derived molecules called epoxy-oxylipins act as natural brakes on the immune system, preventing the excessive buildup of immune cells that can drive chronic inflammation and tissue damage.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-08T11:16:57+00:00"
-    },
-    {
-      "id": "8248d71c454f00277a89",
-      "title": "'Serious concerns' over drone factory expansion plans",
-      "summary": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-08T11:07:32+00:00"
-    },
-    {
-      "id": "26b653015a59e44e5a7e",
-      "title": "OpenAI claims breakthrough on century-old mathematics question",
-      "summary": "The tech company claimed to have disproven the smooth four-dimensional Poincaré conjecture, the latest in a series of advances in theoretical math via AI’s assistance OpenAI claims to have made another breakthrough that mathematicians have been working towards for decades. The latest open question to fall to AI is one of the most well-known in the field of topology: the Poincaré conjecture. In a 177-page paper published on Friday, OpenAI wrote that it “disproves the smooth four-dimensional Poincaré conjecture” by showing there are infinite ways for a four-dimensional sphere to exist. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T11:00:48+00:00"
-    },
-    {
-      "id": "b3fa04578f48c9f1f5be",
-      "title": "Pigeon hair, rust and beans: Pinterest predictions suggest no end to cost-of-living crisis in 2027",
-      "summary": "Pinterest data also highlights thriving ‘bird subculture’ on social media platform, and that users are seeking ‘interconnectivity’ in offline interactions Household financial pressures may be manifesting in people’s mood boards, based on trends forecast in the social image-sharing website Pinterest’s annual report, Pinterest Predicts. For 2027, the platform predicted 21 international trends including bean eating, adult slumber parties, rust and dressing like a bird. Continue reading...",
-      "url": "https://www.theguardian.com/media/2026/dec/08/pigeon-hair-rust-and-beans-pinterest-predicts-2027-trends",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T11:00:48+00:00"
-    },
-    {
-      "id": "101fdf5f0a93c28fe9fe",
-      "title": "Børsens hjemmeside lagt ned i cyberangreb",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/boersens-hjemmeside-lagt-ned-i-cyberangreb",
-      "source": "DR",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T10:54:47+00:00"
     }
   ]
 }
