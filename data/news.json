@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:42:21.027611+00:00",
+  "updated_at": "2026-12-12T09:31:17.974257+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "04f61fcd5cc8ff602019",
+      "title": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+      "summary": "‘There is almost no house [in the area] that has not been damaged,’ local official says Hundreds of people have been injured in a powerful blast at an explosives factory in Serbia, with authorities confirming fatalities but not yet disclosing an official death toll. The blast ocurred at about 3.30am local time (2.30am GMT) this morning at the Prva Iskra factory in the town of Baric, about 15 miles south-west of the capital Belgrade. The explosion could be ⁠heard for several miles, according to reports, ripping through the facility and damaging parts of the town, home to about 6,000 people. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T08:59:17+00:00"
+    },
+    {
+      "id": "1109c73c5d27f66e0cdb",
+      "title": "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area",
+      "summary": "Firefighters work to stop fire from spreading after explosion near Belgrade A powerful blast at a Serbian explosives factory has injured hundreds of people, damaged homes and torn through an industrial area near Belgrade, authorities say. The explosion early on Saturday could be ⁠heard for several kilometres , ripping through an area housing the defence industry facility of the Prva Iskra-Namenska Proizvodnja company. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T07:45:14+00:00"
+    },
+    {
+      "id": "3dc512f6ed40f90206f5",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T07:42:08+00:00"
+    },
     {
       "id": "d3d12ce9908fa365c220",
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -128,6 +155,15 @@
       "published": "2026-12-12T03:54:14+00:00"
     },
     {
+      "id": "5761f67db3bd37f6355e",
+      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T03:26:49+00:00"
+    },
+    {
       "id": "965922785f88724e1a57",
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
@@ -135,6 +171,33 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-12T01:25:30+00:00"
+    },
+    {
+      "id": "5bf2e3c6aa65f5b43cbe",
+      "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+      "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T00:32:35+00:00"
+    },
+    {
+      "id": "0105510b8287ae030a4b",
+      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+      "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T23:37:14+00:00"
+    },
+    {
+      "id": "4170dbe39dfe476ed356",
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+      "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T23:09:01+00:00"
     },
     {
       "id": "2d5f1af5cc37b64f6948",
@@ -281,6 +344,15 @@
       "published": "2026-12-11T19:49:32+00:00"
     },
     {
+      "id": "494d059b2ae15664f35f",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T19:32:10+00:00"
+    },
+    {
       "id": "d9680d025abc3315eff4",
       "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
       "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
@@ -369,6 +441,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-11T17:51:37+00:00"
+    },
+    {
+      "id": "a710a1e8b6ad0c57f471",
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T17:48:41+00:00"
     },
     {
       "id": "cfb73e36973bd84d33b1",
@@ -639,6 +720,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-11T13:29:19+00:00"
+    },
+    {
+      "id": "a613cf51e49d482a3613",
+      "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+      "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-11T13:18:53+00:00"
     },
     {
       "id": "a595eb5d4b3371fa12f6",
@@ -4464,96 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-08T15:38:14+00:00"
-    },
-    {
-      "id": "53d4024b4391aef3c678",
-      "title": "Domprovst valgt som midlertidig løsning på manglende biskop",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/domprovst-valgt-som-midlertidig-loesning-paa-manglende-biskop",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-08T15:34:53+00:00"
-    },
-    {
-      "id": "a1895611d16f0a823ca3",
-      "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
-      "summary": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake’ Audi has been plunged into a battle with staff unions after announcing it wants to cut 12,500 jobs as part of 100,000 reductions being made by Volkswagen as it attempts to compete with Chinese rivals. The proposed job cuts at the Volkswagen-owned carmaker, labelled “Operation Axe” by unions, are in addition to a 7,500 reduction in the workforce agreed with staff representatives in 2025. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T15:27:35+00:00"
-    },
-    {
-      "id": "1cf214df6a51cc608de5",
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T15:16:32+00:00"
-    },
-    {
-      "id": "66ebcc8e4cc440eb044d",
-      "title": "14 anholdt i Frankrig i sag om pædofilt streamingnetværk",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/14-anholdt-i-frankrig-i-sag-om-paedofilt-streamingnetvaerk",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-08T15:05:57+00:00"
-    },
-    {
-      "id": "6d3bda9f48ad37d67b3b",
-      "title": "The EV market isn't getting a fair shake in America",
-      "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
-      "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T15:00:12+00:00"
-    },
-    {
-      "id": "c2dfdddfaf9def455bcb",
-      "title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
-      "summary": "As Warframe kicks off its new era, it's staying unapologetically weird.",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T15:00:00+00:00"
-    },
-    {
-      "id": "2fd3e4519903d76fc6b3",
-      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
-      "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traffic to Grok. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T14:52:05+00:00"
-    },
-    {
-      "id": "c4034ae9da4832429268",
-      "title": "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
-      "summary": "Rescuers pull nine European bison, continent’s heaviest land animal, from bog that had snared them A white-haired conservationist wearing delicate glasses reaches toward a massive European bison, looking the mud-caked animal in the eye as he struggles to free it from a swamp where it is trapped alongside its herd. The dramatic photo of Jacek Więckowski, a member of the West Pomeranian Nature Society (ZTP) conservation group, which saved the herd of nine bison on Monday, went viral overnight in Poland. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T14:43:44+00:00"
-    },
-    {
-      "id": "75fbb7f723ff0b2f466c",
-      "title": "Catalan writers up in arms over Barcelona bursary for authors using Spanish",
-      "summary": "Literary union accuses council leaders of ‘excluding authors who write in the city’s own language’ Catalan writers are protesting against a council bursary that supports Latin American authors writing about Barcelona in Spanish. Piedad Bonnett, a Colombian poet and novelist, was awarded a €20,000 (£16,700) share of the €80,000 fund this week to set down her impressions of the Catalan capital. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/catalan-writers-up-in-arms-over-barcelona-bursary-for-authors-using-spanish",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T14:39:37+00:00"
-    },
-    {
-      "id": "50d446ea6a903e479e73",
-      "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
-      "summary": "\"The Arkheron servers will shut down on December 31.\"",
-      "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T14:35:39+00:00"
     }
   ]
 }
