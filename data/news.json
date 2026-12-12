@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:14:34.494937+00:00",
+  "updated_at": "2026-12-12T12:18:38.163109+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "b5b044b81491a26eb571",
+      "title": "For sale: Custom space program, ready to launch",
+      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-12T12:11:14+00:00"
+    },
+    {
+      "id": "04f61fcd5cc8ff602019",
+      "title": "More than 1,000 injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+      "summary": "‘There is almost no house that has not been damaged,’ local official says, as authorities investigate all possible causes including ‘sabotage’ This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T11:51:36+00:00"
+    },
+    {
+      "id": "d8a3a0920638b32c48e5",
+      "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+      "summary": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approve a new government led by Israel’s former military chief, who has pledged to implement Donald Trump’s plan for Gaza . Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T11:50:21+00:00"
+    },
+    {
+      "id": "896a178419f20f3c97ca",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T11:33:13+00:00"
+    },
+    {
+      "id": "324c403773b102aaabea",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T11:25:39+00:00"
+    },
+    {
+      "id": "2c9b9f379fe36a68f49e",
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more numerous. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-12T11:22:22+00:00"
+    },
+    {
+      "id": "d3d12ce9908fa365c220",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-12T11:14:55+00:00"
+    },
+    {
       "id": "b5bd69d5b06cddf59a2d",
       "title": "Sne er faldet flere steder i Danmark",
       "summary": "",
@@ -72,15 +135,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-12T11:00:57+00:00"
-    },
-    {
-      "id": "04f61fcd5cc8ff602019",
-      "title": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
-      "summary": "‘There is almost no house [in the area] that has not been damaged,’ local official says Hundreds of people have been injured in a powerful blast at an explosives factory in Serbia, with authorities confirming fatalities but not yet disclosing an official death toll. The blast ocurred at about 3.30am local time (2.30am GMT) this morning at the Prva Iskra factory in the town of Barič, about 15 miles south-west of the capital Belgrade. The Serbian health ministry said more than 600 people received treatment at Belgrade hospitals, including 60 children. Luka Čaušić, head of the interior ministry’s emergency sector, put the number of injured at 700 and said one person, a firefighter, was among those killed, but he did not immediately share the death toll. The factory’s general manager, Stanoje Biočanin, said the first detonation apparently occurred where “a lot of explosives” were stored, triggering a chain reaction. The Prva Iskra factory is a Serbian defence industry facility specialising in the production of high explosives , including TNT and other powerful compounds. Serbia’s defence minister, Bratislav Gašić, said authorities will investigate all possibilities to determine the cau",
-      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T11:00:19+00:00"
     },
     {
       "id": "1109c73c5d27f66e0cdb",
@@ -101,6 +155,15 @@
       "published": "2026-12-12T10:26:26+00:00"
     },
     {
+      "id": "b0cee98622286e680699",
+      "title": "Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
+      "summary": "Families who limit their internet use for religious reasons are seeking help to deal with cost of living crisis and access essential services In a few square miles of one of England’s fastest-growing cities, it is normal for most residents not to use the internet, send texts or watch TV. But as the AI revolution gathers pace, there are fears that Salford’s Haredi Jews – many of whom restrict their use of technology by religious custom – will be left behind. Europe’s fastest-growing Orthodox Jewish community faces a cost of living crisis. An Orthodox Jewish baby boom means large families – some with as many as 11 children – are not unusual, bringing rocketing food and energy costs for Yiddish-speaking households that struggle with paperwork in English and lack the digital skills to argue with chatbots. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-12T10:00:33+00:00"
+    },
+    {
       "id": "3dc512f6ed40f90206f5",
       "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
       "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
@@ -108,15 +171,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-12T07:42:08+00:00"
-    },
-    {
-      "id": "d3d12ce9908fa365c220",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-12T07:37:42+00:00"
     },
     {
       "id": "1edf4b97a90c20e11ffd",
@@ -189,6 +243,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-12T03:26:49+00:00"
+    },
+    {
+      "id": "74795f291eda55adc141",
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-12T03:13:27+00:00"
     },
     {
       "id": "965922785f88724e1a57",
@@ -279,15 +342,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-11T21:44:27+00:00"
-    },
-    {
-      "id": "d8a3a0920638b32c48e5",
-      "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-      "summary": "Former national basketball team player and married couple among those killed in series of strikes across strip Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approve a new government led by Israel’s former military chief, who has pledged to implement Donald Trump’s plan for Gaza . Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T21:41:24+00:00"
     },
     {
       "id": "47fe3cdccbf2d0c80653",
@@ -4500,60 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-08T16:34:44+00:00"
-    },
-    {
-      "id": "d017b39c52ca5a91fe09",
-      "title": "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices – happy holidays, everyone",
-      "summary": "Bah, humbug, and so on.",
-      "url": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T16:31:14+00:00"
-    },
-    {
-      "id": "f1ec0469cab84159e0cf",
-      "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
-      "summary": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T16:27:37+00:00"
-    },
-    {
-      "id": "1263514bf32e660438bd",
-      "title": "German migrant organisations call for protection as far-right premier elected",
-      "summary": "AfD, which has taken power in Saxony-Anhalt, promised to educate refugees separately in schools and wants funds for integration to be redirected to ‘remigration’ Migrant organisations in Germany have called on federal and state governments to do more to protect minorities as they brace for a new far-right leadership in Saxony-Anhalt to try to act on campaign promises such as deportations and classroom segregation. On Tuesday, lawmakers in the small eastern state voted to make Ulrich Siegmund of the Alternative für Deutschland (AfD) party. Germany’s first far-right state premier since the second world war. With contributions from Associated Press, Reuters and Agence France-Presse Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T16:25:30+00:00"
-    },
-    {
-      "id": "166bb5548d3399e0f521",
-      "title": "Huge clouds of river foam 'occurred naturally'",
-      "summary": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-08T16:16:32+00:00"
-    },
-    {
-      "id": "32329e88e667a795208a",
-      "title": "Grødris tilbagekaldes - risiko for biller på afveje",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/groedris-tilbagekaldes-risiko-biller-paa-afveje",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-08T16:12:28+00:00"
-    },
-    {
-      "id": "ab6a12e0673474f6c2bf",
-      "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
-      "summary": "Hopefully, we'll see some more wins this Thursday at The Game Awards.",
-      "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T16:05:05+00:00"
     }
   ]
 }
