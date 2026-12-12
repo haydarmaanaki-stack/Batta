@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:17:11.064972+00:00",
+  "updated_at": "2026-12-12T18:08:46.474135+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,123 @@
   ],
   "articles": [
     {
+      "id": "b3368552e6ac8c4678e8",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T18:04:30+00:00"
+    },
+    {
+      "id": "593156d36d6989357402",
+      "title": "Grand Theft Auto: Vice City review (2003)",
+      "summary": "Viva anarchy - it's the finest, Day-Glo-est hour yet for the Grand Theft Auto series",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "id": "04f61fcd5cc8ff602019",
+      "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
+      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts ‘We lost everything’: survivors recount explosions This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T17:59:59+00:00"
+    },
+    {
+      "id": "d20510b778b486d61567",
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+      "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T17:59:21+00:00"
+    },
+    {
+      "id": "bbe65ac3f24cfd61b046",
+      "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
+      "summary": "This comes after House House dev Jake Strasser spoke in support of BDS at The Game Awards.",
+      "url": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-12T17:17:19+00:00"
+    },
+    {
+      "id": "8d645032e189785d87c6",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T17:15:24+00:00"
+    },
+    {
+      "id": "efb2c34d35acadf9e765",
+      "title": "Belgian government resigns after failure to agree cost-cutting budget",
+      "summary": "Political crisis deepens as Bart De Wever’s five-party coalition fails to reach a €13bn savings deal The Belgian prime minister, Bart De Wever, has pulled the plug on his governing coalition after failing to agree a cost-cutting budget after months of wrangling. Despite earlier setting an end-of-year deadline for a deal, the Flemish conservative threw in the towel on Saturday and handed in his government’s resignation to King Philippe of Belgium in an audience at the royal palace in Brussels. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T17:09:40+00:00"
+    },
+    {
+      "id": "1a1f7921c43b8b203018",
+      "title": "Where to find Boatbug in Silksong",
+      "summary": "Track down your wayward gondolier.",
+      "url": "https://www.pcgamer.com/games/action/silksong-boatbug-location/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-12T17:00:55+00:00"
+    },
+    {
+      "id": "134abf89b2731b31bf66",
+      "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+      "summary": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be anything but relaxing. Andy Burnham joked this week he was practising his golf swing in preparation for the G20 summit, which begins next week. For that – and for much during the trip – he can take tips from the national security adviser, Jonathan Powell, who is a keen golfer. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-12T17:00:40+00:00"
+    },
+    {
+      "id": "c6e5cb23ba6f94c8a633",
+      "title": "How much customisation is too much customisation in MMOs?",
+      "summary": "What's the benchmark?",
+      "url": "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-12T17:00:00+00:00"
+    },
+    {
+      "id": "e0290eed5f19314d957e",
+      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "summary": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed an emergency surgery to save the baby, who has not yet been given a name, after 37-year-old Rawya Abu Musa succumbed to her injuries from the Israeli strike. Her husband, Tawfiq Abu Musa, was also killed in the attack. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T16:35:24+00:00"
+    },
+    {
+      "id": "98a8697b0fb04b1ea1c2",
+      "title": "How to complete Reelers' Rite in Silksong",
+      "summary": "Catch 12 reelbugs for Saltservant Scratch.",
+      "url": "https://www.pcgamer.com/games/action/silksong-reelers-rite-reelbug-locations/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-12T16:25:20+00:00"
+    },
+    {
+      "id": "6a7a2cc4ea063c81a803",
+      "title": "How to fish in Silksong",
+      "summary": "Unlock the ability to catch reelbugs on Pharloom's seas.",
+      "url": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-12T16:25:12+00:00"
+    },
+    {
       "id": "f9eee7350a8da3bb5a1c",
       "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
       "summary": "Good news evil residents, we're going back to Arklay Mansion.",
@@ -65,24 +182,6 @@
       "published": "2026-12-12T16:00:00+00:00"
     },
     {
-      "id": "8d645032e189785d87c6",
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T15:57:25+00:00"
-    },
-    {
-      "id": "04f61fcd5cc8ff602019",
-      "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
-      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts ‘We lost everything’: survivors recount explosions This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T15:56:13+00:00"
-    },
-    {
       "id": "c7f446ffc02a22bd0ae4",
       "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
       "summary": "\"I had mentally prepared for the situation that we found ourselves in.\"",
@@ -90,15 +189,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-12T15:41:46+00:00"
-    },
-    {
-      "id": "b3368552e6ac8c4678e8",
-      "title": "Serbia explosion survivor describes waking to screams as blasts rocked homes",
-      "summary": "More than 1,600 people have been injured, and at least 11 killed, in the blasts at the explosives factory, emergency services say.",
-      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T15:35:50+00:00"
     },
     {
       "id": "20675a58dca7e7df62a7",
@@ -297,6 +387,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-12T12:11:14+00:00"
+    },
+    {
+      "id": "18cde75d4da55a500c8f",
+      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday’s closed door session provided some fresh details about the saga while still leaving huge gaps in the overall understanding of the case. Lawmakers have promised more scrutiny of Nvidia and Huang’s affair in the coming weeks, including bringing in Howard Lutnick, US commerce secretary, to testify on 17 December in front of the Senate banking committee. The scandal continues to loom over Nvidia’s future while potentially carrying policy implications for how the US federal government regulates AI chips, an issue with immense geopolitical implications for the AI race with China. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-12T12:00:35+00:00"
     },
     {
       "id": "01538e117f07f52f7d3a",
@@ -4455,105 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-08T22:33:13+00:00"
-    },
-    {
-      "id": "09d88c0d477ed2a60ebb",
-      "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
-      "summary": "The studio's chief strategist says restoring Destiny is a \"life mission.\"",
-      "url": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T22:19:30+00:00"
-    },
-    {
-      "id": "72e7b3cb4a532606b3ea",
-      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-      "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
-      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T22:09:55+00:00"
-    },
-    {
-      "id": "ef92bfbe97b94156bacc",
-      "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
-      "summary": "Grinding Gear Games is preparing the action RPG to finally leave early access later this week.",
-      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T21:46:07+00:00"
-    },
-    {
-      "id": "27a300c7270482f457b8",
-      "title": "What AOC's Senate run could mean for her political future",
-      "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
-      "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T21:24:03+00:00"
-    },
-    {
-      "id": "dd9cfb5911699e25eaa3",
-      "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-      "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out The Ukrainian president, Volodymyr Zelenskyy , has urged the US not to withdraw its troops from Europe , arguing that they are a deterrent against further Russian aggression, after Donald Trump threatened to cut aid to Kyiv and reduce the US military presence in Europe. The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T20:24:44+00:00"
-    },
-    {
-      "id": "ac9b80c0b22817988a6b",
-      "title": "US government loosens block on wind power approvals",
-      "summary": "The recent infrastructure law may be driving the approvals.",
-      "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T20:14:43+00:00"
-    },
-    {
-      "id": "f5bd89f375d06e8ed6e1",
-      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-      "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in the affair of the Nvidia CEO, Jensen Huang, with a suspected Chinese spy. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T20:05:39+00:00"
-    },
-    {
-      "id": "ee5504daee68dec56048",
-      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
-      "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T20:04:38+00:00"
-    },
-    {
-      "id": "832e158576841374548c",
-      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T19:53:50+00:00"
-    },
-    {
-      "id": "2ef32a5b353bb98d66f1",
-      "title": "Amazon's Fallout reality show is going full Traitors, but in a Vault",
-      "summary": "Fallout Shelter: The Experiment begins in January.",
-      "url": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T19:53:42+00:00"
-    },
-    {
-      "id": "6f52b38f7223ca5e885b",
-      "title": "Netanyahu opfordrer til demonstration mod Eisenkots bud på ny regering",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/netanyahu-opfordrer-til-demonstration-mod-eisenkots-bud-paa-ny-regering",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-08T19:48:09+00:00"
     }
   ]
 }
