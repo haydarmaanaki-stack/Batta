@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:34:51.012729+00:00",
+  "updated_at": "2026-12-12T05:38:33.484886+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,31 @@
   ],
   "articles": [
     {
+      "id": "48d12f52a54b11b5bbb0",
+      "title": "USA godkender Novo-rivals vægttabspille",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-12T05:35:26+00:00"
+    },
+    {
+      "id": "c1d31cbbf9bcbbe2e87b",
+      "title": "Who is David Lisnard, the hardline libertarian emerging as a challenger to Marine Le Pen?",
+      "summary": "The rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le Pen. David Lisnard, the conservative mayor of Cannes, will hold his first big presidential election rally on Sunday as he tries to build on a sudden rise in the polls and his belief that the “French welfare state is dead”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T05:00:25+00:00"
+    },
+    {
       "id": "ca87558896d427adb853",
       "title": "Senate passes funding bill to avert US government shutdown",
       "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-12T02:16:56+00:00"
+      "published": "2026-12-12T03:54:14+00:00"
     },
     {
       "id": "965922785f88724e1a57",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-08T14:22:39+00:00"
-    },
-    {
-      "id": "3ac37ae1c5406054392d",
-      "title": "Unistellar Envision review: Smart binoculars at a stupid price",
-      "summary": "These have a few neat tricks, but none are worth the price of admission.",
-      "url": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T14:12:55+00:00"
-    },
-    {
-      "id": "de1b1b543426b46af310",
-      "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
-      "summary": "HK-47: check. Bastila: check.",
-      "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T14:08:42+00:00"
     }
   ]
 }
