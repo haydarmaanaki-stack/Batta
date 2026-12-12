@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:44:23.765573+00:00",
+  "updated_at": "2026-12-12T03:34:51.012729+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 27,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "ca87558896d427adb853",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T02:16:56+00:00"
+    },
     {
       "id": "965922785f88724e1a57",
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
@@ -4545,15 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-08T14:08:42+00:00"
-    },
-    {
-      "id": "66fc183cc04d977fdef1",
-      "title": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
-      "summary": "This is going to get messy.",
-      "url": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T14:08:35+00:00"
     }
   ]
 }
