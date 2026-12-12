@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:18:38.163109+00:00",
+  "updated_at": "2026-12-12T14:32:55.012461+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 32,
       "status": "ok"
     },
     {
@@ -56,6 +56,177 @@
   ],
   "articles": [
     {
+      "id": "965922785f88724e1a57",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T14:21:38+00:00"
+    },
+    {
+      "id": "20675a58dca7e7df62a7",
+      "title": "Investigation after hundreds of fish found dead",
+      "summary": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-12T14:20:27+00:00"
+    },
+    {
+      "id": "04f61fcd5cc8ff602019",
+      "title": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
+      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T14:09:42+00:00"
+    },
+    {
+      "id": "e8ed17ad58dcb6b4dbe0",
+      "title": "16 oliespærrer lagt ud efter dieseludslip i å",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/16-oliespaerrer-lagt-ud-efter-dieseludslip-i-aa",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-12T14:04:49+00:00"
+    },
+    {
+      "id": "cdd37e6f9873bb221b5e",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T13:56:31+00:00"
+    },
+    {
+      "id": "a1f8efc6f842c6200680",
+      "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
+      "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a 36% lower risk of infection-related hospitalization and a 60% lower risk of dying from infections compared with those receiving a conventional diabetes treatment.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-12T13:52:12+00:00"
+    },
+    {
+      "id": "68fc3d42ada14a42bd89",
+      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-12T13:45:03+00:00"
+    },
+    {
+      "id": "7da4ff945fbfae733687",
+      "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+      "summary": "\"Having that information from Ken has really allowed us to be able to move forward.\"",
+      "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-12T13:43:24+00:00"
+    },
+    {
+      "id": "5abbf2359cbf25612d25",
+      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+      "summary": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers. Their diverse feeding strategies may explain how the world's largest fish thrives in oceans where food is often scarce.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-12T13:36:16+00:00"
+    },
+    {
+      "id": "22218b675b040121498a",
+      "title": "Efter ni års eksil: Tidligere catalansk separatistleder er vendt hjem",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/efter-ni-aars-eksil-tidligere-catalansk-separatistleder-er-vendt-hjem",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-12T13:31:41+00:00"
+    },
+    {
+      "id": "b1c27cb9d12b2d1d819c",
+      "title": "Scientists discover a hidden immune switch that could shut down gut inflammation",
+      "summary": "Researchers have discovered an unexpected immune mechanism that can suppress chronic gut inflammation by blocking, rather than activating, a key cellular signal. The breakthrough could unlock new treatment strategies for inflammatory bowel disease, food allergies, and other chronic inflammatory conditions.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-12T13:28:38+00:00"
+    },
+    {
+      "id": "bf258c8e85de724140e5",
+      "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+      "summary": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The breakthrough could lead to advanced thermal insulation for everything from spacesuits to energy-efficient homes.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-12T13:22:11+00:00"
+    },
+    {
+      "id": "49fcb1c0adb88d4087f1",
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-12T13:10:49+00:00"
+    },
+    {
+      "id": "a1e11eb756fd7756df4b",
+      "title": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
+      "summary": "The AfD in Saxony-Anhalt says it ‘rejects globalist climate ideology’, but it may not be able to go as far as it wishes For over a century, the stacks at the Leuna works have belched putrid fumes as engineers forged synthetic fuels from lignite and refined crude oil into chemicals. Now, the coal depot stores wood sourced sustainably from local forests, and a world-first biorefinery makes plastic building blocks from trees instead of fossils. Opened in October, the €1.3bn (£1.1bn) investment by a Finnish papermaker in Saxony-Anhalt, an eastern German state led since Tuesday by climate deniers, is part of the region’s budding energy transition that may soon stall. Having ridden a wave of anti-migrant anger to power, Alternative für Deutschland (AfD), the first far-right party to govern a German state since 1945 , has promised to ban new wind turbines, stop green subsidies, welcome Russian gas and return to coal. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T13:00:34+00:00"
+    },
+    {
+      "id": "1109c73c5d27f66e0cdb",
+      "title": "Huge blast at Serbian explosives factory kills seven people",
+      "summary": "At least 1,300 injured after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has killed seven people and injured at least 1,300, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T12:59:16+00:00"
+    },
+    {
+      "id": "36929e30082ff2ad6b60",
+      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "summary": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-12T12:54:50+00:00"
+    },
+    {
+      "id": "324c403773b102aaabea",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T12:44:39+00:00"
+    },
+    {
+      "id": "ac7c8cc46f86a01fc217",
+      "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
+      "summary": "Scientists have discovered that a compound derived from vitamin B2 can work with bacteria inside lung tumors to awaken a powerful but overlooked branch of the immune system. The discovery could pave the way for a new generation of cancer immunotherapies that are more accessible and less dependent on personalized treatments.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-12T12:28:04+00:00"
+    },
+    {
+      "id": "6f05d72294f2572f253e",
+      "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
+      "summary": "\"Exodus is our first attempt and first step towards hopefully doing that.\"",
+      "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-12T12:22:48+00:00"
+    },
+    {
       "id": "b5b044b81491a26eb571",
       "title": "For sale: Custom space program, ready to launch",
       "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
@@ -65,13 +236,13 @@
       "published": "2026-12-12T12:11:14+00:00"
     },
     {
-      "id": "04f61fcd5cc8ff602019",
-      "title": "More than 1,000 injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
-      "summary": "‘There is almost no house that has not been damaged,’ local official says, as authorities investigate all possible causes including ‘sabotage’ This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T11:51:36+00:00"
+      "id": "01538e117f07f52f7d3a",
+      "title": "Silent deliveries and sodden packages: tales from Britain’s parcel frontline",
+      "summary": "As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companies Diana has spent years taking in parcels that are not hers. Delivered by Amazon, the packages are addressed to a care home less than 200 metres from her home in a south Oxfordshire village. Yet they keep arriving at her front door. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-12T12:00:34+00:00"
     },
     {
       "id": "d8a3a0920638b32c48e5",
@@ -90,15 +261,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-12T11:33:13+00:00"
-    },
-    {
-      "id": "324c403773b102aaabea",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T11:25:39+00:00"
     },
     {
       "id": "2c9b9f379fe36a68f49e",
@@ -135,15 +297,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-12T11:00:57+00:00"
-    },
-    {
-      "id": "1109c73c5d27f66e0cdb",
-      "title": "Huge blast at Serbian explosives factory injures at least 700 people",
-      "summary": "Unknown number of people dead after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has injured at least 700 people and killed an unknown number, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T10:29:27+00:00"
     },
     {
       "id": "d84ca1627700eeeaa601",
@@ -254,13 +407,22 @@
       "published": "2026-12-12T03:13:27+00:00"
     },
     {
-      "id": "965922785f88724e1a57",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T01:25:30+00:00"
+      "id": "2d932f1e705a57a1726f",
+      "title": "Scientists discover a way to rebuild aging bones and slow bone loss",
+      "summary": "A promising experimental compound helped rebuild and strengthen aging bones in elderly mice while simultaneously slowing bone loss and reversing some signs of cellular aging. The discovery could lead to a new generation of osteoporosis treatments that restore the body's natural ability to build bone.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-12T02:06:26+00:00"
+    },
+    {
+      "id": "195eb7b34f7ba70247e8",
+      "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
+      "summary": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into new minerals capable of surviving intense heat and pressure. These minerals could preserve evidence of a time when Venus had more abundant water, potentially even on its surface.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-12T00:41:38+00:00"
     },
     {
       "id": "5bf2e3c6aa65f5b43cbe",
@@ -4392,168 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-08T18:33:33+00:00"
-    },
-    {
-      "id": "c3fa0b8576ebf1bb26c8",
-      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T17:53:05+00:00"
-    },
-    {
-      "id": "9bf1da5576d82fba4329",
-      "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
-      "summary": "Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power Israel’s ultra-orthodox United Torah Judaism party is expected to break a long-term alliance with Benjamin Netanyahu to back an opposition coalition led by Gadi Eisenkot, clearing a significant hurdle from his path to power. Eisenkot confirmed his party was working on a draft coalition agreement with UTJ on Tuesday. The backing of the party’s seven Knesset members should allow Eisenkot to swear in the “Jewish majority” coalition demanded by some of his partners. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T17:51:35+00:00"
-    },
-    {
-      "id": "13e006d46eda07361e55",
-      "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
-      "summary": "Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect children from agentic AI chatbots, Nick Clegg has said, as they are not covered by next year’s under-16 social media ban. The former deputy prime minister cited Meta’s Muse, an AI assistant launched in the UK last month with a cuddly-looking child-friendly avatar, when he warned of harms caused by children and vulnerable adults being fooled into thinking their personal AI is a “living, breathing thing that has got emotions”. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T17:50:08+00:00"
-    },
-    {
-      "id": "a108088d9a5d68a9019f",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T17:47:05+00:00"
-    },
-    {
-      "id": "2def20a12fb11689224d",
-      "title": "A tale of two production designs: Ramayana and Whalefall",
-      "summary": "Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life.",
-      "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T17:42:47+00:00"
-    },
-    {
-      "id": "8837fe2724add6599c4e",
-      "title": "Eksamen for 120 jurastuderende stoppet efter fejl",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/eksamen-120-jurastuderende-stoppet-efter-fejl",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-08T17:30:06+00:00"
-    },
-    {
-      "id": "2a80a53b4d5c15b6b57a",
-      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T17:23:27+00:00"
-    },
-    {
-      "id": "2a0f1a58dc388972ded5",
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T17:18:43+00:00"
-    },
-    {
-      "id": "95605129942559282e86",
-      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
-      "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
-      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T17:14:28+00:00"
-    },
-    {
-      "id": "20befa488175bfb85760",
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T17:14:00+00:00"
-    },
-    {
-      "id": "e21f59a85951254959d9",
-      "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
-      "summary": "It's nice to know the space ninjas will always be there.",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T17:00:00+00:00"
-    },
-    {
-      "id": "5c7dc9500d9c329146ce",
-      "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
-      "summary": "Complete achievements to earn rewards in both games.",
-      "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-08T17:00:00+00:00"
-    },
-    {
-      "id": "ba8f0df3ef454fe15a57",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T16:56:50+00:00"
-    },
-    {
-      "id": "5e649cfc1eb590fec8a1",
-      "title": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
-      "summary": "Visitors can explore ruins of Ludus Magnus, where fighters trained before entering nearby Colosseum Visitors to Rome will be able to explore where ancient gladiators prepared for battle after the remains of a training school near the Colosseum opened fully to the public after restoration. Built during the reign of the emperor Domitian (AD81-96), Ludus Magnus was the largest gladiatorial school in the ancient city. Gladiators would enter the nearby Colosseum via a tunnel, where tens of thousands of spectators would fill the amphitheatre to watch them fight against each other or wild animals including bears, tigers, elephants and rhinoceroses. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T16:56:29+00:00"
-    },
-    {
-      "id": "749e870eb8eb467a965a",
-      "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-      "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney ’s Liberal government has increased its parliamentary majority after a series of byelections in Canada but also lost a previously safe district that progressives said indicated the prime minister’s honeymoon with voters “is over”. The results of the six federal byelections on Monday broadly affirmed the Liberals as Canada’s dominant party, nearly two years after Carney replaced the deeply unpopular Justin Trudeau as prime minister. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T16:52:36+00:00"
-    },
-    {
-      "id": "6fdb28a257684eb5a4f7",
-      "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
-      "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.",
-      "url": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T16:52:35+00:00"
-    },
-    {
-      "id": "d74c49cd6cd5b0563e5e",
-      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T16:42:33+00:00"
-    },
-    {
-      "id": "b096552947a5dfaa5774",
-      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
-      "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-08T16:34:44+00:00"
     }
   ]
 }
