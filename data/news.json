@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:31:17.974257+00:00",
+  "updated_at": "2026-12-12T11:14:34.494937+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,22 +56,49 @@
   ],
   "articles": [
     {
+      "id": "b5bd69d5b06cddf59a2d",
+      "title": "Sne er faldet flere steder i Danmark",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/sne-er-faldet-flere-steder-i-danmark",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-12T11:11:34+00:00"
+    },
+    {
+      "id": "4585ec5ff7b7e2383ec9",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "summary": "95,000 pages: A transcription odyssey.",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-12T11:00:57+00:00"
+    },
+    {
       "id": "04f61fcd5cc8ff602019",
       "title": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
-      "summary": "‘There is almost no house [in the area] that has not been damaged,’ local official says Hundreds of people have been injured in a powerful blast at an explosives factory in Serbia, with authorities confirming fatalities but not yet disclosing an official death toll. The blast ocurred at about 3.30am local time (2.30am GMT) this morning at the Prva Iskra factory in the town of Baric, about 15 miles south-west of the capital Belgrade. The explosion could be ⁠heard for several miles, according to reports, ripping through the facility and damaging parts of the town, home to about 6,000 people. Continue reading...",
+      "summary": "‘There is almost no house [in the area] that has not been damaged,’ local official says Hundreds of people have been injured in a powerful blast at an explosives factory in Serbia, with authorities confirming fatalities but not yet disclosing an official death toll. The blast ocurred at about 3.30am local time (2.30am GMT) this morning at the Prva Iskra factory in the town of Barič, about 15 miles south-west of the capital Belgrade. The Serbian health ministry said more than 600 people received treatment at Belgrade hospitals, including 60 children. Luka Čaušić, head of the interior ministry’s emergency sector, put the number of injured at 700 and said one person, a firefighter, was among those killed, but he did not immediately share the death toll. The factory’s general manager, Stanoje Biočanin, said the first detonation apparently occurred where “a lot of explosives” were stored, triggering a chain reaction. The Prva Iskra factory is a Serbian defence industry facility specialising in the production of high explosives , including TNT and other powerful compounds. Serbia’s defence minister, Bratislav Gašić, said authorities will investigate all possibilities to determine the cau",
       "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-12T08:59:17+00:00"
+      "published": "2026-12-12T11:00:19+00:00"
     },
     {
       "id": "1109c73c5d27f66e0cdb",
-      "title": "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area",
-      "summary": "Firefighters work to stop fire from spreading after explosion near Belgrade A powerful blast at a Serbian explosives factory has injured hundreds of people, damaged homes and torn through an industrial area near Belgrade, authorities say. The explosion early on Saturday could be ⁠heard for several kilometres , ripping through an area housing the defence industry facility of the Prva Iskra-Namenska Proizvodnja company. Continue reading...",
+      "title": "Huge blast at Serbian explosives factory injures at least 700 people",
+      "summary": "Unknown number of people dead after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has injured at least 700 people and killed an unknown number, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-12T07:45:14+00:00"
+      "published": "2026-12-12T10:29:27+00:00"
+    },
+    {
+      "id": "d84ca1627700eeeaa601",
+      "title": "Norsk stregspiller rejser hjem før møde med Danmark",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-12T10:26:26+00:00"
     },
     {
       "id": "3dc512f6ed40f90206f5",
@@ -4527,33 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-08T16:05:05+00:00"
-    },
-    {
-      "id": "f4fbd68c87a96eae5bbe",
-      "title": "Far-right politician elected as German state premier for first time since 1945",
-      "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of Saxony-Anhalt voted for the Alternative für Deutschland’s candidate as the state’s leader in what the chancellor, Friedrich Merz, called a “profound turning point” for the country. It was a political earthquake in a country that since 1945 has tried to maintain a “firewall” against the far right, and a profound blow for Merz, who had promised to reduce the AfD’s level of support when he came into office. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-08T15:45:55+00:00"
-    },
-    {
-      "id": "c0fee9ab75c0ccbf42f2",
-      "title": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
-      "summary": "Lawsuit also alleges Huang breached fiduciary duties by concealing relationship with Alice Huang An Nvidia shareholder alleged in a lawsuit the board breached its fiduciary duties ⁠by rehiring Jensen Huang ⁠as CEO in ​the wake of revelations he had an affair with a tech executive suspected of having ties to Chinese intelligence. The lawsuit filed on Friday also alleged ⁠Huang breached his fiduciary duties by concealing his relationship with the former Megaspeed executive Alice Huang. Singapore-based Megaspeed is being investigated by US authorities for allegedly diverting Nvidia’s AI chips ⁠to China, in violation of US export restrictions. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-08T15:39:33+00:00"
-    },
-    {
-      "id": "81188129f61d2aa26547",
-      "title": "Wales drops green power target as part of new energy strategy",
-      "summary": "The Welsh government says that by 2040 it wants to have \"substantially expanded renewable energy generation\".",
-      "url": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-08T15:38:14+00:00"
     }
   ]
 }
