@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:06:45.278561+00:00",
+  "updated_at": "2026-12-13T22:17:47.947996+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -56,6 +56,15 @@
   ],
   "articles": [
     {
+      "id": "94fd469e465689e5ac88",
+      "title": "Bondi anniversary latest updates: wreaths laid for victims at Bondi Pavilion; PM tells Jewish Australians ‘you do not stand alone’",
+      "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T22:01:23+00:00"
+    },
+    {
       "id": "31a7fcfc12e1d5f635ad",
       "title": "Thomas Frank forværrer Manchester Uniteds krise med forløsende sejr",
       "summary": "",
@@ -67,20 +76,11 @@
     {
       "id": "bd63981ee732bb58207c",
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.",
+      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-13T20:59:41+00:00"
-    },
-    {
-      "id": "94fd469e465689e5ac88",
-      "title": "Bondi anniversary latest updates: governor general says lifesavers showed ‘what courage looks like’ as hundreds gather on beach to commemorate attack",
-      "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T20:57:41+00:00"
     },
     {
       "id": "f8d4a15620189699c542",
@@ -90,6 +90,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-13T20:26:25+00:00"
+    },
+    {
+      "id": "38bb0c03a678f21c92c0",
+      "title": "Journey drummer Deen Castronovo dies aged 62",
+      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T20:10:42+00:00"
     },
     {
       "id": "84240f2911de0eb56b57",
@@ -117,6 +126,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-13T19:22:18+00:00"
+    },
+    {
+      "id": "0bd615c7995b0526edae",
+      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T19:02:42+00:00"
     },
     {
       "id": "6d42f68ed0900e887e4a",
@@ -4536,24 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-09T13:41:24+00:00"
-    },
-    {
-      "id": "32a35d00b2e2fcc7728c",
-      "title": "Spotify fyrer 400 - varsler flere nedlæggelser",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/spotify-fyrer-400-varsler-flere-nedlaeggelser",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T13:11:58+00:00"
-    },
-    {
-      "id": "38212b301d64f0ee5a49",
-      "title": "Anthropic shuts AI cybersecurity barn door, horses still missing",
-      "summary": "We're helping to plug a gap, says gap-widener.",
-      "url": "https://www.pcgamer.com/software/ai/anthropic-shuts-ai-cybersecurity-barn-door-horses-still-missing/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T13:11:03+00:00"
     }
   ]
 }
