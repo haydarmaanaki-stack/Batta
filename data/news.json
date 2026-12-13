@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:52:22.126475+00:00",
+  "updated_at": "2026-12-13T03:51:50.935826+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "be8f280f1016979333c3",
+      "title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/republikanerne-snupper-de-sidste-mandater-i-repraesentanternes-hus",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-13T03:31:23+00:00"
+    },
+    {
+      "id": "df2ac9e656811b104042",
+      "title": "Two dead and three critical after Sydney dance music festival Epik where pill-testing was available",
+      "summary": "Harm minimisation advocates call for year-round pill-testing in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T02:51:10+00:00"
+    },
+    {
+      "id": "f0c222c9eb51bbb710b2",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-13T02:25:54+00:00"
+    },
+    {
+      "id": "3e5905856a4b1c21e3fb",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T02:09:38+00:00"
+    },
+    {
       "id": "65529aa1a7a1d3a4082e",
       "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
       "summary": "Thou shalt not.",
@@ -63,15 +99,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-13T01:41:30+00:00"
-    },
-    {
-      "id": "df2ac9e656811b104042",
-      "title": "Two dead and three others critical after Sydney dance music festival, Epik, where pill-testing program was available",
-      "summary": "NSW police say all five, ranging in age from 18 to 27, attended the event at Sydney Olympic Park Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T01:22:51+00:00"
     },
     {
       "id": "1109c73c5d27f66e0cdb",
@@ -103,7 +130,7 @@
     {
       "id": "54774f70e33ff5dadcce",
       "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-      "summary": "‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email , free app or daily news podcast Shelves were empty at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks that caused widespread disruption to supplies. The chain’s stores in Queensland are the worst hit by gaps in key grocery and food items but Victoria, South Australia and the Northern Territory have also been affected, Woolworths said. Continue reading...",
+      "summary": "‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email , free app or daily news podcast Shoppers have been faced with empty shelves at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks that caused widespread disruption to supplies. The chain’s stores in Queensland are the worst hit by gaps in key grocery and food items but Victoria, South Australia and the Northern Territory have also been affected, Woolworths said. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
       "source": "The Guardian World",
       "category": "International politik",
@@ -135,15 +162,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-12T22:59:55+00:00"
-    },
-    {
-      "id": "3e5905856a4b1c21e3fb",
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T21:08:28+00:00"
     },
     {
       "id": "6e2dfc56a89615df09b5",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-09T03:51:07+00:00"
-    },
-    {
-      "id": "8e959b660b7ea589a3c8",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T02:54:35+00:00"
-    },
-    {
-      "id": "05fd4dcf1a4835a9c33e",
-      "title": "13 meldes såret efter angreb i Saudi-Arabiens hovedstad",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/13-meldes-saaret-efter-angreb-i-saudi-arabiens-hovedstad",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-09T02:51:34+00:00"
     }
   ]
 }
