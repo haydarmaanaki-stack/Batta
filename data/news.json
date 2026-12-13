@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T13:31:45.147871+00:00",
+  "updated_at": "2026-12-13T15:16:55.130629+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "c2ffa42effd0bbe44146",
+      "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+      "summary": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned 8-hr hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear. The common thread through each of the disasters: the hikers had planned their routes with the assistance of AI chatbots. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-13T15:00:07+00:00"
+    },
+    {
+      "id": "2ee2f2400bcc5496ee34",
+      "title": "Dawn of War 4 has made me embrace evil, immortal machines",
+      "summary": "These cold, uncaring automatons have wormed their way into my heart.",
+      "url": "https://www.pcgamer.com/games/rts/dawn-of-war-4-has-made-me-embrace-evil-immortal-machines/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T15:00:00+00:00"
+    },
+    {
+      "id": "0f6c368eaa0ae3206327",
+      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
+      "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof tiles torn off, resembling an area hit by an earthquake or conflict. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T14:45:20+00:00"
+    },
+    {
+      "id": "0e443bb9ad196b7a25a1",
+      "title": "Efterforsker mulig sabotage mod ny togrute mellem Holland og Tyskland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/efterforsker-mulig-sabotage-mod-ny-togrute-mellem-holland-og-tyskland",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-13T14:38:23+00:00"
+    },
+    {
+      "id": "43b1478be74011223bb1",
+      "title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
+      "summary": "The sourceport has largely been supplanted by UZDoom over the last twelve months.",
+      "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T14:15:48+00:00"
+    },
+    {
+      "id": "f393cb5603185b93bae1",
+      "title": "Zelenskyj: Norge vil tale Ukraines sag til G20-topmøde",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/zelenskyj-norge-vil-tale-ukraines-sag-til-g20-topmoede",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-13T14:01:44+00:00"
+    },
+    {
+      "id": "e9df9a9f1c7e4de2be7c",
+      "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
+      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-13T13:57:23+00:00"
+    },
+    {
       "id": "fdf338c701e8d2ebc21b",
       "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
       "summary": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional monitoring and dietary guidance that could compromise patients’ long-term health.",
@@ -92,18 +155,9 @@
       "published": "2026-12-13T12:50:20+00:00"
     },
     {
-      "id": "0f6c368eaa0ae3206327",
-      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
-      "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof tiles torn off, resembling an area hit by an earthquake or conflict. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T12:48:26+00:00"
-    },
-    {
       "id": "57d44736536105fa5c0b",
       "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
-      "summary": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid and may be disturbing Graphic images of Afghans killed by SAS soldiers over a decade ago are to be forensically examined for the first time early next year by a public inquiry, intensifying accusations of cold-blooded killing by the elite British unit. About 10,000 photographs, taken from reviews conducted after night raids in Helmand province, have been obtained by the inquiry, some appearing to suggest that Afghans were shot in the head while in bed or sleeping. Continue reading...",
+      "summary": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid and may be disturbing Graphic images of Afghans killed by SAS soldiers 15 years ago are to be forensically examined for the first time early next year by a public inquiry, intensifying accusations of cold-blooded killing by the elite British unit. About 10,000 photographs, taken from reviews conducted after night raids in Helmand province, have been obtained by the inquiry, some appearing to suggest that Afghans were shot in the head while in bed or sleeping. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
       "source": "The Guardian World",
       "category": "International politik",
@@ -1350,15 +1404,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-11T17:09:02+00:00"
-    },
-    {
-      "id": "e9df9a9f1c7e4de2be7c",
-      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
-      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-11T17:06:23+00:00"
     },
     {
       "id": "000e27fe00d2d32fddb3",
@@ -4509,51 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-09T11:01:58+00:00"
-    },
-    {
-      "id": "bf310184502b1060d4a8",
-      "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-      "summary": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the Pulitzer Center . Harvard University has for years been warned by experts that one of its managers has used social media and other outlets to champion a sanctioned rebel movement that is backed by Rwanda and accused of war crimes in the eastern Democratic Republic of the Congo , a Guardian investigation found. Continue reading...",
-      "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T11:00:38+00:00"
-    },
-    {
-      "id": "ad7f734716d094de9983",
-      "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-      "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national interests, warning that the country faces becoming a global security risk as a “failed state”. Abdalla Hamdok, who was ousted from office in a 2021 coup d’état , attacked all sides in the country’s war as caring nothing for people’s lives and said that to talk of peace in Sudan at the moment is akin “to treason”. Continue reading...",
-      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T11:00:37+00:00"
-    },
-    {
-      "id": "dbb67e0c2b1ee3e973ab",
-      "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
-      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
-      "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T10:44:41+00:00"
-    },
-    {
-      "id": "168b07007d8d5ae174a2",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T10:33:42+00:00"
-    },
-    {
-      "id": "03cfbbfa83b068c5e834",
-      "title": "Dele af Netanyahus omstridte retsreform tilbagerulles",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/dele-af-netanyahus-omstridte-retsreform-tilbagerulles",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T10:33:40+00:00"
     }
   ]
 }
