@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:28:56.475738+00:00",
+  "updated_at": "2026-12-13T13:31:45.147871+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -56,13 +56,130 @@
   ],
   "articles": [
     {
+      "id": "fdf338c701e8d2ebc21b",
+      "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
+      "summary": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional monitoring and dietary guidance that could compromise patients’ long-term health.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-13T13:25:51+00:00"
+    },
+    {
+      "id": "639e2c43a01dace37917",
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-13T13:13:20+00:00"
+    },
+    {
+      "id": "ca39f70fd22f555da2a2",
+      "title": "Violence and chants of ‘death to Arabs’ break out at Israeli anti-government protest",
+      "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They injured police, attacked journalists and vandalised cars driven by Palestinian citizens of Israel. Benjamin Netanyahu, who was replaced as prime minister late on Thursday, applauded the crowd. “We have only just begun. Proud of the masses from the people of Israel who came today,” he said in a post on X. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T13:11:07+00:00"
+    },
+    {
+      "id": "2c5924d5c36d4527405d",
+      "title": "Rare species of spider found in Wales for the first time",
+      "summary": "A Rosser's sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-13T12:50:20+00:00"
+    },
+    {
       "id": "0f6c368eaa0ae3206327",
       "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
-      "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 The detonation and blasts that followed the explosion caused an inferno and sent people fleeing through the streets of Baric in terror. “The house is ruined. All windows were shattered, doors were knocked out of their frames, the ceiling in the attic is destroyed, and a piece of debris fell near to my three-year-old grandson,” resident Jovo Milakovic said as The Associated Press toured his heavily damaged home. “It injured him slightly.” Continue reading...",
+      "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof tiles torn off, resembling an area hit by an earthquake or conflict. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-13T11:13:54+00:00"
+      "published": "2026-12-13T12:48:26+00:00"
+    },
+    {
+      "id": "57d44736536105fa5c0b",
+      "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
+      "summary": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid and may be disturbing Graphic images of Afghans killed by SAS soldiers over a decade ago are to be forensically examined for the first time early next year by a public inquiry, intensifying accusations of cold-blooded killing by the elite British unit. About 10,000 photographs, taken from reviews conducted after night raids in Helmand province, have been obtained by the inquiry, some appearing to suggest that Afghans were shot in the head while in bed or sleeping. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T12:47:24+00:00"
+    },
+    {
+      "id": "c8aeb6cfcef3176ba67c",
+      "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+      "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič , with the blast registering as a 2.8-magnitude earthquake. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T12:44:41+00:00"
+    },
+    {
+      "id": "a2aa58c24f58995463a1",
+      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+      "summary": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-13T12:28:40+00:00"
+    },
+    {
+      "id": "0803be54356edc57a656",
+      "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+      "summary": "Passwords and payment information remain secure, according to developer Fenris Creations.",
+      "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T12:24:13+00:00"
+    },
+    {
+      "id": "e33ab3ee9dd5618e0c8b",
+      "title": "Paven udpeger syv nye kardinaler til februar",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/paven-udpeger-syv-nye-kardinaler-til-februar",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-13T12:22:45+00:00"
+    },
+    {
+      "id": "0586026ff2fcd96e1b81",
+      "title": "Astronomers discover a record-breaking pair of supermassive black holes",
+      "summary": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-13T12:14:08+00:00"
+    },
+    {
+      "id": "827ef607c600fa1672c2",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-13T12:05:14+00:00"
+    },
+    {
+      "id": "018d20cc2d39455fcc77",
+      "title": "Restoring Britain’s lost rainforests could slash flood peaks by 40%",
+      "summary": "Restoring temperate rainforests could slash downstream flood peaks by up to 40%, according to pioneering research from the University of Leeds. Their lush layers of mosses, ferns, and lichens act like giant natural sponges, offering a powerful defense against extreme rainfall.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-13T11:59:39+00:00"
+    },
+    {
+      "id": "f9884ee7c775223f46ae",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T11:33:40+00:00"
     },
     {
       "id": "38fbe20c5917b4c1f27a",
@@ -99,15 +216,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-13T08:40:09+00:00"
-    },
-    {
-      "id": "09fd3735bb097736e1f2",
-      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-      "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-13T08:11:11+00:00"
     },
     {
       "id": "df2ac9e656811b104042",
@@ -162,6 +270,15 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-13T05:47:39+00:00"
+    },
+    {
+      "id": "09fd3735bb097736e1f2",
+      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+      "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-13T05:47:04+00:00"
     },
     {
       "id": "524ff77d0b2f2ea50142",
@@ -4437,123 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-09T10:33:40+00:00"
-    },
-    {
-      "id": "300df49a93d0577a3bd7",
-      "title": "NGO melder om færre drab på journalister",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/ngo-melder-om-faerre-drab-paa-journalister",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T10:25:35+00:00"
-    },
-    {
-      "id": "3d742888440d7414d4c7",
-      "title": "Ni kommuner udpeget: Aftale giver millioner til skoler med højt fravær",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/ni-kommuner-udpeget-aftale-giver-millioner-til-skoler-med-hoejt-fravaer",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T10:07:49+00:00"
-    },
-    {
-      "id": "37ae69fe346f306c0119",
-      "title": "Mand sigtet for spionage for Iran i Storbritannien",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mand-sigtet-spionage-iran-i-storbritannien",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-09T10:05:21+00:00"
-    },
-    {
-      "id": "6cf8257dbcdf93ea7368",
-      "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
-      "summary": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing by removing these dysfunctional cells and activating the skin’s natural repair mechanisms. By day 24, 80% of treated mice had fully healed wounds, compared with just 56% of untreated mice.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-09T09:46:59+00:00"
-    },
-    {
-      "id": "dd79db1d4a28682a132b",
-      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-      "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
-      "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T09:31:05+00:00"
-    },
-    {
-      "id": "ad86f14b388c4c97907c",
-      "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
-      "summary": "Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest Get our daily political email , free app or daily news podcast Labor’s plans to wind back energy and accessibility regulations for Australia’s housing stock would benefit developer profit margins and leave renters worse off in extreme weather, campaigners have warned. The Albanese government is preparing to begin consultation on changes to the National Construction Code (NCC) as soon as next week, asking for feedback on proposals to streamline, standardise and simplify rules for new builds. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T09:25:32+00:00"
-    },
-    {
-      "id": "2f61ee353822d57da60f",
-      "title": "Mette Frederiksen besøger danske soldater i Letland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-besoeger-danske-soldater-i-letland",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T09:13:28+00:00"
-    },
-    {
-      "id": "fd589c05354417fc698b",
-      "title": "Iran-krigen presser regnskab hos rejsegigant",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/iran-krigen-presser-regnskab-hos-rejsegigant",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-09T09:05:25+00:00"
-    },
-    {
-      "id": "70878bfb6f55cb580bb3",
-      "title": "Politi efterlyser videoer efter skudepisode i Fredericia",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-videoer-efter-skudepisode-i-fredericia",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T08:30:28+00:00"
-    },
-    {
-      "id": "9908c2a5cd92bdde4ccb",
-      "title": "To personer sigtet for russisk spionage i Letland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/personer-sigtet-russisk-spionage-i-letland",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T08:28:05+00:00"
-    },
-    {
-      "id": "cbb1be6e2288cd33ebef",
-      "title": "Påvirket spøgelsesbilist idømt fængsel",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/paavirket-spoegelsesbilist-idoemt-faengsel",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T07:47:42+00:00"
-    },
-    {
-      "id": "17a3c8ce6e1005a9a872",
-      "title": "Jennifer Lopez skal spille på fynsk festival",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/jennifer-lopez-skal-spille-paa-fynsk-festival",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T07:22:52+00:00"
-    },
-    {
-      "id": "d54dc61e6d78933d6131",
-      "title": "‘People are desperate for truth-telling’: Labor figures urge Albanese to stand by Uluru pledge",
-      "summary": "Exclusive: Linda Burney says ‘there is absolutely a place’ for truth-telling process despite failure of voice referendum Get our daily political email , free app or daily news podcast The former minister Linda Burney says Labor should pursue a truth-telling process with Indigenous Australians , saying “there is absolutely a place” for it despite the failure of the voice referendum, as the government faces growing internal pressure to stand by its commitment to the Uluru statement from the heart. The Labor MP Marion Scrymgour urged her government not to “fob off” truth-telling, as recommended by a parliamentary inquiry this week. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/truth-telling-indigenous-australians-linda-burney-albanese-voice-to-parliament-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T07:19:04+00:00"
     }
   ]
 }
