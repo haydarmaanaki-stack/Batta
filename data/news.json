@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:12:30.344701+00:00",
+  "updated_at": "2026-12-13T01:52:22.126475+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,58 @@
   ],
   "articles": [
     {
+      "id": "65529aa1a7a1d3a4082e",
+      "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
+      "summary": "Thou shalt not.",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T01:41:30+00:00"
+    },
+    {
+      "id": "df2ac9e656811b104042",
+      "title": "Two dead and three others critical after Sydney dance music festival, Epik, where pill-testing program was available",
+      "summary": "NSW police say all five, ranging in age from 18 to 27, attended the event at Sydney Olympic Park Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T01:22:51+00:00"
+    },
+    {
+      "id": "1109c73c5d27f66e0cdb",
+      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+      "summary": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T01:18:17+00:00"
+    },
+    {
+      "id": "d81f8ce178198846d2d4",
+      "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+      "summary": "Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet Get our breaking news email , free app or daily news podcast The second multi-state heatwave just two weeks into summer has continued to build on Sunday, as millions of Australians were warned of severe heat – and worse to come on Monday for most of New South Wales. Temperatures were expected to be between 6C and 15C above average across heatwave-affected areas, the Bureau of Meteorology said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T01:13:28+00:00"
+    },
+    {
+      "id": "a5f13ae39835f65a2e78",
+      "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+      "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T00:33:20+00:00"
+    },
+    {
       "id": "54774f70e33ff5dadcce",
       "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-      "summary": "Queensland supermarkets worst hit, with red meat supplies to NSW, Victoria and SA improving Get our breaking news email , free app or daily news podcast Shelves were empty at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks that caused widespread disruption to supplies. The chain’s stores in Queensland are the worst hit by gaps in key grocery and food items but Victoria, South Australia and the Northern Territory have also been affected, Woolworths said. Continue reading...",
+      "summary": "‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email , free app or daily news podcast Shelves were empty at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks that caused widespread disruption to supplies. The chain’s stores in Queensland are the worst hit by gaps in key grocery and food items but Victoria, South Australia and the Northern Territory have also been affected, Woolworths said. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-12T23:41:31+00:00"
+      "published": "2026-12-13T00:15:46+00:00"
     },
     {
       "id": "19bc1501153085516af1",
@@ -71,7 +116,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-12T23:17:00+00:00"
+      "published": "2026-12-13T00:13:23+00:00"
     },
     {
       "id": "4fbd9c975a77a4eff168",
@@ -90,15 +135,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-12T22:59:55+00:00"
-    },
-    {
-      "id": "df2ac9e656811b104042",
-      "title": "Two dead and three others critical after Epik dance music festival in Sydney",
-      "summary": "NSW police say all five, ranging in age from 18 to 27, attended the same festival at Sydney Olympic Park Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T22:48:08+00:00"
     },
     {
       "id": "3e5905856a4b1c21e3fb",
@@ -157,7 +193,7 @@
     {
       "id": "d4d916737561a51e75fe",
       "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
-      "summary": "Employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email , free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University of making “harmful” comments about Muslim and transgender people, as well as displaying “distressing conduct” towards a federal MP, court documents reveal. Howe launched legal action against her employer in October in the federal court, alleging multiple breaches of the Fair Work Act by the university, which she claims threaten her academic freedom. She has been on medical leave from her job as a law professor since March, according to documents before the court. Sign up for the Breaking News Australia email “Engaged in confrontational, persistent and distressing conduct” by filming herself questioning the Labor MP Mike Freelander about stillborn baby payments, then editing it to include inaccurate information meant to show Freelander in a “poor light”. Breached confidentiality obligations from a 2024 settlement agreement with the Fair Work Commission. Made comments about transgender people, including school stu",
+      "summary": "Employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email , free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University of making “harmful” comments about Muslim and transgender people, as well as displaying “distressing conduct” towards a federal MP, court documents reveal. Howe launched legal action against her employer in October in the federal court, alleging multiple breaches of the Fair Work Act by the university, which she claims threaten her academic freedom. She has been on medical leave from her job as a law professor since March, according to documents before the court. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -360,15 +396,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-12T14:21:38+00:00"
-    },
-    {
-      "id": "1109c73c5d27f66e0cdb",
-      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-      "summary": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,600, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T14:17:52+00:00"
     },
     {
       "id": "e8ed17ad58dcb6b4dbe0",
@@ -4527,33 +4554,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-09T02:51:34+00:00"
-    },
-    {
-      "id": "27b5a7430f45222f025a",
-      "title": "Tasmanian salmon farms granted emergency permit for florfenicol to manage disease",
-      "summary": "Conservation groups, fishers and the Greens express concerns about use of antibiotic under permit valid for seven months Get our breaking news email , free app or daily news podcast Australia’s veterinary medicines regulator has granted an emergency permit allowing the use of the antibiotic florfenicol in farmed salmon in Tasmania , amid concerns from conservation groups, fishers and the Greens. The Australian Pesticides and Veterinary Medicines Authority (APVMA) on Wednesday said it had granted the permit for use in the state’s south-east “following a rigorous scientific assessment”. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T02:51:16+00:00"
-    },
-    {
-      "id": "64de3adae31dbddd6510",
-      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-      "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of quantum “anti-memory” that works against the formation of a concentrated beam. The findings expose unexpected limits to what quantum physics can achieve.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-09T02:50:20+00:00"
-    },
-    {
-      "id": "1b7efb99843918ac4e3b",
-      "title": "Nancy Pelosi takker af efter næsten 40 år i den amerikanske kongres",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/nancy-pelosi-takker-af-efter-naesten-40-aar-i-den-amerikanske-kongres",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T02:42:45+00:00"
     }
   ]
 }
