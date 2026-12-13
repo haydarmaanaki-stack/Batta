@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-13T16:22:00.506458+00:00",
-  "feeds_ok": 9,
+  "updated_at": "2026-12-13T18:10:35.408283+00:00",
+  "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 0,
-      "status": "empty_or_unavailable"
+      "count": 20,
+      "status": "ok"
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 27,
       "status": "ok"
     },
     {
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "c2d28397a08e1f9c4c79",
+      "title": "20-årig dansker sikrer sig topscorer-titel i Norge efter at være blevet frasorteret i FCK",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13038782#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-13T18:08:59+00:00"
+    },
+    {
+      "id": "e97e1ccf4dbea89634c7",
+      "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+      "summary": "Doing Leonida Justice.",
+      "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T18:00:00+00:00"
+    },
+    {
+      "id": "c1d31cbbf9bcbbe2e87b",
+      "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+      "summary": "The rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le Pen. David Lisnard, the conservative mayor of Cannes, will hold his first big presidential election rally on Sunday as he tries to build on a sudden rise in the polls and his belief that the “French welfare state is dead”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T17:39:38+00:00"
+    },
+    {
+      "id": "6c05819a9cdac5130933",
+      "title": "A very tiny gift guide: 19 little things that we’re not calling stocking stuffers",
+      "summary": "These little gifts prove good things come in small packages – no stocking required The best gifts under $10 The best gifts under $50 For more obsessively vetted gifts ideas, visit our ultimate holiday gift guide or our full array of guides , including the best gifts for people who love sleep and gifts for minimalists . Has the word “stocking stuffer” lost all meaning? It’s often associated with the random socks or chocolate bar you haphazardly add to a gift at the 11th hour. I myself am guilty of using the term when describing those small, cheap add-ons that get tossed into a gift bag. Continue reading...",
+      "url": "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-13T17:33:15+00:00"
+    },
+    {
+      "id": "c8aeb6cfcef3176ba67c",
+      "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+      "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič , with the blast registering as a 2.8-magnitude earthquake. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T17:15:15+00:00"
+    },
+    {
+      "id": "db521919fe392790dd10",
+      "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
+      "summary": "The aquatic survival sim's captain sails us through the waters of his Steam library.",
+      "url": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T17:00:00+00:00"
+    },
+    {
+      "id": "61e8bd691f9befda5778",
+      "title": "TV actor Lee Majors dies aged 87",
+      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T16:43:12+00:00"
+    },
+    {
       "id": "1fbbc66c89622adb9c8a",
       "title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
       "summary": "\"YOU CAN REST.\"",
@@ -72,6 +135,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-13T15:59:39+00:00"
+    },
+    {
+      "id": "18cb1b1acdd57a548eba",
+      "title": "Brabrands pokaleventyr slutter med stort nederlag mod AGF",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13036650#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-13T15:58:28+00:00"
     },
     {
       "id": "ca39f70fd22f555da2a2",
@@ -180,15 +252,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-13T12:47:24+00:00"
-    },
-    {
-      "id": "c8aeb6cfcef3176ba67c",
-      "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-      "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič , with the blast registering as a 2.8-magnitude earthquake. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T12:44:41+00:00"
     },
     {
       "id": "a2aa58c24f58995463a1",
@@ -1080,15 +1143,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-12T05:35:26+00:00"
-    },
-    {
-      "id": "c1d31cbbf9bcbbe2e87b",
-      "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
-      "summary": "The rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le Pen. David Lisnard, the conservative mayor of Cannes, will hold his first big presidential election rally on Sunday as he tries to build on a sudden rise in the polls and his belief that the “French welfare state is dead”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T05:00:25+00:00"
     },
     {
       "id": "5761f67db3bd37f6355e",
@@ -4500,60 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-09T12:04:16+00:00"
-    },
-    {
-      "id": "4927036322840d9b83ec",
-      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
-      "summary": "And what do you need if you want to join in on the fun?",
-      "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T12:00:04+00:00"
-    },
-    {
-      "id": "172d3902ded9d0793da5",
-      "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
-      "summary": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings suggest that these prehistoric predators used their powerful necks to slice through meat with remarkable efficiency.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-09T11:45:25+00:00"
-    },
-    {
-      "id": "1a921304f31d9e5752ff",
-      "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
-      "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industrial devices”, the British government has confirmed. Dan Jarvis, the UK security minister, said it was “highly likely” that the Iranian state carried out attacks against the equipment and that a British business was affected. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T11:45:11+00:00"
-    },
-    {
-      "id": "02a7b36b942344427ad3",
-      "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
-      "summary": "Simple commerce.",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T11:28:40+00:00"
-    },
-    {
-      "id": "e7659e0547650a4f8aae",
-      "title": "Tiny footprints lead to new nests of the elusive dormouse",
-      "summary": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-09T11:25:28+00:00"
-    },
-    {
-      "id": "67041c62f2f972e7c86b",
-      "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
-      "summary": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake. A university student’s keen observation launched a multiyear investigation involving expeditions to Mexico, detailed physical measurements, and DNA analysis. The newly identified species inhabits Mexico’s cloud forests, where it may already be threatened by habitat loss and climate change.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-09T11:23:12+00:00"
     }
   ]
 }
