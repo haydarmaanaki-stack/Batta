@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-12T22:25:32.766394+00:00",
-  "feeds_ok": 9,
+  "updated_at": "2026-12-13T00:12:30.344701+00:00",
+  "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 0,
-      "status": "empty_or_unavailable"
+      "count": 20,
+      "status": "ok"
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "54774f70e33ff5dadcce",
+      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+      "summary": "Queensland supermarkets worst hit, with red meat supplies to NSW, Victoria and SA improving Get our breaking news email , free app or daily news podcast Shelves were empty at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks that caused widespread disruption to supplies. The chain’s stores in Queensland are the worst hit by gaps in key grocery and food items but Victoria, South Australia and the Northern Territory have also been affected, Woolworths said. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T23:41:31+00:00"
+    },
+    {
+      "id": "19bc1501153085516af1",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T23:17:00+00:00"
+    },
+    {
+      "id": "4fbd9c975a77a4eff168",
+      "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
+      "summary": "New school witchering.",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-12T23:15:23+00:00"
+    },
+    {
+      "id": "2c79a68c8c5de59c7c3b",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-12T22:59:55+00:00"
+    },
+    {
+      "id": "df2ac9e656811b104042",
+      "title": "Two dead and three others critical after Epik dance music festival in Sydney",
+      "summary": "NSW police say all five, ranging in age from 18 to 27, attended the same festival at Sydney Olympic Park Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T22:48:08+00:00"
+    },
     {
       "id": "3e5905856a4b1c21e3fb",
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
@@ -112,7 +157,7 @@
     {
       "id": "d4d916737561a51e75fe",
       "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
-      "summary": "Howe’s employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email , free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University of making “harmful” comments about Muslim and transgender people, as well as displaying “distressing conduct” towards a federal MP, court documents reveal. Howe launched legal action against her employer in October in the federal court, alleging multiple breaches of the Fair Work Act by the university, which she claims threaten her academic freedom. She has been on medical leave from her job as a law professor since March, according to documents before the court. Sign up for the Breaking News Australia email “Engaged in confrontational, persistent and distressing conduct” by filming herself questioning the Labor MP Mike Freelander about stillborn baby payments, then editing it to include inaccurate information meant to show Freelander in a “poor light”. Breached confidentiality obligations from a 2024 settlement agreement with the Fair Work Commission. Made comments about transgender people, including sch",
+      "summary": "Employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email , free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University of making “harmful” comments about Muslim and transgender people, as well as displaying “distressing conduct” towards a federal MP, court documents reveal. Howe launched legal action against her employer in October in the federal court, alleging multiple breaches of the Fair Work Act by the university, which she claims threaten her academic freedom. She has been on medical leave from her job as a law professor since March, according to documents before the court. Sign up for the Breaking News Australia email “Engaged in confrontational, persistent and distressing conduct” by filming herself questioning the Labor MP Mike Freelander about stillborn baby payments, then editing it to include inaccurate information meant to show Freelander in a “poor light”. Breached confidentiality obligations from a 2024 settlement agreement with the Fair Work Commission. Made comments about transgender people, including school stu",
       "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -333,6 +378,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-12T14:04:49+00:00"
+    },
+    {
+      "id": "94db1386bdf38c4064e4",
+      "title": "Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers",
+      "summary": "Exclusive : Meta, Google, TikTok and Microsoft’s LinkedIn were all covered by scheme initially forecast to raise up to $250m annually for Australian journalism Get our breaking news email , free app or daily news podcast Meta will not strike deals with Australian media outlets under the government’s news bargaining incentive, dealing a blow to a scheme that Labor hoped would lead to publishers being directly compensated for content shared on platforms. The tech company, which owns Facebook and Instagram, blasted the news bargaining incentive as a “discriminatory tax”, confirming it would instead pay a larger levy of 2.75% of its advertising revenue. The levy has been designed to be a backup penalty to companies who fail to strike deals with publishers. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-12T14:00:36+00:00"
     },
     {
       "id": "cdd37e6f9873bb221b5e",
@@ -4500,60 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-09T02:42:45+00:00"
-    },
-    {
-      "id": "5d1f7590850aa0424ff0",
-      "title": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
-      "summary": "His influence spread throughout popular culture.",
-      "url": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T02:23:59+00:00"
-    },
-    {
-      "id": "55a6cdd3cd3c5a46baa7",
-      "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
-      "summary": "Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase Get our breaking news email , free app or daily news podcast The Australian man accused of murdering a Thai teenager found dumped in a suitcase has voiced deep concerns about his defence case, arguing with his lawyers in court and asking a translator to change parts of his statement. Simon Peter Carman, from Perth, appeared confused by the case and started delivering his version of events from the sidelines of his three-day trial in Pattaya provincial court on Tuesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T02:14:23+00:00"
-    },
-    {
-      "id": "801ab7bff6986f3816f9",
-      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-      "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-09T01:21:51+00:00"
-    },
-    {
-      "id": "415450d0837e7781eece",
-      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-      "summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada’s history. Jesse Van Rootselaar, 18, killed her mother and 11-year-old brother in Tumbler Ridge, in northern British Columbia, in February before attacking a nearby secondary school. She killed eight people, including five children and an educational assistant at the school, and wounded 27 before killing herself. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T00:37:21+00:00"
-    },
-    {
-      "id": "4cea7a8abcd32815778e",
-      "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
-      "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email , free app or daily news podcast Heavy menstrual bleeding was the primary reason for almost 35,000 hospitalisations of 10- to 54-year-olds in Australia over a single year, a new report shows. One quarter of women in their 50s said menopause symptoms made it difficult to work or study, while more than half of women aged under 54 found it difficult to carry out regular tasks while experiencing period symptoms. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T00:32:15+00:00"
-    },
-    {
-      "id": "44a950f3760de5de5c67",
-      "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-      "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto ruler has said it would match any Iranian bomb. An effort to take up a joint resolution blocking the 30-year agreement failed to win a simple majority in the 100-member chamber. Republican senators Susan Collins of Maine, John Kennedy of Louisiana and Rand Paul of Kentucky joined Democrats in supporting the motion, known as a joint resolution of disapproval. Democratic senator Chris Murphy, who is recovering from a stroke, did not vote. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T00:07:34+00:00"
     }
   ]
 }
