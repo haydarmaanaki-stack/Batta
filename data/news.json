@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:10:17.000036+00:00",
+  "updated_at": "2026-12-13T08:04:25.142036+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 32,
       "status": "ok"
     },
     {
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "df2ac9e656811b104042",
+      "title": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
+      "summary": "Harm minimisation advocates call for year-round drug-checking services in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in hospital after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T07:34:29+00:00"
+    },
+    {
+      "id": "caccaaee304c3fe8b2d7",
+      "title": "Download with care: fake mobile apps can cost you dear",
+      "summary": "Icons in Google Play Store are faked to resemble Roblox, PayPal or Netflix – and the scam is often aimed at children Your son wants to play Roblox on your phone. You don’t have the app installed so you hand over the handset and let him download it and sign in. Shortly afterwards, he asks you for your credit card details saying he wants to buy more coins. You look at the phone and see that there is a request for $49.99 (£38.73) waiting to be processed. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-13T07:00:01+00:00"
+    },
+    {
+      "id": "54774f70e33ff5dadcce",
+      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+      "summary": "South-east Queensland, Adelaide and inner Melbourne are worst-hit areas for supply disruptions Get our breaking news email , free app or daily news podcast Shoppers have been faced with empty shelves at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks that caused widespread disruption to supplies. The chain’s stores in Queensland are the worst hit by gaps in key grocery and food items but Victoria, South Australia and the Northern Territory have also been affected, Woolworths said. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T06:43:25+00:00"
+    },
+    {
+      "id": "f8d4a15620189699c542",
+      "title": "What we know about the deadly Serbia factory blast",
+      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T06:34:05+00:00"
+    },
+    {
       "id": "d69d68e5fe4a36630bd9",
       "title": "Can Europe create a rival to Elon Musk’s Starlink?",
       "summary": "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications Last year, a Vodafone engineer camped out overnight on a snowy mountain in Wales and made the first ever video call via satellite using a standard smartphone. It was the first small step in Europe’s growing efforts to challenge the dominance of Elon Musk’s Starlink in the communications space race. In May, the European Commission took up the baton with a proposal to ringfence for European players part of the spectrum band that allows mobile phones to connect directly to satellites. Continue reading...",
@@ -74,13 +110,13 @@
       "published": "2026-12-13T05:28:50+00:00"
     },
     {
-      "id": "df2ac9e656811b104042",
-      "title": "Two dead and three critical after Sydney dance music festival Epik, where pill-testing was available",
-      "summary": "Harm minimisation advocates call for year-round drug-checking services in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-      "source": "The Guardian World",
+      "id": "6c0c3bf527b1d3c8f9f2",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-13T04:44:09+00:00"
+      "published": "2026-12-13T04:13:21+00:00"
     },
     {
       "id": "d4b1c804eab2052d2fb5",
@@ -173,13 +209,13 @@
       "published": "2026-12-13T00:33:20+00:00"
     },
     {
-      "id": "54774f70e33ff5dadcce",
-      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-      "summary": "‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email , free app or daily news podcast Shoppers have been faced with empty shelves at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks that caused widespread disruption to supplies. The chain’s stores in Queensland are the worst hit by gaps in key grocery and food items but Victoria, South Australia and the Northern Territory have also been affected, Woolworths said. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-      "source": "The Guardian World",
+      "id": "db0148a0d52be38edfd5",
+      "title": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
+      "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-13T00:15:46+00:00"
+      "published": "2026-12-13T00:27:57+00:00"
     },
     {
       "id": "19bc1501153085516af1",
@@ -189,6 +225,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-13T00:13:23+00:00"
+    },
+    {
+      "id": "073095d87e249e28d9d0",
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "summary": "Thousands of people have been evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+      "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T00:02:27+00:00"
     },
     {
       "id": "4fbd9c975a77a4eff168",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-09T06:00:02+00:00"
-    },
-    {
-      "id": "f415deb6a9ac9647744f",
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T05:54:58+00:00"
-    },
-    {
-      "id": "857318a1d7817381ce3a",
-      "title": "Australia’s top Google searches of 2026 laid bare: Fifa, the Epstein files, negative gearing and GTA VI",
-      "summary": "Tech giant’s annual round-up paints a picture of a sports-mad nation with a thing for news – and rooftop restaurants with a view Get our breaking news email , free app or daily news podcast From international wars to Grand Theft Auto VI to niche browser games, Australians’ 2026 Google searches painted a picture of a country keen to “stay ahead of the curve”, according to the tech company. The company has released its annual Year in Search recap, revealing the most popular searches between 1 January and 23 November 2026. For Australians, sport dominated, making up half of the top 10 searches this year. Sign up for the Breaking News Australia email Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/australia-top-google-search-year-in-searches-2026",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T05:37:43+00:00"
-    },
-    {
-      "id": "e6da129e052f6816e557",
-      "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
-      "summary": "House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the condition’s cause A US House committee has said an investigation into the government’s handling of Havana syndrome found that intelligence officials continuously downplayed the unexplained neurological condition reported by hundreds US government employees overseas. The Republican-led intelligence committee said agencies – including the CIA – dismissed findings of medical experts on brain injuries, gave outsized weight to a government study and mocked victims of the mysterious ailment. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T05:03:03+00:00"
-    },
-    {
-      "id": "2463de7ffa7b89f2464f",
-      "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-      "summary": "ASA says promotions did not make clear they were advertising and made misleading claims about exam results A series of influencer adverts on TikTok promoting AI study tools for students have been banned for making extravagant promises about dramatic improvements in exam results. The nine ads featured young influencers promoting AI-powered revision tools to GCSE and A-level students. They form part of a wider trend known as “study tok” where social media influencers share tips, revision advice and other content targeting students. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T05:00:04+00:00"
-    },
-    {
-      "id": "371a7a92c0da55b6e6a8",
-      "title": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",
-      "summary": "A clinical trial found that chewable fish oil supplements delivered 25% greater overall omega-3 absorption and 50% higher peak blood levels than conventional soft-gel capsules. The findings suggest that a simple change in supplement format could help the body absorb omega-3s faster and more efficiently.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-09T04:48:25+00:00"
     }
   ]
 }
