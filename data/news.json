@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:52:32.046294+00:00",
+  "updated_at": "2026-12-13T11:28:56.475738+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 32,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -57,12 +57,21 @@
   "articles": [
     {
       "id": "0f6c368eaa0ae3206327",
-      "title": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
-      "summary": "Blast at explosives factory near Belgrade killed at least 11 people and injured more than 1,700 The epicentre of the blast, a facility run by state-owned defence and chemical manufacturing company Prva Iskra-Namenska Proizvodnja in the suburb of Baric, still smouldered on Sunday. Buildings and homes stood empty with windows blown out and roof tiles torn off. Lights flashed from emergency response vehicles. A powerful blast at the explosives factory Prva Iskr killed at least 11 people and injured more than 1,700, ripping through homes in Barič, an industrial area near Belgrade. Serbia’s acting defence minister, Bratislav Gašić, said he had not ruled out the possibility of “sabotage” and that “the responsibility of every individual must be established”. Acting President Aleksandar Cupic urged people to avoid speculation and has convened a meeting of the national security council for later today with senior government, army, security and intelligence figures. Pictures show residents trying to clear up the debris left behind after the blast damaged what could be thousands of homes. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced T",
+      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
+      "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 The detonation and blasts that followed the explosion caused an inferno and sent people fleeing through the streets of Baric in terror. “The house is ruined. All windows were shattered, doors were knocked out of their frames, the ceiling in the attic is destroyed, and a piece of debris fell near to my three-year-old grandson,” resident Jovo Milakovic said as The Associated Press toured his heavily damaged home. “It injured him slightly.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-13T09:33:13+00:00"
+      "published": "2026-12-13T11:13:54+00:00"
+    },
+    {
+      "id": "38fbe20c5917b4c1f27a",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T10:38:08+00:00"
     },
     {
       "id": "497e318ecee65e65c01d",
@@ -130,7 +139,7 @@
     {
       "id": "f8d4a15620189699c542",
       "title": "What we know about the deadly Serbia factory blast",
-      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
+      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
       "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -198,6 +207,15 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-13T03:46:04+00:00"
+    },
+    {
+      "id": "854566d146b42003fd7b",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T03:36:30+00:00"
     },
     {
       "id": "be8f280f1016979333c3",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-09T07:19:04+00:00"
-    },
-    {
-      "id": "9d37f6b23161d5247f65",
-      "title": "NAB internet banking access being restored after customers locked out of online accounts",
-      "summary": "Customers initially told internet banking unavailable on Wednesday night, while banking app appeared to also not be working Get our breaking news email , free app or daily news podcast National Australia Bank (NAB) online banking and app services are being gradually restored after an outage lasting for a number of hours, leaving customers unable to access their accounts. Users first reported issues shortly after 4pm AEDT on Wednesday, according to the network outage monitoring website Downdetector. The number of reports rose to about 2,000 by the end of the hour. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T07:13:24+00:00"
-    },
-    {
-      "id": "38b28f8241026bfefd42",
-      "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
-      "summary": "The Bengal tiger known as T37, but widely renamed on social media as ‘Tiger Kumar’, slipped out of his enclosure at a Tamil Nadu zoo on Saturday A vast operation to hunt down a man-eating tiger in south India has entered its fourth day as hundreds of personnel, including special ops teams, drones and several elephants, were deployed to capture the 12-year-old male who escaped from a zoo. The Bengal tiger – know officially as T37 but since widely renamed as “Tiger Kumar” on social media – slipped out of his cage at a zoo in Chennai, Tamil Nadu, on Saturday morning, after he managed to break through a rusty lock. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T06:37:56+00:00"
     }
   ]
 }
