@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:18:55.534158+00:00",
+  "updated_at": "2026-12-13T21:06:45.278561+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 27,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,13 +56,67 @@
   ],
   "articles": [
     {
+      "id": "31a7fcfc12e1d5f635ad",
+      "title": "Thomas Frank forværrer Manchester Uniteds krise med forløsende sejr",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039648#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-13T20:59:47+00:00"
+    },
+    {
+      "id": "bd63981ee732bb58207c",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T20:59:41+00:00"
+    },
+    {
       "id": "94fd469e465689e5ac88",
-      "title": "Bondi anniversary latest updates: surf lifesavers gather on beach as Australia marks one year since attack",
-      "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates ‘No one died alone that night’ Liz Webb , the president of Bondi Surf Bathers Life Saving Club, is speaking outside the club this morning. She said a year ago today “an act of violence and hatred by two gunmen brutalised our community to its very core”. Our community was ambushed from the sand dunes behind our club. It felt relentless for those who were there. Within the first minute of gunshots commencing, lifesavers made a split-second decision to help children in that playground get into the safety of this club … they left safety, they chose danger to help people. Continue reading...",
+      "title": "Bondi anniversary latest updates: governor general says lifesavers showed ‘what courage looks like’ as hundreds gather on beach to commemorate attack",
+      "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-13T18:55:24+00:00"
+      "published": "2026-12-13T20:57:41+00:00"
+    },
+    {
+      "id": "f8d4a15620189699c542",
+      "title": "What we know about the deadly Serbia factory blast",
+      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 14 people and injured hundreds.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T20:26:25+00:00"
+    },
+    {
+      "id": "84240f2911de0eb56b57",
+      "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+      "summary": "UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intends not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the Russian president and call for a ceasefire in Ukraine, after thousands were killed in Russia’s recent heavy bombardment of Ukrainian cities. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T20:00:12+00:00"
+    },
+    {
+      "id": "481936c8838294ec5c00",
+      "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+      "summary": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the early days of Doom's development.",
+      "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T19:31:40+00:00"
+    },
+    {
+      "id": "19bc1501153085516af1",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-13T19:22:18+00:00"
     },
     {
       "id": "6d42f68ed0900e887e4a",
@@ -189,6 +243,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-13T15:54:54+00:00"
+    },
+    {
+      "id": "c82afa0ae6df1fb6cd0e",
+      "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+      "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory Advocates say the decision by the Trump administration ’s Federal Communications Commission (FCC) to approve the permit request for SpaceX ’s Starmind network of a million orbital datacenters is “stunning” because, they allege, the agency is required by federal law to order an environmental review under National Environmental Policy Act (Nepa). The FCC in its approval dismissed that claim, in part stating that space is not US territory. It granted a 15-year permit. Jeff Bezos’s Blue Origin and others are also seeking similar FCC authorization amid the early stages of a boom in the commercial space industry. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-13T15:54:09+00:00"
     },
     {
       "id": "1525fd5cac5949766e87",
@@ -416,15 +479,6 @@
       "published": "2026-12-13T06:43:25+00:00"
     },
     {
-      "id": "f8d4a15620189699c542",
-      "title": "What we know about the deadly Serbia factory blast",
-      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T06:34:05+00:00"
-    },
-    {
       "id": "d69d68e5fe4a36630bd9",
       "title": "Can Europe create a rival to Elon Musk’s Starlink?",
       "summary": "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications Last year, a Vodafone engineer camped out overnight on a snowy mountain in Wales and made the first ever video call via satellite using a standard smartphone. It was the first small step in Europe’s growing efforts to challenge the dominance of Elon Musk’s Starlink in the communications space race. In May, the European Commission took up the baton with a proposal to ringfence for European players part of the spectrum band that allows mobile phones to connect directly to satellites. Continue reading...",
@@ -594,15 +648,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-13T00:27:57+00:00"
-    },
-    {
-      "id": "19bc1501153085516af1",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T00:13:23+00:00"
     },
     {
       "id": "073095d87e249e28d9d0",
@@ -1921,7 +1966,7 @@
     {
       "id": "7e29f61a24e07ddf0fa8",
       "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
-      "summary": "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 There was only likely to be one big winner’s at this year’s Game Awards, and as expected, Grand Theft Auto VI dominated the proceedings, winning in eight categories, including game of the year. The ceremony, taking place at the Peacock theatre in downtown Los Angeles and live streamed to around 1.7 million viewers across multiple digital platforms, began with a live GTA VI musical performance featuring the Weeknd strutting around Vice City, blending into a real-life performance with eerie verisimilitude as Michael McDonald played piano on stage. Continue reading...",
+      "summary": "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 There was only likely to be one big winner at this year’s Game Awards, and as expected, Grand Theft Auto VI dominated the proceedings, winning in eight categories, including game of the year. The ceremony, taking place at the Peacock theatre in downtown Los Angeles and live streamed to around 1.7 million viewers across multiple digital platforms, began with a live GTA VI musical performance featuring the Weeknd strutting around Vice City, blending into a real-life performance with eerie verisimilitude as Michael McDonald played piano on stage. Continue reading...",
       "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-09T13:11:03+00:00"
-    },
-    {
-      "id": "68361ac2a332c3372bd0",
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T13:09:45+00:00"
-    },
-    {
-      "id": "df6ebe13072f3d78a443",
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T13:08:04+00:00"
-    },
-    {
-      "id": "46c0124368ae821ee1c4",
-      "title": "Instagram launches algorithm offensive in push to maintain control of Australian feeds",
-      "summary": "After failing to persuade the government not to proceed with ‘my feed, my way’ reforms, Instagram is pitching the advantages of its algorithm to users Get our breaking news email , free app or daily news podcast Australians will be given the option to opt out of their Instagram algorithm from late 2027, but the Meta-owned company is hoping to win users over and maintain the status quo. Instagram has launched a video podcast, ReelTalk, with host and comedian Jimmy Rees discussing the algorithm with the company’s head of product, Tessa Lyons, and featuring questions from guests including singer Dannii Minogue and fitness entrepreneur Kayla Itsines. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/10/instagram-launches-algorithm-offensive-in-push-to-maintain-control-of-australian-feeds",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T13:01:39+00:00"
-    },
-    {
-      "id": "b6f7d6d4d5f93ecb2040",
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T12:49:43+00:00"
-    },
-    {
-      "id": "7462f04a9ff79f2cf3a0",
-      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-      "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel. The one-day nationwide shutdown on Wednesday was linked to a public holiday and is likely to be the first of many emergency measures this winter as energy consumption rises. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T12:32:30+00:00"
     }
   ]
 }
