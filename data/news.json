@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-13T15:16:55.130629+00:00",
-  "feeds_ok": 10,
+  "updated_at": "2026-12-13T16:22:00.506458+00:00",
+  "feeds_ok": 9,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 20,
-      "status": "ok"
+      "count": 0,
+      "status": "empty_or_unavailable"
     },
     {
       "source": "BBC World",
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "1fbbc66c89622adb9c8a",
+      "title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
+      "summary": "\"YOU CAN REST.\"",
+      "url": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T16:00:00+00:00"
+    },
+    {
+      "id": "0f6c368eaa0ae3206327",
+      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+      "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof tiles torn off, resembling an area hit by an earthquake or conflict. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T15:59:39+00:00"
+    },
+    {
+      "id": "ca39f70fd22f555da2a2",
+      "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
+      "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They injured police, attacked journalists and vandalised cars driven by Palestinian citizens of Israel. Benjamin Netanyahu, who was replaced as prime minister late on Thursday, applauded the crowd. “We have only just begun. Proud of the masses from the people of Israel who came today,” he said in a post on X. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T15:54:54+00:00"
+    },
+    {
+      "id": "1525fd5cac5949766e87",
+      "title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
+      "summary": "A new upgrade system for shells is also coming in 2027.",
+      "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T15:50:27+00:00"
+    },
+    {
       "id": "c2ffa42effd0bbe44146",
       "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
       "summary": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned 8-hr hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear. The common thread through each of the disasters: the hikers had planned their routes with the assistance of AI chatbots. Continue reading...",
@@ -72,15 +108,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-13T15:00:00+00:00"
-    },
-    {
-      "id": "0f6c368eaa0ae3206327",
-      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
-      "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof tiles torn off, resembling an area hit by an earthquake or conflict. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T14:45:20+00:00"
     },
     {
       "id": "0e443bb9ad196b7a25a1",
@@ -135,15 +162,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-13T13:13:20+00:00"
-    },
-    {
-      "id": "ca39f70fd22f555da2a2",
-      "title": "Violence and chants of ‘death to Arabs’ break out at Israeli anti-government protest",
-      "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They injured police, attacked journalists and vandalised cars driven by Palestinian citizens of Israel. Benjamin Netanyahu, who was replaced as prime minister late on Thursday, applauded the crowd. “We have only just begun. Proud of the masses from the people of Israel who came today,” he said in a post on X. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T13:11:07+00:00"
     },
     {
       "id": "2c5924d5c36d4527405d",
@@ -4536,24 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-09T11:23:12+00:00"
-    },
-    {
-      "id": "53e9b36bb23328438062",
-      "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
-      "summary": "I don't know about you, but I want the full list.",
-      "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T11:13:59+00:00"
-    },
-    {
-      "id": "13f1f537890e367a196c",
-      "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
-      "summary": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-09T11:01:58+00:00"
     }
   ]
 }
