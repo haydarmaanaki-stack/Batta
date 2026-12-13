@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:51:50.935826+00:00",
+  "updated_at": "2026-12-13T06:10:17.000036+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "d69d68e5fe4a36630bd9",
+      "title": "Can Europe create a rival to Elon Musk’s Starlink?",
+      "summary": "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications Last year, a Vodafone engineer camped out overnight on a snowy mountain in Wales and made the first ever video call via satellite using a standard smartphone. It was the first small step in Europe’s growing efforts to challenge the dominance of Elon Musk’s Starlink in the communications space race. In May, the European Commission took up the baton with a proposal to ringfence for European players part of the spectrum band that allows mobile phones to connect directly to satellites. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T06:00:05+00:00"
+    },
+    {
+      "id": "524ff77d0b2f2ea50142",
+      "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
+      "summary": "Denham residents in Western Australia are used to seeing the birds but this father’s parental responsibilities go above and beyond As Brittany McIntosh was reversing out of her driveway, she could see 10 little emu heads emerging out of the bushland. “Then there’s another 10 – all of them just walking out,” she said. “I counted maybe 37 of them in the end. It was unreal.” Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T05:28:50+00:00"
+    },
+    {
+      "id": "df2ac9e656811b104042",
+      "title": "Two dead and three critical after Sydney dance music festival Epik, where pill-testing was available",
+      "summary": "Harm minimisation advocates call for year-round drug-checking services in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T04:44:09+00:00"
+    },
+    {
+      "id": "d4b1c804eab2052d2fb5",
+      "title": "‘Finally, a real parmi’: the 12-year adventure that took Australian around the world without flying",
+      "summary": "Tyral Dalitz, 39, left Australia in 2014 by sailboat and has become the first person to circumnavigate the globe without flying Get our breaking news email , free app or daily news podcast An Australian man will become the first to circumnavigate the globe without flying as he returns home after 12 years. Tyral Dalitz, 39, grew up in rural New South Wales and left Australia in 2014 by sailboat from Darwin, winding his way through south-east Asia. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/finally-a-real-parmi-12-year-adventure-that-took-australian-around-the-world-without-flying",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-13T04:11:27+00:00"
+    },
+    {
+      "id": "76eb186294e7ffdd4e57",
+      "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
+      "summary": "Vote for Ulala, you cowards.",
+      "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T04:00:56+00:00"
+    },
+    {
+      "id": "f79f67223aa6c7ab80a9",
+      "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+      "summary": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime minister heads to the G20 leaders’ summit, hosted across two of the US president’s own properties in Florida. The prime minister touched down in Miami on Sunday for a meeting of the world’s 20 biggest economies , hosted by Donald Trump. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-13T03:46:04+00:00"
+    },
+    {
       "id": "be8f280f1016979333c3",
       "title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
       "summary": "",
@@ -63,15 +117,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-13T03:31:23+00:00"
-    },
-    {
-      "id": "df2ac9e656811b104042",
-      "title": "Two dead and three critical after Sydney dance music festival Epik where pill-testing was available",
-      "summary": "Harm minimisation advocates call for year-round pill-testing in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T02:51:10+00:00"
     },
     {
       "id": "f0c222c9eb51bbb710b2",
@@ -4509,51 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-09T04:48:25+00:00"
-    },
-    {
-      "id": "f1aaef7010979b834c90",
-      "title": "New York øger sikkerheden i metroen efter drab",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/new-york-oeger-sikkerheden-i-metroen-efter-drab",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T04:41:50+00:00"
-    },
-    {
-      "id": "ec6eca66b23df6926b21",
-      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-      "summary": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled. The New Zealand government has a legal obligation to reduce emissions and the case - the first litigation of its kind - found that the coalition’s plan to do so was “insufficient.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T04:31:29+00:00"
-    },
-    {
-      "id": "7f744cb9ef18cf69cef8",
-      "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
-      "summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing mechanisms.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-09T04:22:14+00:00"
-    },
-    {
-      "id": "86108dc0508ab8de06ed",
-      "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-      "summary": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-09T03:53:33+00:00"
-    },
-    {
-      "id": "d3659b8bfe8fd5b5fb57",
-      "title": "Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says",
-      "summary": "Crown tells trial messages from veteran broadcaster appear to be ‘implicit invitation to sexual activity’ Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s free weekly media newsletter here Alan Jones’s graphic texts about the genitals of a man he allegedly indecently assaulted are not banter but a sign of sexual attraction, prosecutors have argued. The former top-rating radio host, 85, is accused of acting on sexual interest in men significantly younger than himself by kissing and groping them without invitation or consent. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T03:51:07+00:00"
     }
   ]
 }
