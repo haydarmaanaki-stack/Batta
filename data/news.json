@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:46:05.531369+00:00",
+  "updated_at": "2026-12-14T05:58:36.362908+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -57,12 +57,84 @@
   "articles": [
     {
       "id": "94fd469e465689e5ac88",
-      "title": "Bondi anniversary latest updates: Albanese defends G20 trip during Bondi anniversary; five NSW police officers receive awards for ‘exceptional bravery’",
-      "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
+      "title": "Bondi anniversary latest updates: Mourners gather to honour the ’precious lives taken from us’ at Bondi national commemoration service",
+      "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-14T03:22:42+00:00"
+      "published": "2026-12-14T05:46:58+00:00"
+    },
+    {
+      "id": "4ccba151aa3759f5fdbf",
+      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+      "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with our very survival on the planet”. As the prime minister, Anthony Albanese, met the bosses of OpenAI and Anthropic in Miami, Shoebridge said Australia should join with allies to limit “recursive self-improvement” (RSI) – when AI creates better versions of itself – a major concern for those frontier labs and tech experts. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T05:10:05+00:00"
+    },
+    {
+      "id": "8d7896e056a154dfbabc",
+      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+      "summary": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, will chair an EU and Gulf Cooperation Council meeting in Brussels on Monday. Both sides are seeking to deepen ties at a time of acute volatility in the Middle East. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T05:00:27+00:00"
+    },
+    {
+      "id": "4b54898742eccd89292f",
+      "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+      "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, analysis of its remnants has revealed. The attack, one of the deadliest since fighting resumed in Yemen this summer, hit the Houthi-run detention centre in Saada, about 100 miles north of the capital, Sana’a, on Friday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T05:00:25+00:00"
+    },
+    {
+      "id": "6b954fedf1e3b116ffde",
+      "title": "China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures",
+      "summary": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched collapsed buildings in mountainous rural areas of Gansu province. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T04:56:11+00:00"
+    },
+    {
+      "id": "81cdaf8cc7a1091ab2ca",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T04:45:19+00:00"
+    },
+    {
+      "id": "ea85ad9be19635bd9d8c",
+      "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
+      "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a week after a major cyber-attack knocked its online shopping portal offline and crippled internal systems, Australia’s biggest supermarket chain has said. The food retailer warned on Monday of further losses until its digital storefront and internal systems were back up and running. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T04:29:59+00:00"
+    },
+    {
+      "id": "a949164b542d125ea45e",
+      "title": "‘An insult’: traditional owners not told about plan to rename K’gari to ‘Fraser Island (K’gari)’",
+      "summary": "Queensland government argues K’gari is ‘confusing’ and proposes renaming island just three years after it was given traditional name Get our breaking news email , free app or daily news podcast The traditional owners of world heritage-listed K’gari say the Queensland government did not consult them before proposing a plan to bring back its colonial name, Fraser Island, just three years after the island was formally given its traditional name. The island, about 300km north of Brisbane, is one of Queensland’s most popular tourist attractions, visited by hundreds of thousands of people every year. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T04:27:28+00:00"
+    },
+    {
+      "id": "685bcef1eb615c6f611c",
+      "title": "Woman, 32, allegedly linked to Islamic State granted bail in Sydney",
+      "summary": "Court hears Janai Samarra Safar, arrested in May after returning to Australia from Syria, had ‘long rejected’ extremism and violence Get our breaking news email , free app or daily news podcast A woman who allegedly married two fighters linked to Islamic State has been released on bail after a court heard she had “long rejected” extremism and violence. Janai Samarra Safar, 32, was arrested in May after landing in Australia with other women and children who had been living in a Syrian detention camp. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T04:22:26+00:00"
     },
     {
       "id": "05070c916eb40097ec9b",
@@ -90,15 +162,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T02:29:09+00:00"
-    },
-    {
-      "id": "ea85ad9be19635bd9d8c",
-      "title": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
-      "summary": "Online shopping remains offline after data breach forced company to suspend service a week ago Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a week after a major cyber-attack knocked its online shopping portal offline and crippled internal systems, Australia’s biggest supermarket chain has said. The food retailer warned on Monday of further losses until its digital storefront and internal systems were back up and running. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T02:23:11+00:00"
     },
     {
       "id": "de743ea7f991abf594b6",
@@ -4491,69 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-09T17:08:51+00:00"
-    },
-    {
-      "id": "76b100c486d678175ca8",
-      "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
-      "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”. The deal between the Italian space agency and Nasa to develop a pressurised habitat on the lunar surface is the first big partnership agreement made by the US space agency since announcing plans earlier this year to build a permanent base on the moon by 2032 as part of an expansion of its Artemis programme. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T17:07:20+00:00"
-    },
-    {
-      "id": "2a9d5ea791951a7cffcb",
-      "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-      "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
-      "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T16:55:04+00:00"
-    },
-    {
-      "id": "ed3c65b1f78b465d1c20",
-      "title": "Europa Universalis 5's game director says he's trying to save jobs with AI as more Paradox devs defend using Claude: 'Don't f*cking call this corporate greed'",
-      "summary": "Paradox's EU5, CK3, Stellaris, Victoria, Afterworld and Age of Wonders teams are all using AI now.",
-      "url": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T16:37:11+00:00"
-    },
-    {
-      "id": "2b125721c7fda79c0d11",
-      "title": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
-      "summary": "A snail's pace.",
-      "url": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T16:37:02+00:00"
-    },
-    {
-      "id": "245c981f48d895475534",
-      "title": "Elephant grave offers rare glimpse into life of early humans",
-      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
-      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-09T16:15:16+00:00"
-    },
-    {
-      "id": "b9b7f2668c4b974adcf0",
-      "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
-      "summary": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be the oldest known case of elephant butchery. The remains of the elephant, discovered at a site in Ethiopia , showed both cut marks from stone tools as well as tooth marks from animals, revealing early humans competed with wild carnivores for the carcass, experts said. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T16:00:02+00:00"
-    },
-    {
-      "id": "61231d69d21085bec3a2",
-      "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
-      "summary": "A Wasteland Full of Cats is here.",
-      "url": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T16:00:00+00:00"
     }
   ]
 }
