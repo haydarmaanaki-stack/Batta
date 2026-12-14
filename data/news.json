@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:07:07.738602+00:00",
+  "updated_at": "2026-12-14T01:48:42.319628+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,22 +56,58 @@
   ],
   "articles": [
     {
-      "id": "ea85ad9be19635bd9d8c",
-      "title": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
-      "summary": "Online shopping remains offline after data breach forced company to suspend service a week ago Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit after a major cyber-attack knocked its digital storefront offline, Australia’s biggest supermarket chain said on Monday. The food retailer warned of further losses until its online shopping and internal systems were back up and running. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+      "id": "1722791af3764f5890d4",
+      "title": "Nacc finds ‘serious corrupt conduct’ after federal agency head gave $77,000 contract to friend",
+      "summary": "Former health official John Dicer did not declare conflict of interest with consultant despite loaning her $46,000 to buy property, anti-corruption watchdog report finds A former aged care agency head engaged in “serious corrupt conduct” after rubber stamping a $77,000 contract for a close personal friend by subverting the usual process, the anti-corruption watchdog has found. The former aged care pricing commissioner (ACPC), John Dicer, had also not declared any conflicts of interest with the consultant despite loaning her $46,000 to purchase a property in Sydney. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-14T00:01:50+00:00"
+      "published": "2026-12-14T01:30:19+00:00"
+    },
+    {
+      "id": "132984f1419a2c6bc581",
+      "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+      "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06 The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the Liberal party, served as Canada’s 21st prime minister from 2003 to 2006. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T01:24:02+00:00"
     },
     {
       "id": "94fd469e465689e5ac88",
-      "title": "Bondi anniversary latest updates: Bondi anniversary latest updates: wreaths laid for victims at Bondi Pavilion; Tehan says Albanese missing commemorations ‘great shame’",
+      "title": "Bondi anniversary latest updates: Albanese defends G20 trip during Bondi anniversary; five NSW police officers receive awards for ‘exceptional bravery’",
       "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-13T23:57:54+00:00"
+      "published": "2026-12-14T01:16:26+00:00"
+    },
+    {
+      "id": "4f3fc5fff94ab863c1fa",
+      "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+      "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
+      "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-14T01:09:17+00:00"
+    },
+    {
+      "id": "f070ff10fe8a434d6fa0",
+      "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
+      "summary": "\"The technology part became the noose that's tightening,\" as Daniel Thron said.",
+      "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-14T01:00:46+00:00"
+    },
+    {
+      "id": "ea85ad9be19635bd9d8c",
+      "title": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
+      "summary": "Online shopping remains offline after data breach forced company to suspend service a week ago Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a week after a major cyber-attack knocked its online shopping portal offline and crippled internal systems, Australia’s biggest supermarket chain has said. The food retailer warned on Monday of further losses until its digital storefront and internal systems were back up and running. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T00:01:50+00:00"
     },
     {
       "id": "354e588c3df7883c72f4",
@@ -247,7 +283,7 @@
     {
       "id": "c8aeb6cfcef3176ba67c",
       "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-      "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič , with the blast registering as a 2.8-magnitude earthquake. Continue reading...",
+      "summary": "Rescue operation continues as death toll rises to 14 and public is urged not to speculate about causes of explosion Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 14 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič , with the blast registering as a 2.8-magnitude earthquake. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-09T15:00:41+00:00"
-    },
-    {
-      "id": "5c280a03d140e54c096d",
-      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
-      "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T14:58:49+00:00"
-    },
-    {
-      "id": "41dd74539b4b23f0ef80",
-      "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
-      "summary": "Facility the size of 56 football pitches and called a ‘massacre’ of green belt land by Havering residents is projected to need £14.7bn in capital investment An east London datacentre set to be one of the biggest developments in Europe will be financed using a cryptocurrency firm linked to the US president, Donald Trump. Digital Reef, a UK developer, plans to build a datacentre the size of 56 football pitches on a 218-hectare (538-acre) swathe of farmland and pastures in east Havering. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T14:32:40+00:00"
-    },
-    {
-      "id": "cadf280a29307ddb322d",
-      "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
-      "summary": "Diversify EU proposals will restrict access to markets if necessary and ‘act in advance’ to stop trade dependencies Business live – latest updates The European Commission has revealed a set of rapid-action measures to protect the bloc in a trade war, including a “kill switch” to restrict access to European markets and counter aggressive moves from rivals. The sweeping Diversify EU plan announced on Wednesday proposes a range of tools to protect EU industries such as imposing tariffs and quotas on foreign goods, restricting foreign investment and blocking foreign companies from bidding for European contracts. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T14:30:21+00:00"
-    },
-    {
-      "id": "18a75afeba8ba8886ced",
-      "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
-      "summary": "Music streaming company says it is trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring Spotify said on Wednesday it was trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring as the music industry faces new challenges with generative AI raising piracy concerns. The Swedish music streaming ⁠company also proposed ⁠changes in some ​countries that could affect about 250 roles in 2027, co-CEOs Alex Norström and Gustav Söderström said in a ⁠message to employees that the company later shared in a press release. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T14:30:17+00:00"
     }
   ]
 }
