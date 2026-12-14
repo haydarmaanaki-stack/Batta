@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T05:58:36.362908+00:00",
+  "updated_at": "2026-12-14T08:28:02.954683+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 32,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,13 +56,157 @@
   ],
   "articles": [
     {
+      "id": "d6174dd29332604f21f1",
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T08:13:56+00:00"
+    },
+    {
       "id": "94fd469e465689e5ac88",
-      "title": "Bondi anniversary latest updates: Mourners gather to honour the ’precious lives taken from us’ at Bondi national commemoration service",
+      "title": "Bondi anniversary latest updates: hundreds observe minute’s silence at Bondi beach to mark one year since terror attack",
       "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-14T05:46:58+00:00"
+      "published": "2026-12-14T08:13:30+00:00"
+    },
+    {
+      "id": "e9df9a9f1c7e4de2be7c",
+      "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-14T08:12:34+00:00"
+    },
+    {
+      "id": "05070c916eb40097ec9b",
+      "title": "Big Build inquiry hears CFMEU became ‘more akin to a bikie club’ than union, as Mick Gatto attends as spectator",
+      "summary": "Union administrator Michael Crosby gives frank assessment to royal commission into alleged corruption in Victoria’s construction sector Get our breaking news email , free app or daily news podcast The man tasked with reforming the CFMEU has told Victoria’s Big Build royal commission it had begun to resemble a bikie club more than a union. Union administrator Michael Crosby gave a frank assessment of the CFMEU’s organised crime links to the royal commission into alleged corruption in Victoria’s construction sector on Monday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T08:07:21+00:00"
+    },
+    {
+      "id": "758949de3a42620c1cf8",
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK The UK has accused Russia of launching a major cyber-attack on its energy systems, the first known strike of its kind against the UK by a state-sponsored hacking group linked to Russian intelligence. Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in June, promising a “robust response” to the attack. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T08:05:06+00:00"
+    },
+    {
+      "id": "85c8a9a2b531b2d76dab",
+      "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
+      "summary": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker site Downdetector. More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, according to Downdetector. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T07:54:06+00:00"
+    },
+    {
+      "id": "61e82b987ab993e13e03",
+      "title": "Knap en fjerdedel af borgerne i Danmark vil i 2070 være indvandrere eller efterkommere",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/knap-en-fjerdedel-af-borgerene-i-danmark-vil-i-2070-vaere-indvandrere-eller-efterkommere",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T07:29:33+00:00"
+    },
+    {
+      "id": "bcd4b42c5cbb70aa7690",
+      "title": "'Næsten sikkert', at Rusland stod bag cyberangreb",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/naesten-sikkert-rusland-stod-bag-cyberangreb",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-14T07:28:31+00:00"
+    },
+    {
+      "id": "1722791af3764f5890d4",
+      "title": "Nacc finds ‘serious corrupt conduct’ by agency head who gave $77,000 contract to friend he had ‘romantic’ feelings for",
+      "summary": "Former health official John Dicer did not declare conflict of interest with consultant despite lending her $46,000 to buy property, anti-corruption watchdog report finds Get our breaking news email , free app or daily news podcast A former aged care agency head engaged in “serious corrupt conduct” after rubber stamping a $77,000 consultancy contract for a close personal friend, and then offering her a role as his deputy, the anti-corruption watchdog has found. The former aged care pricing commissioner (ACPC), John Dicer, had also not declared any conflicts of interest with the consultant, despite loaning her $46,000 to buy a property in Sydney and confessing of his “romantic” feelings for her. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T07:21:16+00:00"
+    },
+    {
+      "id": "dc5c0061c0a7997a3214",
+      "title": "Gina Rinehart pledges to triple donations to Advance ahead of January cap on political gifts",
+      "summary": "Australia’s richest woman aims to unseat Anthony Albanese in part through donations drive before electoral law changes Get our daily political email , free app or daily news podcast Australia’s richest woman, Gina Rinehart, is pledging millions to conservative campaign group Advance, in a campaign explicitly promoted to remove Anthony Albanese from office through a donation drive timed before new political fundraising laws take effect in January. Rinehart, who has also donated a $1.5m plane and other assistance to One Nation this year, criticised what she called the “government’s socialist policies” when approached for comment. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T07:07:25+00:00"
+    },
+    {
+      "id": "abd432956b0db7dd89a7",
+      "title": "Rekordmange pensionister i arbejde",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/rekordmange-pensionister-i-arbejde",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T06:51:34+00:00"
+    },
+    {
+      "id": "3e87d7f85f288871328c",
+      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T06:00:27+00:00"
+    },
+    {
+      "id": "0610f712e984f52e4e27",
+      "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
+      "summary": "Architect Renzo Piano backs €4.3m restoration project ‘to build a more open and supportive city’ When Valerio Carocci and his fellow former squatters re-entered an abandoned, 1950s cinema in Trastevere, they found it exactly as they had left it when they were evicted, even finding underwear, socks and postcards from supporters. The activists had occupied Cinema America between 2012 and 2014 – fighting against plans for it to be bulldozed and transformed into luxury flats. And, as young people from the poorer outskirts of Rome, they were seeking access to the historic centre and its cultural life. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T06:00:26+00:00"
+    },
+    {
+      "id": "3caeb1362744e9e0cafc",
+      "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+      "summary": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
+      "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-14T05:59:52+00:00"
+    },
+    {
+      "id": "76d02dce16654ec40c12",
+      "title": "Tre nye naturområder er nu i spil til at blive naturnationalparker",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tre-nye-naturomraader-er-nu-i-spil-til-blive-naturnationalparker",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T05:59:04+00:00"
+    },
+    {
+      "id": "361eab2883d63888f659",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T05:33:36+00:00"
+    },
+    {
+      "id": "0b0cfa385be18bb5dad2",
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T05:17:58+00:00"
     },
     {
       "id": "4ccba151aa3759f5fdbf",
@@ -76,7 +220,7 @@
     {
       "id": "8d7896e056a154dfbabc",
       "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-      "summary": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, will chair an EU and Gulf Cooperation Council meeting in Brussels on Monday. Both sides are seeking to deepen ties at a time of acute volatility in the Middle East. Continue reading...",
+      "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Council meeting in Brussels on Sunday. Both sides were seeking to deepen ties at a time of acute volatility in the Middle East. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
       "source": "The Guardian World",
       "category": "International politik",
@@ -93,8 +237,8 @@
     },
     {
       "id": "6b954fedf1e3b116ffde",
-      "title": "China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures",
-      "summary": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched collapsed buildings in mountainous rural areas of Gansu province. Continue reading...",
+      "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+      "summary": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched collapsed buildings in mountainous rural areas of Gansu province. Dozens of people are thought to be trapped beneath the rubble. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
       "source": "The Guardian World",
       "category": "International politik",
@@ -137,15 +281,6 @@
       "published": "2026-12-14T04:22:26+00:00"
     },
     {
-      "id": "05070c916eb40097ec9b",
-      "title": "‘Grave allegations’ about Mick Gatto’s role on Big Build projects to be probed at inquiry",
-      "summary": "Underworld figure attends royal commission into alleged corruption in Victoria’s construction sector as a spectator for third time Get our breaking news email , free app or daily news podcast A royal commission will investigate the involvement of notorious underworld figure Mick Gatto as an employer representative in the construction industry. Gatto attended the royal commission into alleged corruption in Victoria’s construction sector as a spectator for a third time on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T03:01:50+00:00"
-    },
-    {
       "id": "53dcbe3ca99dc8dec778",
       "title": "Teenager in Australia admits to helping plot murder for notorious violent crime syndicate",
       "summary": "Sweden-based Foxtrot network recruits young people via social media to commit offences including contract killings A teenager in Australia has pleaded guilty for his role in plotting violent crimes overseas including attempting to solicit a murder at the direction of a Swedish transnational crime group, the Foxtrot network. The teenager, who cannot be named, pleaded guilty in children’s court to three counts of committing offences at the direction of the criminal network – all on a mobile phone from a suburb in New South Wales. Continue reading...",
@@ -173,15 +308,6 @@
       "published": "2026-12-14T01:45:17+00:00"
     },
     {
-      "id": "1722791af3764f5890d4",
-      "title": "Nacc finds ‘serious corrupt conduct’ after federal agency head gave $77,000 contract to friend",
-      "summary": "Former health official John Dicer did not declare conflict of interest with consultant despite loaning her $46,000 to buy property, anti-corruption watchdog report finds A former aged care agency head engaged in “serious corrupt conduct” after rubber stamping a $77,000 contract for a close personal friend by subverting the usual process, the anti-corruption watchdog has found. The former aged care pricing commissioner (ACPC), John Dicer, had also not declared any conflicts of interest with the consultant despite loaning her $46,000 to purchase a property in Sydney. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T01:30:19+00:00"
-    },
-    {
       "id": "132984f1419a2c6bc581",
       "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
       "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06 The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the Liberal party, served as Canada’s 21st prime minister from 2003 to 2006. Continue reading...",
@@ -189,15 +315,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T01:24:02+00:00"
-    },
-    {
-      "id": "d6174dd29332604f21f1",
-      "title": "Burnham will call out Putin if he joins G20 via video",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T01:18:38+00:00"
     },
     {
       "id": "4f3fc5fff94ab863c1fa",
@@ -531,15 +648,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-13T14:01:44+00:00"
-    },
-    {
-      "id": "e9df9a9f1c7e4de2be7c",
-      "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
-      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
-      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-13T13:57:23+00:00"
     },
     {
       "id": "fdf338c701e8d2ebc21b",
@@ -4446,114 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-09T18:20:43+00:00"
-    },
-    {
-      "id": "df052e402d2222a1a72e",
-      "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
-      "summary": "Here are some of the most prominent figures in the far-right party who’ll be running the German state Alternative für Deutschland’s Ulrich Siegmund, the first far-right politician to lead a German state since 1945 , has appointed an all-male, eight-member cabinet in Saxony-Anhalt. Here are six of the most prominent cabinet members. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T18:14:40+00:00"
-    },
-    {
-      "id": "d8f0ed00430fd8ce7f0c",
-      "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
-      "summary": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’ Nigel Farage has said he would speak to Germany’s far-right Alternative für Deutschland party and so should Andy Burnham, claiming it was attracting voters who felt they were “not allowed to have their own German identity”. His comments after an AfD leader was elected as the premier of Saxony-Anhalt – the first time the far right has won control of a regional government since the Nazis were in power – mark a shift in Farage’s view of the party. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T18:07:39+00:00"
-    },
-    {
-      "id": "c80f212862a1ca94210c",
-      "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
-      "summary": "Dozens of protesters call on Governor Kathy Hochul to sign broader legislation to block construction of AI datacenters At least 11 people calling on Kathy Hochul, New York’s governor, to sign broader legislation to block the construction of artificial intelligence datacenters were arrested on Wednesday for blocking the entrance to an annual AI summit in New York City. “This is just the first jump-start of the car so we can get it fully going,” said 21-year-old protester William Loreti. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T18:04:35+00:00"
-    },
-    {
-      "id": "b8352cb416c523c21910",
-      "title": "‘Disturbing’ debt collection tactics see Australians pursued at work and threatened with homelessness, report says",
-      "summary": "One debt collector even threatened to sell someone’s car despite them living in it, Asic finds Get our breaking news email , free app or daily news podcast In one regional town, a debt collector repeatedly phoned a borrower’s workplace and even businesses nearby to leave them messages, despite having their contact details. Another case saw a borrower’s outstanding balance grow by nearly $10,000 despite making repayments for years. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T18:00:05+00:00"
-    },
-    {
-      "id": "72e165393e798c770aeb",
-      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-      "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
-      "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T17:57:19+00:00"
-    },
-    {
-      "id": "3384cf8dfb97ae8406df",
-      "title": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
-      "summary": "It is happening again.",
-      "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T17:56:40+00:00"
-    },
-    {
-      "id": "cb47a0395a2aefc6a6f3",
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T17:45:48+00:00"
-    },
-    {
-      "id": "f4d3e91b77ebed2f6cdf",
-      "title": "Knesset to vote on installing new Israeli government on Thursday",
-      "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for 2pm (12 noon GMT) on Thursday. Prime minister-in-waiting Gadi Eisenkot sealed his path to power by persuading an ultra-Orthodox party to break its long-term alliance with Netanyahu, in a deal finalised on Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T17:28:04+00:00"
-    },
-    {
-      "id": "429e48a33eca1fbb9543",
-      "title": "You use this 3D-printed mouse with your foot, and I know it's for people with mobility issues but I really wanna try this in Counter-Strike",
-      "summary": "It's called the FreeStep.",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/you-use-this-3d-printed-mouse-with-your-foot-and-i-know-its-for-people-with-mobility-issues-but-i-really-wanna-try-this-in-counter-strike/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T17:14:17+00:00"
-    },
-    {
-      "id": "4c9717fb4e94a6613019",
-      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-      "summary": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking havoc. Kimi K3.1 Pro – a model released by the Beijing-based company Moonshot AI this autumn – performed just as well at hacking into a simulated business network and a vulnerable website as Anthropic’s Claude Mythos, a model so powerful that the US government banned its export for a while after it was launched in June. Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T17:11:36+00:00"
-    },
-    {
-      "id": "f0cb32ffddcdc568e66e",
-      "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
-      "summary": "This blog is now closed, you can read more on this story here We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo ​Budanov ⁠told ​that to Ukraine’s Suspilne public ​broadcaster, Reuters reported. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T17:10:54+00:00"
-    },
-    {
-      "id": "7cba1538fd83aa0590bf",
-      "title": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 Mount Everests",
-      "summary": "My name's Sisyphus, and this is my boulder.",
-      "url": "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T17:08:51+00:00"
     }
   ]
 }
