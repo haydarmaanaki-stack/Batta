@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:02:18.382596+00:00",
+  "updated_at": "2026-12-14T16:47:24.623328+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 23,
+      "count": 22,
       "status": "ok"
     },
     {
@@ -56,6 +56,141 @@
   ],
   "articles": [
     {
+      "id": "57d757d5af94bc72f9f4",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T16:23:19+00:00"
+    },
+    {
+      "id": "39d5ecf77e32fbe0e1c5",
+      "title": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
+      "summary": "Midlands Arts Centre agrees to new date for documentary, The Phoenix of Gaza, to be shown alongside Q&amp;A with its director, Yousef Alhelou A UK arts charity has apologised for cancelling the screening of a documentary about life in Gaza earlier this year. The Midlands Arts Centre (Mac) was due to screen The Phoenix of Gaza, a documentary by Palestinian filmmaker Yousef Alhelou, in April 2026. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T16:13:50+00:00"
+    },
+    {
+      "id": "977aceed9f64e06d99af",
+      "title": "Syv anholdt i sag om salg af amfetamin",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/syv-anholdt-i-sag-om-salg-af-amfetamin",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T16:07:17+00:00"
+    },
+    {
+      "id": "8b4b3a03fe794aa5b903",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T16:03:02+00:00"
+    },
+    {
+      "id": "0d8653f3e47b8613e9cd",
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T15:59:13+00:00"
+    },
+    {
+      "id": "e7fb4cf5ece8ce15c372",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T15:57:56+00:00"
+    },
+    {
+      "id": "dd002f3b7ebc656727e8",
+      "title": "Swen Vinke sniffs lizard semen and throws his dev team into a cauldron to announce Larian will reveal Divinity gameplay at PAX East",
+      "summary": "\"Over an hour\" of gameplay coming in August.",
+      "url": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-14T15:52:12+00:00"
+    },
+    {
+      "id": "80f79616bb889479f310",
+      "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
+      "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
+      "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T15:38:29+00:00"
+    },
+    {
+      "id": "926d73d337ff90f2336f",
+      "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+      "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known offensive cyber-attack against Britain” by the Russian state. The revelation comes amid a growing drumbeat of cyber-attacks across Europe carried out by various actors, including Iran and Russia. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T15:35:35+00:00"
+    },
+    {
+      "id": "d0d62f9bbf7fb730af2c",
+      "title": "EU split over Russian tourism ban – as it happened",
+      "summary": "Italian foreign minister Antonio Tajani says he opposes a total ban despite pressure for move from Denmark and Finland Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments from some other ministers. “ It’s great that it’s now going through because obviously we can’t have Russia participate in hockey or other tournaments just like that , because their own behaviour is far away from the spirit of sports, which is peace and … the friendly settlement of disputes, which clearly is, far away from what the Russia is showing in Ukraine.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T15:33:29+00:00"
+    },
+    {
+      "id": "eed7b795e3616cf12b67",
+      "title": "Lupin actor Omar Sy fined over dog muzzle row with French rail worker",
+      "summary": "Paris court fines Netflix star €1,000 after argument broke out when he was told to muzzle his pet to board a train A French court has fined the star of Netflix’s hit heist series Lupin, Omar Sy , €1,000 (£830) for insulting a railway employee who wanted him to muzzle his dog. On the morning of 22 May 2025, a train controller at Paris’s Gare de Lyon reproached Sy because his staffordshire bull terrier was not wearing a muzzle, as required for boarding the high-speed train to the southern town of Avignon. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T15:22:48+00:00"
+    },
+    {
+      "id": "12891b34ea17b32de1fd",
+      "title": "To mænd idømt fængsel efter slagsmål på station",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/maend-idoemt-faengsel-efter-slagsmaal-paa-station",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T15:19:37+00:00"
+    },
+    {
+      "id": "6c8d373c4070c01cbcda",
+      "title": "Forsyningsselskab advarer kunder efter sikkerhedsbrud",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/forsyningsselskab-advarer-kunder-efter-sikkerhedsbrud",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T15:08:31+00:00"
+    },
+    {
+      "id": "361eab2883d63888f659",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T15:03:43+00:00"
+    },
+    {
+      "id": "ae5a079d9bc196cdd02e",
+      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+      "summary": "\"We look forward to working with NASA.\"",
+      "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T14:59:03+00:00"
+    },
+    {
       "id": "ccac8020193c9022706a",
       "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
       "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
@@ -74,13 +209,13 @@
       "published": "2026-12-14T14:50:49+00:00"
     },
     {
-      "id": "d0d62f9bbf7fb730af2c",
-      "title": "EU split over Russian tourism ban – Europe live",
-      "summary": "Italian foreign minister Antonio Tajani says he opposes a total ban despite pressure for move from Denmark and Finland Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments from some other ministers. “ It’s great that it’s now going through because obviously we can’t have Russia participate in hockey or other tournaments just like that , because their own behaviour is far away from the spirit of sports, which is peace and … the friendly settlement of disputes, which clearly is, far away from what the Russia is showing in Ukraine.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T14:49:22+00:00"
+      "id": "d992e1d2e95a97c5168a",
+      "title": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
+      "summary": "Merriam-Webster’s editor at large says the word speaks to a ‘fundamental understanding of what it means to be human’ In a year of AI doomsday scenarios that prompted some people to stockpile food, water and generators, Merriam-Webster chose a word of the year aligned with those fears: “agency”. While Merriam-Webster’s dictionary lists multiple definitions of “agency”, the key one in this context is the “ability to create an effect or result through one’s actions” – and especially “the ability and freedom to exert one’s own will.” It is a decidedly more existential word of the year than 2025’s, which was “ slop ” – the low-quality content produced by AI. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T14:41:21+00:00"
     },
     {
       "id": "8106669e658f8c4c62ac",
@@ -108,15 +243,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T14:17:04+00:00"
-    },
-    {
-      "id": "8b4b3a03fe794aa5b903",
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T14:14:09+00:00"
     },
     {
       "id": "65984f12365e9ddb5283",
@@ -297,15 +423,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-14T12:40:08+00:00"
-    },
-    {
-      "id": "0d8653f3e47b8613e9cd",
-      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-      "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T12:38:03+00:00"
     },
     {
       "id": "d036da5c672727bc1599",
@@ -513,15 +630,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T09:57:54+00:00"
-    },
-    {
-      "id": "361eab2883d63888f659",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T09:43:56+00:00"
     },
     {
       "id": "58966fcc9d2ee9294396",
@@ -4446,114 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-10T06:07:25+00:00"
-    },
-    {
-      "id": "ddfaa3eb90a0233f27da",
-      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T06:00:20+00:00"
-    },
-    {
-      "id": "147127eda4b889054f33",
-      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-      "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored. Continue reading...",
-      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T06:00:20+00:00"
-    },
-    {
-      "id": "f263b0e35a2d6195c9ce",
-      "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-      "summary": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of south-western Africa. And it loves fog. At night during foggy weather, toktokkies climb up sand dunes and stand on their forelegs, hence “head-stander”. Fog-basking behaviour is seen in only two species, both endemic to the region. Tiny droplets of water from the fog accumulate on the surface of the beetle’s back. As the droplets grow, they run down channels into the beetle’s mouth. Continue reading...",
-      "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T06:00:19+00:00"
-    },
-    {
-      "id": "3b054753dc36460bc6fb",
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T05:49:20+00:00"
-    },
-    {
-      "id": "f691e9ea017127e128df",
-      "title": "Lejlighedspriser i København er faldet for fjerde måned i træk",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/lejlighedspriser-i-koebenhavn-er-faldet-fjerde-maaned-i-traek",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-10T05:28:54+00:00"
-    },
-    {
-      "id": "4fbd05d1c6311cf021b0",
-      "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
-      "summary": "Storms Kaani and Bertrand are swirling in opposite directions on either side of the equator above the Indian ocean. They are just 980km apart Get our breaking news email , free app or daily news podcast Looking like giant interlocked cogs, a phenomenon of “twinned” tropical storms is straddling the equator and putting cyclone experts and meteorologists in a spin. The reason? Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T05:19:46+00:00"
-    },
-    {
-      "id": "79785395bb6b9d845bb5",
-      "title": "Looks like Injustice 3 has leaked right before The Game Awards",
-      "summary": "The new Batsuit looks quite decent.",
-      "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T05:00:46+00:00"
-    },
-    {
-      "id": "6f1f858577e51c9ccc0c",
-      "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
-      "summary": "Planned attacks in Netherlands, Sweden and UK suggest Tehran’s campaign of violence may extend further than once thought Arrests and court proceedings in Europe have revealed further details about clandestine Iranian networks across the continent, deepening concerns about the extent of Tehran’s secret campaign of sabotage and violence. Sweden’s prosecution authority on Tuesday charged a 26-year-old Iraqi citizen living in Belgium with plotting attacks against synagogues in Cologne, Germany and Malmö, Sweden on behalf of a pro-Iranian “terrorist organisation”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T05:00:18+00:00"
-    },
-    {
-      "id": "2d134ee1186c96067eaf",
-      "title": "First gas exploration licence in more than a decade approved by NSW government",
-      "summary": "Achilles Energy to explore 8,800 sq km area in state’s far west, a move criticised as a ‘major threat’ to land, water and communities Get our breaking news email , free app or daily news podcast The New South Wales government has approved the first gas exploration licence in the state in more than a decade, in a controversial move previously ruled out by the former Coalition government in 2021. The minister for resources, Courtney Houssos, announced on Thursday that Achilles Energy had been granted an approval for exploration over an area of more than 8,800 sq km in the state’s far west, in the Bancannia and Pondie Range troughs. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T04:52:41+00:00"
-    },
-    {
-      "id": "6aa18185a8cd8d90b9ee",
-      "title": "The next big weight-loss drug is already raising unexpected safety questions",
-      "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern of reported symptoms that differs from findings in clinical trials.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-10T04:49:17+00:00"
-    },
-    {
-      "id": "63d3859f9e8c56da7183",
-      "title": "Tiny magnets implanted in muscles could make prosthetic hands feel real",
-      "summary": "Scientists have uncovered a surprising way the brain processes movement, revealing that it interprets muscle sensations as coordinated patterns rather than isolated signals. The discovery could help create prosthetic limbs that feel and move more naturally.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-10T04:01:19+00:00"
-    },
-    {
-      "id": "b793a221c38bd3ffc3da",
-      "title": "Midwives attending homebirths win fight over insurance after government backdown",
-      "summary": "Mark Butler has scrapped insurance plans that would have meant only about 5% of registered midwives could attend homebirths Get our breaking news email , free app or daily news podcast All private midwives attending homebirths will be covered by government insurance after a backdown by the health minister. On Thursday, Mark Butler announced the federal government would extend professional indemnity insurance for midwives, scrapping controversial plans that would have from 2027 limited insurance for homebirths to midwives who met higher professional standards. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T03:23:32+00:00"
     }
   ]
 }
