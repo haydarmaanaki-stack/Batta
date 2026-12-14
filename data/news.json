@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:28:02.954683+00:00",
+  "updated_at": "2026-12-14T10:59:23.090930+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -56,22 +56,121 @@
   ],
   "articles": [
     {
+      "id": "0ab8913622c0a2e2c1ec",
+      "title": "Kom fra julemarked: Syv rensdyr beslaglagt",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/kom-fra-julemarked-syv-rensdyr-beslaglagt",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T10:53:07+00:00"
+    },
+    {
+      "id": "d5ddb360f942cf44a0af",
+      "title": "Strømafbrydelse på hele Sejerø",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/stroemafbrydelse-paa-hele-sejeroe",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T10:41:15+00:00"
+    },
+    {
+      "id": "8b4b3a03fe794aa5b903",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T10:30:41+00:00"
+    },
+    {
+      "id": "d0d62f9bbf7fb730af2c",
+      "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
+      "summary": "Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia I am now catching up with doorstep comments from some other ministers. Finland’s Elina Valtonen was pretty clear in her endorsement of the new sanctions, and particularly bans on Russian athletes. “ It’s great that it’s now going through because obviously we can’t have Russia participate in hockey or other tournaments just like that , because their own behaviour is far away from the spirit of sports, which is peace and … the friendly settlement of disputes, which clearly is, far away from what the Russia is showing in Ukraine.” “ Certainly this is completely, against our own, rules and also against the morals , because why would we allow Russians to … come and enjoy the freedoms of Europe and our beautiful beaches while their own government is bombarding civilians in Ukraine?” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T10:30:22+00:00"
+    },
+    {
+      "id": "ed8c8e639e5902914146",
+      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T10:00:36+00:00"
+    },
+    {
+      "id": "05d20490505b3db26765",
+      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+      "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T09:57:54+00:00"
+    },
+    {
+      "id": "e6d3c5a3a9868d9163c6",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T09:52:15+00:00"
+    },
+    {
+      "id": "361eab2883d63888f659",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T09:43:56+00:00"
+    },
+    {
+      "id": "85c8a9a2b531b2d76dab",
+      "title": "Meta users around world report problems accessing Instagram, Facebook and WhatsApp",
+      "summary": "Tens of thousands have reported issues accessing social media platforms, according to outage tracker Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp. More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, , according to outage tracker site Downdetector. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T09:35:13+00:00"
+    },
+    {
+      "id": "038885f07184d5e9ef0a",
+      "title": "Scores killed as earthquake strikes mountainous Chinese region",
+      "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
+      "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T09:19:52+00:00"
+    },
+    {
       "id": "d6174dd29332604f21f1",
-      "title": "Burnham will call out Putin if he joins G20 via video",
+      "title": "Burnham says he will call out Putin if he joins G20 via video",
       "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
       "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-14T08:13:56+00:00"
+      "published": "2026-12-14T09:15:49+00:00"
+    },
+    {
+      "id": "bf4f762a17dab7ba2021",
+      "title": "'Farlig eskalering' siger Kuwait om iransk droneangreb",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/farlig-eskalering-siger-kuwait-om-iransk-droneangreb",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T08:44:38+00:00"
     },
     {
       "id": "94fd469e465689e5ac88",
-      "title": "Bondi anniversary latest updates: hundreds observe minute’s silence at Bondi beach to mark one year since terror attack",
-      "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
+      "title": "Hundreds observe minute’s silence at Bondi beach to mark one year since terror attack – as it happened",
+      "summary": "This blog is now closed Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-14T08:13:30+00:00"
+      "published": "2026-12-14T08:32:52+00:00"
     },
     {
       "id": "e9df9a9f1c7e4de2be7c",
@@ -85,7 +184,7 @@
     {
       "id": "05070c916eb40097ec9b",
       "title": "Big Build inquiry hears CFMEU became ‘more akin to a bikie club’ than union, as Mick Gatto attends as spectator",
-      "summary": "Union administrator Michael Crosby gives frank assessment to royal commission into alleged corruption in Victoria’s construction sector Get our breaking news email , free app or daily news podcast The man tasked with reforming the CFMEU has told Victoria’s Big Build royal commission it had begun to resemble a bikie club more than a union. Union administrator Michael Crosby gave a frank assessment of the CFMEU’s organised crime links to the royal commission into alleged corruption in Victoria’s construction sector on Monday. Continue reading...",
+      "summary": "Union administrator Michael Crosby gives frank assessment to royal commission into alleged corruption in Victoria’s construction sector Get our breaking news email , free app or daily news podcast The man tasked with reforming the CFMEU has told Victoria’s Big Build royal commission it had begun to resemble a bikie club more than a union. The union administrator, Michael Crosby, gave a frank assessment of the CFMEU’s organised crime links to the royal commission into alleged corruption in Victoria’s construction sector on Monday. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -94,20 +193,20 @@
     {
       "id": "758949de3a42620c1cf8",
       "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-      "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK The UK has accused Russia of launching a major cyber-attack on its energy systems, the first known strike of its kind against the UK by a state-sponsored hacking group linked to Russian intelligence. Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in June, promising a “robust response” to the attack. Continue reading...",
+      "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy systems, the UK has said, the first known strike of its kind against Britain by a state-sponsored hacking group linked to Russian intelligence. Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in June, promising a “robust response” to the attack. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-14T08:05:06+00:00"
     },
     {
-      "id": "85c8a9a2b531b2d76dab",
-      "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
-      "summary": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker site Downdetector. More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, according to Downdetector. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T07:54:06+00:00"
+      "id": "0529e8b2baebfc3eb848",
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T07:54:07+00:00"
     },
     {
       "id": "61e82b987ab993e13e03",
@@ -144,6 +243,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T07:07:25+00:00"
+    },
+    {
+      "id": "5026d20b9775ac931eee",
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T06:57:45+00:00"
     },
     {
       "id": "abd432956b0db7dd89a7",
@@ -191,13 +299,13 @@
       "published": "2026-12-14T05:59:04+00:00"
     },
     {
-      "id": "361eab2883d63888f659",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "id": "648d900fcd60ac0e4b34",
+      "title": "Somalia's national airline takes off again after 35 years on the ground",
+      "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+      "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-14T05:33:36+00:00"
+      "published": "2026-12-14T05:18:43+00:00"
     },
     {
       "id": "0b0cfa385be18bb5dad2",
@@ -300,7 +408,7 @@
     },
     {
       "id": "de743ea7f991abf594b6",
-      "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+      "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
       "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
       "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -342,6 +450,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-14T01:00:46+00:00"
+    },
+    {
+      "id": "94cda3e655948403832a",
+      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+      "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+      "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T00:28:12+00:00"
     },
     {
       "id": "354e588c3df7883c72f4",
@@ -4437,123 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-09T19:39:00+00:00"
-    },
-    {
-      "id": "e42484ff1324ac3dece1",
-      "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
-      "summary": "Exclusive: Ellie Reeves promises support for victims targeted by AI and tech devices in England and Wales Women and girls are being increasingly “targeted, controlled and abused” by AI and tech devices, the attorney general has said. Ellie Reeves has promised victims they will be supported by specially trained prosecutors in England and Wales to tackle a “rapidly evolving” landscape of tech-facilitated violence. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T19:30:06+00:00"
-    },
-    {
-      "id": "b1e3fe24fc008abf40dd",
-      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T19:29:10+00:00"
-    },
-    {
-      "id": "a84082596d69082ababc",
-      "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
-      "summary": "Progressives in Senate and House call for Congress to use its leverage to dramatically alter US’s relationship with Israel Four progressive lawmakers on Tuesday night called for Congress to use its leverage over weapons and aid to dramatically alter the United States’ relationship with Israel during a screening of the documentary NAZA at the US Capitol. The event was was attended by the Vermont senators Bernie Sanders and Peter Welch and Democratic representatives Pramila Jayapal of Washington and Becca Balint of Vermont. All four served as honorary co-hosts of the event, along with Jim McGovern of Massachusetts. The film, directed by the Israeli journalists Yuval Abraham and Rachel Szor and co-produced by the Guardian, became free to stream worldwide on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T19:26:48+00:00"
-    },
-    {
-      "id": "93d435af5717f8b3f4b1",
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T19:25:51+00:00"
-    },
-    {
-      "id": "12815399e321041877e3",
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T19:24:38+00:00"
-    },
-    {
-      "id": "505938985f46da939780",
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T19:19:54+00:00"
-    },
-    {
-      "id": "87893f5bf88122dda442",
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T19:11:57+00:00"
-    },
-    {
-      "id": "099188dc1b6a77666818",
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T19:05:08+00:00"
-    },
-    {
-      "id": "d71347bca21aa8107b0d",
-      "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-      "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, which outlines a pivot away from the country’s longstanding dependence on the US after a series of threats and aggressions from its southern ally. In the major foreign policy update, released on Wednesday, Canada said its “North Star” plan puts renewed focus on developing “greater strategic autonomy” and “national resilience” for the country. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T19:04:07+00:00"
-    },
-    {
-      "id": "a2887e87560c79df9536",
-      "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-      "summary": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom. Thirteen people ⁠were injured when a ​projectile launched by the Iran-aligned Yemeni group struck the tower, Saudi Arabia’s civil defence authority said in the early hours of Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T19:00:14+00:00"
-    },
-    {
-      "id": "667a1a84cbaad48c41c0",
-      "title": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died",
-      "summary": "\"Bliss\" is believed by some to be the most-viewed photograph of all time.",
-      "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T18:42:19+00:00"
-    },
-    {
-      "id": "a1d906592cfdb247e096",
-      "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
-      "summary": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state Who’s who in the new cabinet in Saxony-Anhalt? Germany’s chancellor, Friedrich Merz, has furiously rejected the charge that members of his own party helped put the country’s first far-right state leader since the Nazi era into office. In a stormy session of parliament, Merz said there was “no evidence whatsoever” that members of the Christian Democrats (CDU) had given any or all of the five votes to Alternative für Deutschland’s Ulrich Siegmund, putting him into the state premier role in the eastern state of Saxony-Anhalt. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T18:31:33+00:00"
-    },
-    {
-      "id": "2e67fd5e95eae99a401e",
-      "title": "To danske film er udtaget til Sundance Film Festival 2027",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/danske-film-er-udtaget-til-sundance-film-festival-2027",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T18:20:43+00:00"
     }
   ]
 }
