@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:30:16.298320+00:00",
+  "updated_at": "2026-12-14T22:15:26.907113+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 25,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "8fb91060d7af638dc435",
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T22:03:12+00:00"
+    },
+    {
+      "id": "4f0ff3cafcba6672e175",
+      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+      "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
+      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T22:02:58+00:00"
+    },
+    {
+      "id": "83953c9eafac13db26b8",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T21:38:06+00:00"
+    },
+    {
+      "id": "23ece08bd33ea3bbca43",
+      "title": "Crowning the greatest FPS mode of all time through 1v1 combat—THE FINALS!",
+      "summary": "It all comes down to this: Team Deathmatch or Capture the Flag?",
+      "url": "https://www.pcgamer.com/games/fps/crowning-the-greatest-fps-mode-of-all-time-through-1v1-combat-the-finals/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-14T21:33:23+00:00"
+    },
+    {
+      "id": "7647fe34323c01d83c71",
+      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "summary": "\"The booster is meant to land with tiny residuals.\"",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T21:28:02+00:00"
+    },
+    {
+      "id": "0646b92207dd20a6cce0",
+      "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+      "summary": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email , free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his war”, isolating the absent Russian leader further, as another piecemeal ceasefire was secured. The US president, Donald Trump, announced an additional Christmas ceasefire in the conflict from 24 to 26 December but said he wanted to bring an end to the “ridiculous war”. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T21:23:43+00:00"
+    },
+    {
+      "id": "87231c3d4532340d7963",
+      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T21:18:21+00:00"
+    },
+    {
+      "id": "ade235b8fa60cb0a017e",
+      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+      "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T21:00:25+00:00"
+    },
+    {
+      "id": "e301e18eb05de2c1fffa",
+      "title": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
+      "summary": "Gamers: The original Little Monsters.",
+      "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-14T20:38:16+00:00"
+    },
+    {
       "id": "f3bf85794dd60bf7ee16",
       "title": "My hour with Wuthering Waves' big 4.0 update",
       "summary": "Embers of the Everbright is the gacha RPG's biggest update yet.",
@@ -84,7 +165,7 @@
     },
     {
       "id": "4d9d358f842ec7481852",
-      "title": "Two of NASA’s next three private astronaut missions have no ride to space",
+      "title": "The looming shortage of astronaut transportation is no longer theoretical",
       "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
       "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
       "source": "Ars Technica",
@@ -111,7 +192,7 @@
     },
     {
       "id": "a9378f802720e9b2fe4e",
-      "title": "UK has new plans to defend UK and Nato from Russian attack, defence chief says",
+      "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
       "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as it emerged Kremlin hackers had targeted the UK’s electricity network last summer. Sir Rich Knighton said the “price of peace is increasing” and argued that the UK could only deter a future conflict by showing leadership in Nato and generating “war-fighting readiness” across the British military. Continue reading...",
       "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
       "source": "The Guardian World",
@@ -165,7 +246,7 @@
     },
     {
       "id": "e4f0ce110a4b15c2a922",
-      "title": "New environment minister appointed to tackle climate change",
+      "title": "New environment minister appointed to tackle climate change challenge",
       "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
       "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -216,6 +297,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T18:13:02+00:00"
+    },
+    {
+      "id": "2678f3701056d23597b4",
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
+      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T18:07:22+00:00"
     },
     {
       "id": "ed8c8e639e5902914146",
@@ -279,15 +369,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T17:53:53+00:00"
-    },
-    {
-      "id": "8fb91060d7af638dc435",
-      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-      "summary": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T17:53:10+00:00"
     },
     {
       "id": "ef3bb4821cbc4e7be790",
@@ -846,15 +927,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-14T10:57:00+00:00"
-    },
-    {
-      "id": "4f0ff3cafcba6672e175",
-      "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
-      "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
-      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T10:55:44+00:00"
     },
     {
       "id": "0ab8913622c0a2e2c1ec",
@@ -4482,78 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-10T12:14:28+00:00"
-    },
-    {
-      "id": "26abb10f7a444c483c35",
-      "title": "Nigeria demands justice after citizen is shot dead by South African police",
-      "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
-      "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T12:14:04+00:00"
-    },
-    {
-      "id": "c2561feedc71078bbdc7",
-      "title": "Second terminal to reopen at Holyhead Port in the new year",
-      "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
-      "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-10T12:09:06+00:00"
-    },
-    {
-      "id": "2e18daf440123a75e1d6",
-      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-      "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial life.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-10T12:01:33+00:00"
-    },
-    {
-      "id": "367ab0ba484bc858284f",
-      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-      "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages. But it says their paramilitary enemies – the Rapid Support Forces – are even more guilty. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T12:00:27+00:00"
-    },
-    {
-      "id": "028811dd6a3d04156a07",
-      "title": "Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices",
-      "summary": "Or else someone out there can do an excellent Raphael Sbarge impression.",
-      "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T11:42:33+00:00"
-    },
-    {
-      "id": "5e2950b1b8aaf4eeb66e",
-      "title": "WoW: Forever players are being very normal about these pants, which are less useful if you're a morning person",
-      "summary": "A night and day difference.",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-players-are-being-very-normal-about-these-pants-which-are-less-useful-if-youre-a-morning-person/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T11:36:43+00:00"
-    },
-    {
-      "id": "a79747e79af8e1008b93",
-      "title": "A popular superfood could help fight vitamin B12 deficiency",
-      "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-10T11:35:19+00:00"
-    },
-    {
-      "id": "3f08ea56340f00da630a",
-      "title": "Gina Rinehart claims victory after eldest children drop claim for mine royalties",
-      "summary": "Court moves to drop a claim by John Hancock and Bianca Rinehart on Hope Downs, ending a long-running battle with Australia’s richest woman Get our breaking news email , free app or daily news podcast A court has moved to drop a claim by Gina Rinehart’s children to part of her iron ore royalties in a significant legal win for Australia’s richest person in a long-running family feud. John Hancock and Bianca Rinehart, the billionaire’s estranged eldest children, had made an appeal for rights to the mammoth Hope Downs iron ore project. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/10/gina-rinehart-claims-victory-after-eldest-children-drop-claim-for-mine-royalties",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T11:34:51+00:00"
     }
   ]
 }
