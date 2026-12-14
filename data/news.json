@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T18:29:17.042865+00:00",
+  "updated_at": "2026-12-14T20:30:16.298320+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 22,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -55,6 +55,132 @@
     }
   ],
   "articles": [
+    {
+      "id": "f3bf85794dd60bf7ee16",
+      "title": "My hour with Wuthering Waves' big 4.0 update",
+      "summary": "Embers of the Everbright is the gacha RPG's biggest update yet.",
+      "url": "https://www.pcgamer.com/games/rpg/my-hour-with-wuthering-waves-big-4-0-update/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-14T20:21:23+00:00"
+    },
+    {
+      "id": "550df64e2c3a1d2bc97e",
+      "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
+      "summary": "The updated edition of what is probably the best videogame book of all time will also feature new material on Half Life 2: Episode One and Two.",
+      "url": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-14T20:17:01+00:00"
+    },
+    {
+      "id": "2953881e0e5cefdb07ee",
+      "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+      "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the Mebêngôkre Indigenous people, known to outsiders as the Kayapó. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T20:12:46+00:00"
+    },
+    {
+      "id": "4d9d358f842ec7481852",
+      "title": "Two of NASA’s next three private astronaut missions have no ride to space",
+      "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
+      "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T20:12:41+00:00"
+    },
+    {
+      "id": "8b70d33330a219970260",
+      "title": "Amazonas-høvding kendt for global kamp for regnskoven er død",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/amazonas-hoevding-kendt-global-kamp-regnskoven-er-doed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T20:04:54+00:00"
+    },
+    {
+      "id": "97181b81c82cf152efad",
+      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T19:47:27+00:00"
+    },
+    {
+      "id": "a9378f802720e9b2fe4e",
+      "title": "UK has new plans to defend UK and Nato from Russian attack, defence chief says",
+      "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as it emerged Kremlin hackers had targeted the UK’s electricity network last summer. Sir Rich Knighton said the “price of peace is increasing” and argued that the UK could only deter a future conflict by showing leadership in Nato and generating “war-fighting readiness” across the British military. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T19:46:47+00:00"
+    },
+    {
+      "id": "c97333c5aca0bcec6921",
+      "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
+      "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
+      "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T19:42:07+00:00"
+    },
+    {
+      "id": "d036da5c672727bc1599",
+      "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+      "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T19:37:42+00:00"
+    },
+    {
+      "id": "05d230e0a09635e5a5dd",
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T19:35:45+00:00"
+    },
+    {
+      "id": "9f0b7bcd7f9f5f9ba1ee",
+      "title": "Svensk minister vil forbyde tørklæder for piger under 14 år",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/svensk-minister-vil-forbyde-toerklaeder-piger-under-14-aar",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T19:33:16+00:00"
+    },
+    {
+      "id": "7e3aada017512c398e9e",
+      "title": "Thousands dress up as Santa for annual Mexico City race",
+      "summary": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.",
+      "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T19:31:20+00:00"
+    },
+    {
+      "id": "e4f0ce110a4b15c2a922",
+      "title": "New environment minister appointed to tackle climate change",
+      "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+      "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-14T19:30:30+00:00"
+    },
+    {
+      "id": "95e7e2d28e8ef03d44f0",
+      "title": "Saber Interactive chief hopes the Knights of the Old Republic remake 'will be the biggest remake ever'",
+      "summary": "Aim high, right?",
+      "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-14T18:42:09+00:00"
+    },
     {
       "id": "f0675d5c23e29d92d2e9",
       "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
@@ -153,6 +279,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T17:53:53+00:00"
+    },
+    {
+      "id": "8fb91060d7af638dc435",
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "summary": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T17:53:10+00:00"
     },
     {
       "id": "ef3bb4821cbc4e7be790",
@@ -255,7 +390,7 @@
     },
     {
       "id": "dd002f3b7ebc656727e8",
-      "title": "Swen Vinke sniffs lizard semen and throws his dev team into a cauldron to announce Larian will reveal Divinity gameplay at PAX East",
+      "title": "Swen Vincke sniffs lizard semen and throws his dev team into a cauldron to announce Larian will reveal Divinity gameplay at PAX East",
       "summary": "\"Over an hour\" of gameplay coming in August.",
       "url": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/",
       "source": "PC Gamer",
@@ -409,7 +544,7 @@
     {
       "id": "ed63824337b1679c644e",
       "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
-      "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a national inquiry into the Hamas-led attacks of 7 October 2023, meeting a key campaign promise of the prime minister, Gadi Eisenkot. His predecessor, Benjamin Netanyahu, had fiercely resisted demands from bereaved families, survivors and former hostages for an independent investigation into the deadliest day in Israel’s history. Continue reading...",
+      "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the bereaved that Benjamin Netanyahu fiercely resisted. Launching an independent inquiry into the deadliest day in Israel’s history was a key campaign promise of the prime minister, Gadi Eisenkot, and many of his allies. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
       "source": "The Guardian World",
       "category": "International politik",
@@ -417,8 +552,8 @@
     },
     {
       "id": "7524313ed780c763ba2d",
-      "title": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
-      "summary": "The pair were arrested at Sydney airport over what the FBI claims is a multimillion dollar crypto crime operation Two Russian cryptocurrency operators arrested in Australia after being alleged by the FBI to have helped North Korean state-sponsored cybercriminals steal hundreds of millions of dollars are fighting extradition to the US. Little is known about the arrest of the two men, Roman Vitalyevich Ostapenko and Alexander Evgenievich Oleynik, why they were in Australia, and the role of the Australian federal police in their capture. Continue reading...",
+      "title": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
+      "summary": "The pair were arrested at Sydney airport over what the FBI claims is a multimillion-dollar crypto crime operation Two Russian cryptocurrency operators arrested in Australia after being alleged by the FBI to have helped North Korean state-sponsored cybercriminals steal hundreds of millions of dollars are fighting extradition to the US. Little is known about the arrest of the two men, Roman Vitalyevich Ostapenko and Alexander Evgenievich Oleynik, why they were in Australia, and the role of the Australian federal police in their capture. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
       "source": "The Guardian World",
       "category": "International politik",
@@ -558,15 +693,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-14T12:40:08+00:00"
-    },
-    {
-      "id": "d036da5c672727bc1599",
-      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-      "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T12:36:25+00:00"
     },
     {
       "id": "6aa7c74730a1f6c33481",
@@ -4428,132 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T11:34:51+00:00"
-    },
-    {
-      "id": "d44ff697ad79f2f693c3",
-      "title": "Chalmers says Myefo will be ‘most responsible’ ever as Labor looks to reset political narrative",
-      "summary": "Treasurer’s mid-year economic and fiscal outlook will contain more than $13bn of government savings in effort to fight inflation Get our breaking news email , free app or daily news podcast Jim Chalmers has boasted he will deliver “the most responsible mid-year budget update ever”, as he prepares to unveil net savings worth more than $13bn as part of a series of decisions to improve the budget bottom line in every financial year out to 2030. With federal Labor riding low in the polls and after a historic defeat at the state level in Victoria, the mid-year economic and fiscal outlook will be the Albanese government’s best and last chance to reset the political narrative heading into the summer holidays. Sign up for the Breaking News Australia email Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/chalmers-says-myefo-will-be-most-responsible-ever-as-labor-looks-to-reset-political-narrative",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T11:30:26+00:00"
-    },
-    {
-      "id": "6faae286879387dd007a",
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T11:25:53+00:00"
-    },
-    {
-      "id": "00aaa0d46c53d82c7680",
-      "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
-      "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-10T11:22:42+00:00"
-    },
-    {
-      "id": "018934fe10bb2003f40a",
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T11:20:41+00:00"
-    },
-    {
-      "id": "14b7715b6ea730d96296",
-      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
-      "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
-      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T11:18:16+00:00"
-    },
-    {
-      "id": "705de36348efa66947ff",
-      "title": "Tax rebates to help councils clear up illegal waste sites",
-      "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
-      "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-10T11:10:54+00:00"
-    },
-    {
-      "id": "d6f1a122bc91900408d2",
-      "title": "Bad cold, flu, Covid or mystery virus? Why are so many Britons getting sick?",
-      "summary": "Record England hospital flu cases and high rates of different respiratory viruses circulating at same time are creating winter health storm UK politics live – latest updates Headaches, fever, blocked ears, a cough that won’t clear up and lots of mucus – everyone seems to be ill. Are we in the grips of a mystery virus or is this just a particularly nasty winter bug season? Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/10/bad-cold-flu-covid-or-mystery-virus-why-are-so-many-britons-getting-sick",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T11:07:07+00:00"
-    },
-    {
-      "id": "99f449add434cd86bdce",
-      "title": "Politiet advarer mod farligt hærværk på stilladser",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/politiet-advarer-mod-farligt-haervaerk-paa-stilladser",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-10T11:04:24+00:00"
-    },
-    {
-      "id": "bd07a4e72ff44e9d4947",
-      "title": "Labour party confirms its systems were hit by ‘cyber incident’",
-      "summary": "Incident comes as UK’s National Cyber Security Centre warns organisations to take action over ‘critical vulnerability’ in a Microsoft service The Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools. A spokesperson for the party confirmed on Wednesday that it was investigating a “cyber incident affecting some of our systems and have taken steps to contain it”. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T11:01:11+00:00"
-    },
-    {
-      "id": "343d391f454c9fed740d",
-      "title": "Chileans turn on far-right president who took power after election landslide",
-      "summary": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency. Chileans across the political spectrum appear to be turning against their most rightwing president since Augusto Pinochet’s brutal dictatorship. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T11:00:26+00:00"
-    },
-    {
-      "id": "01b645e860bab07636dd",
-      "title": "Nye uddannelser på vej: Snart kan man læse cybersikkerhed i Esbjerg",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/nye-uddannelser-paa-vej-snart-kan-man-laese-cybersikkerhed-i-esbjerg",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-10T10:28:10+00:00"
-    },
-    {
-      "id": "87316a6794ea4314a52f",
-      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-      "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
-      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T10:18:59+00:00"
-    },
-    {
-      "id": "29b07a9029c8bee24378",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T10:10:25+00:00"
-    },
-    {
-      "id": "8759f958d07b9f3608c0",
-      "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
-      "summary": "It uses 'Frame Warp', which sounds sci-fi enough for me.",
-      "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T10:00:00+00:00"
     }
   ]
 }
