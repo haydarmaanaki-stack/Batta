@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:15:26.907113+00:00",
+  "updated_at": "2026-12-14T23:35:18.429320+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,31 @@
   ],
   "articles": [
     {
+      "id": "e1940ecfbd16be876bc0",
+      "title": "Morocco appoints first ambassador to Israel to deepen ties",
+      "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said Israeli prime minister ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T22:54:23+00:00"
+    },
+    {
+      "id": "e0bd0be78c937ccee8b3",
+      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
+      "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answer your questions today at 12pm Australian reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks It’s been a week since the devastating 8 December cyber-attack, which forced Woolworths, one of Australia’s two biggest supermarket chains, to halt online orders. It quickly became apparent that this was more than a data breach (although it was that too) as the company was forced to shut down many of the other services that ensure food gets from farmers and manufacturers to stores. Supply chains have been severely disrupted and last night Woolworths said it still could not give a timeline for the full restoration of services, and warning that some parts of Australia were facing shortages. At least 20 other Australian companies and two government departments to have fallen victim to a cyber-attack in the past fortnight, including Australia Post, the hardware chain Bunni",
+      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T22:52:44+00:00"
+    },
+    {
       "id": "8fb91060d7af638dc435",
       "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
       "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
       "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-14T22:03:12+00:00"
+      "published": "2026-12-14T22:25:15+00:00"
     },
     {
       "id": "4f0ff3cafcba6672e175",
@@ -71,7 +89,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-14T22:02:58+00:00"
+      "published": "2026-12-14T22:17:46+00:00"
     },
     {
       "id": "83953c9eafac13db26b8",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-10T12:20:27+00:00"
-    },
-    {
-      "id": "2cadc5fabd59c64d8b8e",
-      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
-      "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring perspective on our modern obsession with perfect sleep.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-10T12:14:59+00:00"
-    },
-    {
-      "id": "a4a561e37f9fe94f3ea2",
-      "title": "Nvidia reveals it has cut CEO Jensen Huang's salary to $1 and warns of potential risk of export fines in its SEC filings",
-      "summary": "The Nvidia chief has also forfeited equity awards worth $189 million.",
-      "url": "https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T12:14:28+00:00"
     }
   ]
 }
