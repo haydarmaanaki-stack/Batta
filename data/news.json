@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:59:23.090930+00:00",
+  "updated_at": "2026-12-14T12:51:09.489310+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,186 @@
   ],
   "articles": [
     {
+      "id": "1577a0d0e74ab0f80066",
+      "title": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
+      "summary": "The Japanese X account is either warning gamers it's going to get even tougher... or is just, y'know, marketing.",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-14T12:40:08+00:00"
+    },
+    {
+      "id": "0d8653f3e47b8613e9cd",
+      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T12:38:03+00:00"
+    },
+    {
+      "id": "d036da5c672727bc1599",
+      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+      "summary": "Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is \"very clear\" Putin wants to avoid a war with Nato.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T12:36:25+00:00"
+    },
+    {
+      "id": "d0d62f9bbf7fb730af2c",
+      "title": "Finland and Norway call for Russian tourist visa bans as EU meets to discuss sanctions – Europe live",
+      "summary": "EU foreign ministers meet in Brussels to finalise 22nd sanctions package as G20 summit begins in US without Ukraine Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments from some other ministers. “ It’s great that it’s now going through because obviously we can’t have Russia participate in hockey or other tournaments just like that , because their own behaviour is far away from the spirit of sports, which is peace and … the friendly settlement of disputes, which clearly is, far away from what the Russia is showing in Ukraine.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T12:33:38+00:00"
+    },
+    {
+      "id": "6aa7c74730a1f6c33481",
+      "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
+      "summary": "Berlin says ‘abrupt’ change in how countries can be found in breach of duty to prevent genocide exposes it to legal claims over Gaza Germany, one of Israel’s main arms suppliers, has rounded on the international court of justice, arguing that its ruling that Myanmar was responsible for committing genocide has unfairly exposed Berlin to legal claims that it failed to act to prevent a genocide in Gaza. The court ruled last month that countries can be found to be in breach of their obligation to prevent a genocide even when a genocide is not ultimately found to have taken place. The ruling was part of the ICJ judgment on 19 November that the Myanmar government had committed a genocide against the Rohingya people, and had breached its obligation to prevent it. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T12:26:24+00:00"
+    },
+    {
+      "id": "953d3d51ade2543e5094",
+      "title": "Evakuering på Den Danske Filmskole efter brand",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/evakuering-paa-den-danske-filmskole-efter-brand",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T12:16:46+00:00"
+    },
+    {
+      "id": "6b954fedf1e3b116ffde",
+      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T12:09:25+00:00"
+    },
+    {
+      "id": "98cb62bde7e76e145a13",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T12:00:59+00:00"
+    },
+    {
+      "id": "731f10b679e5c2114918",
+      "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
+      "summary": "Ciara Berkeley's been getting her mocap legs.",
+      "url": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-14T11:55:31+00:00"
+    },
+    {
+      "id": "23345856afad75ad7368",
+      "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
+      "summary": "Think of my precious gigabytes.",
+      "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-14T11:48:25+00:00"
+    },
+    {
+      "id": "21e132a44b035154e5ff",
+      "title": "Seks anholdt ved julemarked i København",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/seks-anholdt-ved-julemarked-i-koebenhavn",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T11:48:03+00:00"
+    },
+    {
+      "id": "3e881bc22755437af383",
+      "title": "From dawn to dusk, survivors and families find light after darkness of Bondi terror attack",
+      "summary": "Around 1,000 people gather at the site of the massacre, while a new Sefer Torah is dedicated to victims at Sydney’s Great Synagogue Get our breaking news email , free app or daily news podcast At 6:42pm on Bondi Beach, with the evening sun overhead, close to 1,000 stood in silence. Some stared forward, determined. Others bowed their head, or, like Australia’s acting prime minister, Richard Marles, closed their eyes. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/from-dawn-to-dusk-survivors-and-families-find-light-after-darkness-of-bondi-terror-attack-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T11:44:39+00:00"
+    },
+    {
+      "id": "9c4a6e4ad1182f7647b8",
+      "title": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
+      "summary": "Nexfibre’s takeover of Netomnia could have led to higher prices and worse services, says CMA Business live – latest updates The UK competition watchdog has blocked a £2bn takeover proposed by the owners of Virgin Media O2 to buy the country’s fourth largest broadband operator, dashing plans to create a rival to challenge BT-owned Openreach. The Competition and Markets Authority (CMA) said the proposed takeover of Netomnia by Nexfibre would have substantially reduced competition in the wholesale broadband market because of the overlap in the two companies’ networks. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T11:35:29+00:00"
+    },
+    {
+      "id": "10c1d6cd9f334c1701e0",
+      "title": "Corleone cracks down on ‘macabre’ selfie tourism at graves of mafia bosses",
+      "summary": "Mayor of Sicilian town, birthplace of notorious mob bosses, says tourists taking selfies face fines of up to €500 Tourists who take selfies at the graves of mafia bosses in Corleone’s cemetery will face fines of up to €500 (£420), the mayor of the Sicilian town has announced. Italian media reported last week that hundreds of selfies and live streams of tourists posing at the graves of some of Cosa Nostra’s most notorious bosses, including Totò Riina and Bernardo Provenzano, had been circulating on social media. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T11:26:05+00:00"
+    },
+    {
+      "id": "5d6007b8e418678ea5d2",
+      "title": "19-årig kendt skyldig for våbenbesiddelse og medvirken til drabsforsøg",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/19-aarig-kendt-skyldig-vaabenbesiddelse-og-medvirken-til-drabsforsoeg",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-14T11:23:24+00:00"
+    },
+    {
+      "id": "85c8a9a2b531b2d76dab",
+      "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+      "summary": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed. More than 40,000 users reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, , according to outage tracker site Downdetector. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T11:20:45+00:00"
+    },
+    {
+      "id": "79b273d8e5fe97a713c4",
+      "title": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
+      "summary": "The extraction shooter is experiencing \"unexpected technical issues on the backend\".",
+      "url": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-14T11:13:39+00:00"
+    },
+    {
+      "id": "ccac8020193c9022706a",
+      "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
+      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T11:12:55+00:00"
+    },
+    {
+      "id": "8b4b3a03fe794aa5b903",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T11:03:53+00:00"
+    },
+    {
+      "id": "4f0ff3cafcba6672e175",
+      "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+      "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T10:55:44+00:00"
+    },
+    {
       "id": "0ab8913622c0a2e2c1ec",
       "title": "Kom fra julemarked: Syv rensdyr beslaglagt",
       "summary": "",
@@ -74,26 +254,8 @@
       "published": "2026-12-14T10:41:15+00:00"
     },
     {
-      "id": "8b4b3a03fe794aa5b903",
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T10:30:41+00:00"
-    },
-    {
-      "id": "d0d62f9bbf7fb730af2c",
-      "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
-      "summary": "Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia I am now catching up with doorstep comments from some other ministers. Finland’s Elina Valtonen was pretty clear in her endorsement of the new sanctions, and particularly bans on Russian athletes. “ It’s great that it’s now going through because obviously we can’t have Russia participate in hockey or other tournaments just like that , because their own behaviour is far away from the spirit of sports, which is peace and … the friendly settlement of disputes, which clearly is, far away from what the Russia is showing in Ukraine.” “ Certainly this is completely, against our own, rules and also against the morals , because why would we allow Russians to … come and enjoy the freedoms of Europe and our beautiful beaches while their own government is bombarding civilians in Ukraine?” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T10:30:22+00:00"
-    },
-    {
       "id": "ed8c8e639e5902914146",
-      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
       "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
       "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -126,15 +288,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T09:43:56+00:00"
-    },
-    {
-      "id": "85c8a9a2b531b2d76dab",
-      "title": "Meta users around world report problems accessing Instagram, Facebook and WhatsApp",
-      "summary": "Tens of thousands have reported issues accessing social media platforms, according to outage tracker Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp. More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, , according to outage tracker site Downdetector. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T09:35:13+00:00"
     },
     {
       "id": "038885f07184d5e9ef0a",
@@ -207,6 +360,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T07:54:07+00:00"
+    },
+    {
+      "id": "71c29b77c60a5d661885",
+      "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+      "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver. In such a “hot” conflict, the destruction comes from missiles and drones, leaving populations stressed and demoralised. But in the cooler “grey zone” conflict that many analysts believe Russia is now waging against the west, it deploys more furtive cyber-attacks that intimidate and spread anxiety even when thwarted. The UK government’s announcement that Russia – through a group named FSB Centre 16 – was almost certainly behind a cyber-attack on a British energy target in June is the first time Moscow has been officially blamed for a cyber-attack of that kind. But it is just the latest twist in an ongoing hybrid conflict involving what strategists call “sub-threshold” acts. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T07:41:12+00:00"
     },
     {
       "id": "61e82b987ab993e13e03",
@@ -342,15 +504,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T05:00:25+00:00"
-    },
-    {
-      "id": "6b954fedf1e3b116ffde",
-      "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
-      "summary": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy weather as they searched collapsed buildings in mountainous rural areas of Gansu province. Dozens of people are thought to be trapped beneath the rubble. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T04:56:11+00:00"
     },
     {
       "id": "81cdaf8cc7a1091ab2ca",
@@ -4401,159 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-09T22:21:04+00:00"
-    },
-    {
-      "id": "dc248464b454064943b8",
-      "title": "Microsoft finally addresses years of complaints about Windows Search",
-      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T22:18:23+00:00"
-    },
-    {
-      "id": "fc07fa52bbb44aad00ce",
-      "title": "Froholdt og Porto i stor comebacksejr mod Liverpool",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13010972#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T22:07:41+00:00"
-    },
-    {
-      "id": "5bcad1302d9746105f45",
-      "title": "Mbappé slår Messis rekord i vanvidshalvleg mod Arsenal",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13011017#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T22:03:23+00:00"
-    },
-    {
-      "id": "9357f264ee676f52c5c5",
-      "title": "Lucasfilm Games veteran Hal Barwood has died",
-      "summary": "After helping George Lucas launch his film career, Barwood made the move to Lucasfilm Games where he headed up Indiana Jones and the Fate of Atlantis.",
-      "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T21:52:13+00:00"
-    },
-    {
-      "id": "d9f63f834e6821935c58",
-      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
-      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T21:49:28+00:00"
-    },
-    {
-      "id": "f9e09f50a23d32d3ef36",
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T21:41:34+00:00"
-    },
-    {
-      "id": "9828fffcb5442a46093a",
-      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-      "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.",
-      "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T21:29:30+00:00"
-    },
-    {
-      "id": "203cf32485212b7b477e",
-      "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
-      "summary": "Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves Executives who “set loose AI that puts people at risk” should face serious consequences including jail time “if someone gets hurt”, Elizabeth Warren has said. The Democratic senator for Massachusetts – poised to become chair of the Senate banking committee – issued a stark warning against allowing technology companies and executives to regulate themselves in a speech on Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T21:20:38+00:00"
-    },
-    {
-      "id": "602e2687e6bc14b6be18",
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T21:15:28+00:00"
-    },
-    {
-      "id": "f431fed8952860d39d39",
-      "title": "Australian on trial for murder in Thailand says teen victim died during struggle and ‘fell’ into suitcase",
-      "summary": "Simon Peter Carman, 46, denied he murdered Tunchanok Donhomla at his trial on Wednesday Get our breaking news email , free app or daily news podcast An Australian man on trial for murder in Thailand says a teenager died as he tried to fight her off before he rolled her body into a suitcase and dumped it. Simon Peter Carman, 46, testified at his trial on Wednesday, denying he murdered Tunchanok Donhomla after picking her up from a coastal strip about 150km south-east of Bangkok in late June. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T21:04:15+00:00"
-    },
-    {
-      "id": "dba091e26113d8868c24",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T21:02:37+00:00"
-    },
-    {
-      "id": "8929f90f1c57e8480fee",
-      "title": "Google will spin up quantum computer at MIT in 2028",
-      "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T20:36:12+00:00"
-    },
-    {
-      "id": "c81c8168a868ea245f30",
-      "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
-      "summary": "The Archives of Trevosa makes it so fun seeing my own \"king???\" appear in a bunch of mysterious documents.",
-      "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T20:25:38+00:00"
-    },
-    {
-      "id": "d8537fa3d5f5f898dfeb",
-      "title": "Norges dronning Sonja må melde fra til Nobel-fest",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/norges-dronning-sonja-maa-melde-fra-til-nobel-fest",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T20:25:15+00:00"
-    },
-    {
-      "id": "67e604f6a0536142b801",
-      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-      "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T20:25:04+00:00"
-    },
-    {
-      "id": "5e1ed930f0a3dfba4d73",
-      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-      "summary": "Has the sleeping giant of the US space industry finally awoken?",
-      "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T19:50:20+00:00"
-    },
-    {
-      "id": "fd34bf9ca504d54626f2",
-      "title": "How to get the Pegassi Toros in GTA 6",
-      "summary": "Randy wants you to steal it, so here's a couple great spots to find one.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-09T19:39:00+00:00"
     }
   ]
 }
