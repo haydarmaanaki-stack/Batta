@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:17:47.947996+00:00",
+  "updated_at": "2026-12-14T00:07:07.738602+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,58 @@
   ],
   "articles": [
     {
+      "id": "ea85ad9be19635bd9d8c",
+      "title": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
+      "summary": "Online shopping remains offline after data breach forced company to suspend service a week ago Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit after a major cyber-attack knocked its digital storefront offline, Australia’s biggest supermarket chain said on Monday. The food retailer warned of further losses until its online shopping and internal systems were back up and running. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-14T00:01:50+00:00"
+    },
+    {
       "id": "94fd469e465689e5ac88",
-      "title": "Bondi anniversary latest updates: wreaths laid for victims at Bondi Pavilion; PM tells Jewish Australians ‘you do not stand alone’",
+      "title": "Bondi anniversary latest updates: Bondi anniversary latest updates: wreaths laid for victims at Bondi Pavilion; Tehan says Albanese missing commemorations ‘great shame’",
       "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-13T22:01:23+00:00"
+      "published": "2026-12-13T23:57:54+00:00"
+    },
+    {
+      "id": "354e588c3df7883c72f4",
+      "title": "Should India's bank customers be worried about their money?",
+      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-13T23:34:11+00:00"
+    },
+    {
+      "id": "cca05023ef9348a0cdc7",
+      "title": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
+      "summary": "The man who was once young Batman (and Sonic, and Ezio) may just be regular Batman in games to come.",
+      "url": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T22:58:37+00:00"
+    },
+    {
+      "id": "87c7077105eea5e59476",
+      "title": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4",
+      "summary": "I want your love and I want to play Gwent—you and me could write a critically acclaimed Polish fantasy novel series.",
+      "url": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-13T22:58:21+00:00"
+    },
+    {
+      "id": "e658fc86b9d87f233077",
+      "title": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
+      "summary": "Our favorite screen alternatives, including guided watercolor books, jigsaw puzzles and a Mexican cookbook The best holiday gifts – obsessively tested Logging off is en vogue. From touting analog bags to playing vinyl records , many of us are tired of living life behind a screen. So 2026 may be the ideal year to gift some low-tech entertainment instead of the newest iPhone. These days, we’re all trying to connect with the “real world” more, and the latest string of tech outages has been a good nudge to buy stuff that won’t glitch. Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and a guide to cozy gifts . Continue reading...",
+      "url": "https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-13T22:15:47+00:00"
     },
     {
       "id": "31a7fcfc12e1d5f635ad",
@@ -120,8 +165,8 @@
     },
     {
       "id": "19bc1501153085516af1",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
       "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -202,7 +247,7 @@
     {
       "id": "c8aeb6cfcef3176ba67c",
       "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-      "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič , with the blast registering as a 2.8-magnitude earthquake. Continue reading...",
+      "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 13 people and injured almost 1,800 others. The ruins of the Prva Iskra defence industry plant were still smouldering on Sunday, after a powerful explosion levelled the factory and the centre of the small town of Barič , with the blast registering as a 2.8-magnitude earthquake. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-09T14:30:17+00:00"
-    },
-    {
-      "id": "6cca74f4e20c6d5854b7",
-      "title": "Krisepjece sendt til unge mellem 15 og 17 år ved en fejl",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/krisepjece-sendt-til-unge-mellem-15-og-17-aar-ved-en-fejl",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-09T14:16:22+00:00"
-    },
-    {
-      "id": "a753af5c5c67479dc260",
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T14:14:29+00:00"
-    },
-    {
-      "id": "20faf29c42760945335f",
-      "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
-      "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My Brilliant Career has picked up 16 nominations at the 2027 Australian Academy of Cinema and Television Arts (Aacta) awards, scoring the most nods across all the television categories this year. Mountaineering biopic Tenzing , directed by Australian Jennifer Peedom, and horror flick Leviticus have dominated the film categories with 16 and 14 nominations each respectively. Continue reading...",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-09T14:01:40+00:00"
-    },
-    {
-      "id": "5b8fed2d71ed02e048a3",
-      "title": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
-      "summary": "Scammers are everywhere and targeting everyone, experts say – and thinking ‘it won’t happen to me’ is a major risk factor “Mum, I can’t believe you fell for that!” I had nearly transferred more than $1,000 to an unknown bank account thinking it was for my daughter. It all started with a text message that had me at “Hey mum”. Fortunately, I snapped out of my trance after security questions from the bank prompted me to call her on the phone that was supposedly out of action. Most of us can be caught out by scams, according to Catriona Lowe , a deputy chair of the Australian Competition and Consumer Commission, which runs Scamwatch . “In addition to being very, very expert users of technology, scammers are excellent users of psychology, so they know how to push people’s buttons.” Have you been impacted by the Woolworths outage? Contact nick.visser@theguardian.com Continue reading...",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-09T14:00:40+00:00"
-    },
-    {
-      "id": "6d0092230c09a859b172",
-      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
-      "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
-      "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-09T13:41:24+00:00"
     }
   ]
 }
