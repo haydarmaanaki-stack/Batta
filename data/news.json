@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:20:30.210622+00:00",
+  "updated_at": "2026-12-15T23:26:32.504508+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,60 @@
     }
   ],
   "articles": [
+    {
+      "id": "024b36ea3595e9ec4e6f",
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
+      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T23:08:57+00:00"
+    },
+    {
+      "id": "52c6ea19cfe264e26cda",
+      "title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
+      "summary": "Matchmaking is coming back to Splitgate, Arena Reloaded, and Empulse, new projects \"across multiple genres\" are being prototyped, and some lessons have been learned.",
+      "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T22:25:04+00:00"
+    },
+    {
+      "id": "b09b5a84b968df3a2a16",
+      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+      "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee in New South Wales has been rejected by the state’s planning commission because of unacceptable risks to human health. Residents of the village of Lue, who have fought the proposal for years, said the Independent Planning Commission had made “the right decision” in rejecting the Bowdens silver project, which sought to extract and process up to 30m tonnes of ore over 23 years. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T22:06:06+00:00"
+    },
+    {
+      "id": "08c0a842f80791fd63de",
+      "title": "Australia’s most complained about commercials revealed",
+      "summary": "Lyka’s ad for dog food depicting a messy poo pickup garnered the most individual complaints Get our breaking news email , free app or daily news podcast Australians do not want to see dog poo at dinner or laugh with a telco, according to newly revealed viewer feedback. Commercials regulator Ad Standards received nearly 6,000 complaints this year, with gripes covering hygiene, violence and simply unpleasant imagery. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T21:44:15+00:00"
+    },
+    {
+      "id": "67e71d84aae1ce3214ae",
+      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+      "summary": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about the international pact the prime minister hopes to broker at the UK’s G20 summit. Donald Trump formally handed over the presidency of the G20 to the UK on Tuesday, giving Burnham a ceremonial gavel. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T21:42:25+00:00"
+    },
+    {
+      "id": "293c17ada0fe1734d4a1",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T21:32:38+00:00"
+    },
     {
       "id": "9a91cac4e909e775473c",
       "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
@@ -166,7 +220,7 @@
     {
       "id": "70c85e5ab09c04c9ac4e",
       "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-      "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for suggesting it was a weakening of the UK’s position. Burnham insisted he took a firm line against Russia’s invasion of Ukraine during the G20 summit and said the former prime minister was not correct to interpret it as a softening of language. Continue reading...",
+      "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for suggesting it was a weakening of the UK’s position. Burnham insisted he took a firm line against Russia’s invasion of Ukraine during the G20 summit and said the former prime minister was not correct to interpret it as a softening of language. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
       "source": "The Guardian World",
       "category": "International politik",
@@ -207,15 +261,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-15T17:39:14+00:00"
-    },
-    {
-      "id": "293c17ada0fe1734d4a1",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T17:38:11+00:00"
     },
     {
       "id": "d5415f8d04b74630eb45",
@@ -1152,15 +1197,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T00:57:29+00:00"
-    },
-    {
-      "id": "b09b5a84b968df3a2a16",
-      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-      "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee in New South Wales has been rejected by the state’s planning commission because of unacceptable risks to human health. Residents of the village of Lue, who have fought the proposal for years, said the Independent Planning Commission had made “the right decision” in rejecting the Bowdens silver project, which sought to extract and process up to 30m tonnes of ore over 23 years. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T00:39:41+00:00"
     },
     {
       "id": "a3c172be46a151013c66",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-11T08:36:51+00:00"
-    },
-    {
-      "id": "5dbfadec815cb91dd47d",
-      "title": "Skolebus kørte i grøften",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/skolebus-koerte-i-groeften",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-11T07:21:45+00:00"
-    },
-    {
-      "id": "a50fe13d6ebbb676e10d",
-      "title": "20 mænd sigtet for besiddelse af seksuelt materiale med mindreårige",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/20-maend-sigtet-besiddelse-af-seksuelt-materiale-med-mindreaarige",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-11T07:13:56+00:00"
-    },
-    {
-      "id": "b0659e6b4e30259ea9f0",
-      "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
-      "summary": "Half of Dublin’s electricity and 23% of Ireland’s is swallowed by the power-hungry tech units, and anger is building Lesley Cowper lives on the craggy Atlantic coastline of County Clare in the west of Ireland. She has a decent job with a good salary, and yet says she can barely afford to make ends meet. “My energy bills are through the roof,” says Cowper, 57. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T07:00:50+00:00"
-    },
-    {
-      "id": "df6242d88eb294dfd2c1",
-      "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
-      "summary": "Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash Get our daily political email , free app or daily news podcast Last week the New South Wales opposition leader, Kellie Sloane, welcomed 100 days until the state election with breezy confidence: “NSW, I can feel a change in the air,” she told reporters. An email sent to members by the NSW Liberal party on the same day by the campaign director, Mark Neeham, told a different story. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T06:45:24+00:00"
     }
   ]
 }
