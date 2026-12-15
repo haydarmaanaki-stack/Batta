@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:47:57.733277+00:00",
+  "updated_at": "2026-12-15T05:52:41.944565+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "9c061187da5fb8592296",
+      "title": "Graphic texts from Alan Jones were banter between friends, broadcaster’s defence tells court",
+      "summary": "The 85-year-old’s barrister argued a message from Jones was taken out of context, and that he was replying to a sexually suggestive text Texts about genitals sent by Alan Jones were not admissions of sexual attraction but just a joke between friends, his lawyer argues. The 85-year-old former top-rating radio host is accused of acting on his sexual interest in men decades younger than himself by kissing or groping them without consent. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/alan-jones-trial-court-text-messages-banter-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T05:28:47+00:00"
+    },
+    {
+      "id": "a591c79fa47d340a8322",
+      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele*. “It’s the hardest thing a woman can experience.” Continue reading...",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T05:00:12+00:00"
+    },
+    {
+      "id": "6e1432cd12c232a465a7",
+      "title": "One of the biggest assumptions about dark matter may be wrong",
+      "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-15T04:26:28+00:00"
+    },
+    {
+      "id": "d177aaf9f4383fdaddf0",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T04:15:13+00:00"
+    },
+    {
+      "id": "1e2817a59633b505e942",
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-15T04:14:31+00:00"
+    },
+    {
+      "id": "4a816152430d7747e5ac",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T04:05:57+00:00"
+    },
+    {
+      "id": "057e328098aaf285e8cb",
+      "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
+      "summary": "Andy Burnham is taking action and Australian public transport authorities are getting more complaints, but vanishingly few fines are issued Reader callout: tell us your experiences of ‘headphone dodgers’ on Australian public transport Commute in an Australian city by bus, train, ferry, tram or light rail and you’ve surely encountered the not-so-mythical but oh-so-annoying fellow passenger: the “headphone dodger”. The British prime minister, Andy Burnham, recently announced a crackdown on the so-called nuisances, allowing local transport authorities to levy fines of up to £100 ($198) on bus and train passengers disrupting the comfort of others. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T04:00:10+00:00"
+    },
+    {
+      "id": "3fe0b9655d046f143928",
+      "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+      "summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-15T03:49:38+00:00"
+    },
+    {
+      "id": "3704bd07936f9decb707",
+      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-15T02:53:57+00:00"
+    },
+    {
       "id": "e0bd0be78c937ccee8b3",
       "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
       "summary": "As one of Australia’s two biggest supermarkets remained offline following a cyber-attack that has so far cost it $180m, and reports of breaches continued to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answered your questions Australian reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Vole_Canoe asks: What are the barriers to rolling out a nation wide implementation of something like Solid (from Internet creator, Tim Berners-Lee)? https://solidproject.org/ Josh Taylor: It’s a good idea, though the main barriers would be buy-in from the political level to community level. In theory, people do want to have more control over their personal information, but actually making that happen is another thing. Well-informed and privacy conscious people will likely be looking at something like this, but I just don’t think they’ll get the scale of mass uptake to make it something that will likely be adopted nationally. Continue reading...",
@@ -75,7 +156,7 @@
     },
     {
       "id": "b43a7461902c5cdb6105",
-      "title": "First major redesign of Euro banknotes revealed",
+      "title": "First major redesign of euro banknotes revealed",
       "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
       "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -144,6 +225,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T00:31:52+00:00"
+    },
+    {
+      "id": "49d0bae04a3da0ea527a",
+      "title": "Experimental cancer drug could strengthen bones and fight weight gain after menopause",
+      "summary": "Scientists have discovered that an experimental cancer drug can strengthen bones and reduce body fat in mice experiencing menopause-like hormonal changes, even without a reduction in food intake. The findings raise hopes for a future treatment that could simultaneously combat osteoporosis and menopause-related weight gain.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205658.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-15T00:23:49+00:00"
     },
     {
       "id": "9b3f5107501d4776cd66",
@@ -4464,96 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-10T15:37:31+00:00"
-    },
-    {
-      "id": "5b69100e0bdc83be901f",
-      "title": "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry",
-      "summary": "Luis Villegas says some studios are beginning to reconsider the \"scope\" of their projects, but he thinks the real solution lies with AI.",
-      "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T15:32:31+00:00"
-    },
-    {
-      "id": "e4579d18771bc31a32c3",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T15:21:37+00:00"
-    },
-    {
-      "id": "d2fc745860da9c876ec3",
-      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
-      "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
-      "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T15:15:14+00:00"
-    },
-    {
-      "id": "62da6198e66ed1d75407",
-      "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
-      "summary": "Nvidia-backed company’s ‘temporary pause’ at West Virginia site in US adds to fears about AI buildout funds A London-based AI datacentre company has stopped construction work at a key US site, raising fears that an important plank of the global AI buildout is on shaky ground. Nscale, which is backed by the chip firm Nvidia, said it would “temporarily pause” work on a huge datacentre cluster in the hills of West Virginia. The datacentre was to be built for Anthropic, which in August said it would spend up to $45bn using the site to power its AI models. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T15:14:45+00:00"
-    },
-    {
-      "id": "1a0a7c942c5c180756af",
-      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
-      "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
-      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T15:00:00+00:00"
-    },
-    {
-      "id": "5190d941ce4858142b48",
-      "title": "Where to find the Takashiro region Treasure Hunt in Forza Horizon 6",
-      "summary": "Smash this chest on top of a hill.",
-      "url": "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T14:33:25+00:00"
-    },
-    {
-      "id": "93ba41ab58efc44b4b5e",
-      "title": "Magasin kårer Anthropic-direktør som årets person",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/magasin-kaarer-anthropic-direktoer-som-aarets-person",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-10T14:12:44+00:00"
-    },
-    {
-      "id": "91d2eb50c3c2fdcbad5b",
-      "title": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
-      "summary": "A major new report by Creative Australia tracks the health of the arts industries. Some of it we already knew – but there are a few surprises Get our weekend culture and lifestyle email Creative Australia and Screen Australia have released their inaugural State of Australian Culture report: a sprawling 462-page document spanning books, games, screen, music, visual art, craft and design, dance and theatre. Intended to be “the most comprehensive national picture to date of the health and impact of Australian arts and culture, and a baseline for tracking change over time”, it examines all these industries with four key areas of focus: how each art form is made and shared; how it is valued – by Australians individually, as well as in the economy; how Australians engage with that art form; and the foundations underpinning it – so the workers, the institutions and organisations, the philanthropy and government funding, and codes of practice driving the industries. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
-      "url": "https://www.theguardian.com/culture/2026/dec/11/state-of-australian-culture-creative-arts-2026-report",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T14:00:31+00:00"
-    },
-    {
-      "id": "48aa7ecb9a5f7f97eb4e",
-      "title": "Your personal information has been stolen in a cyber-attack. Can you sue?",
-      "summary": "With the personal data of millions of Australians exposed after a spate of hacking, an obvious question is what recourse do you have if you’re affected. We ask the experts LIVE: Australia cyber-attacks –latest news and updates As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Some of Australia’s biggest companies, including Woolworths, Bunnings, NAB and Australia Post, have been caught up in the recent spate of large-scale cyber-attacks , exposing millions of people’s personal information. The Woolworths data breach alone involved the personal details of about 14 million customers. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/your-personal-information-has-been-stolen-in-a-cyber-attack-can-you-sue",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T14:00:31+00:00"
-    },
-    {
-      "id": "cf0014dcb4e745077160",
-      "title": "Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing",
-      "summary": "Decision not to give Médecins Sans Frontières worker visa did not adequately consider her strong reason to go home after treatment, court says Get our breaking news email , free app or daily news podcast The federal government refused to give a temporary medical treatment visa to a Palestinian Médecins Sans Frontières worker injured in an Israeli bombing in Gaza, arguing the conflict would be a disincentive for her to return home. But a court has now quashed the decision, saying officials failed to appropriately consider her argument that the conflict was actually a strong reason for her to leave Australia after her treatment. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T14:00:30+00:00"
     }
   ]
 }
