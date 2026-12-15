@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:32:12.450255+00:00",
+  "updated_at": "2026-12-15T21:20:30.210622+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -57,12 +57,48 @@
   "articles": [
     {
       "id": "9a91cac4e909e775473c",
-      "title": "Trump scrambles to get G20 summit back on track after Lavrov controversy",
-      "summary": "Photo of Marco Rubio and JD Vance bantering with Russian foreign minister Sergei Lavrov at summit sparks criticisms Donald Trump has scrambled to get his G20 economic summit back on track on Tuesday after rambling speeches and a late night at his Mar-a-Lago club, where Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister, Sergei Lavrov, led to a curtailed second and final day of the summit. Trump asked some leaders to forgo their turn to speak and to eat lunch at the negotiating table to “give us a little more time” after he complained that some of them had “spoken a little too long” at the summit of the world’s largest economies. Continue reading...",
+      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+      "summary": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasion of the country – hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister Sergei Lavrov. Donald Trump scrambled to get the summit back on track after rambling speeches and a late night at his Mar-a-Lago club on Monday, where Rubio, the US secretary of state, and the US vice-president had friendly exchanges with Lavrov that attracted widespread criticism. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-15T19:16:15+00:00"
+      "published": "2026-12-15T21:00:08+00:00"
+    },
+    {
+      "id": "8ca6e10c42a2c2c3ceb9",
+      "title": "New Israeli foreign minister promises to crack down on settler violence",
+      "summary": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T20:31:46+00:00"
+    },
+    {
+      "id": "41c42acfb0b1fdc6cbdb",
+      "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+      "summary": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
+      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T20:18:58+00:00"
+    },
+    {
+      "id": "3e1fbe7f408a8143d4cb",
+      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+      "summary": "Cases of the parasitic flies have tripled since the start of November.",
+      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T19:44:38+00:00"
+    },
+    {
+      "id": "dc2081815fb3974a5f32",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T19:32:53+00:00"
     },
     {
       "id": "a3813867dda8f5a25bb5",
@@ -130,7 +166,7 @@
     {
       "id": "70c85e5ab09c04c9ac4e",
       "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-      "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine UK politics live – latest updates Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for suggesting it was a weakening of the UK’s position. Burnham insisted he took a firm line against Russia’s invasion of Ukraine during the G20 summit and said the former prime minister was not correct to interpret it as a softening of language. Continue reading...",
+      "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for suggesting it was a weakening of the UK’s position. Burnham insisted he took a firm line against Russia’s invasion of Ukraine during the G20 summit and said the former prime minister was not correct to interpret it as a softening of language. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
       "source": "The Guardian World",
       "category": "International politik",
@@ -216,15 +252,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-15T17:31:49+00:00"
-    },
-    {
-      "id": "8ca6e10c42a2c2c3ceb9",
-      "title": "New Israeli foreign minister promises to crack down on militant Israeli extremists",
-      "summary": "Yair Lapid hopes to rebuild relations with EU even as new government continues to back settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T17:13:39+00:00"
     },
     {
       "id": "a2d9889e42ef9c221496",
@@ -480,8 +507,8 @@
     },
     {
       "id": "23a32592a022a1c888e4",
-      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
-      "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. The acting leader had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin. Continue reading...",
+      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+      "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. Delcy Rodríguez had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-11T06:45:24+00:00"
-    },
-    {
-      "id": "0dddbd081a3b6be7533b",
-      "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
-      "summary": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve Good morning. The Netanyahu era is over – for now, at least. Last night, after weeks of negotiations, members of the Knesset voted in a new Israeli government. The “change bloc”, led by newly elected prime minister, Gadi Eisenkot, has taken charge. Benjamin Netanyahu, who across three terms has spent almost 20 years in power – making him the longest-serving leader in Israel’s history – has been forced into opposition. Ukraine | Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military presence in the Baltic exclave of Kaliningrad. UK news | The cost of Palantir’s controversial NHS medical data contract has soared to more than triple the original sum, taking its price to more than half a billion pounds. Climate crisis | The UK has suffered its worst harvest since records began , analysis shows, with the summer’s record heat and drought to blame. Immigration | All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee a",
-      "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T06:44:48+00:00"
-    },
-    {
-      "id": "d7a60624fcb2a4be80e6",
-      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-      "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel. The operation – dubbed “Dunkirk” by the president – targeted a Gulf Clan camp in the country’s north-west, as part of De la Espriella’s offensive against criminal groups. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T06:23:16+00:00"
-    },
-    {
-      "id": "cec9c04107f330878394",
-      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-      "summary": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested constantly. Whether it be by foreign state actors or organised crime. So the threat is very real. I think the instances that we’ve seen reinforce that everybody faces that threat, and that there are vulnerabilities right across the board. But we don’t stand alone. This is a shared responsibility. Government and business are working together.” We know that there’s pressures on but we’re dealing with it calmly, in a coordinated way, in order to get things done. We’re also doing it strategically, which is why we’re engaged through one of the things that the national coordination mechanism does, [which] is to bring in state and territory governments as well. I’m leaving to do my work. It has the support of the business community, who want me to engage. This is a global issue. The idea that you solve it without engaging is, quite frankly, putting politics before effectiveness. That’",
-      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T06:16:00+00:00"
     }
   ]
 }
