@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:48:36.478966+00:00",
+  "updated_at": "2026-12-15T15:47:32.795135+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -56,6 +56,186 @@
   ],
   "articles": [
     {
+      "id": "6cde74a891c5335252c6",
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T15:33:28+00:00"
+    },
+    {
+      "id": "92a75d123b9cf7de636c",
+      "title": "‘The AfD is a completely irrational party’ – Kate Connolly and Philip Oltermann answered your quesitons",
+      "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Our Berlin correspondent and European culture editor answered your questions. Ask a question: log in or sign up here Mikeyboy asks : There seems to be split happening between the East and West of Germany now with the East having sympathy for autocratic Russian like leadership, why is this and could it lead to the old pre wall divisions. meaningfulvote adds: Is this still a legacy of re-unification in 1989? Hi Mikeyboy and meaningfulvote , I thought I’d try to answer your questions together as they’ve landed in the same area. While it’s undeniably the case that the AfD has experienced its electoral breakthrough in the eastern states, I think we’ve got to a place now where we can no longer say: this is just a GDR hangover. The AfD was founded in western Germany by western Germans, and it’s currently polling in second place across the west: in Lower Saxony, North-Rhine Westphalia, Rhineland Palatinate, Baden-Württemberg, Hesse, the Saarland and Bavaria. You can’t explain that away with the mistakes of re-unification. That said, I think it’s also right to say the authority of the big established parties of the political centre, the V",
+      "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T15:31:32+00:00"
+    },
+    {
+      "id": "293c17ada0fe1734d4a1",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T15:28:02+00:00"
+    },
+    {
+      "id": "439cc46fed71a004e105",
+      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – Europe live",
+      "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions Let’s bring you a bit more on the AfD’s controversial media plans, which will be discussed tomorrow… As they continue their Q&amp;A, I will keep an eye on their exchanges, but also look for other topics to bring you from across Europe. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T15:22:13+00:00"
+    },
+    {
+      "id": "b4b6f0e8d498f4d08164",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T15:06:25+00:00"
+    },
+    {
+      "id": "3ffb07192c8d87c37b83",
+      "title": "Onsdag får vi den billigste strøm i en måned",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/onsdag-faar-vi-den-billigste-stroem-i-en-maaned",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-15T15:02:39+00:00"
+    },
+    {
+      "id": "1d5a1e259d47f6cf3f34",
+      "title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
+      "summary": "Sevenfold was paid by Rockstar for music and likeness, but \"it hasn't shown up yet\".",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T15:00:46+00:00"
+    },
+    {
+      "id": "b5875c0122ada8703763",
+      "title": "The satellite launch market is broken—how might we fix it?",
+      "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
+      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T14:55:42+00:00"
+    },
+    {
+      "id": "dd3e5e6cadb5e3a6980a",
+      "title": "Germany’s first far-right state leader vows to open office to oversee mass deportations",
+      "summary": "Saxony-Anhalt premier Ulrich Siegmund also promises compulsory work for asylum seekers in inaugural address to state parliament Europe live – latest updates Germany’s first far-right state leader since the second world war has said his new administration will immediately set up an office to oversee the mass deportation of unauthorised migrants and enforce mandatory work for asylum seekers. Ulrich Siegmund , the Alternative für Deutschland’s (AfD) premier of Saxony-Anhalt, claimed in his inaugural address to the state parliament in Magdeburg on Tuesday that his narrow victory in September’s state elections showed “a level of desire for change not seen since 1990”, the year of German reunification. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T14:46:27+00:00"
+    },
+    {
+      "id": "0d362fdeb40d6694db37",
+      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+      "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
+      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T14:32:10+00:00"
+    },
+    {
+      "id": "1bf79d0078658ad42b82",
+      "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
+      "summary": "The PM’s line at the G20 was reassurance on western goals, in terms already used by the head of MI6 and Nato Andy Burnham had intended to arrive at the G20 in Miami having landed a tough message blaming Russia for a cyber-attack on the UK energy sector in June, and to be at the forefront of European leaders criticising Putin. So he will have been shocked to find himself criticised for going soft on Russia by the former prime minister Boris Johnson. He was also criticised by Johnson’s close ally, the former defence secretary Ben Wallace. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T14:31:26+00:00"
+    },
+    {
+      "id": "6986923f5328a69e8e65",
+      "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+      "summary": "Rescuers are navigating deep tunnels filled with toxic gas as relatives of missing miners clash with police Dangerously high levels of toxic gases ⁠and difficulties reaching miners trapped deep in a coalmine in eastern India have complicated rescue efforts, more than 40 hours after an explosion cut off at least 50 miners and killed one, officials said on Tuesday. Rescue efforts had been hampered by hazardous conditions underground, damaged ventilation infrastructure ⁠and difficulties clearing debris from the mine’s ⁠roadways, officials overseeing the operation told ​Reuters on condition of anonymity. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T14:29:54+00:00"
+    },
+    {
+      "id": "e7e3cdea0208a038fdc4",
+      "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+      "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
+      "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-15T14:10:23+00:00"
+    },
+    {
+      "id": "2f833277792ac8b79f3d",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T14:06:38+00:00"
+    },
+    {
+      "id": "1071d16e68812da39a0d",
+      "title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
+      "summary": "Exclusive : Daughter of Geoffrey Victor Skinner wants his body exhumed and buried with his son in family’s plot Get our breaking news email , free app or daily news podcast A Sydney father was mistakenly buried in an unmarked grave with six strangers, including a dead baby, prompting his devastated family to demand urgent reforms to Australia’s destitute burial system. Geoffrey Victor Skinner, 72, died of pancreatic cancer in 2018. He was deemed a “person without means” – someone too poor to afford their own funeral. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T14:00:05+00:00"
+    },
+    {
+      "id": "a5e2a2ff23ca9d239201",
+      "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
+      "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians end 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries. Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be worse again. But in a rare silver lining for Labor, the vast majority of Australians want house prices to keep falling or level out, with only a slim minority wanting property to increase again. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T14:00:03+00:00"
+    },
+    {
+      "id": "5f52f89fe7ecbf412db0",
+      "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+      "summary": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers Nearly 300 people were recorded to have been killed between 2-10 December in a security operation against criminal gangs in Carrefour, Haiti, the UN has said, adding that the true figures were likely to be higher. The UN human rights chief, Volker Türk, said the soaring toll raised questions about “the manner in which these operations were conducted”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T13:59:12+00:00"
+    },
+    {
+      "id": "cfc990e660b96c55cde2",
+      "title": "Saros actor Rahul Kohli isn't looking for another videogame role after toxic fans have put him off the industry: 'I don't like the community'",
+      "summary": "\"It takes the fun out of it when you have to justify your existence.\"",
+      "url": "https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T13:57:31+00:00"
+    },
+    {
+      "id": "4482b200e63816a2596e",
+      "title": "Russia and Ukraine to exchange more than 3,400 prisoners over two days",
+      "summary": "Largest exchange since Russia’s full-scale invasion is expected, the only concrete outcome so far from talks Russia and Ukraine have begun what is expected to be the largest prisoner exchange since the start of Moscow’s full-scale invasion, allowing more than 3,400 prisoners to return home. Donald Trump announced the exchange last week after telephone calls with Vladimir Putin and Volodymyr Zelenskyy, securing an agreement for each side to release 1,702 prisoners. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T13:55:35+00:00"
+    },
+    {
+      "id": "23a32592a022a1c888e4",
+      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. The acting leader had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T13:52:00+00:00"
+    },
+    {
       "id": "6c1ff9e433c9af762908",
       "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
       "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
@@ -63,15 +243,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-15T13:46:54+00:00"
-    },
-    {
-      "id": "439cc46fed71a004e105",
-      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – Europe live",
-      "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Let’s bring you a bit more on the AfD’s controversial media plans, which will be discussed tomorrow… As they continue their Q&amp;A, I will keep an eye on their exchanges, but also look for other topics to bring you from across Europe. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T13:31:22+00:00"
     },
     {
       "id": "7b4bc58727c13eef2a44",
@@ -83,18 +254,9 @@
       "published": "2026-12-15T13:30:27+00:00"
     },
     {
-      "id": "4482b200e63816a2596e",
-      "title": "Russia and Ukraine to exchange more than 3,400 prisoners over two days",
-      "summary": "Largest exchange since Russia’s full-scale invasion is expected, the only concrete outcome so far from talks Russia and Ukraine were set to conduct what is expected to be the largest prisoner exchange since the start of Moscow’s full-scale invasion, allowing more than 3,400 prisoners to return home. Donald Trump announced the exchange last week after telephone calls with Vladimir Putin and Volodymyr Zelenskyy, securing an agreement for each side to release 1,702 prisoners. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T13:29:53+00:00"
-    },
-    {
       "id": "d216e4fc753f29a631e1",
       "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-      "summary": "UK’s second biggest supermarket says breach linked to specialist site used to pre-order Christmas food Business live – latest updates Sainsbury’s has become the latest leading retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed including names and addresses. The UK’s second biggest supermarket said the hack was linked to its specialist food pre-ordering site, where shoppers can buy sandwiches, party snacks, cakes and other pre-made dishes. Continue reading...",
+      "summary": "UK’s second biggest supermarket says breach linked to specialist site used to pre-order Christmas food Business live – latest updates Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed including names and addresses. The UK’s second biggest supermarket said the hack was linked to its specialist food pre-ordering site, where shoppers can buy sandwiches, party snacks, cakes and other pre-made dishes. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -119,15 +281,6 @@
       "published": "2026-12-15T13:21:46+00:00"
     },
     {
-      "id": "293c17ada0fe1734d4a1",
-      "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
-      "summary": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T13:18:32+00:00"
-    },
-    {
       "id": "39ba5d5669a1c791dd0e",
       "title": "Norway names World Cup chant ‘ro!’ word of the year",
       "summary": "Country’s language council says term, meaning ‘row!’, has acquired a new meaning far from water and boats The Norwegian language council has named ro! – meaning “row!” – its word of the year after the country rallied around the Viking-inspired chant during the World Cup. The command, usually led by a drum and performed seated on the ground in tandem with a rowing action, was popularised over the summer when the Arsenal midfielder Martin Ødegaard led Norway to the quarterfinals for the first time in the team’s history. Continue reading...",
@@ -144,6 +297,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-15T13:01:08+00:00"
+    },
+    {
+      "id": "8509dede6b63180b7585",
+      "title": "I refuse to be predicted - let’s get rid of probability | Julia Carrie Wong",
+      "summary": "From prediction markets and LLMs to Spotify and p(doom), probabilistic thinking is everywhere – and I resent it I’m not sure when it happened, but at some point this year, I started to feel like there was simply too much probability going on everywhere. Perhaps it was the Golden Globes, where CBS and Polymarket “unlock[ed] a groundbreaking new frontier” by incorporating prediction market odds directly into the awards show broadcast. Or the World Cup coverage on Fox, where the “ Match Momentum ” graphic lent mathematical import to an observation (which team looks more threatening) that can only otherwise be perceived by watching the game. Or the US midterm elections, where political discourse was increasingly dominated by discussion of Moneyball-esque baseball statistics such as “wins above replacement” , that seek to apply the lessons of an extraordinarily repetitive game to biennial election cycles; and where on the one night of the year that produces real-world data about voter preference, the New York Times’s coverage is given over to “ the Needle ”, which projects the likely outcome of as-yet-uncounted votes. Continue reading...",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T13:00:09+00:00"
     },
     {
       "id": "8ca6e10c42a2c2c3ceb9",
@@ -171,6 +333,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-15T12:51:24+00:00"
+    },
+    {
+      "id": "765319ab7a216516253d",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T12:51:18+00:00"
     },
     {
       "id": "04cb0f7be6ac257fa474",
@@ -243,15 +414,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-15T12:07:40+00:00"
-    },
-    {
-      "id": "b4b6f0e8d498f4d08164",
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T12:06:41+00:00"
     },
     {
       "id": "cf9e8ab7e2ccc131a9bd",
@@ -378,15 +540,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-15T11:02:22+00:00"
-    },
-    {
-      "id": "e7e3cdea0208a038fdc4",
-      "title": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
-      "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
-      "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-15T11:02:07+00:00"
     },
     {
       "id": "c126289503879ec7f70b",
@@ -796,7 +949,7 @@
     {
       "id": "e1940ecfbd16be876bc0",
       "title": "Morocco appoints first ambassador to Israel to deepen ties",
-      "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said Israeli prime minister ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants. Continue reading...",
+      "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said the Israeli prime minister, ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
       "source": "The Guardian World",
       "category": "International politik",
@@ -903,7 +1056,7 @@
     },
     {
       "id": "550df64e2c3a1d2bc97e",
-      "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
+      "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new foreward by Gabe Newell",
       "summary": "The updated edition of what is probably the best videogame book of all time will also feature new material on Half Life 2: Episode One and Two.",
       "url": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/",
       "source": "PC Gamer",
@@ -1350,15 +1503,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-14T14:21:26+00:00"
-    },
-    {
-      "id": "92a75d123b9cf7de636c",
-      "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
-      "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor. Ask a question: log in or sign up here Since the end of the second world war Germany has sought to maintain a firewall against the return of the far right. In what Chancellor Friedrich Merz called a “profound turning point” the AfD’s Ulrich Siegmund was elected leader of the state of Saxony-Anhalt last week. Continue reading...",
-      "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T14:17:04+00:00"
     },
     {
       "id": "65984f12365e9ddb5283",
@@ -4410,150 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-11T02:47:13+00:00"
-    },
-    {
-      "id": "390d8cead49f0d1292a5",
-      "title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
-      "summary": "House House co-founder Jake Strasser called for gamers to boycott Xbox during his Games for Impact award acceptance speech.",
-      "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T02:44:00+00:00"
-    },
-    {
-      "id": "52d81c49b0913cf24f70",
-      "title": "World leaders welcome Eisenkot’s election – as it happened",
-      "summary": "This blog is now closed. See our full reports: Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T02:40:37+00:00"
-    },
-    {
-      "id": "8d122bf00b1d17e558c0",
-      "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
-      "summary": "The 2003 open-world game is back.",
-      "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T02:32:12+00:00"
-    },
-    {
-      "id": "1858fd91495a95248602",
-      "title": "CFMEU witness denies feeling intimidated by Mick Gatto’s presence at Big Build inquiry",
-      "summary": "Former Victorian union official Joe Myles tells royal commission of ‘good working relationship’ with underworld figure Get our breaking news email , free app or daily news podcast The presence of an infamous underworld figure at the Big Build royal commission for the second consecutive day has prompted questioning over whether his appearance left a witness intimidated. Mick Gatto sat in the back of the public gallery as the former senior vice-president of the Construction, Forestry and Maritime Employees Union’s (CFMEU) Victorian branch, Joe Myles, continued giving evidence to the hearing into alleged construction sector corruption on Friday. Sign up for the Breaking News Australia email Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T02:17:42+00:00"
-    },
-    {
-      "id": "018bf1541c1a3fe48269",
-      "title": "Risiko for droner fik Finland til at begrænse fly- og skibstrafikken",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/finland-indfoerer-midlertidige-restriktioner-fly-og-skibstrafik",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-11T02:12:34+00:00"
-    },
-    {
-      "id": "68d295b6b07cc7de637f",
-      "title": "Everyone's favorite communism-hating robot, Liberty Prime, just appeared in the teaser for Fallout Season 3",
-      "summary": "\"You're not the scariest thing out here anymore.\"",
-      "url": "https://www.pcgamer.com/games/fallout/everyones-favorite-communism-hating-robot-liberty-prime-just-appeared-in-the-teaser-for-fallout-season-3/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T02:12:04+00:00"
-    },
-    {
-      "id": "5a44d0068ec202701c7d",
-      "title": "One of the best Tales games ever is getting a remake 20 years later",
-      "summary": "Tales of the Abyss Reprise will launch in 2027.",
-      "url": "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T02:09:19+00:00"
-    },
-    {
-      "id": "14f54fd6e84db19c57a6",
-      "title": "You can play an hour of Exodus right now on Steam",
-      "summary": "And play as whichever Jun you fancy.",
-      "url": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T02:09:10+00:00"
-    },
-    {
-      "id": "5b7c03d878fd4123cc18",
-      "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
-      "summary": "Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and suggest that preventing arterial blockages may be especially important for protecting brain health.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-11T02:08:24+00:00"
-    },
-    {
-      "id": "99c828829c0a6417e3aa",
-      "title": "Capcom announces a new Dead Rising, the first in 10 years",
-      "summary": "Looking good, Frank.",
-      "url": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T02:04:45+00:00"
-    },
-    {
-      "id": "69d277a049d3e0095184",
-      "title": "Revealed: Woolworths cyber-attack far greater than reported, with CCTV and checks on hot chickens hit",
-      "summary": "Exclusive : Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping services LIVE: Australia cyber-attacks –latest news and updates Australian attorney general’s department hit by cyber-attack as Woolworths remains offline The cyber-attack that shut down Woolworths’ online shopping was far more extensive than previously reported, Guardian Australia can reveal. Hackers not only forced the supermarket giant to take its website offline, but many of its internal systems were also hit following Tuesday’s cyber-attack on the company. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T01:56:36+00:00"
-    },
-    {
-      "id": "e6817cddd06bb2438b82",
-      "title": "Who is Aurelia Vanderhoff in The Witcher 4?",
-      "summary": "She's no vegetarian, I'll tell you that much.",
-      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-aurelia-vanderhoff/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T01:51:38+00:00"
-    },
-    {
-      "id": "01eaa92f7f3050ec0502",
-      "title": "Who is Iorveth in The Witcher 4?",
-      "summary": "He was The Witcher 2's best character and sadly absent from The Witcher 3, but The Game Awards' trailer revealed he's back.",
-      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-iorveth/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T01:50:09+00:00"
-    },
-    {
-      "id": "e1494d4a939bdcd4f758",
-      "title": "Who is Tankred in The Witcher 4?",
-      "summary": "Once upon a time, Ciri's husband-to-be. Less importantly, king of Kovir.",
-      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-tankred-thyssen/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T01:49:20+00:00"
-    },
-    {
-      "id": "57c05ab7ec9cd2c2a6c1",
-      "title": "Who is Zayin in The Witcher 4?",
-      "summary": "Ciri has a new pal, played by Travis Fimmel.",
-      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-zayin/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T01:48:38+00:00"
-    },
-    {
-      "id": "7d91fd7fa26ab9f1562a",
-      "title": "The Witcher 4 got a new trailer at The Game Awards, revealing new characters, celebrity actors, and a returning fan favourite from The Witcher 2",
-      "summary": "My elf boy is back.",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T01:46:56+00:00"
     }
   ]
 }
