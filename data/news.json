@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:52:41.944565+00:00",
+  "updated_at": "2026-12-15T08:02:12.474899+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -56,9 +56,108 @@
   ],
   "articles": [
     {
+      "id": "9908bd47c1758c7e50ba",
+      "title": "Dangerous AI incident could be weeks aways, warns PM",
+      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T07:53:54+00:00"
+    },
+    {
+      "id": "e4e5140575e0bec18e98",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T07:53:08+00:00"
+    },
+    {
+      "id": "4c6c64e5bbc716c641ce",
+      "title": "'Some of them I do not like', Trump on G20 leaders",
+      "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T07:42:28+00:00"
+    },
+    {
+      "id": "bbad1fdd7855bb90a2a3",
+      "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
+      "summary": "Long before social media gave fans access to celebrities’ lives, Garewal asked the biggest stars, from Rekha to Ratan Tata, questions that most wouldn’t Simi Garewal asked questions most interviewers would hesitate to put to India’s biggest names. On Rendezvous with Simi Garewal, which first aired in 1997, the intimate conversations with her celebrity guests, along with the show’s all-white set and Garewal’s signature white ensembles, led news outlets to dub her India’s Oprah Winfrey. It is hard to overstate the show’s cultural impact in the pre-Instagram era, when television offered one of the few windows into the lives of celebrities. For a generation of viewers, Rendezvous became part of how they saw and understood the stars they admired. The very nature of the celebrity interview has changed fundamentally since Rendezvous was on air. If the show’s premise was about getting to know the real person behind the headlines, today’s celebrity sit-downs seem increasingly like clickbait. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T07:30:14+00:00"
+    },
+    {
+      "id": "86ee426e920130991f2c",
+      "title": "Cyber-attacks affect NSW police website, Tafe and Legal Aid as hacking crisis continues",
+      "summary": "Police investigating latest hacks as widespread produce gaps affect Woolworths supermarket shelves with Christmas approaching Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast NSW police, Legal Aid and Tafe are the latest government agencies to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. NSW police said its cybercrime squad was alerted on Sunday to a potential data breach of a third-party service provider accessible on the police website. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T06:50:02+00:00"
+    },
+    {
+      "id": "3daa357794503b00b26f",
+      "title": "Victoria police ‘not equipped’ to act against CFMEU, Big Build inquiry hears, as Mick Gatto returns",
+      "summary": "‘Gone are the days where police are brought in as strike-breakers,’ assistant police commissioner Mark Galliott tells royal commission Get our breaking news email , free app or daily news podcast Police have limited powers to prevent unions using concocted health and safety concerns to disrupt work sites, Victoria’s Big Build inquiry has heard. Victoria police assistant commissioner, Mark Galliott, gave evidence to the royal commission into alleged corruption in the state’s construction sector on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T06:34:15+00:00"
+    },
+    {
+      "id": "4b90cdfbb20732791911",
+      "title": "First area opens in nature reserve expansion project",
+      "summary": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-15T06:11:26+00:00"
+    },
+    {
+      "id": "b669dc53eeb92f0426ba",
+      "title": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+      "summary": "After two young men died at Sydney’s Epik festival, there’s renewed pressure on the state government to change police tactics Get our breaking news email , free app or daily news podcast By the time Alex Ross-King and her friends reached the gates of a Sydney festival seven years ago, they were dripping in sweat. The temperature peaked at 33C by 3pm. The 19-year-old, a coronial inquest heard in 2019, had taken almost three caps of MDMA. The inquest found there was “clear evidence” she did this to avoid police discovering the drugs, with sniffer dogs deployed at the festival. Ross-King died of MDMA toxicity. Her death formed part of a joint inquest that also examined five other young people who died at music festivals between 2017 and 2019. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T06:08:23+00:00"
+    },
+    {
+      "id": "a377e2861b120d1e188d",
+      "title": "Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions",
+      "summary": "Employees write letter after Guardian reported that ex-boss was being investigated over relationship with female colleague The trade body for the $1bn (£780m) global aviation industry has been urged to launch a wide-ranging investigation into alleged governance issues including bullying and poor working conditions, in an open letter from members of staff. Employees wrote to Saadia Zahidi, the director general of the International Air Transport Association (Iata) after the Guardian revealed that her predecessor, Willie Walsh , was the subject of an investigation into his conduct after the emergence of a relationship with a female colleague. bullying by senior staff amid a “culture of fear”; improper hiring and firing practices; burnout among overworked staff. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T06:00:15+00:00"
+    },
+    {
+      "id": "e5dcd8ef78edf1a2744d",
+      "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+      "summary": "AfD hopes withdrawal from ‘woke, manipulative’ regional MDR could be repeated across Germany The new far-right leaders of Saxony-Anhalt hope to start the process of withdrawing the east German state from the regional public broadcaster this week in a move the nationalist Alternative für Deutschland (AfD) wants to be repeated across the country. The parliament of Saxony-Anhalt is scheduled to debate and vote on a motion filed last week by the AfD, which has taken power in the small eastern state under the former fragrance salesman Ulrich Siegmund , marking the first time a far-right party has headed a regional government in the country since 1945 . Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T06:00:14+00:00"
+    },
+    {
+      "id": "be6816bf432e3d30e66c",
+      "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
+      "summary": "Mehri Talebi Darestani detained after growing criticism of government as leaders seek to sustain wartime consensus A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perceived extremists at a time when they are seeking wartime consensus. Mehri Talebi Darestani, a former official at the Tehran Headquarters for the Promotion of Virtue and Prevention of Vice, was arrested on Sunday for “propaganda activity” after she defied judicial instructions not to use social media to attack the government. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T06:00:12+00:00"
+    },
+    {
       "id": "9c061187da5fb8592296",
       "title": "Graphic texts from Alan Jones were banter between friends, broadcaster’s defence tells court",
-      "summary": "The 85-year-old’s barrister argued a message from Jones was taken out of context, and that he was replying to a sexually suggestive text Texts about genitals sent by Alan Jones were not admissions of sexual attraction but just a joke between friends, his lawyer argues. The 85-year-old former top-rating radio host is accused of acting on his sexual interest in men decades younger than himself by kissing or groping them without consent. Continue reading...",
+      "summary": "The 85-year-old’s barrister argued a message from Jones was taken out of context, and that he was replying to a sexually suggestive text Listen to the podcast Alan Jones on Trial Get our breaking news email , free app or daily news podcast Texts about genitals sent by Alan Jones were not admissions of sexual attraction but just a joke between friends, his lawyer argues. The 85-year-old former top-rating radio host is accused of acting on his sexual interest in men decades younger than himself by kissing or groping them without consent. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/15/alan-jones-trial-court-text-messages-banter-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -146,15 +245,6 @@
       "published": "2026-12-15T02:33:11+00:00"
     },
     {
-      "id": "b669dc53eeb92f0426ba",
-      "title": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
-      "summary": "After two young men died at Sydney’s Epik festival, there’s renewed pressure on the state government to change police tactics Get our breaking news email , free app or daily news podcast By the time Alex Ross-King and her friends reached the gates of a Sydney festival seven years ago, they were dripping in sweat. The temperature peaked at 33C by 3pm. The 19-year-old, a coronial inquest heard in 2019, had taken almost three caps of MDMA. The inquest found there was “clear evidence” she did this to avoid police discovering the drugs, with sniffer dogs deployed at the festival. Ross-King died of MDMA toxicity. Her death formed part of a joint inquest that also examined five other young people who died at music festivals between 2017 and 2019. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T02:23:52+00:00"
-    },
-    {
       "id": "b43a7461902c5cdb6105",
       "title": "First major redesign of euro banknotes revealed",
       "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
@@ -173,6 +263,15 @@
       "published": "2026-12-15T02:18:29+00:00"
     },
     {
+      "id": "ef033353336bfd34e572",
+      "title": "Judge throws out classified leak case against former FBI boss James Comey",
+      "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
+      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T02:06:56+00:00"
+    },
+    {
       "id": "9df36167c22f6f78bef6",
       "title": "Nauru Airlines accused of serious safety risk as regulator urged to ground fleet",
       "summary": "The airline is key to Australia’s $2.5bn offshore detention deal with Pacific island nation Get our breaking news email , free app or daily news podcast The airline responsible for transporting immigration detainees to Naoero – previously known as Nauru – poses a serious safety risk and should be grounded, a legal advocacy group has claimed. Nauru Airlines, the island nation’s national airline, is critical to Australia’s $2.5bn offshore detention arrangement and is the only carrier to offer regular services between the small Pacific nation and Brisbane. Continue reading...",
@@ -189,15 +288,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-15T01:15:09+00:00"
-    },
-    {
-      "id": "86ee426e920130991f2c",
-      "title": "Chicken producer Ingham’s warns cyber-attack supply chain disruptions will cost up to $20m",
-      "summary": "Some Woolworths stores still experiencing ‘gaps in supply’, with some locations low on fruit, vegetables and milk Get our breaking news email , free app or daily news podcast Ingham’s, one of Australia’s largest poultry producers, has warned that supply chain disruptions caused by the major cyber-attack on Woolworths will cost it up to $20m in the lead-up to Christmas. The earnings hit, announced by Ingham’s on Tuesday, stems from lower sales to the supermarket and heightened product wastage, compounded by elevated seasonal stock levels and the short shelf life of poultry products. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T00:58:30+00:00"
     },
     {
       "id": "05d230e0a09635e5a5dd",
@@ -4464,96 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-10T17:31:39+00:00"
-    },
-    {
-      "id": "446eb411de6aa7c5f2d9",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T17:25:57+00:00"
-    },
-    {
-      "id": "648f70dba856bcbcb4ea",
-      "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
-      "summary": "Leonida is certainly a wild ride.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T17:23:13+00:00"
-    },
-    {
-      "id": "4e822d787a08d76857a8",
-      "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
-      "summary": "Other premiers at odds over how to interact with the new far-right leader of Saxony-Anhalt at gathering in Berlin The newly elected state leader of Saxony-Anhalt, the first far-right head of a German state since 1945, said his presence at a gathering of the country’s 16 state premiers on Thursday was an “important and historic symbol of democracy”. Having been sworn into office on Tuesday, Ulrich Siegmund’s presence in Berlin marks the first time the anti-immigrant Alternative für Deutschland has participated at the meeting to discuss wide-ranging federal policies. It was called by the chancellor, Friedrich Merz, who was encountering Siegmund for the first time. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T17:22:57+00:00"
-    },
-    {
-      "id": "398333e8e440f373f196",
-      "title": "Man who slapped French billionaire says: ‘Je ne regrette rien’",
-      "summary": "Michel Bosio has been locked in decades-long dispute with industrialist Vincent Bolloré A man who slapped the conservative French billionaire Vincent Bolloré in the face as he entered a Paris courtroom to stand trial on corruption charges has said he does not regret it, despite now facing charges of premeditated assault. Michel Bosio, a railway engineer, has been locked in a decades-long dispute with Bolloré over allegations that the 74-year-old tycoon hijacked a vast west African rail project that Bosio was developing with former ‌French prime minister Michel Rocard. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T17:14:40+00:00"
-    },
-    {
-      "id": "f043297380afd2937eab",
-      "title": "How much crime is there on the New York City subway?",
-      "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T16:46:44+00:00"
-    },
-    {
-      "id": "cecdaf55666ec3fc56de",
-      "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
-      "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&amp;A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters. Roldugin was ‌detained on Thursday in a case involving alleged misuse of personal ‌data following a search of ​his home and a raid by masked security ⁠agents on the ​offices of ​Novaya Gazeta, ​one of Russia’s ​best-known ‌investigative ​outlets. “Before you threaten us, … you should compare the potentials. Otherwise it looks like layman conversation who are dragging their countries and nations into a destructive war without any reason a foundation for that, because we’re not going to attack Europe. Everyone should think about that.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T16:23:31+00:00"
-    },
-    {
-      "id": "5019510f23fb386df06b",
-      "title": "The 2027 Rivian R2 more than lives up to the hype",
-      "summary": "The electric midsize SUV goes right to the head of the pack.",
-      "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T16:19:39+00:00"
-    },
-    {
-      "id": "5804e4078845e5f9b9b7",
-      "title": "What can Germany's far-right AfD do with its new power in east?",
-      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T16:12:12+00:00"
-    },
-    {
-      "id": "37917bb1d3292ede8c2a",
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T16:09:02+00:00"
-    },
-    {
-      "id": "a80585e976731ddce72e",
-      "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-      "summary": "President claims Russia is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military presence in the Baltic exclave of Kaliningrad , using his annual televised press conference to reaffirm his territorial ambitions. The Russian president said Moscow held the “strategic initiative” on the battlefield, while offering no timeline for ending the war and leaving open the prospect of further territorial conquests. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T15:37:31+00:00"
     }
   ]
 }
