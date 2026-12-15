@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:47:32.795135+00:00",
+  "updated_at": "2026-12-15T17:36:45.461608+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 24,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -56,6 +56,132 @@
   ],
   "articles": [
     {
+      "id": "a0f505e76cb7757cb0df",
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T17:32:27+00:00"
+    },
+    {
+      "id": "0fc3a1fa2cbcfea61dbf",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T17:31:51+00:00"
+    },
+    {
+      "id": "8ca6e10c42a2c2c3ceb9",
+      "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
+      "summary": "Yair Lapid hopes to rebuild relations with EU and says Netanyahu government did not do enough to stop attacks Israel’s new foreign minister promised to crack down on militant Israeli extremists, as he sought to rebuild relations with the EU, but did not distance himself from state-backed settlements that are still expanding across occupied Palestine. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T17:13:39+00:00"
+    },
+    {
+      "id": "a2d9889e42ef9c221496",
+      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+      "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T17:03:32+00:00"
+    },
+    {
+      "id": "87fe5fc055bb88741f58",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T17:02:38+00:00"
+    },
+    {
+      "id": "882f9ea8ebdf709b732c",
+      "title": "Total War: Warhammer 40k gives us our first look at the Aeldari and Orks going toe-to-toe, including Ghazghkull Thraka",
+      "summary": "This is the first time we've seen the Ghazghkull.",
+      "url": "https://www.pcgamer.com/games/strategy/total-war-warhammer-40k-gives-us-our-first-look-at-the-aeldari-and-orks-going-toe-to-toe-including-ghazghkull-thraka/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T16:59:00+00:00"
+    },
+    {
+      "id": "4cd6177d65beb1b6cfe0",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T16:49:17+00:00"
+    },
+    {
+      "id": "a3e06395f55a444e9ede",
+      "title": "Europe votes to develop independent astronaut programme",
+      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-15T16:49:01+00:00"
+    },
+    {
+      "id": "04cee20fad8a8e22c6d7",
+      "title": "Generations of AMD Radeon GPUs have a potentially nasty vBIOS vulnerability but only a handful of cards will actually get a fix for it",
+      "summary": "RX 7000-series cards can get a firmware update to fix, though.",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T16:45:47+00:00"
+    },
+    {
+      "id": "82b8182ebe079bbda4cf",
+      "title": "KOTOR Remake devs say they aren't using AI, even for coding",
+      "summary": "\"We like to say that we love Droids, but we don't use AI,\" says one of the game directors.",
+      "url": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T16:41:36+00:00"
+    },
+    {
+      "id": "abacc55840b26145c0e3",
+      "title": "Wikipedia's hardware costs tripled this year 'with no sign of easing in the near future' as 'costly bot and scraper traffic' hit",
+      "summary": "The memory crisis is truly hitting everyone.",
+      "url": "https://www.pcgamer.com/hardware/wikipedias-hardware-costs-tripled-this-year-with-no-sign-of-easing-in-the-near-future-as-costly-bot-and-scraper-traffic-hit/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T16:35:09+00:00"
+    },
+    {
+      "id": "a0b28f3296fa6b4aba7a",
+      "title": "Ursid meteor shower to light up the night sky this week",
+      "summary": "How, when and where can I best view the Ursid meteor shower?",
+      "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-15T16:26:57+00:00"
+    },
+    {
+      "id": "439cc46fed71a004e105",
+      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
+      "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions Let’s bring you a bit more on the AfD’s controversial media plans, which will be discussed tomorrow… As they continue their Q&amp;A, I will keep an eye on their exchanges, but also look for other topics to bring you from across Europe. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T16:13:42+00:00"
+    },
+    {
+      "id": "d216e4fc753f29a631e1",
+      "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+      "summary": "UK’s second biggest supermarket chain says breach linked to specialist site used to pre-order Christmas food Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed including names and addresses. The UK’s second biggest supermarket chain said the hack was linked to its Christmas food pre-ordering site, where shoppers can order turkey, cheeses and desserts for pick-up in store. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T16:08:57+00:00"
+    },
+    {
       "id": "6cde74a891c5335252c6",
       "title": "Arctic saw record greening, worsening ocean acidification in 2026",
       "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
@@ -81,15 +207,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T15:28:02+00:00"
-    },
-    {
-      "id": "439cc46fed71a004e105",
-      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – Europe live",
-      "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions Let’s bring you a bit more on the AfD’s controversial media plans, which will be discussed tomorrow… As they continue their Q&amp;A, I will keep an eye on their exchanges, but also look for other topics to bring you from across Europe. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T15:22:13+00:00"
     },
     {
       "id": "b4b6f0e8d498f4d08164",
@@ -254,15 +371,6 @@
       "published": "2026-12-15T13:30:27+00:00"
     },
     {
-      "id": "d216e4fc753f29a631e1",
-      "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-      "summary": "UK’s second biggest supermarket says breach linked to specialist site used to pre-order Christmas food Business live – latest updates Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed including names and addresses. The UK’s second biggest supermarket said the hack was linked to its specialist food pre-ordering site, where shoppers can buy sandwiches, party snacks, cakes and other pre-made dishes. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T13:29:26+00:00"
-    },
-    {
       "id": "eff0fc106cd5f07ba69e",
       "title": "AI could help prevent rheumatoid arthritis before the pain begins",
       "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect these signals to predict who is most likely to develop the disease. Their ultimate goal is to intervene early enough to delay or even prevent rheumatoid arthritis, potentially transforming the way autoimmune diseases are treated.",
@@ -300,21 +408,12 @@
     },
     {
       "id": "8509dede6b63180b7585",
-      "title": "I refuse to be predicted - let’s get rid of probability | Julia Carrie Wong",
+      "title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
       "summary": "From prediction markets and LLMs to Spotify and p(doom), probabilistic thinking is everywhere – and I resent it I’m not sure when it happened, but at some point this year, I started to feel like there was simply too much probability going on everywhere. Perhaps it was the Golden Globes, where CBS and Polymarket “unlock[ed] a groundbreaking new frontier” by incorporating prediction market odds directly into the awards show broadcast. Or the World Cup coverage on Fox, where the “ Match Momentum ” graphic lent mathematical import to an observation (which team looks more threatening) that can only otherwise be perceived by watching the game. Or the US midterm elections, where political discourse was increasingly dominated by discussion of Moneyball-esque baseball statistics such as “wins above replacement” , that seek to apply the lessons of an extraordinarily repetitive game to biennial election cycles; and where on the one night of the year that produces real-world data about voter preference, the New York Times’s coverage is given over to “ the Needle ”, which projects the likely outcome of as-yet-uncounted votes. Continue reading...",
       "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-15T13:00:09+00:00"
-    },
-    {
-      "id": "8ca6e10c42a2c2c3ceb9",
-      "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
-      "summary": "Yair Lapid, seeking to rebuild relations with EU, says Netanyahu government did not do enough to stop attacks Israel’s new foreign minister has said the failure to tackle violence by extremist settlers against innocent Palestinians in the West Bank “brings shame on us”, as he sought to rebuild relations with the EU. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T12:59:25+00:00"
     },
     {
       "id": "803e9addcab6e6d15f61",
@@ -688,7 +787,7 @@
     {
       "id": "4c6c64e5bbc716c641ce",
       "title": "'Some of them I do not like': Trump on G20 leaders",
-      "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+      "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
       "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4455,105 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-11T04:34:23+00:00"
-    },
-    {
-      "id": "b6bd5317662a805bfd9e",
-      "title": "Resident Evil: Veronica is coming fall 2027",
-      "summary": "One of the weirder Resis is finally getting some love.",
-      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T04:17:40+00:00"
-    },
-    {
-      "id": "29fc1e70245a665f908b",
-      "title": "The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo",
-      "summary": "They bagged Warcraft and Pong too.",
-      "url": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T04:07:42+00:00"
-    },
-    {
-      "id": "e4c55d78dfe345db1387",
-      "title": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
-      "summary": "Friday’s ‘do no harm’ mid-year budget was designed to convince voters Albanese government isn’t to blame for high inflation Get our daily political email , free app or daily news podcast Let’s be clear: the mid-year budget won’t make a jot of difference to inflation over the next year or so. But this does not mean that Jim Chalmers has failed. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T03:52:14+00:00"
-    },
-    {
-      "id": "5da86e7a987577ee5733",
-      "title": "'I f**kin' love Johnny Silverhand': Keanu Reeves announces new Cyberpunk anthology on Netflix",
-      "summary": "Night City Stories will feature eight episodes from seven different animation studios.",
-      "url": "https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T03:48:05+00:00"
-    },
-    {
-      "id": "494c7693a47d9e31040c",
-      "title": "Judas is coming in 2027 and tracking your choices with a hand-implanted soul",
-      "summary": "That whole \"new technology\" teaser was part of Judas' in-game world.",
-      "url": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T03:45:24+00:00"
-    },
-    {
-      "id": "ee5f626e346650b646c7",
-      "title": "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil, 'the largest entry' in the series with 'an all-new branching story' and co-op multiplayer",
-      "summary": "Videogames are back, baby.",
-      "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T03:36:13+00:00"
-    },
-    {
-      "id": "5524055d9d60079db1b2",
-      "title": "Resident Evil is getting a wild Animatrix-style animated anthology and new Requiem DLC",
-      "summary": "Weirdly the show is the most exciting news to me.",
-      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T03:15:56+00:00"
-    },
-    {
-      "id": "9d74b095b5a3b3b4b387",
-      "title": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
-      "summary": "The swearing wasn't unexpected. The game was.",
-      "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T03:12:07+00:00"
-    },
-    {
-      "id": "9c30a63d7baf2c358d02",
-      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T03:11:04+00:00"
-    },
-    {
-      "id": "5518af712fa515988807",
-      "title": "Here comes a singleplayer Ready or Not spinoff where you arrest people as a plain clothes cop",
-      "summary": "Warrants: A Ready or Not Story is coming in 2027.",
-      "url": "https://www.pcgamer.com/games/fps/here-comes-a-singleplayer-ready-or-not-spinoff-where-you-arrest-people-as-a-plain-clothes-cop/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T02:52:08+00:00"
-    },
-    {
-      "id": "99ada49e9dd52fc453fe",
-      "title": "Back 4 Blood 2 is a ferocious follow-up to Turtle Rock's co-op zombie FPS with big maps, bigger bosses, and custom characters",
-      "summary": "Turtle Rock is back with an ambitious follow-up to 2021's co-op zombie FPS.",
-      "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T02:47:13+00:00"
     }
   ]
 }
