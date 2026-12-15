@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:02:12.474899+00:00",
+  "updated_at": "2026-12-15T10:07:10.708956+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -57,12 +57,102 @@
   "articles": [
     {
       "id": "9908bd47c1758c7e50ba",
-      "title": "Dangerous AI incident could be weeks aways, warns PM",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
       "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
       "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-15T07:53:54+00:00"
+      "published": "2026-12-15T10:02:26+00:00"
+    },
+    {
+      "id": "9de16ee1f69277914aaf",
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T10:00:20+00:00"
+    },
+    {
+      "id": "fbddb3ea2b02727995c2",
+      "title": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
+      "summary": "Our fitness expert clocked up the indoor miles on 13 exercise bikes, from simple studio machines to gym-quality kit, to find the ones worth the floor space • The best treadmills for your home, tested Cycling can benefit your health in myriad ways, whether it’s the mood-boosting properties of inhaling fresh air , the social element of riding with friends or the simple act of improving cardiovascular fitness with every pedal stroke. The UK weather doesn’t always play ball, though, so for those who don’t want a dire forecast to result in a missed workout, indoor training replicates the exercise (if not the fresh air). Continue reading...",
+      "url": "https://www.theguardian.com/thefilter/2026/jan/09/best-exercise-bike-uk",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T10:00:12+00:00"
+    },
+    {
+      "id": "439cc46fed71a004e105",
+      "title": "Far-right leader to present his plans for Saxony-Anhalt – Europe live",
+      "summary": "AfD’s Ulrich Siegmund expected to push for further normalisation of its relationship with other parties following victory in German state Opening his speech, Siegmund chooses a different historical reference, as he says his election has shown “a level of desire for change not seen since 1990,” as he wants to achieve “a fundamental political shift.” He criticises the opposition parties for “infantile” and “childish” attempts to interrupt proceedings, with their gestures of turning their backs to him or suspicious fire alarms during his swearing in. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T09:52:14+00:00"
+    },
+    {
+      "id": "af9294b8f4bb874c85ca",
+      "title": "Statens It var ramt af netværksproblemer",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/statens-it-er-ramt-af-it-problemer",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-15T09:35:55+00:00"
+    },
+    {
+      "id": "7b7dfaf5ce40a87240a0",
+      "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
+      "summary": "New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already Full Victorian election results: votes tracker and seat counts Get our daily political email , free app or daily news podcast The Greens said they would replace Labor. Now they have – becoming the official opposition in Victorian parliament. On Tuesday, they marked the moment at a venue steeped in Labor history. The opposition leader, Ellen Sandell , addressed about 850 people gathered at Trades Hall, the spiritual home of the labour movement, vowing to be the “people’s opposition” to loud applause. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T09:21:28+00:00"
+    },
+    {
+      "id": "15f35c074b7e41eb3203",
+      "title": "Even AI agents get distracted by video games, study finds",
+      "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris , Pong or Frogger, sometimes giving up on their main task entirely and deciding the game is all that matters. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T09:00:16+00:00"
+    },
+    {
+      "id": "86ee426e920130991f2c",
+      "title": "Cyber-attacks affect Nib travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
+      "summary": "Hacks continue more than 10 days after Woolworths first revealed the data of millions of Australians had been exposed Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Nib travel – as well as NSW police, Legal Aid and Tafe – are the latest high profile organisations to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. NSW police said its cybercrime squad was alerted on Sunday to a potential data breach of a third-party service provider accessible on the police website. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T08:12:43+00:00"
+    },
+    {
+      "id": "3daa357794503b00b26f",
+      "title": "Inquiry hears Big Build was like ‘pot of honey to a flock of bees’ to bikies, as Mick Gatto returns",
+      "summary": "Victoria police Det Supt Wayne Cheesman says outlaw motorcycle gangs were like ‘fat cats’ looking for ‘any opportunity to make money’ Get our breaking news email , free app or daily news podcast There was so much money sloshing around Victoria’s Big Build that outlaw motorcycle clubs put their differences aside to maintain a slice of the pie, a royal commission has heard. Victoria police’s leading authority on outlaw motorcycle gangs, Det Supt Wayne Cheesman, gave evidence to the royal commission into alleged corruption in the state’s construction sector on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T08:08:33+00:00"
+    },
+    {
+      "id": "d177aaf9f4383fdaddf0",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T08:08:27+00:00"
+    },
+    {
+      "id": "d8387917be5b53386adf",
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T07:53:41+00:00"
     },
     {
       "id": "e4e5140575e0bec18e98",
@@ -83,6 +173,15 @@
       "published": "2026-12-15T07:42:28+00:00"
     },
     {
+      "id": "328397db9bcc8b05d5a8",
+      "title": "Burnham plans to embed AI across UK public services and economy",
+      "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a “foundational” layer for the next decade. The document will say the NHS should use AI for cancer screening, schools could use it for tutoring, and councils could use it to make planning decisions and to assess the support needed for school pupils. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T07:33:37+00:00"
+    },
+    {
       "id": "bbad1fdd7855bb90a2a3",
       "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
       "summary": "Long before social media gave fans access to celebrities’ lives, Garewal asked the biggest stars, from Rekha to Ratan Tata, questions that most wouldn’t Simi Garewal asked questions most interviewers would hesitate to put to India’s biggest names. On Rendezvous with Simi Garewal, which first aired in 1997, the intimate conversations with her celebrity guests, along with the show’s all-white set and Garewal’s signature white ensembles, led news outlets to dub her India’s Oprah Winfrey. It is hard to overstate the show’s cultural impact in the pre-Instagram era, when television offered one of the few windows into the lives of celebrities. For a generation of viewers, Rendezvous became part of how they saw and understood the stars they admired. The very nature of the celebrity interview has changed fundamentally since Rendezvous was on air. If the show’s premise was about getting to know the real person behind the headlines, today’s celebrity sit-downs seem increasingly like clickbait. Continue reading...",
@@ -90,24 +189,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-15T07:30:14+00:00"
-    },
-    {
-      "id": "86ee426e920130991f2c",
-      "title": "Cyber-attacks affect NSW police website, Tafe and Legal Aid as hacking crisis continues",
-      "summary": "Police investigating latest hacks as widespread produce gaps affect Woolworths supermarket shelves with Christmas approaching Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast NSW police, Legal Aid and Tafe are the latest government agencies to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. NSW police said its cybercrime squad was alerted on Sunday to a potential data breach of a third-party service provider accessible on the police website. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T06:50:02+00:00"
-    },
-    {
-      "id": "3daa357794503b00b26f",
-      "title": "Victoria police ‘not equipped’ to act against CFMEU, Big Build inquiry hears, as Mick Gatto returns",
-      "summary": "‘Gone are the days where police are brought in as strike-breakers,’ assistant police commissioner Mark Galliott tells royal commission Get our breaking news email , free app or daily news podcast Police have limited powers to prevent unions using concocted health and safety concerns to disrupt work sites, Victoria’s Big Build inquiry has heard. Victoria police assistant commissioner, Mark Galliott, gave evidence to the royal commission into alleged corruption in the state’s construction sector on Tuesday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T06:34:15+00:00"
     },
     {
       "id": "4b90cdfbb20732791911",
@@ -130,7 +211,7 @@
     {
       "id": "a377e2861b120d1e188d",
       "title": "Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions",
-      "summary": "Employees write letter after Guardian reported that ex-boss was being investigated over relationship with female colleague The trade body for the $1bn (£780m) global aviation industry has been urged to launch a wide-ranging investigation into alleged governance issues including bullying and poor working conditions, in an open letter from members of staff. Employees wrote to Saadia Zahidi, the director general of the International Air Transport Association (Iata) after the Guardian revealed that her predecessor, Willie Walsh , was the subject of an investigation into his conduct after the emergence of a relationship with a female colleague. bullying by senior staff amid a “culture of fear”; improper hiring and firing practices; burnout among overworked staff. Continue reading...",
+      "summary": "Employees write letter after Guardian reported that ex-boss was being investigated over relationship with female colleague The trade body for the $1tn (£780bn) global aviation industry has been urged to launch a wide-ranging investigation into alleged governance issues including bullying and poor working conditions, in an open letter from members of staff. Employees wrote to Saadia Zahidi, the director general of the International Air Transport Association (Iata) after the Guardian revealed that her predecessor, Willie Walsh , was the subject of an investigation into his conduct after the emergence of a relationship with a female colleague. bullying by senior staff amid a “culture of fear”; improper hiring and firing practices; burnout among overworked staff. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions",
       "source": "The Guardian World",
       "category": "International politik",
@@ -180,15 +261,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-15T04:26:28+00:00"
-    },
-    {
-      "id": "d177aaf9f4383fdaddf0",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T04:15:13+00:00"
     },
     {
       "id": "1e2817a59633b505e942",
@@ -345,8 +417,8 @@
     },
     {
       "id": "361218ba224152ec54cd",
-      "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
-      "summary": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.",
+      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+      "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
       "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -354,8 +426,8 @@
     },
     {
       "id": "a187fe82ff9bf8fe0d8b",
-      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-      "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He was due to meet the Chinese president, Xi Jinping, for talks later on Monday, having earlier said it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
+      "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
+      "summary": "PM hopes to finalise deal on international safeguards when UK hosts G20 next year but says getting US and China onboard will be ‘challenge’ Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He was due to meet the Chinese president, Xi Jinping, for talks later on Monday, having earlier said it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -516,7 +588,7 @@
     },
     {
       "id": "a9378f802720e9b2fe4e",
-      "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
+      "title": "UK prepares new war plan in event of Russian attack",
       "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as it emerged Kremlin hackers had targeted the UK’s electricity network last summer. Sir Rich Knighton said the “price of peace is increasing” and argued that the UK could only deter a future conflict by showing leadership in Nato and generating “war-fighting readiness” across the British military. Continue reading...",
       "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
       "source": "The Guardian World",
@@ -576,6 +648,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-14T18:42:09+00:00"
+    },
+    {
+      "id": "7f33479e3ef286b68934",
+      "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+      "summary": "Issues affected Word, Teams, Powerpoint and Outlook in Europe while India’s largest airline cancelled 287 flights Microsoft service outages in India and western Europe hit business operations and forced India’s largest airline to cancel nearly 300 flights on Monday. In India, the tech giant’s Azure cloud computing service suffered outages. In Europe, “network-level issues” affected Microsoft’s 365 services, which include Word, Teams, PowerPoint and Outlook, according to a statement from the company. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T18:26:54+00:00"
     },
     {
       "id": "f0675d5c23e29d92d2e9",
@@ -722,6 +803,15 @@
       "published": "2026-12-14T17:00:04+00:00"
     },
     {
+      "id": "c87a177456d535167e82",
+      "title": "The age of tech-dread is here – and I am ready to be more analogue than ever | Zoe Williams",
+      "summary": "Hackers are coming for our savings, our data and our fridges, while I’m suddenly dreaming of vinyl records, battery-fuelled torches and five-pound notes On a true crime podcast the other day, someone was describing the amazing breakthroughs in DNA detection. Where once a perpetrator would have had to leave a full hair neatly on their victim in order to be identified, we’re getting towards the point where you could pick up a coffee cup, put it down, someone else could pick it up, drive 200 miles and throw it in a service-station bin, and traces of you would be detectable on multiple items in that bin. Some advances are both staggering and not that helpful. The minute precision could put you in places that you absolutely weren’t – so you’d better hope you have an alibi. But proof works both ways, and ultimately, the more refined this technology is, the less convincing. Better, surely, to go back to the old – in this case, medieval – ways while we wait to see where things land. Continue reading...",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/age-of-tech-dread-shift-to-analogue",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T16:51:13+00:00"
+    },
+    {
       "id": "454810d91f0ee7de4e45",
       "title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
       "summary": "The closure was announced by the company's CEO on LinkedIn.",
@@ -798,8 +888,8 @@
       "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
       "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known offensive cyber-attack against Britain” by the Russian state. The revelation comes amid a growing drumbeat of cyber-attacks across Europe carried out by various actors, including Iran and Russia. Continue reading...",
       "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-14T15:35:35+00:00"
     },
     {
@@ -1023,8 +1113,8 @@
       "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
       "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
+      "source": "The Guardian World",
+      "category": "International politik",
       "published": "2026-12-14T13:33:39+00:00"
     },
     {
@@ -4464,96 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-10T19:15:35+00:00"
-    },
-    {
-      "id": "1b6ca158b05a965b0c5a",
-      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
-      "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T19:06:48+00:00"
-    },
-    {
-      "id": "0d64c2ee17ee5830f42f",
-      "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
-      "summary": "State-owned utility committed to investing in first phase of six nuclear power plants to operate from 2038 Europe’s biggest nuclear power renaissance of this century is to move ahead as France prepares to spend €100bn (£83bn) on the first phase of its most ambitious atomic programme of the last two decades. The French state-owned utility EDF committed on Thursday to investing in six nuclear power plants that will start operating from 2038, launching Emmanuel Macron’s plans for an ambitious decades-long nuclear revival. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T18:59:41+00:00"
-    },
-    {
-      "id": "38ff8f972a1dc87d361a",
-      "title": "President Trump is now an FBI Special Agent. What does that mean?",
-      "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
-      "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T18:59:39+00:00"
-    },
-    {
-      "id": "33560fc84faa383a9e3c",
-      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
-      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
-      "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T18:41:42+00:00"
-    },
-    {
-      "id": "a2e0a76a97928bcc25b2",
-      "title": "Here's the Path of Exile 2 release time for your region",
-      "summary": "The jam-packed free-to-play action RPG is finally leaving early access.",
-      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T18:37:05+00:00"
-    },
-    {
-      "id": "e3cbb0a81d1ae18c9b88",
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T18:01:01+00:00"
-    },
-    {
-      "id": "329c0f9852a1a2d92214",
-      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T17:42:51+00:00"
-    },
-    {
-      "id": "2ff127f33968be8b6a42",
-      "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
-      "summary": "The magazine says the Anthropic founder has played a ‘historic’ role in artificial intelligence development Time magazine has named Anthropic CEO and founder Dario Amodei its “Person of the Year”, citing his “historic” role in artificial intelligence development. “For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-­defining race, Dario Amodei is TIME’s 2026 Person of the Year,” Sam Jacobs, Time’s editor-in-chief, wrote in a letter to readers. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T17:32:13+00:00"
-    },
-    {
-      "id": "d22c44bfa5dd632a1370",
-      "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
-      "summary": "If you're not sure whether Control Resonant is the sequel you really wanted, here's your opportunity to find out.",
-      "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T17:31:50+00:00"
-    },
-    {
-      "id": "943706d8d23cc0fcdbb8",
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T17:31:39+00:00"
     }
   ]
 }
