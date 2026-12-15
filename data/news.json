@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:35:18.429320+00:00",
+  "updated_at": "2026-12-15T01:47:32.828494+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 27,
       "status": "ok"
     },
     {
@@ -56,6 +56,96 @@
   ],
   "articles": [
     {
+      "id": "e0bd0be78c937ccee8b3",
+      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered live",
+      "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answer your questions now Australian reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks DulcieLolz asks: Do all these cyber-attacks in the last weeks have a relationship with the new advancements AI has shown in “decompiling” software and videogames? And, if the next few years are just going to see an increase of rogue AI agents roaming the internet, do you think there will be a move toward more localised “intranet” type online communities (perhaps local council servers, or even invite-only intranets)? Josh Taylor: It’s all really about tasks you can get AI to undertake. I wouldn’t say they’re linked, but just as cyber attacks are being made much easier by AI, decompiling software and games is now much easier for the average person to do because of AI. Continue reading...",
+      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T01:35:16+00:00"
+    },
+    {
+      "id": "029e93a4ee8f73510cc4",
+      "title": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
+      "summary": "BookTok star and former rugby league player says he hopes to bring his debut fantasy novel to ‘every single person’, after being criticised for inaccessible pricing Get our weekend culture and lifestyle email Former rugby league footballer turned BookTok star Luke Bateman has postponed the book tour for his debut novel after a backlash over the ticket prices, including a $250 meet-and-greet tier. Bateman, who became popular as a book reviewer on TikTok after retiring from playing for the Canberra Raiders in 2020, landed a two-book deal with Simon &amp; Schuster last year, sparking a debate about the opportunities afforded to celebrities by the publishing industry. Continue reading...",
+      "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T01:15:09+00:00"
+    },
+    {
+      "id": "86ee426e920130991f2c",
+      "title": "Chicken producer Ingham’s warns cyber-attack supply chain disruptions will cost up to $20m",
+      "summary": "Some Woolworths stores still experiencing ‘gaps in supply’, with some locations low on fruit, vegetables and milk Get our breaking news email , free app or daily news podcast Ingham’s, one of Australia’s largest poultry producers, has warned that supply chain disruptions caused by the major cyber-attack on Woolworths will cost up to $20m in the lead-up to Christmas. The earnings hit, announced by Ingham’s on Tuesday, stems from lower sales volumes into the supermarket chain and heightened product wastage, compounded by elevated seasonal stock levels and the short shelf life of poultry products. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T00:58:30+00:00"
+    },
+    {
+      "id": "05d230e0a09635e5a5dd",
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T00:57:29+00:00"
+    },
+    {
+      "id": "b09b5a84b968df3a2a16",
+      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+      "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee in New South Wales has been rejected by the state’s planning commission because of unacceptable risks to human health. Residents of the village of Lue, who have fought the proposal for years, said the Independent Planning Commission had made “the right decision” in rejecting the Bowdens silver project, which sought to extract and process up to 30m tonnes of ore over 23 years. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T00:39:41+00:00"
+    },
+    {
+      "id": "a3c172be46a151013c66",
+      "title": "How India became the world's 'protest capital'",
+      "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T00:31:52+00:00"
+    },
+    {
+      "id": "9b3f5107501d4776cd66",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T00:03:13+00:00"
+    },
+    {
+      "id": "b4b6f0e8d498f4d08164",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T23:27:58+00:00"
+    },
+    {
+      "id": "361218ba224152ec54cd",
+      "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+      "summary": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.",
+      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T23:08:01+00:00"
+    },
+    {
+      "id": "a187fe82ff9bf8fe0d8b",
+      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+      "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He was due to meet the Chinese president, Xi Jinping, for talks later on Monday, having earlier said it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-14T22:54:36+00:00"
+    },
+    {
       "id": "e1940ecfbd16be876bc0",
       "title": "Morocco appoints first ambassador to Israel to deepen ties",
       "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said Israeli prime minister ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants. Continue reading...",
@@ -65,18 +155,9 @@
       "published": "2026-12-14T22:54:23+00:00"
     },
     {
-      "id": "e0bd0be78c937ccee8b3",
-      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
-      "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answer your questions today at 12pm Australian reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks It’s been a week since the devastating 8 December cyber-attack, which forced Woolworths, one of Australia’s two biggest supermarket chains, to halt online orders. It quickly became apparent that this was more than a data breach (although it was that too) as the company was forced to shut down many of the other services that ensure food gets from farmers and manufacturers to stores. Supply chains have been severely disrupted and last night Woolworths said it still could not give a timeline for the full restoration of services, and warning that some parts of Australia were facing shortages. At least 20 other Australian companies and two government departments to have fallen victim to a cyber-attack in the past fortnight, including Australia Post, the hardware chain Bunni",
-      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T22:52:44+00:00"
-    },
-    {
       "id": "8fb91060d7af638dc435",
       "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-      "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
+      "summary": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
       "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -90,6 +171,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T22:17:46+00:00"
+    },
+    {
+      "id": "ddaad4235b126fa48290",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-14T21:38:18+00:00"
     },
     {
       "id": "83953c9eafac13db26b8",
@@ -234,15 +324,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T19:37:42+00:00"
-    },
-    {
-      "id": "05d230e0a09635e5a5dd",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T19:35:45+00:00"
     },
     {
       "id": "9f0b7bcd7f9f5f9ba1ee",
@@ -405,15 +486,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T17:17:00+00:00"
-    },
-    {
-      "id": "a187fe82ff9bf8fe0d8b",
-      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-      "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He met the Chinese president, Xi Jinping, on Monday, earlier saying it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T17:14:51+00:00"
     },
     {
       "id": "375d85cd08ee87162bcf",
@@ -4482,78 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-10T13:26:22+00:00"
-    },
-    {
-      "id": "019dcdebbbacef217a58",
-      "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
-      "summary": "Scientists have discovered a surprising way to kill cancer cells by forcing them to break down more sugar while blocking their ability to use fat for energy. The experimental drug showed remarkable potential against multiple types of cancer cells and aggressive melanoma in mice while largely sparing healthy cells.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-10T13:07:21+00:00"
-    },
-    {
-      "id": "d25ad06abd0cd42b6955",
-      "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
-      "summary": "Plants are simply not expecting to be laser-blasted, researchers say, one of many reasons the latest tools can sharply cut toxic chemicals and costs for farmers Rutgers University professor Thierry Besançon once traded the lush stone fruit fields of Lorraine in his native France for wheat, sorghum and corn in the US state of North Carolina. For the scientist, who had tended specialty produce such as mirabelle plums, those crops seemed a little mundane. But beyond the new-to-him plants he was studying, he noticed another difference between France and the US: the widespread use of chemicals meant to prevent and destroy unwanted plants and insects. According to 2023 data , the United States is the second-largest consumer of agricultural pesticides in the world after Brazil, applying over 400,000 tons to fields each year. Millions of US farm acres are routinely blanket-sprayed, dousing weeds, crops, dirt and everything in between with chemicals. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T13:00:28+00:00"
-    },
-    {
-      "id": "0ebf59bf5a5770be7a3b",
-      "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
-      "summary": "I'll drink to that.",
-      "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T13:00:25+00:00"
-    },
-    {
-      "id": "ccf8c844d370046a4db1",
-      "title": "Astronomers discover the first known “disappearing planet”",
-      "summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-10T12:52:44+00:00"
-    },
-    {
-      "id": "c30ea1448ae683a43588",
-      "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
-      "summary": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest dietary shifts toward whole foods may help support healthier emotional and behavioral development.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-10T12:43:24+00:00"
-    },
-    {
-      "id": "50ef0b53d845c8ca0b03",
-      "title": "Intel VP seems to confirm upcoming Nova Lake's compute tiles will use the latest 18A-P process – not long to wait now, folks",
-      "summary": "The process is said to allow for 9% better performance for the same power.",
-      "url": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T12:40:05+00:00"
-    },
-    {
-      "id": "a653c1ba93308a649a0a",
-      "title": "The secret to better brain stimulation may be all in the timing",
-      "summary": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation. Timing stimulation to specific brain activity patterns could make treatments significantly more consistent and precise.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-10T12:34:34+00:00"
-    },
-    {
-      "id": "5c4183ef45909adb8950",
-      "title": "‘He radiated power, knowledge, and cool’: the final work of a legendary video game artist",
-      "summary": "The late Viktor Antonov was the artist behind the extraordinary video game cities of Dishonored and Half-Life 2. On the release of his final game Guns of Eschaton, an apocalyptic Western, collaborators and friends pay tribute to a groundbreaking worldbuilder You emerge blinking from dingy, carcass-filled confines into hot desert sun. A classic wild west town stretches out in front of you, an enclave of higgledy-piggledy white buildings around which a strange creature has wrapped itself: a supersized sandworm. At first glance, the beast’s shiny, charcoal-coloured body appears less organic than industrial, like sci-fi tubing. And at the end of its miles-long body sits a gigantic, glowering Dalí-esque eye, watching your every move. This scene, part of the opening moments of Guns of Eschaton, is the creation of famed video game artist Viktor Antonov. If you don’t know his name then perhaps you are familiar with his worlds: City 17 in 2004’s Half-Life 2, and Dunwall of 2012’s Dishonored. Each is lauded for its striking sense of spatial verisimilitude: their architecture is as convincing as a lived-in space, while suggesting an expanse of imagined history. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/10/he-radiated-power-knowledge-and-cool-the-final-work-of-a-legendary-video-game-artist",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T12:20:27+00:00"
     }
   ]
 }
