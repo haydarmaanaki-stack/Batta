@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:07:10.708956+00:00",
+  "updated_at": "2026-12-15T11:47:21.936526+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,166 @@
   ],
   "articles": [
     {
+      "id": "ec230b0c7865adf9ea2c",
+      "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+      "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T11:43:25+00:00"
+    },
+    {
+      "id": "3b85852b8c1b3c11938c",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T11:32:52+00:00"
+    },
+    {
+      "id": "376a2a301006b058b16e",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T11:21:45+00:00"
+    },
+    {
+      "id": "439cc46fed71a004e105",
+      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – Europe live",
+      "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Let’s bring you a bit more on the AfD’s controversial media plans, which will be discussed tomorrow… As they continue their Q&amp;A, I will keep an eye on their exchanges, but also look for other topics to bring you from across Europe. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-15T11:21:43+00:00"
+    },
+    {
+      "id": "b2c8d537cbdc2b248e0a",
+      "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
+      "summary": "Patch 12.2 is getting delayed, and further patches might take more time, too.",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T11:21:21+00:00"
+    },
+    {
+      "id": "e6e37e6d51e6b8afa525",
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T11:19:06+00:00"
+    },
+    {
+      "id": "ede5efc41baa41038fb3",
+      "title": "Task Manager might have been telling you the wrong CPU speeds since last month, according to MS",
+      "summary": "The bug doesn't affect CPU performance, apparently.",
+      "url": "https://www.pcgamer.com/hardware/task-manager-might-have-been-telling-you-the-wrong-cpu-speeds-since-last-month-according-to-ms/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T11:17:08+00:00"
+    },
+    {
+      "id": "adcbce63d3eed24a7d3a",
+      "title": "Massive search operation after mine explosion in West Bengal",
+      "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+      "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T11:15:07+00:00"
+    },
+    {
+      "id": "1541a8b65747fd2dacda",
+      "title": "Nvidia confirms how to pronounce ‘en-vid-ee-uh’ after politicians kept getting it wrong at Jensen Huang’s congress hearing",
+      "summary": "One for the oldies, perhaps?",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T11:11:52+00:00"
+    },
+    {
+      "id": "1ce3af0b708636de091a",
+      "title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
+      "summary": "\"We wanted these changes to make Palworld better to play now and give us a stronger foundation for what comes next.\"",
+      "url": "https://www.pcgamer.com/games/survival-crafting/palworld-1-1-brings-better-base-management-and-lets-you-recruit-every-tower-boss-as-a-companion-weve-focused-on-adding-things-youve-been-asking-us-for/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T11:10:41+00:00"
+    },
+    {
+      "id": "88a3143ff244468b3d57",
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T11:08:09+00:00"
+    },
+    {
+      "id": "d9e9025b04c75020d1d6",
+      "title": "OpenAI claims its new ChatGPT feature is better at using your computer than you",
+      "summary": "New autonomous Skydive feature can \"complete complex tasks in a fraction of the time it would take a human.\"",
+      "url": "https://www.pcgamer.com/software/ai/openai-claims-its-new-chatgpt-feature-is-better-at-using-your-computer-than-you/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T11:02:22+00:00"
+    },
+    {
+      "id": "e7e3cdea0208a038fdc4",
+      "title": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
+      "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
+      "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-15T11:02:07+00:00"
+    },
+    {
+      "id": "c126289503879ec7f70b",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T11:00:17+00:00"
+    },
+    {
       "id": "9908bd47c1758c7e50ba",
       "title": "Dangerous AI incident could be weeks away, warns PM",
       "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
       "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-15T10:02:26+00:00"
+      "published": "2026-12-15T10:49:58+00:00"
+    },
+    {
+      "id": "d177aaf9f4383fdaddf0",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T10:24:52+00:00"
+    },
+    {
+      "id": "1caa06d35df1205cb633",
+      "title": "Afgangsskærme på stationer landet over virker igen",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/der-er-fejl-paa-afgangsskaerme-paa-stationer-landet-over",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-15T10:13:59+00:00"
+    },
+    {
+      "id": "8afe160ed4fc2d6fd107",
+      "title": "Odense-spiller straffes for adskillige knytnæveslag mod spiller i forsvarsløs position",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/odense-spiller-straffes-adskillige-knytnaeveslag-mod-spiller-i-forsvarsloes-position",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-15T10:10:24+00:00"
     },
     {
       "id": "9de16ee1f69277914aaf",
@@ -83,13 +236,13 @@
       "published": "2026-12-15T10:00:12+00:00"
     },
     {
-      "id": "439cc46fed71a004e105",
-      "title": "Far-right leader to present his plans for Saxony-Anhalt – Europe live",
-      "summary": "AfD’s Ulrich Siegmund expected to push for further normalisation of its relationship with other parties following victory in German state Opening his speech, Siegmund chooses a different historical reference, as he says his election has shown “a level of desire for change not seen since 1990,” as he wants to achieve “a fundamental political shift.” He criticises the opposition parties for “infantile” and “childish” attempts to interrupt proceedings, with their gestures of turning their backs to him or suspicious fire alarms during his swearing in. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+      "id": "55725020b90391c0a001",
+      "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
+      "summary": "A number of people have become ‘severely ill’ in NSW and Victoria after having the unapproved treatments, the TGA and Ahpra say Get our breaking news email , free app or daily news podcast Federal health agencies have issued a national safety warning after a number of reported hospitalisations in New South Wales and Victoria among people who became “severely ill” after receiving IV “wellness” infusions. The Therapeutic Goods Administration (TGA) and the Australian Health Practitioner Regulation Agency (Ahpra) warned the solutions have been created through a process called pharmacy compounding, meaning they are custom-made, unapproved medicines. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-15T09:52:14+00:00"
+      "published": "2026-12-15T09:45:43+00:00"
     },
     {
       "id": "af9294b8f4bb874c85ca",
@@ -119,9 +272,18 @@
       "published": "2026-12-15T09:00:16+00:00"
     },
     {
+      "id": "04f749c4cfbb9f826646",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T08:47:52+00:00"
+    },
+    {
       "id": "86ee426e920130991f2c",
-      "title": "Cyber-attacks affect Nib travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
-      "summary": "Hacks continue more than 10 days after Woolworths first revealed the data of millions of Australians had been exposed Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Nib travel – as well as NSW police, Legal Aid and Tafe – are the latest high profile organisations to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. NSW police said its cybercrime squad was alerted on Sunday to a potential data breach of a third-party service provider accessible on the police website. Continue reading...",
+      "title": "Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
+      "summary": "Hacks continue more than 10 days after Woolworths first revealed the data of millions of Australians had been exposed Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast NIB travel – as well as NSW police, Legal Aid and Tafe – are the latest high profile organisations to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. NSW police said its cybercrime squad was alerted on Sunday to a potential data breach of a third-party service provider accessible on the police website. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
       "source": "The Guardian World",
       "category": "International politik",
@@ -135,15 +297,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-15T08:08:33+00:00"
-    },
-    {
-      "id": "d177aaf9f4383fdaddf0",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T08:08:27+00:00"
     },
     {
       "id": "d8387917be5b53386adf",
@@ -165,7 +318,7 @@
     },
     {
       "id": "4c6c64e5bbc716c641ce",
-      "title": "'Some of them I do not like', Trump on G20 leaders",
+      "title": "'Some of them I do not like': Trump on G20 leaders",
       "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
       "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -184,7 +337,7 @@
     {
       "id": "bbad1fdd7855bb90a2a3",
       "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
-      "summary": "Long before social media gave fans access to celebrities’ lives, Garewal asked the biggest stars, from Rekha to Ratan Tata, questions that most wouldn’t Simi Garewal asked questions most interviewers would hesitate to put to India’s biggest names. On Rendezvous with Simi Garewal, which first aired in 1997, the intimate conversations with her celebrity guests, along with the show’s all-white set and Garewal’s signature white ensembles, led news outlets to dub her India’s Oprah Winfrey. It is hard to overstate the show’s cultural impact in the pre-Instagram era, when television offered one of the few windows into the lives of celebrities. For a generation of viewers, Rendezvous became part of how they saw and understood the stars they admired. The very nature of the celebrity interview has changed fundamentally since Rendezvous was on air. If the show’s premise was about getting to know the real person behind the headlines, today’s celebrity sit-downs seem increasingly like clickbait. Continue reading...",
+      "summary": "Long before social media gave fans access to celebrities’ lives, Garewal asked the biggest stars, from Rekha to Ratan Tata, questions that most wouldn’t • Don’t get This is India delivered to your inbox? Sign up here Simi Garewal asked questions most interviewers would hesitate to put to India’s biggest names. On Rendezvous with Simi Garewal, which first aired in 1997, the intimate conversations with her celebrity guests, along with the show’s all-white set and Garewal’s signature white ensembles, led news outlets to dub her India’s Oprah Winfrey. It is hard to overstate the show’s cultural impact in the pre-Instagram era, when television offered one of the few windows into the lives of celebrities. For a generation of viewers, Rendezvous became part of how they saw and understood the stars they admired. The very nature of the celebrity interview has changed fundamentally since Rendezvous was on air. If the show’s premise was about getting to know the real person behind the headlines, today’s celebrity sit-downs seem increasingly like clickbait. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india",
       "source": "The Guardian World",
       "category": "International politik",
@@ -634,7 +787,7 @@
     {
       "id": "e4f0ce110a4b15c2a922",
       "title": "New environment minister appointed to tackle climate change challenge",
-      "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+      "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
       "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "Videnskab",
@@ -4401,159 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-10T21:26:45+00:00"
-    },
-    {
-      "id": "22cfd03bdadd06f1f475",
-      "title": "Get the world's first 'quadruple-A' game for free in the Epic Games Store's 2026 Holiday Sale",
-      "summary": "Epic's annual blowout is live now.",
-      "url": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T21:26:28+00:00"
-    },
-    {
-      "id": "0f3cefb3748ab584b624",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T21:05:53+00:00"
-    },
-    {
-      "id": "298dab46f33e680a31dd",
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T21:02:53+00:00"
-    },
-    {
-      "id": "7a07e373bcadd721a3a8",
-      "title": "Berlingskes ejer køber sig ind i grønlandsk medie",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/berlingskes-ejer-koeber-sig-ind-i-groenlandsk-medie",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-10T20:43:19+00:00"
-    },
-    {
-      "id": "ece669f8ab159ea1b648",
-      "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
-      "summary": "For the first time, Nvidia CEO confirms he held security clearances in the past, and lawmakers want to understand whether he had access to national security secrets Jensen Huang expressed regret as he appeared before a classified hearing in Washington DC on Thursday after becoming embroiled in what US intelligence believes to be an international espionage scandal. “I did not protect [my devices] the way the leader of a company like Nvidia must,” the Nvidia CEO said in his prepared statement before the committee, according to a copy of the testimony obtained by the Guardian. “I should have been more careful.” Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T20:24:42+00:00"
-    },
-    {
-      "id": "6d282eb5599538facfad",
-      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-      "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu has been ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Israeli politics for three decades, but has spent more than 10 of those years out of government. He has been ousted from the prime minister’s office twice before, in 1999 and 2021 – and after the first of those defeats left politics altogether – but he made comebacks both times. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T20:24:24+00:00"
-    },
-    {
-      "id": "779377ed68bb2507ac8a",
-      "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
-      "summary": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T20:21:05+00:00"
-    },
-    {
-      "id": "80b47c859ce7f159305a",
-      "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-      "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda confirmed to the Guardian that they acquired the garment on Wednesday, after Page Six reported that they did so for two reasons: to include it in their permanent collection and also as part of a collaboration with the Musée des Arts Décoratifs in Paris on its upcoming “Diana: The Power of Fashion” exhibition. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T20:13:00+00:00"
-    },
-    {
-      "id": "e173c0ae26611c45be1e",
-      "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-      "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of industrialised democracies without its own foreign spy service. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T20:12:34+00:00"
-    },
-    {
-      "id": "78b729ddf6fb09575fbd",
-      "title": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
-      "summary": "Bonfire Studios announced its closure earlier this week, but now the team is taking one final run at it.",
-      "url": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-10T19:55:01+00:00"
-    },
-    {
-      "id": "e9c384e81abd85a346b2",
-      "title": "US ends temporary protected status for eligible Lebanese people",
-      "summary": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States. On Thursday, Markwayne Mullin, the homeland security secretary, announced the decision, saying: “After reviewing conditions in the country and consulting with appropriate US government agencies, I have determined that Lebanon no longer continues to meet the law’s requirements to be designated for Temporary Protected Status.” Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T19:50:03+00:00"
-    },
-    {
-      "id": "2f2294c7a403b140e3aa",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T19:48:22+00:00"
-    },
-    {
-      "id": "342555e1378af88f8ce6",
-      "title": "Von der Leyen planlægger at stoppe i 2029 - vil bruge mere tid med børnene",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/von-der-leyen-planlaegger-stoppe-i-2029-vil-bruge-mere-tid-med-boernene",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-10T19:31:51+00:00"
-    },
-    {
-      "id": "47012cb6681a5784e77a",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T19:28:58+00:00"
-    },
-    {
-      "id": "89a42b61df3f458f224f",
-      "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-      "summary": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests. Scientists have found that people who reported drinking more beer or sharing their bed with others at such events were more attractive to mosquitoes. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-10T19:24:11+00:00"
-    },
-    {
-      "id": "1178ce5bc27c266911d0",
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-10T19:23:11+00:00"
-    },
-    {
-      "id": "beb27a62ed32c1c428af",
-      "title": "Best 10 gift ideas for people who are impossible to shop for – inspired by our own carts",
-      "summary": "Household upgrades, frozen treats, a red light therapy mask and other gifts we’re giving the trickiest people in our lives Q&amp;A: Stuck on what to gift this holiday season? Your questions answered The nine best personalized gifts The best gifts for minimalists We all have that frustrating (but beloved) person in our lives who is impossible to shop for. Maybe they insist they don’t need anything or have a very particular taste . As shopping editors who have spent the better part of this year thinking about gifts – we have the gift guides to prove it – we’re sharing what we’re buying for the trickiest people on our own lists. A few strategies we recommend: upgrade a practical household item they wouldn’t splurge on themselves, go for a treat they can eat rather than store, make it personalized, and give something that supports a good cause. And when all else fails, there’s always the regiftable gift. Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and gifts under $50 . Continue reading...",
-      "url": "https://www.theguardian.com/thefilter-us/2026/dec/10/hard-to-buy-for-christmas-gift-ideas",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-10T19:15:35+00:00"
     }
   ]
 }
