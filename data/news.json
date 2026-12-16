@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:51:28.062459+00:00",
+  "updated_at": "2026-12-16T19:45:23.185958+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 27,
       "status": "ok"
     },
     {
@@ -56,6 +56,78 @@
   ],
   "articles": [
     {
+      "id": "946c17d80ac459f3e977",
+      "title": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/dansk-skuespiller-nomineret-til-fornem-filmpris-i-sverige",
+      "source": "DR",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-16T19:35:02+00:00"
+    },
+    {
+      "id": "681d7a594c0e172635e5",
+      "title": "Familie til afdød fransk Holocaust-overlever deltager i hyldestceremoni",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/familie-til-afdoed-fransk-holocaust-overlever-deltager-i-hyldestceremoni",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T19:26:47+00:00"
+    },
+    {
+      "id": "7c15e3ed50154570db03",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T19:26:16+00:00"
+    },
+    {
+      "id": "26c198d2b25344c027b9",
+      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T19:24:43+00:00"
+    },
+    {
+      "id": "ae612bb68b89a31b942f",
+      "title": "Israel approves new settlement expansion in occupied West Bank",
+      "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel approved construction of thousands of new homes in the occupied West Bank on Wednesday and gave official status to three “outposts”, the wildcat settlements linked to most extremist violence against Palestinians. The defence minister, Avidgor Lieberman, a settler himself, welcomed the first settlement expansion under Israel’s new government and promised more construction in occupied Palestine. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T19:23:40+00:00"
+    },
+    {
+      "id": "b9a9e3ffd653c0a11408",
+      "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
+      "summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists because of their unmistakable appearance. Now the aesthetically challenged worms are helping to redraw the tree of life, revealing new secrets within 500m years of evolution. The first complete chromosome-level sequencing of genomes of two priapulid species – originally named by the Swedish biologist Carl Linnaeus after the Greek god of fertility – has revealed remarkable continuity in the worms’ evolution. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T19:11:48+00:00"
+    },
+    {
+      "id": "8c65bfef756ae0a99fcb",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T19:05:16+00:00"
+    },
+    {
+      "id": "57d64e86778ee4937794",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T18:47:34+00:00"
+    },
+    {
       "id": "b3b97ac3473883abf7fc",
       "title": "Meta planned to scan and destroy books to train AI systems, documents show",
       "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company by authors and publishers. Under the project, codenamed Project Vellum, the company allegedly set out to buy and digitise as many as 20m books. The physical copies were set to be destroyed in a process known as “destructive scanning”, in which a book’s spine is cut off so its pages can be fed through a scanner. Continue reading...",
@@ -92,31 +164,13 @@
       "published": "2026-12-16T18:27:12+00:00"
     },
     {
-      "id": "8c65bfef756ae0a99fcb",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T18:25:15+00:00"
-    },
-    {
       "id": "fc3425478b7282a8a7ef",
       "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady - he denies any wrongdoing.",
+      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
       "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-16T18:10:29+00:00"
-    },
-    {
-      "id": "26c198d2b25344c027b9",
-      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T18:08:21+00:00"
     },
     {
       "id": "27df7d1a8424c1a876b6",
@@ -180,6 +234,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-16T17:25:18+00:00"
+    },
+    {
+      "id": "0e8e1d17bc913de2c5c6",
+      "title": "They were laid off in the AI boom. But they’re still betting on tech",
+      "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning, 31 March, confirmed her fears – she and thousands of her co-workers were out of a job. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T17:00:49+00:00"
     },
     {
       "id": "b3b62c33a921bc797a69",
@@ -778,7 +841,7 @@
     {
       "id": "9fc5b4e2c7921fbabe09",
       "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
-      "summary": "Revelations expected to raise further questions over suitability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Business live – latest updates Nvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previously acknowledged in public. Huang told a closed-door session of the US House intelligence committee last Thursday that he had a sexual relationship with a woman from Taiwan and at least one other foreign national, according to reports from Reuters and the New York Times. Continue reading...",
+      "summary": "Revelations expected to raise further questions over suitability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Nvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previously acknowledged in public. Huang told a closed-door session of the US House intelligence committee last Thursday that he had a sexual relationship with a woman from Taiwan and at least one other foreign national, according to reports from Reuters and the New York Times. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4491,69 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-12T14:00:36+00:00"
-    },
-    {
-      "id": "cdd37e6f9873bb221b5e",
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T13:56:31+00:00"
-    },
-    {
-      "id": "a1f8efc6f842c6200680",
-      "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
-      "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a 36% lower risk of infection-related hospitalization and a 60% lower risk of dying from infections compared with those receiving a conventional diabetes treatment.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-12T13:52:12+00:00"
-    },
-    {
-      "id": "68fc3d42ada14a42bd89",
-      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
-      "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-12T13:45:03+00:00"
-    },
-    {
-      "id": "7da4ff945fbfae733687",
-      "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
-      "summary": "\"Having that information from Ken has really allowed us to be able to move forward.\"",
-      "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T13:43:24+00:00"
-    },
-    {
-      "id": "5abbf2359cbf25612d25",
-      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
-      "summary": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers. Their diverse feeding strategies may explain how the world's largest fish thrives in oceans where food is often scarce.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-12T13:36:16+00:00"
-    },
-    {
-      "id": "22218b675b040121498a",
-      "title": "Efter ni års eksil: Tidligere catalansk separatistleder er vendt hjem",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/efter-ni-aars-eksil-tidligere-catalansk-separatistleder-er-vendt-hjem",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-12T13:31:41+00:00"
-    },
-    {
-      "id": "b1c27cb9d12b2d1d819c",
-      "title": "Scientists discover a hidden immune switch that could shut down gut inflammation",
-      "summary": "Researchers have discovered an unexpected immune mechanism that can suppress chronic gut inflammation by blocking, rather than activating, a key cellular signal. The breakthrough could unlock new treatment strategies for inflammatory bowel disease, food allergies, and other chronic inflammatory conditions.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-12T13:28:38+00:00"
     }
   ]
 }
