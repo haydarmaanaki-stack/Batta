@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:56:22.698514+00:00",
+  "updated_at": "2026-12-16T11:52:55.763618+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,94 @@
   ],
   "articles": [
     {
+      "id": "12e806f56b3b0e949589",
+      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+      "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
+      "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T11:44:47+00:00"
+    },
+    {
+      "id": "c7ae4f07f645fafb93e3",
+      "title": "Kommuner under konstant cyberangreb: Nu skal fælles it-indsats styrke sikkerheden",
+      "summary": "Kommunerne er hver dag mål for cyberangreb. Nu går kommuner sammen om at styrke sikkerheden og beskytte de digitale systemer, som borgerne er afhængige af.",
+      "url": "https://www.dr.dk/nyheder/seneste/kommuner-under-konstant-cyberangreb-nu-skal-faelles-it-indsats-styrke-sikkerheden",
+      "source": "DR",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T11:44:14+00:00"
+    },
+    {
+      "id": "a33d009d7887592a52f0",
+      "title": "Københavnske fugle skal bekæmpe 'larven fra helvede'",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/koebenhavnske-fugle-skal-bekaempe-larven-fra-helvede",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T11:39:16+00:00"
+    },
+    {
+      "id": "c347f7773b2914b1ee8c",
+      "title": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels",
+      "summary": "What they want is Xbox 360-era third-person shooters with a cool twist.",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T11:38:46+00:00"
+    },
+    {
       "id": "ec3390fa92e16b6e6cba",
-      "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
-      "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit We are getting first pictures from the prisoners swap in Belarus, which should be well under way by now… But the ⁠Kremlin said that there ⁠are no ⁠plans for Kushner and Witkoff to come to ⁠Moscow after ​a ‌large-scale ‌US-brokered exchange of Russian ‌and Ukrainian prisoners of war – despite their several previous trips to see Russia’s Vladimir Putin. Continue reading...",
+      "title": "Zelenskyy arrives in Paris for Ukraine talks with Macron – Europe live",
+      "summary": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a ‘great breakthrough’ Earlier today, another wave of strikes hit the Ukrainian city of Zaporizhzhia , with at least one person killed and 18 people injured. The Guardian’s Peter Beaumont visited the city recently and brought us this report: At the entrance to one of the main bridges over the Dnipro River in Ukraine’s southern city of Zaporizhzhia, a traffic jam is building up. Flashing on drivers’ phones is a critical alert warning of four incoming Russian KAB glide bombs which have triggered the closure of the bridge. Most drivers sit scrolling behind the wheel, others turn out of the queue and drive back the way they came. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-16T10:14:40+00:00"
+      "published": "2026-12-16T11:32:58+00:00"
+    },
+    {
+      "id": "0c2dd9d2d3787ebf45f5",
+      "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
+      "summary": "Jorge Fernández Díaz’s 12-year sentence for role in illegal police operation will embarrass party that has repeatedly accused outgoing PM of corruption A damning, high-level corruption case has resurfaced to embarrass Spain’s conservative People’s party (PP) as it prepares to return to government after winning last month’s snap general election . The PP – which has repeatedly accused the socialist-led administration of the outgoing prime minister, Pedro Sánchez, of being mired in corruption – was forced on to the back foot on Tuesday after one of its former interior ministers was jailed for 12 years for his role in an illegal police operation. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T11:18:18+00:00"
+    },
+    {
+      "id": "f967697d04752a5a0e5c",
+      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+      "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases. Previously, users of BSL had to fingerspell these terms, letter by letter. A group of deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, has now developed the signs. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T11:08:31+00:00"
+    },
+    {
+      "id": "4f2db08f3fdf02603902",
+      "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
+      "summary": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, but has been granted an interim injunction in the New South Wales supreme court to try to protect “potentially impacted data”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T11:02:10+00:00"
+    },
+    {
+      "id": "879e498867b7e4cb4458",
+      "title": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "summary": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found. The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project (EIP). Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T11:01:36+00:00"
+    },
+    {
+      "id": "7d355cb6eae89f9f1988",
+      "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+      "summary": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit challenging US military aid to Israel, arguing that the state department cannot evade a law barring assistance to foreign military units implicated in gross human rights violations. In a brief filed on 25 November, senators Chris Van Hollen, Jeff Merkley and Peter Welch asked the court to reject the government’s latest bid to dismiss the case and to allow limited discovery, including judicial review of a classified state department inspector general report. They are not asking the judge to halt military assistance or take control of foreign policy. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T11:00:37+00:00"
     },
     {
       "id": "751a9a2c623a52f97e00",
@@ -90,15 +171,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-16T09:46:30+00:00"
-    },
-    {
-      "id": "4f2db08f3fdf02603902",
-      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-      "summary": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, while the Nationals are calling for its chief executive to be hauled in front of an inquiry to explain why regional producers are paying the price for the supermarket chain’s “stuff-ups”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T09:00:23+00:00"
     },
     {
       "id": "5285be445386dea15a24",
@@ -193,7 +265,7 @@
     {
       "id": "0167d9b4476a6d8cc848",
       "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
-      "summary": "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests It was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence. HSTikkyTokky, a divisive social media star with more than half a million followers, whose real name is Harrison Sullivan, had invited two fellow influencers to face off in a boxing ring in Kilkenny, Ireland. Continue reading...",
+      "summary": "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests It was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence. HSTikkyTokky, a divisive social media star with more than half a million followers, whose real name is Harrison Sullivan, had invited fellow influencers to face off in a boxing ring in Kilkenny, Ireland. Continue reading...",
       "url": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4482,78 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-11T16:00:47+00:00"
-    },
-    {
-      "id": "938963429fd166046511",
-      "title": "How to start Sea of Sorrow in Silksong",
-      "summary": "Begin your voyage on Pharloom's seas.",
-      "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-how-to-start-access/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T15:49:12+00:00"
-    },
-    {
-      "id": "df5ddf18476beefb06e8",
-      "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-      "summary": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by Moscow Russia has killed 20 people in a strike on a public bus in south-eastern Ukraine described by Volodymyr Zelenskyy as insane and savage, as four people including one of Ukraine’s most senior and decorated military officers were killed by a booby-trap car bomb in Kyiv. “Sadly, many people have been killed,” the Ukrainian president said after the bus attack in Zaporizhzhia. “An absolutely insane, savage Russian strike … The strike was deliberate, and the Russians could not have been unaware of what they were targeting.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T15:48:47+00:00"
-    },
-    {
-      "id": "35284842b33da97c95fa",
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T15:11:21+00:00"
-    },
-    {
-      "id": "445d77e783a266308017",
-      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-      "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T14:55:06+00:00"
-    },
-    {
-      "id": "6dea612ff8b50008ee49",
-      "title": "Politikreds sætter jagten ind på pirattaxaer",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/politikreds-saetter-jagten-ind-paa-pirattaxaer",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-11T14:20:36+00:00"
-    },
-    {
-      "id": "0e7cbb61226e162127e8",
-      "title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
-      "summary": "Consumer demand might be dropping but there's no sign of module price drops or an end in AI demand.",
-      "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T14:19:27+00:00"
-    },
-    {
-      "id": "aa31dfec6de5e6afc5bc",
-      "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-11T14:01:54+00:00"
-    },
-    {
-      "id": "f2a16235a42ce5f834cb",
-      "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
-      "summary": "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services Your personal information has been stolen in a cyber-attack. Can you sue? Last week, hundreds of finance companies organised an urgent meeting with Australia’s top cyber agency to discuss growing concerns about vulnerabilities in encryption systems . A coalition of US tech companies, including Anthropic, Microsoft and OpenAI, had urged organisations to implement advanced encryption across their systems as soon as possible, following a stark warning from the US National Security Agency that recent discoveries posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T14:00:10+00:00"
     }
   ]
 }
