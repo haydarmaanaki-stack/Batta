@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:26:32.504508+00:00",
+  "updated_at": "2026-12-16T01:20:55.520617+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 25,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "6cd7ccce9ed8aa46dcf1",
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T00:25:42+00:00"
+    },
+    {
+      "id": "7db2c7af46595c628fab",
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T00:23:55+00:00"
+    },
+    {
+      "id": "a7d8fd053488d586da81",
+      "title": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
+      "source": "DR",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T23:57:48+00:00"
+    },
+    {
+      "id": "10e5102cbbcce1bf1478",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-15T23:33:33+00:00"
+    },
+    {
+      "id": "530d98f00fee3013704e",
+      "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
+      "summary": "Look, having Spirit City: Lofi Sessions on in the background all day makes me more productive, I swear.",
+      "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-15T23:32:02+00:00"
+    },
     {
       "id": "024b36ea3595e9ec4e6f",
       "title": "Watch: Trying out South Korea's free official AI chatbot",
@@ -450,6 +495,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-15T14:55:42+00:00"
+    },
+    {
+      "id": "55069ff24b617857ece9",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-15T14:46:47+00:00"
     },
     {
       "id": "dd3e5e6cadb5e3a6980a",
@@ -4500,60 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-11T10:32:12+00:00"
-    },
-    {
-      "id": "d3851b98103ed3094b41",
-      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
-      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T09:45:23+00:00"
-    },
-    {
-      "id": "6d689eeee3e1e96e7a47",
-      "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-      "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as the Coriolis effect – a consequence of the Earth’s rotation that causes storms to spin – weakens towards the equator, making it much harder for a cyclone to develop and maintain strong rotation at very low latitudes. Cyclones also naturally drift towards the poles. Bertrand’s ability to intensify so close to the equator, despite both of these factors, makes it one of the more remarkable storms of the year. Meanwhile, the winter season in parts of China, Taiwan and Japan took a sabbatical this week, with temperatures soaring to values resembling those typically observed in mid-spring. Conditions in Tokyo reached 21.9C (71.4F) on Tuesday, the third consecutive day in which the Japanese capital exceeded 20C. According to the Japan Meteorological Agency, the last time such a streak occurred du",
-      "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T09:37:53+00:00"
-    },
-    {
-      "id": "90941209c55864ba1845",
-      "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
-      "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
-      "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-11T09:28:48+00:00"
-    },
-    {
-      "id": "3586d3c3d606dd43c23c",
-      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
-      "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
-      "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T08:58:59+00:00"
-    },
-    {
-      "id": "9efffce75fb4cf6c2b01",
-      "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
-      "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats BAE Systems has been awarded a £3.9bn contract to assist the Royal Air Force with fighter jet maintenance and support, weeks after Britain’s biggest defence contractor announced plans to cut more than 1,000 jobs . The defence secretary, Wes Streeting, said the deal with the UK Ministry of Defence would help make “war less likely” as Europe faces increased threats from Russia and Iran. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T08:53:06+00:00"
-    },
-    {
-      "id": "bc0b1e489d42190d7562",
-      "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
-      "summary": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search operation that has gripped the nation. It has been almost a week since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna zoological park, in Tamil Nadu state in southern India. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T08:36:51+00:00"
     }
   ]
 }
