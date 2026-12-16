@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:51:06.374166+00:00",
+  "updated_at": "2026-12-16T05:48:43.940054+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "49779bbb09e2252902f9",
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years. Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T05:00:30+00:00"
+    },
+    {
+      "id": "a10bfbd28f07ef6b5556",
+      "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+      "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T04:54:22+00:00"
+    },
     {
       "id": "751a9a2c623a52f97e00",
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-11T12:00:06+00:00"
-    },
-    {
-      "id": "5fb9257629958cbf85d6",
-      "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
-      "summary": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microchips.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-11T11:50:52+00:00"
-    },
-    {
-      "id": "b0137051745e47962f37",
-      "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-      "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T11:48:18+00:00"
     }
   ]
 }
