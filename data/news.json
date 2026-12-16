@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:50:08.633955+00:00",
+  "updated_at": "2026-12-16T04:51:06.374166+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -62,7 +62,43 @@
       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-16T02:34:59+00:00"
+      "published": "2026-12-16T04:49:00+00:00"
+    },
+    {
+      "id": "1ee85655a971a706d5f7",
+      "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+      "summary": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral associations. Red and processed meats presented a more complicated picture.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T04:25:00+00:00"
+    },
+    {
+      "id": "787847cf139f86b9baed",
+      "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+      "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the Temper Trap have criticised prime minister Anthony Albanese after a cover of their song Sweet Disposition was used on footage of his meeting with OpenAI CEO Sam Altman, saying it was being used “to promote an AI agenda that potentially undermines the rights of the very people who create it”. In a statement shared on their Instagram on Wednesday, the band said they were “deeply disappointed and frustrated” that a cover of Sweet Disposition by US instrumental guitarist Feeling Blew, which was not credited on Albanese’s social media post, had been used to soundtrack footage of his meeting with Altmanduring the G20 meeting in Miami earlier this week. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
+      "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T03:54:28+00:00"
+    },
+    {
+      "id": "b644b2976d6b51f63e0a",
+      "title": "Scientists discover the brain’s secret weapon against cancer",
+      "summary": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium signals inside glioma cells, inhibitory neurons effectively dampen the molecular machinery that drives tumor growth.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T03:15:28+00:00"
+    },
+    {
+      "id": "cf9831afa9b378958909",
+      "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+      "summary": "Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics. The breakthrough could unlock a new generation of electronic devices capable of operating in environments far too hot for conventional silicon chips.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T01:53:22+00:00"
     },
     {
       "id": "1b8b5752478dc230b4f7",
@@ -108,6 +144,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-16T00:23:55+00:00"
+    },
+    {
+      "id": "3364086f3d8903aac148",
+      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+      "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T00:19:24+00:00"
     },
     {
       "id": "a7d8fd053488d586da81",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-11T11:48:18+00:00"
-    },
-    {
-      "id": "1404fd2528955dc1cd99",
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T11:40:39+00:00"
-    },
-    {
-      "id": "63e69167c219302a63f8",
-      "title": "27-årig varetægtsfængslet i sag om trusler mod politi",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/27-aarig-anholdt-i-sag-om-trusler-mod-politi",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-11T11:39:25+00:00"
-    },
-    {
-      "id": "add86fb9321e6b15aa7b",
-      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
-      "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-11T11:19:31+00:00"
-    },
-    {
-      "id": "53b1e2d87ee21bc4123f",
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T11:15:53+00:00"
-    },
-    {
-      "id": "7e29f61a24e07ddf0fa8",
-      "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
-      "summary": "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026 There was only likely to be one big winner at this year’s Game Awards, and as expected, Grand Theft Auto VI dominated the proceedings, winning in eight categories, including game of the year. The ceremony, taking place at the Peacock theatre in downtown Los Angeles and live streamed to around 1.7 million viewers across multiple digital platforms, began with a live GTA VI musical performance featuring the Weeknd strutting around Vice City, blending into a real-life performance with eerie verisimilitude as Michael McDonald played piano on stage. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T11:14:40+00:00"
     }
   ]
 }
