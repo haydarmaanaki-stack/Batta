@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:43:21.406635+00:00",
+  "updated_at": "2026-12-16T18:51:28.062459+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 27,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -56,6 +56,105 @@
   ],
   "articles": [
     {
+      "id": "b3b97ac3473883abf7fc",
+      "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+      "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company by authors and publishers. Under the project, codenamed Project Vellum, the company allegedly set out to buy and digitise as many as 20m books. The physical copies were set to be destroyed in a process known as “destructive scanning”, in which a book’s spine is cut off so its pages can be fed through a scanner. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T18:39:55+00:00"
+    },
+    {
+      "id": "4e5070ccad16cf7d22c2",
+      "title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
+      "summary": "Tainted Grail: A King Foretold comes out next year.",
+      "url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T18:31:07+00:00"
+    },
+    {
+      "id": "c235cee4153216de5caa",
+      "title": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY",
+      "summary": "In which we learn the origin of the 'nubbins,' and a little bit about House House's plans for the future.",
+      "url": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T18:28:38+00:00"
+    },
+    {
+      "id": "a6c00f2c63544ae4de00",
+      "title": "Knivstikkeri i Nysted på Lolland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/knivstikkeri-i-nysted-paa-lolland",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T18:27:12+00:00"
+    },
+    {
+      "id": "8c65bfef756ae0a99fcb",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T18:25:15+00:00"
+    },
+    {
+      "id": "fc3425478b7282a8a7ef",
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady - he denies any wrongdoing.",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T18:10:29+00:00"
+    },
+    {
+      "id": "26c198d2b25344c027b9",
+      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T18:08:21+00:00"
+    },
+    {
+      "id": "27df7d1a8424c1a876b6",
+      "title": "Marathon's fantastic Symbiosis update sets the stage for a true Bungie comeback",
+      "summary": "Bungie's new FPS had a turbulent first year, but it has only gotten better in Symbiosis.",
+      "url": "https://www.pcgamer.com/games/fps/marathons-fantastic-symbiosis-update-sets-the-stage-for-a-true-bungie-comeback/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T18:01:00+00:00"
+    },
+    {
+      "id": "6cb439645477d8e78a43",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T17:49:10+00:00"
+    },
+    {
+      "id": "222ff2e2ee43dcbf17e3",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T17:46:06+00:00"
+    },
+    {
+      "id": "486b8d9a3ab6237552ca",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T17:45:34+00:00"
+    },
+    {
       "id": "be81d55635d449653e82",
       "title": "The Witcher 4's game director was sad that Iorveth didn't appear in The Witcher 3, and brought him back for the sequel because 'he fits the moment'",
       "summary": "\"It's literally the role written for him.\"",
@@ -72,6 +171,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-16T17:26:19+00:00"
+    },
+    {
+      "id": "210dfcead952acef6520",
+      "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
+      "summary": "Teacher was not justified in resorting to ‘humiliating violations’ because of high noise levels, court rules A Swedish court has ordered a teacher to pay 91,000 kronor (£6,700) in fines and damages for taping shut the mouths of some of her six-year-old pupils. The 54-year-old teacher taped the mouths of five children because of the high noise level in the classroom and stuck notes on the foreheads of two other children, the Gothenburg court of appeal said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T17:25:18+00:00"
     },
     {
       "id": "b3b62c33a921bc797a69",
@@ -99,15 +207,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-16T16:54:50+00:00"
-    },
-    {
-      "id": "26c198d2b25344c027b9",
-      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T16:46:13+00:00"
     },
     {
       "id": "2462c72da4b7bc2e5da5",
@@ -317,15 +416,6 @@
       "published": "2026-12-16T15:00:03+00:00"
     },
     {
-      "id": "8c65bfef756ae0a99fcb",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T14:46:00+00:00"
-    },
-    {
       "id": "b15b969e2a1cf9e5d1fc",
       "title": "Everyone's pivoting to military space—except this deep space startup",
       "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
@@ -369,15 +459,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-16T14:21:56+00:00"
-    },
-    {
-      "id": "222ff2e2ee43dcbf17e3",
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T14:08:06+00:00"
     },
     {
       "id": "984ba19ec44a93aa13d2",
@@ -4473,87 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-12T13:28:38+00:00"
-    },
-    {
-      "id": "bf258c8e85de724140e5",
-      "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
-      "summary": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The breakthrough could lead to advanced thermal insulation for everything from spacesuits to energy-efficient homes.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-12T13:22:11+00:00"
-    },
-    {
-      "id": "49fcb1c0adb88d4087f1",
-      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-      "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-12T13:10:49+00:00"
-    },
-    {
-      "id": "a1e11eb756fd7756df4b",
-      "title": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
-      "summary": "The AfD in Saxony-Anhalt says it ‘rejects globalist climate ideology’, but it may not be able to go as far as it wishes For over a century, the stacks at the Leuna works have belched putrid fumes as engineers forged synthetic fuels from lignite and refined crude oil into chemicals. Now, the coal depot stores wood sourced sustainably from local forests, and a world-first biorefinery makes plastic building blocks from trees instead of fossils. Opened in October, the €1.3bn (£1.1bn) investment by a Finnish papermaker in Saxony-Anhalt, an eastern German state led since Tuesday by climate deniers, is part of the region’s budding energy transition that may soon stall. Having ridden a wave of anti-migrant anger to power, Alternative für Deutschland (AfD), the first far-right party to govern a German state since 1945 , has promised to ban new wind turbines, stop green subsidies, welcome Russian gas and return to coal. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T13:00:34+00:00"
-    },
-    {
-      "id": "36929e30082ff2ad6b60",
-      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-      "summary": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-12T12:54:50+00:00"
-    },
-    {
-      "id": "324c403773b102aaabea",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T12:44:39+00:00"
-    },
-    {
-      "id": "ac7c8cc46f86a01fc217",
-      "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
-      "summary": "Scientists have discovered that a compound derived from vitamin B2 can work with bacteria inside lung tumors to awaken a powerful but overlooked branch of the immune system. The discovery could pave the way for a new generation of cancer immunotherapies that are more accessible and less dependent on personalized treatments.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-12T12:28:04+00:00"
-    },
-    {
-      "id": "6f05d72294f2572f253e",
-      "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
-      "summary": "\"Exodus is our first attempt and first step towards hopefully doing that.\"",
-      "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T12:22:48+00:00"
-    },
-    {
-      "id": "b5b044b81491a26eb571",
-      "title": "For sale: Custom space program, ready to launch",
-      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-12T12:11:14+00:00"
-    },
-    {
-      "id": "18cde75d4da55a500c8f",
-      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
-      "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday’s closed door session provided some fresh details about the saga while still leaving huge gaps in the overall understanding of the case. Lawmakers have promised more scrutiny of Nvidia and Huang’s affair in the coming weeks, including bringing in Howard Lutnick, US commerce secretary, to testify on 17 December in front of the Senate banking committee. The scandal continues to loom over Nvidia’s future while potentially carrying policy implications for how the US federal government regulates AI chips, an issue with immense geopolitical implications for the AI race with China. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-12T12:00:35+00:00"
     }
   ]
 }
