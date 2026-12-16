@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:45:58.145051+00:00",
+  "updated_at": "2026-12-16T22:42:02.043990+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 27,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,13 +56,58 @@
   ],
   "articles": [
     {
+      "id": "6e68675eb90e6328dd5a",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T22:33:13+00:00"
+    },
+    {
+      "id": "f60684537abbcc68d182",
+      "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
+      "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T22:29:15+00:00"
+    },
+    {
+      "id": "6d721de0fa0856ae97f6",
+      "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
+      "summary": "CJ Cowan worked on several early Halo games, and also held a key narrative role on Destiny and The Taken King.",
+      "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T22:24:36+00:00"
+    },
+    {
+      "id": "7a1478ceb6c5e5bf628a",
+      "title": "Latvian security guard jailed for spying for Russia",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T22:15:30+00:00"
+    },
+    {
+      "id": "ab93c35283bbcf7755a7",
+      "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/spanier-bliver-ny-formand-den-europaeiske-centralbank",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T22:07:56+00:00"
+    },
+    {
       "id": "20f02d502c48233ece60",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
       "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-16T21:25:11+00:00"
+      "published": "2026-12-16T21:50:42+00:00"
     },
     {
       "id": "9bac676cb60209297057",
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-12T17:00:55+00:00"
-    },
-    {
-      "id": "134abf89b2731b31bf66",
-      "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
-      "summary": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be anything but relaxing. Andy Burnham joked this week he was practising his golf swing in preparation for the G20 summit, which begins next week. For that – and for much during the trip – he can take tips from the national security adviser, Jonathan Powell, who is a keen golfer. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-12T17:00:40+00:00"
-    },
-    {
-      "id": "c6e5cb23ba6f94c8a633",
-      "title": "How much customisation is too much customisation in MMOs?",
-      "summary": "What's the benchmark?",
-      "url": "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T17:00:00+00:00"
-    },
-    {
-      "id": "e0290eed5f19314d957e",
-      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
-      "summary": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed an emergency surgery to save the baby, who has not yet been given a name, after 37-year-old Rawya Abu Musa succumbed to her injuries from the Israeli strike. Her husband, Tawfiq Abu Musa, was also killed in the attack. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T16:35:24+00:00"
-    },
-    {
-      "id": "98a8697b0fb04b1ea1c2",
-      "title": "How to complete Reelers' Rite in Silksong",
-      "summary": "Catch 12 reelbugs for Saltservant Scratch.",
-      "url": "https://www.pcgamer.com/games/action/silksong-reelers-rite-reelbug-locations/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T16:25:20+00:00"
-    },
-    {
-      "id": "6a7a2cc4ea063c81a803",
-      "title": "How to fish in Silksong",
-      "summary": "Unlock the ability to catch reelbugs on Pharloom's seas.",
-      "url": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T16:25:12+00:00"
     }
   ]
 }
