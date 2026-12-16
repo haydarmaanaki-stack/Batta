@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:00:31.417799+00:00",
+  "updated_at": "2026-12-16T14:56:15.576400+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,96 @@
     }
   ],
   "articles": [
+    {
+      "id": "8c65bfef756ae0a99fcb",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T14:46:00+00:00"
+    },
+    {
+      "id": "b15b969e2a1cf9e5d1fc",
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T14:43:16+00:00"
+    },
+    {
+      "id": "995c0b925577e57216f7",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T14:30:12+00:00"
+    },
+    {
+      "id": "679d6c5e20192c771689",
+      "title": "35-årig idømmes forvaring for seksuelt motiveret drab på 79-årig",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/35-aarig-idoemmes-forvaring-seksuelt-motiveret-drab-paa-79-aarig",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T14:27:25+00:00"
+    },
+    {
+      "id": "35cdc5e19a42b6b18497",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T14:22:58+00:00"
+    },
+    {
+      "id": "5d6cb807ce8439660c16",
+      "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T14:21:56+00:00"
+    },
+    {
+      "id": "222ff2e2ee43dcbf17e3",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T14:08:06+00:00"
+    },
+    {
+      "id": "984ba19ec44a93aa13d2",
+      "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
+      "summary": "Changes will be implemented \"over the coming days\".",
+      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T14:06:53+00:00"
+    },
+    {
+      "id": "7824221c9676c806225a",
+      "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
+      "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after voluntary blood tests detected elevated metal levels in some people living in its vicinity. Members of the Cadia Community Sustainability Network (CCSN) have been concerned about potential air, land and water pollution emanating from the Cadia goldmine near Orange in the state’s central west. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T14:00:41+00:00"
+    },
+    {
+      "id": "fc0ef08b363b0affdd1c",
+      "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
+      "summary": "Price of most categories of gifts rising at fraction of broader inflation – but for one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones to books, buy them some new clothes or sports gear … and steer them gently away from expecting that new Nintendo or video game. While the cost of living is proving perpetually punishing for Australians, the price of most categories of gifts has been rising at a fraction of broader inflation. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T14:00:40+00:00"
+    },
     {
       "id": "ec3390fa92e16b6e6cba",
       "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
@@ -126,15 +216,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-16T13:18:28+00:00"
-    },
-    {
-      "id": "35cdc5e19a42b6b18497",
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T13:16:43+00:00"
     },
     {
       "id": "980fb819d97245d58740",
@@ -504,15 +585,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-16T06:00:30+00:00"
-    },
-    {
-      "id": "995c0b925577e57216f7",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T05:55:59+00:00"
     },
     {
       "id": "e3fd4307c334c151927e",
@@ -4482,78 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-11T21:49:15+00:00"
-    },
-    {
-      "id": "47fe3cdccbf2d0c80653",
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T21:21:37+00:00"
-    },
-    {
-      "id": "838b3117d9cc8dbcdf91",
-      "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
-      "summary": "The only thing better than bugs is bugs at sea—especially when they're free.",
-      "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T20:56:18+00:00"
-    },
-    {
-      "id": "e59bede90fe8c00e9c5e",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T20:56:01+00:00"
-    },
-    {
-      "id": "e3c1b9b1bdb5152ecf93",
-      "title": "The 6 biggest no-shows of The Game Awards",
-      "summary": "Somehow Gabe didn't ride a superyacht through the back wall of the theater to announce Half-Life 3.",
-      "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T20:19:01+00:00"
-    },
-    {
-      "id": "acd6c330035a546da5e7",
-      "title": "Verdens ældste person er død",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/verdens-aeldste-nulevende-person-er-doed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-11T20:15:09+00:00"
-    },
-    {
-      "id": "509a09f02ddfa8fe3f9f",
-      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-      "summary": "Voyager 1 is now more than one light-day from Earth.",
-      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T20:07:30+00:00"
-    },
-    {
-      "id": "cb875001a008e30e7b05",
-      "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
-      "summary": "You might be surprised by what you can get for a toonie. You know what a toonie is, right?",
-      "url": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T20:06:20+00:00"
-    },
-    {
-      "id": "7247cd6dbf2f6467658b",
-      "title": "How to reach Gamorga in Silksong",
-      "summary": "Find a way to land on the lightning-wracked island.",
-      "url": "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T19:51:47+00:00"
     }
   ]
 }
