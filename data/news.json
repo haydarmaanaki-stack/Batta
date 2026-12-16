@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:45:23.185958+00:00",
+  "updated_at": "2026-12-16T20:49:28.355992+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "26c198d2b25344c027b9",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T20:46:34+00:00"
+    },
+    {
+      "id": "f33e8792a6c87d2d2244",
+      "title": "To olietankskibe ramt af droner ved irakisk havneby",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/olietankskibe-ramt-af-droner-ved-irakisk-havneby",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T20:45:04+00:00"
+    },
+    {
+      "id": "7dabcdb95b7c7779f798",
+      "title": "Marathon is getting a free 'Starter Edition' in early 2027",
+      "summary": "The Marathon Starter Edition is slated to go live in March alongside the big Evolved update.",
+      "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T20:25:45+00:00"
+    },
+    {
+      "id": "b3b62c33a921bc797a69",
+      "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+      "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military said it was carrying out military operations in Israeli-occupied southern Syria on Wednesday when an artillery shell struck a post belonging to the UN disengagement observer force (Undof) – UN peacekeepers stationed in a buffer zone between Syria and Israel since the 1970s to maintain a ceasefire between the two countries. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T20:19:39+00:00"
+    },
+    {
+      "id": "77edf9a2dadc13e7a7b2",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T19:46:55+00:00"
+    },
+    {
+      "id": "ae612bb68b89a31b942f",
+      "title": "Israel approves new settlement expansion in occupied West Bank",
+      "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel has approved the construction of thousands of homes in the occupied West Bank and given official status to three “outposts”, the wildcat settlements linked to most extremist violence against Palestinians. The defence minister, Avidgor Lieberman, a settler himself, welcomed the first settlement expansion under Israel’s new government on Wednesday and promised more construction in occupied Palestine. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T19:45:50+00:00"
+    },
+    {
+      "id": "31444211a1a419f23133",
+      "title": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
+      "summary": "Google reverses decision to disable search for schools that reject its AI tools after FTC hits it with a $1 billion fine.",
+      "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T19:40:48+00:00"
+    },
+    {
       "id": "946c17d80ac459f3e977",
       "title": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
       "summary": "",
@@ -81,24 +144,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-16T19:26:16+00:00"
-    },
-    {
-      "id": "26c198d2b25344c027b9",
-      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T19:24:43+00:00"
-    },
-    {
-      "id": "ae612bb68b89a31b942f",
-      "title": "Israel approves new settlement expansion in occupied West Bank",
-      "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel approved construction of thousands of new homes in the occupied West Bank on Wednesday and gave official status to three “outposts”, the wildcat settlements linked to most extremist violence against Palestinians. The defence minister, Avidgor Lieberman, a settler himself, welcomed the first settlement expansion under Israel’s new government and promised more construction in occupied Palestine. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T19:23:40+00:00"
     },
     {
       "id": "b9a9e3ffd653c0a11408",
@@ -245,15 +290,6 @@
       "published": "2026-12-16T17:00:49+00:00"
     },
     {
-      "id": "b3b62c33a921bc797a69",
-      "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
-      "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed two Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military said it was carrying out military operations in Israeli-occupied southern Syria on Wednesday when an artillery shell struck a post belonging to the UN disengagement observer force (Undof) – UN peacekeepers stationed in a buffer zone between Syria and Israel since the 1970s to maintain a ceasefire between the two countries. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T16:58:54+00:00"
-    },
-    {
       "id": "480d0b571f08a5769181",
       "title": "'Patching closes the door,' warns Bitdefender about MS server vulnerability: 'But it does not kick out attackers who already opened a window from inside the house'",
       "summary": "\"Surviving NemesIIS is only phase one,\" says the cybersecurity firm.",
@@ -336,7 +372,7 @@
     },
     {
       "id": "d222e7e76d81cdcf0004",
-      "title": "To FN-soldater meldes dræbt i Syrien af Israels militær",
+      "title": "Fire FN-soldater dræbt i Syrien af Israels militær",
       "summary": "",
       "url": "https://www.dr.dk/nyheder/seneste/fn-soldater-meldes-draebt-i-syrien-af-israels-militaer",
       "source": "DR",
@@ -544,7 +580,7 @@
     {
       "id": "fc0ef08b363b0affdd1c",
       "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
-      "summary": "Price of most categories of gifts rising at fraction of broader inflation – but for one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones to books, buy them some new clothes or sports gear … and steer them gently away from expecting that new Nintendo or video game. While the cost of living is proving perpetually punishing for Australians, the price of most categories of gifts has been rising at a fraction of broader inflation. Continue reading...",
+      "summary": "Price of most categories of gifts rising at fraction of broader inflation – apart from one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones to books, buy them some new clothes or sports gear … and steer them gently away from expecting that new Nintendo or video game. While the cost of living is proving perpetually punishing for Australians, the price of most categories of gifts has been rising at a fraction of broader inflation. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
       "source": "The Guardian World",
       "category": "International politik",
@@ -918,6 +954,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-16T07:00:32+00:00"
+    },
+    {
+      "id": "e3f940939fdf5e8274ea",
+      "title": "‘Thrust into the dark ages’: the chaos behind the scenes at one Woolworths supermarket after double cyber-attack",
+      "summary": "Staff have been dealing with no deliveries for a week, manual rosters, hand-printed labels, store phones not working and offline CCTV Woolworths says online shopping won’t return until 2027 after cyber-attacks Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks It has been a week since a cyber-attack shut down Woolworths . Supermarket staff left to cope say they feel thrown into mayhem and as though they “cannot do anything”. One employee at a Victorian store told Guardian Australia of the “chaos” in stores, calling it “new territory for everyone”. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T06:46:05+00:00"
     },
     {
       "id": "d87762daed7aaf9b1c7b",
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-12T15:00:00+00:00"
-    },
-    {
-      "id": "adaf539654a5bb4fdd4a",
-      "title": "Belgiens premierminister og regering går af",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/belgiens-premierminister-og-regering-gaar-af",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-12T14:53:47+00:00"
-    },
-    {
-      "id": "ada92da28acc4f9f7006",
-      "title": "Catalan separatist leader returns to Spain after nine years in exile",
-      "summary": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exile and reiterated his call for an independent Catalonia. Puigdemont had been given amnesty and was greeted on Saturday by thousands of supporters waving Catalan independence flags and chanting “Puigdemont our president!” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T14:52:36+00:00"
-    },
-    {
-      "id": "965922785f88724e1a57",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T14:21:38+00:00"
-    },
-    {
-      "id": "e8ed17ad58dcb6b4dbe0",
-      "title": "16 oliespærrer lagt ud efter dieseludslip i å",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/16-oliespaerrer-lagt-ud-efter-dieseludslip-i-aa",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-12T14:04:49+00:00"
-    },
-    {
-      "id": "94db1386bdf38c4064e4",
-      "title": "Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers",
-      "summary": "Exclusive : Meta, Google, TikTok and Microsoft’s LinkedIn were all covered by scheme initially forecast to raise up to $250m annually for Australian journalism Get our breaking news email , free app or daily news podcast Meta will not strike deals with Australian media outlets under the government’s news bargaining incentive, dealing a blow to a scheme that Labor hoped would lead to publishers being directly compensated for content shared on platforms. The tech company, which owns Facebook and Instagram, blasted the news bargaining incentive as a “discriminatory tax”, confirming it would instead pay a larger levy of 2.75% of its advertising revenue. The levy has been designed to be a backup penalty to companies who fail to strike deals with publishers. Continue reading...",
-      "url": "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T14:00:36+00:00"
     }
   ]
 }
