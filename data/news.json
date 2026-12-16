@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:48:46.189570+00:00",
+  "updated_at": "2026-12-16T17:43:21.406635+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 27,
       "status": "ok"
     },
     {
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "be81d55635d449653e82",
+      "title": "The Witcher 4's game director was sad that Iorveth didn't appear in The Witcher 3, and brought him back for the sequel because 'he fits the moment'",
+      "summary": "\"It's literally the role written for him.\"",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T17:33:09+00:00"
+    },
+    {
+      "id": "389ba2c45734b8e5df96",
+      "title": "Over 50 million smartphones are forecast to get refurbished memory in 2027, and here's hoping us PC gamers benefit from the initiative",
+      "summary": "If manufacturers have to make compromises, hopefully we see the benefits.",
+      "url": "https://www.pcgamer.com/hardware/memory/over-50-million-smartphones-are-forecast-to-get-refurbished-memory-in-2027-and-heres-hoping-us-pc-gamers-benefit-from-the-initiative/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T17:26:19+00:00"
+    },
+    {
+      "id": "b3b62c33a921bc797a69",
+      "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
+      "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed two Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military said it was carrying out military operations in Israeli-occupied southern Syria on Wednesday when an artillery shell struck a post belonging to the UN disengagement observer force (Undof) – UN peacekeepers stationed in a buffer zone between Syria and Israel since the 1970s to maintain a ceasefire between the two countries. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T16:58:54+00:00"
+    },
+    {
+      "id": "480d0b571f08a5769181",
+      "title": "'Patching closes the door,' warns Bitdefender about MS server vulnerability: 'But it does not kick out attackers who already opened a window from inside the house'",
+      "summary": "\"Surviving NemesIIS is only phase one,\" says the cybersecurity firm.",
+      "url": "https://www.pcgamer.com/software/security/patching-closes-the-door-warns-bitdefender-about-ms-server-vulnerability-but-it-does-not-kick-out-attackers-who-already-opened-a-window-from-inside-the-house/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T16:56:55+00:00"
+    },
+    {
+      "id": "20f02d502c48233ece60",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T16:54:50+00:00"
+    },
+    {
       "id": "26c198d2b25344c027b9",
       "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
       "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
@@ -72,15 +117,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-16T16:45:38+00:00"
-    },
-    {
-      "id": "20f02d502c48233ece60",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T16:40:10+00:00"
     },
     {
       "id": "ed6f2b32baa820d2fcfd",
@@ -153,6 +189,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-16T16:02:12+00:00"
+    },
+    {
+      "id": "ea3073310ad939a8d94f",
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T15:46:04+00:00"
     },
     {
       "id": "ec3390fa92e16b6e6cba",
@@ -318,7 +363,7 @@
     },
     {
       "id": "5d6cb807ce8439660c16",
-      "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
       "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
       "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -688,7 +733,7 @@
     {
       "id": "b5ecbb2caab9ad07acbb",
       "title": "Have you protected your passwords? What to do if you’re caught in a data hack",
-      "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Hardly a day goes by without a data hack affecting a well-known organisation. The investment platforms Hargreaves Lansdown and AJ Bell have been hit by cyber-attacks that exposed the personal information of some clients. Retailers New Look, B&amp;Q, Wickes, Travis Perkins, Tesco and Sainsbury’s have also been attacked by criminals. Continue reading...",
+      "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Cyber-attacks are on the rise: how are you adapting? Hardly a day goes by without a data hack affecting a well-known organisation. The investment platforms Hargreaves Lansdown and AJ Bell have been hit by cyber-attacks that exposed the personal information of some clients. Retailers New Look, B&amp;Q, Wickes, Travis Perkins, Tesco and Sainsbury’s have also been attacked by criminals. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-12T12:00:35+00:00"
-    },
-    {
-      "id": "01538e117f07f52f7d3a",
-      "title": "Silent deliveries and sodden packages: tales from Britain’s parcel frontline",
-      "summary": "As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companies Diana has spent years taking in parcels that are not hers. Delivered by Amazon, the packages are addressed to a care home less than 200 metres from her home in a south Oxfordshire village. Yet they keep arriving at her front door. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-12T12:00:34+00:00"
-    },
-    {
-      "id": "d8a3a0920638b32c48e5",
-      "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-      "summary": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approve a new government led by Israel’s former military chief, who has pledged to implement Donald Trump’s plan for Gaza . Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T11:50:21+00:00"
-    },
-    {
-      "id": "896a178419f20f3c97ca",
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "summary": "A number of people are dead and hundreds injured, local officials say.",
-      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T11:33:13+00:00"
-    },
-    {
-      "id": "2c9b9f379fe36a68f49e",
-      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-      "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more numerous. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-12T11:22:22+00:00"
-    },
-    {
-      "id": "d3d12ce9908fa365c220",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-12T11:14:55+00:00"
     }
   ]
 }
