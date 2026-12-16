@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:02:33.574158+00:00",
+  "updated_at": "2026-12-16T09:01:39.745120+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,45 @@
   ],
   "articles": [
     {
+      "id": "ec3390fa92e16b6e6cba",
+      "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+      "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit Ukraine’s president Volodymyr Zelenskyy will visit France’s Emmanuel Macron at the Élysée Palace today, a day after the G20 leaders summit in Miami which ended with the US president, Donald Trump , making a series of critical comments about Ukraine’s leadership. In his closing press conference, Trump claimed Zelenskyy – unlike Russia’s Vladimir Putin, the aggressor in this war – was not willing to “make a deal” to end the Russian invasion of Ukraine, and suggested he should make good on his comments that he would step down as president if it would help end the war. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T08:49:39+00:00"
+    },
+    {
+      "id": "5285be445386dea15a24",
+      "title": "Ni mænd anholdt i stor narkoaktion",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ni-maend-anholdt-i-stor-narkoaktion",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T08:25:19+00:00"
+    },
+    {
+      "id": "26fcb81932fb7fb5f47d",
+      "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
+      "summary": "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’ Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative stone at industrial speed and scale. Its founder says the new technology will help revive a dwindling heritage craft by creating new work for skilled masons and making the profession more accessible to women, people with disabilities and older workers. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T08:00:33+00:00"
+    },
+    {
+      "id": "b5ecbb2caab9ad07acbb",
+      "title": "Be suspicious and change passwords: what to do if your data is caught in a hack",
+      "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Hardly a day goes by without a data hack affecting a well-known organisation. The investment platforms Hargreaves Lansdown and AJ Bell have been hit by cyber-attacks that exposed the personal information of some clients. Retailers New Look, B&amp;Q, Wickes, Travis Perkins, Tesco and Sainsbury’s have also been attacked by criminals. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T08:00:33+00:00"
+    },
+    {
       "id": "4f2db08f3fdf02603902",
       "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-      "summary": "In a statement to the ASX, the supermarket giant says customers won’t be able to order online until next year and suggests DoorDash as alternative Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks which exposed the data of millions of Australians. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” the supermarket giant’s CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
+      "summary": "In a statement to the ASX, the supermarket giant says customers won’t be able to order online until next year and suggests DoorDash as alternative Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, while the Nationals are calling for its chief executive to be hauled in front of an inquiry to explain why regional producers are paying the price for the supermarket chain’s “stuff-ups”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
       "source": "The Guardian World",
       "category": "International politik",
@@ -119,6 +155,15 @@
       "published": "2026-12-16T06:21:05+00:00"
     },
     {
+      "id": "8dc1441169ad86618c4b",
+      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+      "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned there was potential for a catastrophic event to happen within weeks. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T06:02:47+00:00"
+    },
+    {
       "id": "0167d9b4476a6d8cc848",
       "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
       "summary": "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests It was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence. HSTikkyTokky, a divisive social media star with more than half a million followers, whose real name is Harrison Sullivan, had invited two fellow influencers to face off in a boxing ring in Kilkenny, Ireland. Continue reading...",
@@ -146,6 +191,15 @@
       "published": "2026-12-16T05:53:15+00:00"
     },
     {
+      "id": "85816acd2d2a5bdb14a1",
+      "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
+      "summary": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved Apple has withheld the public release of controversial new features for its watch product that allow users to record summaries of their conversations, and recall the transcript of the last 15 seconds of a discussion, after privacy concerns. Earlier this year, Apple unveiled plans to allow owners of its Watch Series 12 and Watch Ultra 4 products to use “audio intelligence” to have its AI assistant Siri listen to conversations in the immediate vicinity of a watch wearer, and recap those conversations in the Siri app in the form of an AI-generated high-level summary. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T05:21:33+00:00"
+    },
+    {
       "id": "cf0778a6720c630e80c6",
       "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
       "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do guardrails, we can’t.” Continue reading...",
@@ -165,7 +219,7 @@
     },
     {
       "id": "a10bfbd28f07ef6b5556",
-      "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+      "title": "Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion",
       "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
       "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4500,60 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-11T13:44:59+00:00"
-    },
-    {
-      "id": "0bd9d9e741cdd46d7804",
-      "title": "Iran fortsætter med at lukke dele af samfundet ned",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/iran-fortsaetter-med-lukke-dele-af-samfundet-ned",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-11T13:35:02+00:00"
-    },
-    {
-      "id": "4d90c5641de0eab46475",
-      "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
-      "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T13:34:23+00:00"
-    },
-    {
-      "id": "09151f94865f0d7163b0",
-      "title": "French journalist accused of making up visit to North Korea for new book",
-      "summary": "Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and that she did not actually go to the country. Anne-Isabelle Tollet, who has worked for the TV news channel France 24, published the book in October, titled North Korea: A Marathon in a Forbidden Land, with the French publishing house Le Cherche Midi. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T13:29:19+00:00"
-    },
-    {
-      "id": "a613cf51e49d482a3613",
-      "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
-      "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T13:18:53+00:00"
-    },
-    {
-      "id": "a595eb5d4b3371fa12f6",
-      "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
-      "summary": "All in on the experimental AI.",
-      "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T13:12:52+00:00"
-    },
-    {
-      "id": "6de1e4d8616a8429e75e",
-      "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-      "summary": "Department store says customer data stolen as intelligence agency boss claims ‘literally hundreds of criminal cyber actors involved’ in attacks across Australia LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department. Sign up for the Breaking News Australia email Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T13:08:44+00:00"
     }
   ]
 }
