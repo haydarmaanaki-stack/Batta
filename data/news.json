@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:49:28.355992+00:00",
+  "updated_at": "2026-12-16T21:45:58.145051+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "20f02d502c48233ece60",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T21:25:11+00:00"
+    },
+    {
+      "id": "9bac676cb60209297057",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T21:19:43+00:00"
+    },
+    {
+      "id": "eb1bb2ceb1f4ed38b2e5",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T21:15:58+00:00"
+    },
+    {
+      "id": "0c5f46ad43cc11d047bc",
+      "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
+      "summary": "Everyone can now grab their free skill point, courtesy of ResurrectEndlessFlame.",
+      "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T21:05:07+00:00"
+    },
+    {
+      "id": "eb6b36e81acb350bbfcd",
+      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T20:48:09+00:00"
+    },
     {
       "id": "26c198d2b25344c027b9",
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
@@ -299,15 +344,6 @@
       "published": "2026-12-16T16:56:55+00:00"
     },
     {
-      "id": "20f02d502c48233ece60",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T16:54:50+00:00"
-    },
-    {
       "id": "2462c72da4b7bc2e5da5",
       "title": "Charting a comeback for one of Scotland's rarest birds",
       "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
@@ -454,7 +490,7 @@
     {
       "id": "6712cbdea7675c7d924f",
       "title": "The 16 best gifts for minimalists who don’t need more clutter – from a slim backpack to better bath towels",
-      "summary": "From a sleek laptop backpack to the only knife set you need, these gifts will replace inferior alternatives – and last for years The best holiday gifts – tested by the Guardian Stuck on what to gift? Your questions answered Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and gifts under $50 . If the minimalist in your life swears they don’t need any more gifts to add to their existing clutter, our picks may change their tune. We’ve been sourcing the very best things that will last years, if not a lifetime, or that will scratch a very deep itch for a high-quality item that can’t be duped. Below, find an indestructible multitool, the bath towels to replace all bath towels and more. Cozy gifts for cold people Personalized gift ideas Gifts for someone with everything Screen-free gift ideas Gifts under $10 and gifts under $50 Continue reading...",
+      "summary": "From a sleek laptop backpack to the only knife set you need, these gifts will replace inferior alternatives – and last for years The best holiday gifts – tested by the Guardian Stuck on what to gift? Your questions answered If the minimalist in your life swears they don’t need any more gifts to add to their existing clutter, our picks may change their tune. We’ve been sourcing the very best things that will last years, if not a lifetime, or that will scratch a very deep itch for a high-quality item that can’t be duped. Below, find an indestructible multitool, the bath towels to replace all bath towels and more. Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and gifts under $50 . Cozy gifts for cold people Self-care gifts for stressed people Personalized gift ideas Gifts for someone with everything Screen-free gift ideas Gifts under $10 and gifts under $50 Continue reading...",
       "url": "https://www.theguardian.com/thefilter-us/2026/dec/02/best-holiday-gifts-ideas-minimalists",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4518,42 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-12T16:25:12+00:00"
-    },
-    {
-      "id": "f9eee7350a8da3bb5a1c",
-      "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
-      "summary": "Good news evil residents, we're going back to Arklay Mansion.",
-      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T16:00:00+00:00"
-    },
-    {
-      "id": "c7f446ffc02a22bd0ae4",
-      "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
-      "summary": "\"I had mentally prepared for the situation that we found ourselves in.\"",
-      "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T15:41:46+00:00"
-    },
-    {
-      "id": "20675a58dca7e7df62a7",
-      "title": "Investigation after hundreds of fish found dead",
-      "summary": "The Environment Agency says there has been recent third party repair work to the watercourse.",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-12T15:02:22+00:00"
-    },
-    {
-      "id": "d530b196213bf912a420",
-      "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
-      "summary": "Britain’s best roguelike writers are taking on Stardew Valley.",
-      "url": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T15:00:00+00:00"
     }
   ]
 }
