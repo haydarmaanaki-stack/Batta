@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:00:35.480662+00:00",
+  "updated_at": "2026-12-16T14:00:31.417799+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -56,6 +56,96 @@
   ],
   "articles": [
     {
+      "id": "ec3390fa92e16b6e6cba",
+      "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+      "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T13:54:51+00:00"
+    },
+    {
+      "id": "6a455837c5b778cec9d8",
+      "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
+      "summary": "\"This time we're not even trying to hide how much content we packed into the expansion.\"",
+      "url": "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T13:49:23+00:00"
+    },
+    {
+      "id": "155eda46087270146801",
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+      "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued top American and Chinese AI ⁠companies, seeking a court ​order to block the development and release of AI systems they say pose unacceptable risks to children and public safety, according to a complaint reviewed by Reuters. The lawsuit, filed on Wednesday in Rhode ⁠Island district court by a bipartisan coalition of attorneys general of Kentucky, New Mexico, New Hampshire and Rhode Island, targets OpenAI, Anthropic, Alphabet’s Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T13:43:32+00:00"
+    },
+    {
+      "id": "be9b6d6e3c46cdb62ee2",
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T13:31:55+00:00"
+    },
+    {
+      "id": "77082d89a0e9abf7a689",
+      "title": "Influenzatilfælde stiger og er nu på et højt niveau",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/influenzatilfaelde-stiger-og-er-nu-paa-et-hoejt-niveau",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T13:31:37+00:00"
+    },
+    {
+      "id": "d41e10d756e799e50c75",
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T13:27:46+00:00"
+    },
+    {
+      "id": "2322410c98d4ccaf3a35",
+      "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+      "summary": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipality Coastal motel in the Yumurtalık district of Adana. He was carrying a Beretta handgun that he had brought along to record a realistic-sounding shot for his latest arthouse film Endişe (Anxiety), about the exploitation of Anatolian peasants at the hands of feudal landlords in his home town. Sefa Mutlu, a local district judge who was at the same venue for pre-dinner drinks with his wife, got wind of Güney’s plans to use a live firearm in the restaurant. He warned the film-maker of the legal consequences and then left. Walking away from the motel, the judge heard a gunshot and turned around. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T13:25:17+00:00"
+    },
+    {
+      "id": "492a4577724c4ed1375f",
+      "title": "Marilyn Manson spiller alligevel ikke på Copenhell",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/marilyn-manson-spiller-alligevel-ikke-paa-copenhell",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T13:18:28+00:00"
+    },
+    {
+      "id": "35cdc5e19a42b6b18497",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T13:16:43+00:00"
+    },
+    {
+      "id": "980fb819d97245d58740",
+      "title": "Finally, the moment we've all been waiting for: Windows 11 gets a fresh new Run dialog box",
+      "summary": "Earth shattering, I know.",
+      "url": "https://www.pcgamer.com/software/windows/finally-the-moment-weve-all-been-waiting-for-windows-11-gets-a-fresh-new-run-dialog-box/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T13:02:01+00:00"
+    },
+    {
       "id": "e9d82df10cc986c14fb1",
       "title": "Scientists make healthier bread using an ingredient we usually throw away",
       "summary": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch digestion, offering a potential pathway to healthier staple foods and reduced food waste.",
@@ -63,24 +153,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-16T12:50:50+00:00"
-    },
-    {
-      "id": "ec3390fa92e16b6e6cba",
-      "title": "Zelenskyy arrives in Paris for Ukraine talks with Macron – Europe live",
-      "summary": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a ‘great breakthrough’ Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T12:48:49+00:00"
-    },
-    {
-      "id": "35cdc5e19a42b6b18497",
-      "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
-      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T12:45:48+00:00"
     },
     {
       "id": "39931d28742eaf53d325",
@@ -353,6 +425,15 @@
       "published": "2026-12-16T07:42:40+00:00"
     },
     {
+      "id": "912a0daed4ad3a6865f0",
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T07:38:40+00:00"
+    },
+    {
       "id": "df7c9f8363d444be5b1b",
       "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
       "summary": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, including elections in France. The prime minister said that he still believed it was the right path for Britain to forge closer ties with the EU – and that his 10-year plan would set out new options for a deeper relationship. But speaking to reporters at the G20 summit in Miami, he said he was now torn about whether he still believed the UK should rejoin the EU in his lifetime. Continue reading...",
@@ -398,6 +479,15 @@
       "published": "2026-12-16T06:21:05+00:00"
     },
     {
+      "id": "63fc7f2de7a1dd9ed3b2",
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T06:09:13+00:00"
+    },
+    {
       "id": "8dc1441169ad86618c4b",
       "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
       "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned there was potential for a catastrophic event to happen within weeks. Continue reading...",
@@ -423,6 +513,15 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-16T05:55:59+00:00"
+    },
+    {
+      "id": "e3fd4307c334c151927e",
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+      "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T05:41:11+00:00"
     },
     {
       "id": "85816acd2d2a5bdb14a1",
@@ -558,6 +657,15 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-16T00:19:24+00:00"
+    },
+    {
+      "id": "d933257d418baec1cce0",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T00:07:01+00:00"
     },
     {
       "id": "a7d8fd053488d586da81",
@@ -4446,114 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-11T19:51:47+00:00"
-    },
-    {
-      "id": "439d009b53874e9643e3",
-      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
-      "summary": "This week, state epidemiologists announced a unified definition for measles deaths.",
-      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T19:49:32+00:00"
-    },
-    {
-      "id": "494d059b2ae15664f35f",
-      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T19:32:10+00:00"
-    },
-    {
-      "id": "d9680d025abc3315eff4",
-      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
-      "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
-      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T19:25:36+00:00"
-    },
-    {
-      "id": "17f1f49b99041513f585",
-      "title": "All Silksong Squib Jig locations",
-      "summary": "Retrieve these strange bugs around the local islands.",
-      "url": "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T19:10:15+00:00"
-    },
-    {
-      "id": "f0026e261d542c885af2",
-      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
-      "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T19:05:47+00:00"
-    },
-    {
-      "id": "801e61d3358db9db4ce9",
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T18:56:18+00:00"
-    },
-    {
-      "id": "07e94ad32eeeb17dcaed",
-      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
-      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T18:41:06+00:00"
-    },
-    {
-      "id": "f63f99c92cef496230a4",
-      "title": "Exodus might not be the Mass Effect successor I'm looking for",
-      "summary": "If only because I really want everyone to stop talking.",
-      "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T18:23:25+00:00"
-    },
-    {
-      "id": "c2c39015b9294e2b3e1d",
-      "title": "How to complete Strength of the Sea in Silksong",
-      "summary": "Ring all four bells across Sharpshoal Reef to solve this riddle.",
-      "url": "https://www.pcgamer.com/games/action/silksong-strength-of-the-sea-riddle-solution/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T18:14:57+00:00"
-    },
-    {
-      "id": "a15e849e01896130227d",
-      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
-      "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
-      "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T18:13:47+00:00"
-    },
-    {
-      "id": "bc01015389bbd2a546b3",
-      "title": "Plaster på såret på vej til pendlere ramt af togbusser",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/plaster-paa-saaret-paa-vej-til-pendlere-ramt-af-togbusser",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-11T17:52:48+00:00"
-    },
-    {
-      "id": "211d65c707771b01f265",
-      "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-      "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark the 1,000th birthday of William the Conqueror by unearthing what little remains of the man who crossed the Channel in 1066 to become the first Norman king of England. Forensic pathologist Philippe Charlier, who previously examined Adolf Hitler’s teeth to lay to rest persistent rumours that the Nazi leader had survived the second world war, said on Friday the exhumation would take place next March. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T17:51:37+00:00"
     }
   ]
 }
