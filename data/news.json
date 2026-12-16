@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:57:32.377394+00:00",
+  "updated_at": "2026-12-16T10:56:22.698514+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,22 @@
   ],
   "articles": [
     {
+      "id": "ec3390fa92e16b6e6cba",
+      "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+      "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit We are getting first pictures from the prisoners swap in Belarus, which should be well under way by now… But the ⁠Kremlin said that there ⁠are no ⁠plans for Kushner and Witkoff to come to ⁠Moscow after ​a ‌large-scale ‌US-brokered exchange of Russian ‌and Ukrainian prisoners of war – despite their several previous trips to see Russia’s Vladimir Putin. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T10:14:40+00:00"
+    },
+    {
       "id": "751a9a2c623a52f97e00",
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-16T09:49:23+00:00"
+      "published": "2026-12-16T10:02:36+00:00"
     },
     {
       "id": "9fc5b4e2c7921fbabe09",
@@ -81,15 +90,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-16T09:46:30+00:00"
-    },
-    {
-      "id": "ec3390fa92e16b6e6cba",
-      "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
-      "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a “great breakthrough” as he and Steve Witkoff arrived in Belarus on Wednesday to oversee the exchange. “Diplomacy is hard. Obviously, this war has gone on for a long time, but today’s a great, a great breakthrough in having 3,404 prisoners of war return to their families before the holidays is something that we can all celebrate,” Kushner told reporters. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T09:21:51+00:00"
     },
     {
       "id": "4f2db08f3fdf02603902",
@@ -120,7 +120,7 @@
     },
     {
       "id": "b5ecbb2caab9ad07acbb",
-      "title": "Be suspicious and change passwords: what to do if your data is caught in a hack",
+      "title": "Have you protected your passwords? What to do if you’re caught in a data hack",
       "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Hardly a day goes by without a data hack affecting a well-known organisation. The investment platforms Hargreaves Lansdown and AJ Bell have been hit by cyber-attacks that exposed the personal information of some clients. Retailers New Look, B&amp;Q, Wickes, Travis Perkins, Tesco and Sainsbury’s have also been attacked by criminals. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
       "source": "The Guardian Technology",
