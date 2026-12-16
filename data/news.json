@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:48:00.131037+00:00",
+  "updated_at": "2026-12-16T16:48:46.189570+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -56,13 +56,112 @@
   ],
   "articles": [
     {
+      "id": "26c198d2b25344c027b9",
+      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T16:46:13+00:00"
+    },
+    {
+      "id": "2462c72da4b7bc2e5da5",
+      "title": "Charting a comeback for one of Scotland's rarest birds",
+      "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-16T16:45:38+00:00"
+    },
+    {
+      "id": "20f02d502c48233ece60",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T16:40:10+00:00"
+    },
+    {
+      "id": "ed6f2b32baa820d2fcfd",
+      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+      "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T16:31:39+00:00"
+    },
+    {
+      "id": "dca4ae8302d3639451e6",
+      "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+      "summary": "\"It's a great game. I enjoyed it.\"",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T16:30:39+00:00"
+    },
+    {
+      "id": "54630b321a9ff963982d",
+      "title": "Nvidia's superb Android TV box, Nvidia Shield, could make a comeback if recently discovered codenames mean anything",
+      "summary": "If Nvidia Shield is so good, why isn't there a—",
+      "url": "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T16:11:55+00:00"
+    },
+    {
+      "id": "b7f78c241f5bf146f36e",
+      "title": "Galaxy discovery casts light on how stars form",
+      "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+      "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-16T16:10:04+00:00"
+    },
+    {
+      "id": "0a86b60b48692537e9ec",
+      "title": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced",
+      "summary": "An actual release date. Will it hold? We'll see.",
+      "url": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T16:06:15+00:00"
+    },
+    {
+      "id": "f07c36aed4f78bf4e8fb",
+      "title": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
+      "summary": "Game director Sebastian Kalemba loves the \"world building of this concept\".",
+      "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T16:05:42+00:00"
+    },
+    {
+      "id": "d222e7e76d81cdcf0004",
+      "title": "To FN-soldater meldes dræbt i Syrien af Israels militær",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fn-soldater-meldes-draebt-i-syrien-af-israels-militaer",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T16:05:16+00:00"
+    },
+    {
+      "id": "96e6a95e594d2b8adbc0",
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T16:02:12+00:00"
+    },
+    {
       "id": "ec3390fa92e16b6e6cba",
-      "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+      "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
       "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-16T15:33:18+00:00"
+      "published": "2026-12-16T15:43:40+00:00"
     },
     {
       "id": "34fe741039d8d6164672",
@@ -99,15 +198,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-16T15:25:41+00:00"
-    },
-    {
-      "id": "20f02d502c48233ece60",
-      "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T15:24:44+00:00"
     },
     {
       "id": "73f1f9a3d4f663c8081f",
@@ -198,15 +288,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-16T14:43:16+00:00"
-    },
-    {
-      "id": "ed6f2b32baa820d2fcfd",
-      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-      "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T14:40:45+00:00"
     },
     {
       "id": "995c0b925577e57216f7",
@@ -4473,87 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-12T11:14:55+00:00"
-    },
-    {
-      "id": "b5bd69d5b06cddf59a2d",
-      "title": "Sne er faldet flere steder i Danmark",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/sne-er-faldet-flere-steder-i-danmark",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-12T11:11:34+00:00"
-    },
-    {
-      "id": "4585ec5ff7b7e2383ec9",
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "summary": "95,000 pages: A transcription odyssey.",
-      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-12T11:00:57+00:00"
-    },
-    {
-      "id": "d84ca1627700eeeaa601",
-      "title": "Norsk stregspiller rejser hjem før møde med Danmark",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-12T10:26:26+00:00"
-    },
-    {
-      "id": "b0cee98622286e680699",
-      "title": "Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
-      "summary": "Families who limit their internet use for religious reasons are seeking help to deal with cost of living crisis and access essential services In a few square miles of one of England’s fastest-growing cities, it is normal for most residents not to use the internet, send texts or watch TV. But as the AI revolution gathers pace, there are fears that Salford’s Haredi Jews – many of whom restrict their use of technology by religious custom – will be left behind. Europe’s fastest-growing Orthodox Jewish community faces a cost of living crisis. An Orthodox Jewish baby boom means large families – some with as many as 11 children – are not unusual, bringing rocketing food and energy costs for Yiddish-speaking households that struggle with paperwork in English and lack the digital skills to argue with chatbots. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-12T10:00:33+00:00"
-    },
-    {
-      "id": "3dc512f6ed40f90206f5",
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T07:42:08+00:00"
-    },
-    {
-      "id": "1edf4b97a90c20e11ffd",
-      "title": "Rare bats get £260,000 home renovation to protect species",
-      "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-12T07:12:44+00:00"
-    },
-    {
-      "id": "50366b7f7c561a56dc84",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T06:02:14+00:00"
-    },
-    {
-      "id": "a4f83b47ef6fc2b18f85",
-      "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
-      "summary": "Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whether from militias in the occupied West Bank or through the siege and military strikes in Gaza. The change of government offers little hope for political progress on ending Israel’s illegal occupation of Palestine, however, or even for a significant reversal of the ethnic cleansing and land theft of the past three years. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T06:00:30+00:00"
-    },
-    {
-      "id": "595c5ed62e3f3ef8e396",
-      "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
-      "summary": "Maximum temperatures expected to reach into the 40s across NSW, Victoria, WA and the NT, with cooler weather unlikely until mid next week Get our breaking news email , free app or daily news podcast The second major heatwave of the summer is in full swing, with all of mainland Australia resigned to sweltering conditions. Heatwave warnings have been issued for every state and territory except Tasmania as temperatures climb well into the 30s. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T05:41:26+00:00"
     }
   ]
 }
