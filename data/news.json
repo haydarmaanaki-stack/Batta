@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:20:55.520617+00:00",
+  "updated_at": "2026-12-16T02:49:30.652766+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "751a9a2c623a52f97e00",
+      "title": "Trump closes G20 summit by defending relationship with Putin",
+      "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T02:34:59+00:00"
+    },
+    {
+      "id": "1b8b5752478dc230b4f7",
+      "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "summary": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats. The country’s central bank has also urged the public to set up a second account with a different bank in case an attack took financial institutions offline. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T01:50:29+00:00"
+    },
+    {
+      "id": "2186d160e5c365505fb8",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T01:44:27+00:00"
+    },
+    {
+      "id": "a66b5da8e2a0110f2c73",
+      "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+      "summary": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies Get our weekend culture and lifestyle email Warning: Aboriginal and Torres Strait Islander readers are advised that this article contains images and names of Indigenous Australians who have died. Kunmanara (Betty) Muffler, the Pitjantjatjara and Yankunytjatjara senior artist and ngangkari (traditional healer), has died aged 82. Sign up for our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T01:36:31+00:00"
+    },
     {
       "id": "6cd7ccce9ed8aa46dcf1",
       "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-11T11:14:40+00:00"
-    },
-    {
-      "id": "4d2b1f44fbdede2e3d72",
-      "title": "BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026",
-      "summary": "The return to Rapture and a big Witcher IV reveal asides, a host of millennial-pleasing revivals, the return of Ace Attorney and some intriguing new projects abounded in LA News: GTA VI sweeps the board at Game Awards 2026 The annual Game Awards are often compared to the Oscars, and not just because the ceremony takes place in Los Angeles. It’s a lavish spectacle, drawing in a worldwide audience via digital platforms such as Twitch, YouTube and Disney+. But unlike the Oscars, much of the running time is devoted to announcements and trailers of forthcoming titles. Here are the most exciting revelations from last night’s event. The Simpsons: Hit &amp; Run is back Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-game-awards-2026",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T11:01:55+00:00"
-    },
-    {
-      "id": "3087069858687facca5e",
-      "title": "The passport data of world leaders was exposed by flaws in border systems",
-      "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
-      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T11:00:59+00:00"
-    },
-    {
-      "id": "c5300015b48337336ab3",
-      "title": "AI is about to bestow income inequality we’ve never seen before",
-      "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines. Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter Being There on Substack Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T11:00:04+00:00"
-    },
-    {
-      "id": "01c7d024d3a43a3e5088",
-      "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-      "summary": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. Punch, a one-year-old Japanese macaque, died on Friday at a veterinary facility at Ichikawa city zoo after falling ill this week, the zoo said on social media. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T10:32:12+00:00"
     }
   ]
 }
