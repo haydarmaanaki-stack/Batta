@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:56:15.576400+00:00",
+  "updated_at": "2026-12-16T15:48:00.131037+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -56,6 +56,132 @@
   ],
   "articles": [
     {
+      "id": "ec3390fa92e16b6e6cba",
+      "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+      "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T15:33:18+00:00"
+    },
+    {
+      "id": "34fe741039d8d6164672",
+      "title": "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford",
+      "summary": "\"This is one with the right kind of people, I want to be a part of this.\"",
+      "url": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T15:33:18+00:00"
+    },
+    {
+      "id": "32d54f587d6e654ca537",
+      "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
+      "summary": "EA CEO Andrew Wilson will oversee the new company.",
+      "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T15:30:34+00:00"
+    },
+    {
+      "id": "155eda46087270146801",
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+      "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russian roulette with the lives of every resident in each of our states,” the complaint states. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T15:25:57+00:00"
+    },
+    {
+      "id": "7f8f1a5b550920888d5c",
+      "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
+      "summary": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high • Don’t get This Is Europe delivered to your inbox? Sign up here Few things have tested my patience this year quite like Marie. For days, I had rung a building management company to fix the broken heater in my bedroom but failed to get past “Marie, the AI-assistant”. In the rapid patter of an overly agreeable gen Z person, the chatbot falsely told me all employees were in calls, misspelled my name three times when taking my email address (“You’re right, A-J-I-T, Agit”), and refused to connect me with a human being. I am not the first to feel my blood boil while dealing with customer service bots, but I was making those calls while doing the final checks on an investigation into Europe’s datacentre boom. Together with journalists from Investigate Europe , Le Monde, El País, Die Zeit, and several more of Europe’s leading media organisations, we built the first public map of the continent’s datacentre pipeline and estimated the environmental toll it could take. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T15:25:41+00:00"
+    },
+    {
+      "id": "20f02d502c48233ece60",
+      "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T15:24:44+00:00"
+    },
+    {
+      "id": "73f1f9a3d4f663c8081f",
+      "title": "Person alvorligt forbrændt efter lækage på fjernvarmerør i Oslo",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/person-alvorligt-forbraendt-efter-laekage-paa-fjernvarmeroer-i-oslo",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T15:21:27+00:00"
+    },
+    {
+      "id": "6712cbdea7675c7d924f",
+      "title": "The 16 best gifts for minimalists who don’t need more clutter – from a slim backpack to better bath towels",
+      "summary": "From a sleek laptop backpack to the only knife set you need, these gifts will replace inferior alternatives – and last for years The best holiday gifts – tested by the Guardian Stuck on what to gift? Your questions answered Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and gifts under $50 . If the minimalist in your life swears they don’t need any more gifts to add to their existing clutter, our picks may change their tune. We’ve been sourcing the very best things that will last years, if not a lifetime, or that will scratch a very deep itch for a high-quality item that can’t be duped. Below, find an indestructible multitool, the bath towels to replace all bath towels and more. Cozy gifts for cold people Personalized gift ideas Gifts for someone with everything Screen-free gift ideas Gifts under $10 and gifts under $50 Continue reading...",
+      "url": "https://www.theguardian.com/thefilter-us/2026/dec/02/best-holiday-gifts-ideas-minimalists",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T15:19:12+00:00"
+    },
+    {
+      "id": "10f6f099e18fca55deec",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T15:14:56+00:00"
+    },
+    {
+      "id": "86dfd9646222cf37f5bc",
+      "title": "Borgmester lovede billigere busbilletter i Aarhus - nu er de her",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/borgmester-lovede-billigere-busbilletter-i-aarhus-nu-er-de-her",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T15:13:33+00:00"
+    },
+    {
+      "id": "c567ca7013f32634ea4b",
+      "title": "Strømmen er gået flere steder i hovedstadsområdet",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/stroemmen-er-gaaet-flere-steder-i-hovedstadsomraadet",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T15:12:58+00:00"
+    },
+    {
+      "id": "b49509854d3134c3960b",
+      "title": "Is 2026 the year games awards finally got political?",
+      "summary": "People in the creative industries are increasingly using awards shows to express political convictions. It’s no surprise that game developers also want to be heard At the glitzy Game Awards last week, not long after Lady Gaga stunned the live audience in Los Angeles by unexpectedly turning up to announce her role in The Witcher 4, lightly surreal hiking game Big Walk won the games for impact award. It’s a nebulous category that seems to assemble games with some kind of real-world message or effect, but the criteria are never explicit. Previous winners have included South of Midnight (presumably for its representation of the diverse culture of the American south), Neva (presumably for its environmentalism), and Life Is Strange: True Colours (honestly, no idea about that one). Jake Strasser (pictured top) from the game’s Australian developer, House House, acknowledged this when he accepted the award. “I feel like I need to offer some kind of explanation for why Big Walk is winning this award,” he said. “We didn’t set out to make a big, impactful game with a serious message – we wanted to give people a place to hang out with their friends. But it turns out giving people that kind of s",
+      "url": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T15:00:41+00:00"
+    },
+    {
+      "id": "71e99e7c8d0c9d6615d2",
+      "title": "The best vacuum cleaners in the UK for hard floors, carpet and pet hair – tested",
+      "summary": "From handheld to corded, self-emptying to stick models, these are our resident cleaner’s favourite vacuums for a spotless home • The best cordless vacuum cleaners, tested • How to make your vacuum cleaner last longer Buying a vacuum cleaner isn’t as easy as you might think. With so many brands and models to choose from, it can be bewildering. Sticking with established brands isn’t necessarily a safe bet, with past performance being no guarantee that the latest models will be as good. Meanwhile, prices can be deceptive, with some affordable models now closing the gap on top-of-the-range brands when it comes to cleaning performance. You can’t know all this by browsing through a department store or online. The ideal thing to do would be to take a few models home to try them out – but good luck persuading anyone to let you do that. Thankfully, you won’t have to try because I’ve tested an array of models for you. I’ve measured each one’s ability to perform a range of real-world cleaning jobs, so you can discover the best vacuum cleaner for you. Continue reading...",
+      "url": "https://www.theguardian.com/thefilter/2026/feb/13/best-vacuum-cleaners-uk-tested",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T15:00:20+00:00"
+    },
+    {
+      "id": "399cc3ed5830be6d5c17",
+      "title": "Politiet finder stjålne Nvidia-chips for over 1,4 milliarder kroner",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/politiet-finder-stjaalne-nvidia-chips-over-1-4-milliarder-kroner",
+      "source": "DR",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T15:00:03+00:00"
+    },
+    {
       "id": "8c65bfef756ae0a99fcb",
       "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
       "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
@@ -72,6 +198,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-16T14:43:16+00:00"
+    },
+    {
+      "id": "ed6f2b32baa820d2fcfd",
+      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+      "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T14:40:45+00:00"
     },
     {
       "id": "995c0b925577e57216f7",
@@ -102,7 +237,7 @@
     },
     {
       "id": "5d6cb807ce8439660c16",
-      "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+      "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
       "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
       "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -146,15 +281,6 @@
       "published": "2026-12-16T14:00:40+00:00"
     },
     {
-      "id": "ec3390fa92e16b6e6cba",
-      "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
-      "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T13:54:51+00:00"
-    },
-    {
       "id": "6a455837c5b778cec9d8",
       "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
       "summary": "\"This time we're not even trying to hide how much content we packed into the expansion.\"",
@@ -162,15 +288,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-16T13:49:23+00:00"
-    },
-    {
-      "id": "155eda46087270146801",
-      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-      "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued top American and Chinese AI ⁠companies, seeking a court ​order to block the development and release of AI systems they say pose unacceptable risks to children and public safety, according to a complaint reviewed by Reuters. The lawsuit, filed on Wednesday in Rhode ⁠Island district court by a bipartisan coalition of attorneys general of Kentucky, New Mexico, New Hampshire and Rhode Island, targets OpenAI, Anthropic, Alphabet’s Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T13:43:32+00:00"
     },
     {
       "id": "be9b6d6e3c46cdb62ee2",
@@ -427,7 +544,7 @@
     {
       "id": "7d355cb6eae89f9f1988",
       "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-      "summary": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit challenging US military aid to Israel, arguing that the state department cannot evade a law barring assistance to foreign military units implicated in gross human rights violations. In a brief filed on 25 November, senators Chris Van Hollen, Jeff Merkley and Peter Welch asked the court to reject the government’s latest bid to dismiss the case and to allow limited discovery, including judicial review of a classified state department inspector general report. They are not asking the judge to halt military assistance or take control of foreign policy. Continue reading...",
+      "summary": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit challenging US military aid to Israel, arguing that the state department cannot evade a law barring assistance to foreign military units implicated in gross human rights violations. In a brief filed on 25 November, Senators Chris Van Hollen, Jeff Merkley and Peter Welch asked the court to reject the government’s latest bid to dismiss the case and to allow limited discovery, including judicial review of a classified state department inspector general report. They are not asking the judge to halt military assistance or take control of foreign policy. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4437,123 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-12T05:41:26+00:00"
-    },
-    {
-      "id": "48d12f52a54b11b5bbb0",
-      "title": "USA godkender Novo-rivals vægttabspille",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-12T05:35:26+00:00"
-    },
-    {
-      "id": "5761f67db3bd37f6355e",
-      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
-      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T03:26:49+00:00"
-    },
-    {
-      "id": "74795f291eda55adc141",
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-12T03:13:27+00:00"
-    },
-    {
-      "id": "2d932f1e705a57a1726f",
-      "title": "Scientists discover a way to rebuild aging bones and slow bone loss",
-      "summary": "A promising experimental compound helped rebuild and strengthen aging bones in elderly mice while simultaneously slowing bone loss and reversing some signs of cellular aging. The discovery could lead to a new generation of osteoporosis treatments that restore the body's natural ability to build bone.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-12T02:06:26+00:00"
-    },
-    {
-      "id": "195eb7b34f7ba70247e8",
-      "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
-      "summary": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into new minerals capable of surviving intense heat and pressure. These minerals could preserve evidence of a time when Venus had more abundant water, potentially even on its surface.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-12T00:41:38+00:00"
-    },
-    {
-      "id": "5bf2e3c6aa65f5b43cbe",
-      "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
-      "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
-      "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-12T00:32:35+00:00"
-    },
-    {
-      "id": "0105510b8287ae030a4b",
-      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-      "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T23:37:14+00:00"
-    },
-    {
-      "id": "4170dbe39dfe476ed356",
-      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
-      "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
-      "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T23:09:01+00:00"
-    },
-    {
-      "id": "2d5f1af5cc37b64f6948",
-      "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
-      "summary": "In case you've forgotten, it's been almost 20 years since the first BioShock, and technology has come a long way since then.",
-      "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T22:48:52+00:00"
-    },
-    {
-      "id": "ad5cfe47c0ff4229a2f8",
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T22:44:19+00:00"
-    },
-    {
-      "id": "6335e5a055f9f1e167f2",
-      "title": "Discord is ditching Electron for a new Rust-based client",
-      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
-      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T22:24:07+00:00"
-    },
-    {
-      "id": "72478cf7fc76db5015f5",
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T22:21:56+00:00"
-    },
-    {
-      "id": "d37307f71a2ad6b0dce7",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T21:49:15+00:00"
     }
   ]
 }
