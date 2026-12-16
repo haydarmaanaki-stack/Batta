@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:52:55.763618+00:00",
+  "updated_at": "2026-12-16T13:00:35.480662+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,6 +56,132 @@
   ],
   "articles": [
     {
+      "id": "e9d82df10cc986c14fb1",
+      "title": "Scientists make healthier bread using an ingredient we usually throw away",
+      "summary": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch digestion, offering a potential pathway to healthier staple foods and reduced food waste.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T12:50:50+00:00"
+    },
+    {
+      "id": "ec3390fa92e16b6e6cba",
+      "title": "Zelenskyy arrives in Paris for Ukraine talks with Macron – Europe live",
+      "summary": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a ‘great breakthrough’ Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T12:48:49+00:00"
+    },
+    {
+      "id": "35cdc5e19a42b6b18497",
+      "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T12:45:48+00:00"
+    },
+    {
+      "id": "39931d28742eaf53d325",
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T12:38:32+00:00"
+    },
+    {
+      "id": "4c0036e1229cb19ff5a8",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T12:15:53+00:00"
+    },
+    {
+      "id": "4a5154b8ea5763451878",
+      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+      "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T12:15:43+00:00"
+    },
+    {
+      "id": "66f7cac8cee0424d13e5",
+      "title": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
+      "summary": "Family of Ginette Kolinka threaten to boycott state event in her memory if Marine Le Pen’s National Rally takes part A bitter row has erupted in France after Marine Le Pen’s far-right National Rally (RN) insisted it would send representatives to a state tribute for a survivor of the Auschwitz-Birkenau Nazi death camp despite the strong objections of her family. The French president, Emmanuel Macron, is due to preside over a national public ceremony at Les Invalides in central Paris on Thursday in memory of Ginette Kolinka, who was one of France’s last remaining Holocaust survivors and who died last Wednesday aged 101. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T12:14:12+00:00"
+    },
+    {
+      "id": "8124c028a6f5cae4f617",
+      "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
+      "summary": "\"The launch difficulty of the raids missed the mark.\"",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T12:13:09+00:00"
+    },
+    {
+      "id": "bb7bfa1609d9a3337847",
+      "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+      "summary": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could reveal some of the deepest secrets of our galaxy.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T12:03:20+00:00"
+    },
+    {
+      "id": "4de42dd81dd3c1cdccb9",
+      "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
+      "summary": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up By the night of 9 February 2011, the war in Afghanistan had reached its height. Members of an SAS squadron descended on a compound in Musa Qala, Helmand province, under the cover of darkness. They were searching for a mid-level Taliban commander – a name on the elite special forces unit’s list of targets for capture. Minutes after engaging the enemy, eight Afghans lay dead, one of them a 15-year-old boy. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T12:00:39+00:00"
+    },
+    {
+      "id": "ededcc035f13cdd1ed42",
+      "title": "Danish Crown tilbagekalder en række oksekødsprodukter",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/danish-crown-tilbagekalder-en-raekke-oksekoedsprodukter",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T11:52:22+00:00"
+    },
+    {
+      "id": "908dc8bb359ebce808ee",
+      "title": "Downloads from Keychron Launcher 'may not have been genuine' between 5–9 December – now I've unlocked a new fear for keyboard and mouse web apps",
+      "summary": "Keychron Assist and QMK Toolbox downloads might have been compromised.",
+      "url": "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-16T11:52:09+00:00"
+    },
+    {
+      "id": "b04bce0cb40b6a9a42f2",
+      "title": "Laudrup-Dufour frygter for sin sports fremtid",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/seneste-sport/laudrup-dufour-frygter-sin-sports-fremtid",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T11:50:18+00:00"
+    },
+    {
+      "id": "d07374fb23de8dc98d8e",
+      "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
+      "summary": "COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use. An analysis of 173 countries estimated that vaccination delivered trillions of dollars in benefits by saving lives, preventing hospitalizations, and preserving productivity.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T11:50:03+00:00"
+    },
+    {
       "id": "12e806f56b3b0e949589",
       "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
       "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
@@ -72,6 +198,15 @@
       "source": "DR",
       "category": "Teknologi og AI",
       "published": "2026-12-16T11:44:14+00:00"
+    },
+    {
+      "id": "832aa70fc0e0d8d24e0e",
+      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "summary": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T11:41:05+00:00"
     },
     {
       "id": "a33d009d7887592a52f0",
@@ -92,15 +227,6 @@
       "published": "2026-12-16T11:38:46+00:00"
     },
     {
-      "id": "ec3390fa92e16b6e6cba",
-      "title": "Zelenskyy arrives in Paris for Ukraine talks with Macron – Europe live",
-      "summary": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a ‘great breakthrough’ Earlier today, another wave of strikes hit the Ukrainian city of Zaporizhzhia , with at least one person killed and 18 people injured. The Guardian’s Peter Beaumont visited the city recently and brought us this report: At the entrance to one of the main bridges over the Dnipro River in Ukraine’s southern city of Zaporizhzhia, a traffic jam is building up. Flashing on drivers’ phones is a critical alert warning of four incoming Russian KAB glide bombs which have triggered the closure of the bridge. Most drivers sit scrolling behind the wheel, others turn out of the queue and drive back the way they came. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T11:32:58+00:00"
-    },
-    {
       "id": "0c2dd9d2d3787ebf45f5",
       "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
       "summary": "Jorge Fernández Díaz’s 12-year sentence for role in illegal police operation will embarrass party that has repeatedly accused outgoing PM of corruption A damning, high-level corruption case has resurfaced to embarrass Spain’s conservative People’s party (PP) as it prepares to return to government after winning last month’s snap general election . The PP – which has repeatedly accused the socialist-led administration of the outgoing prime minister, Pedro Sánchez, of being mired in corruption – was forced on to the back foot on Tuesday after one of its former interior ministers was jailed for 12 years for his role in an illegal police operation. Continue reading...",
@@ -108,6 +234,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-16T11:18:18+00:00"
+    },
+    {
+      "id": "22d3775ec5201e15b5e0",
+      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+      "summary": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T11:12:40+00:00"
     },
     {
       "id": "f967697d04752a5a0e5c",
@@ -121,7 +256,7 @@
     {
       "id": "4f2db08f3fdf02603902",
       "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
-      "summary": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, but has been granted an interim injunction in the New South Wales supreme court to try to protect “potentially impacted data”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
+      "summary": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, but the company has been granted an interim injunction in the New South Wales supreme court to try to protect “potentially impacted data”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” the Woolworths chief executive, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
       "source": "The Guardian World",
       "category": "International politik",
@@ -129,8 +264,8 @@
     },
     {
       "id": "879e498867b7e4cb4458",
-      "title": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-      "summary": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found. The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project (EIP). Continue reading...",
+      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found. The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project (EIP). Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -146,6 +281,15 @@
       "published": "2026-12-16T11:00:37+00:00"
     },
     {
+      "id": "d5aa058ef884a21eb9db",
+      "title": "The secret to a longer life may involve less protein, not fewer calories",
+      "summary": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central to this process is a hormone called FGF21, which signals the brain when protein is scarce and helps orchestrate changes throughout the body.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-16T10:42:12+00:00"
+    },
+    {
       "id": "751a9a2c623a52f97e00",
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
@@ -157,7 +301,7 @@
     {
       "id": "9fc5b4e2c7921fbabe09",
       "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
-      "summary": "Revelations expected to raise further questions over ability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Business live – latest updates Nvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previously acknowledged in public. Huang told a closed-door session of the US House intelligence committee last Thursday that he had a sexual relationship with a woman from Taiwan and at least one other foreign national, according to reports from Reuters and the New York Times. Continue reading...",
+      "summary": "Revelations expected to raise further questions over suitability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Business live – latest updates Nvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previously acknowledged in public. Huang told a closed-door session of the US House intelligence committee last Thursday that he had a sexual relationship with a woman from Taiwan and at least one other foreign national, according to reports from Reuters and the New York Times. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -328,7 +472,7 @@
     {
       "id": "787847cf139f86b9baed",
       "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-      "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the Temper Trap have criticised prime minister Anthony Albanese after a cover of their song Sweet Disposition was used on footage of his meeting with OpenAI CEO Sam Altman, saying it was being used “to promote an AI agenda that potentially undermines the rights of the very people who create it”. In a statement shared on their Instagram on Wednesday, the band said they were “deeply disappointed and frustrated” that a cover of Sweet Disposition by US instrumental guitarist Feeling Blew, which was not credited on Albanese’s social media post, had been used to soundtrack footage of his meeting with Altmanduring the G20 meeting in Miami earlier this week. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
+      "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the Temper Trap have criticised the prime minister, Anthony Albanese, after a cover of their song Sweet Disposition was used on footage of his meeting with OpenAI’s CEO, Sam Altman, saying it was being used “to promote an AI agenda that potentially undermines the rights of the very people who create it”. In a statement shared on their Instagram on Wednesday, the band said they were “deeply disappointed and frustrated” that a cover of Sweet Disposition by US instrumental guitarist Feeling Blew, which was not credited on Albanese’s social media post, had been used to soundtrack footage of his meeting with Altman during the G20 meeting in Miami earlier this week. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
       "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4410,150 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-11T17:51:37+00:00"
-    },
-    {
-      "id": "a710a1e8b6ad0c57f471",
-      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T17:48:41+00:00"
-    },
-    {
-      "id": "cfb73e36973bd84d33b1",
-      "title": "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February",
-      "summary": "It's finally time to meet the witch.",
-      "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T17:29:05+00:00"
-    },
-    {
-      "id": "fd848c5e62fe18e8ae33",
-      "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-      "summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and regional leader after he took up a position in the new government of the far-right populist Ulrich Siegmund. The federal executive committee of the CDU, the party of the chancellor, Friedrich Merz, voted unanimously to exclude Mike Mohring, a former state party chair, after he accepted the invitation from the Alternative für Deutschland’s (AfD) first ever state leader, and the first far-right head in Germany since 1945. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T17:26:22+00:00"
-    },
-    {
-      "id": "b54afe6e0652e17e735d",
-      "title": "All Silksong Groll Egg locations: How to complete Egg Gathering",
-      "summary": "Finish this request on the Pharloom Bay wish wall.",
-      "url": "https://www.pcgamer.com/games/action/silksong-groll-egg-locations-egg-gathering/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T17:09:02+00:00"
-    },
-    {
-      "id": "000e27fe00d2d32fddb3",
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T17:03:26+00:00"
-    },
-    {
-      "id": "28783647db167f0290eb",
-      "title": "What to know about the new US ban on popular hemp products",
-      "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T16:54:17+00:00"
-    },
-    {
-      "id": "959640d6ed961b098025",
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-11T16:43:48+00:00"
-    },
-    {
-      "id": "724782ca363df4c72fb6",
-      "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-      "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the Kyiv region,” it said. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T16:40:42+00:00"
-    },
-    {
-      "id": "e3cead562f39658256ea",
-      "title": "It feels like we're already in the cyberpocalypse",
-      "summary": "Major cybersecurity incidents seem to be happening every day.",
-      "url": "https://www.pcgamer.com/software/security/it-feels-like-were-already-in-the-cyberpocalypse/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T16:31:07+00:00"
-    },
-    {
-      "id": "5a5136b0a598497990e5",
-      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-      "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
-      "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T16:25:10+00:00"
-    },
-    {
-      "id": "e62fbfb7679e9f0085c0",
-      "title": "I grew up with Spyro, and I'm actually glad the new game'll be trying something new",
-      "summary": "Old designs shouldn't dragon.",
-      "url": "https://www.pcgamer.com/games/action/i-grew-up-with-spyro-and-im-actually-glad-the-new-gamell-be-trying-something-new/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T16:22:43+00:00"
-    },
-    {
-      "id": "b906a594ffe5e0f23c65",
-      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T16:21:44+00:00"
-    },
-    {
-      "id": "b68feb48aa2a71ebfa1d",
-      "title": "We may have spotted the first exomoons",
-      "summary": "We're not sure if the planet they're orbiting orbits a star.",
-      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T16:08:58+00:00"
-    },
-    {
-      "id": "1349a0415224ea4c278f",
-      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-      "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful air pollutants that contribute to the formation of smog and acid rain, across the US. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T16:07:57+00:00"
-    },
-    {
-      "id": "c1722b12c9f656b276b0",
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T16:02:35+00:00"
-    },
-    {
-      "id": "33d6291b8b77f06de05c",
-      "title": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
-      "summary": "Franchise head Rod Fergusson reveals what players can expect from the newly announced 2028 BioShock remake and teases the long-awaited fourth game in the series, Bioshock Memento Mori When you need troubled games shipped, you call Rod Fergusson. Earning a reputation as the industry’s “closer”, having wrapped up stalled titles from Bulletstorm to Gears of War to Diablo IV, Fergusson has made a career of parachuting in and getting fraught productions over the finish line. In 2012-13, Fergusson was drafted in to help complete BioShock Infinite, which was just months away from its targeted date. More than a decade later, he appeared on stage at last night’s Game Awards in LA to show not one but two new BioShock games. A brief CGI teaser unveiled Infinite’s successor, BioShock Memento Mori, which has been in production since 2019 – though we didn’t see a shred of gameplay footage, or even get a release window. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T16:00:47+00:00"
     }
   ]
 }
