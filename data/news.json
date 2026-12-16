@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:48:43.940054+00:00",
+  "updated_at": "2026-12-16T07:01:22.779306+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,78 @@
   ],
   "articles": [
     {
+      "id": "4f2db08f3fdf02603902",
+      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "summary": "In a statement to the ASX, the supermarket giant said customers won’t be able to order online until next year and suggests DoorDash as alternative Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks which exposed the data of millions of Australians. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” the supermarket giant said in a statement to the ASX on Wednesday evening. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T06:41:19+00:00"
+    },
+    {
+      "id": "d87762daed7aaf9b1c7b",
+      "title": "To ishockeystjerner blandt finalisterne til Årets Sportsnavn",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/seneste-sport/ishockeystjerner-blandt-finalisterne-til-aarets-sportsnavn",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T06:29:03+00:00"
+    },
+    {
+      "id": "6d41dc156fca3ef76470",
+      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T06:22:27+00:00"
+    },
+    {
+      "id": "660eb7ba47311ead1716",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-16T06:21:05+00:00"
+    },
+    {
+      "id": "0167d9b4476a6d8cc848",
+      "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
+      "summary": "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests It was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence. HSTikkyTokky, a divisive social media star with more than half a million followers, whose real name is Harrison Sullivan, had invited two fellow influencers to face off in a boxing ring in Kilkenny, Ireland. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T06:00:30+00:00"
+    },
+    {
+      "id": "995c0b925577e57216f7",
+      "title": "The key questions Lutnick could face over Nvidia scandal",
+      "summary": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T05:55:59+00:00"
+    },
+    {
+      "id": "751a9a2c623a52f97e00",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T05:53:15+00:00"
+    },
+    {
+      "id": "cf0778a6720c630e80c6",
+      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do guardrails, we can’t.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T05:06:20+00:00"
+    },
+    {
       "id": "49779bbb09e2252902f9",
       "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
       "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years. Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area. Continue reading...",
@@ -72,15 +144,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-16T04:54:22+00:00"
-    },
-    {
-      "id": "751a9a2c623a52f97e00",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T04:49:00+00:00"
     },
     {
       "id": "1ee85655a971a706d5f7",
@@ -4491,69 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-11T12:32:24+00:00"
-    },
-    {
-      "id": "643d6b900157d887e5e2",
-      "title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
-      "summary": "I'm on the Nice List btw.",
-      "url": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T12:31:23+00:00"
-    },
-    {
-      "id": "c70af7cd6428370e0562",
-      "title": "The seven best video games to play with your kids this Christmas",
-      "summary": "Relive the excitement of Zelda through fresh eyes, build a Pokémon paradise, dance like only your family’s watching and get snap happy with Bluey There’s nothing quite like getting a video game for Christmas; the thrill of putting the disc or cart in for the first time, the anticipation of the digital adventure that awaits. 2026 has been an incredible year for family-friendly gaming, but it’s also been a disastrously expensive one with the rising cost of living. If your festive budget will stretch to just one game this year, here are seven we think your family is sure to enjoy. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/11/the-seven-best-video-games-to-play-with-your-kids-this-christmas",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T12:30:05+00:00"
-    },
-    {
-      "id": "b1958423a5b2fee6b620",
-      "title": "A simple pill could dramatically improve recovery after a stroke",
-      "summary": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-11T12:20:30+00:00"
-    },
-    {
-      "id": "4f344b30a8235ef77ff8",
-      "title": "Kohberg tilbagekalder rugbrød",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/kohberg-tilbagekalder-rugbroed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-11T12:05:59+00:00"
-    },
-    {
-      "id": "de70dbe690af4c8dcd1b",
-      "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
-      "summary": "The damage was too Hyjal.",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-11T12:02:40+00:00"
-    },
-    {
-      "id": "da0eafc63e56f27ff2c1",
-      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement. Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-11T12:00:06+00:00"
-    },
-    {
-      "id": "1627a07cddf2359e4fcd",
-      "title": "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren",
-      "summary": "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves. The testimony of the Nvidia CEO, Jensen Huang, shocked the US. Huang had proudly declared : “We don’t need any new laws. We don’t need new regulations.” But then, when called in front of Congress, he could not even explain how America’s advanced AI chips ended up in China – in violation of our export control laws. The good news is that we’ve dealt with challenges like this before Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T12:00:06+00:00"
     }
   ]
 }
