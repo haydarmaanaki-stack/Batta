@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:01:39.745120+00:00",
+  "updated_at": "2026-12-16T09:57:32.377394+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -56,13 +56,49 @@
   ],
   "articles": [
     {
+      "id": "751a9a2c623a52f97e00",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T09:49:23+00:00"
+    },
+    {
+      "id": "9fc5b4e2c7921fbabe09",
+      "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+      "summary": "Revelations expected to raise further questions over ability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Business live – latest updates Nvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previously acknowledged in public. Huang told a closed-door session of the US House intelligence committee last Thursday that he had a sexual relationship with a woman from Taiwan and at least one other foreign national, according to reports from Reuters and the New York Times. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T09:47:16+00:00"
+    },
+    {
+      "id": "5904e6bca5c8a88287a4",
+      "title": "35-årig dømt for drab",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/35-aarig-doemt-drab",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-16T09:46:30+00:00"
+    },
+    {
       "id": "ec3390fa92e16b6e6cba",
       "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
-      "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit Ukraine’s president Volodymyr Zelenskyy will visit France’s Emmanuel Macron at the Élysée Palace today, a day after the G20 leaders summit in Miami which ended with the US president, Donald Trump , making a series of critical comments about Ukraine’s leadership. In his closing press conference, Trump claimed Zelenskyy – unlike Russia’s Vladimir Putin, the aggressor in this war – was not willing to “make a deal” to end the Russian invasion of Ukraine, and suggested he should make good on his comments that he would step down as president if it would help end the war. Continue reading...",
+      "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a “great breakthrough” as he and Steve Witkoff arrived in Belarus on Wednesday to oversee the exchange. “Diplomacy is hard. Obviously, this war has gone on for a long time, but today’s a great, a great breakthrough in having 3,404 prisoners of war return to their families before the holidays is something that we can all celebrate,” Kushner told reporters. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-16T08:49:39+00:00"
+      "published": "2026-12-16T09:21:51+00:00"
+    },
+    {
+      "id": "4f2db08f3fdf02603902",
+      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "summary": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, while the Nationals are calling for its chief executive to be hauled in front of an inquiry to explain why regional producers are paying the price for the supermarket chain’s “stuff-ups”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-16T09:00:23+00:00"
     },
     {
       "id": "5285be445386dea15a24",
@@ -90,15 +126,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-16T08:00:33+00:00"
-    },
-    {
-      "id": "4f2db08f3fdf02603902",
-      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-      "summary": "In a statement to the ASX, the supermarket giant says customers won’t be able to order online until next year and suggests DoorDash as alternative Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, while the Nationals are calling for its chief executive to be hauled in front of an inquiry to explain why regional producers are paying the price for the supermarket chain’s “stuff-ups”. “We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T07:54:15+00:00"
     },
     {
       "id": "1d4bf704f89bfd59f4ed",
@@ -182,15 +209,6 @@
       "published": "2026-12-16T05:55:59+00:00"
     },
     {
-      "id": "751a9a2c623a52f97e00",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T05:53:15+00:00"
-    },
-    {
       "id": "85816acd2d2a5bdb14a1",
       "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
       "summary": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved Apple has withheld the public release of controversial new features for its watch product that allow users to record summaries of their conversations, and recall the transcript of the last 15 seconds of a discussion, after privacy concerns. Earlier this year, Apple unveiled plans to allow owners of its Watch Series 12 and Watch Ultra 4 products to use “audio intelligence” to have its AI assistant Siri listen to conversations in the immediate vicinity of a watch wearer, and recap those conversations in the Siri app in the form of an AI-generated high-level summary. Continue reading...",
@@ -219,7 +237,7 @@
     },
     {
       "id": "a10bfbd28f07ef6b5556",
-      "title": "Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion",
+      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
       "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
       "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -252,6 +270,15 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-16T03:15:28+00:00"
+    },
+    {
+      "id": "a85c717d45d2458230a7",
+      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+      "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-16T02:42:29+00:00"
     },
     {
       "id": "cf9831afa9b378958909",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-11T14:00:10+00:00"
-    },
-    {
-      "id": "94c0b72894e6cb62fc01",
-      "title": "Midtjysk lærer er fængslet for voldtægt af elev",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/midtjysk-laerer-er-faengslet-voldtaegt-af-elev",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-11T13:57:26+00:00"
-    },
-    {
-      "id": "dfedc909c9b742387930",
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-11T13:53:36+00:00"
-    },
-    {
-      "id": "10ad59d9239c61625ba3",
-      "title": "Cannabis may be ruining your sleep without you even realizing it",
-      "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-11T13:44:59+00:00"
     }
   ]
 }
