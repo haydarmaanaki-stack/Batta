@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:40:15.060827+00:00",
+  "updated_at": "2026-12-17T01:03:16.464070+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,22 +56,76 @@
   ],
   "articles": [
     {
+      "id": "26c198d2b25344c027b9",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T01:00:52+00:00"
+    },
+    {
+      "id": "28b4e425902e12fa90be",
+      "title": "2026 will be warmest year ever for UK, Met Office says",
+      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-17T00:51:09+00:00"
+    },
+    {
+      "id": "f60684537abbcc68d182",
+      "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
+      "summary": "With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these eve",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T00:41:26+00:00"
+    },
+    {
+      "id": "ba93c5b4df15a32762a5",
+      "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
+      "summary": "Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year The unemployment rate has dropped to 4.8% in November, from 4.9%, reversing a recent run of job losses and offering some hope that the labour market has stabilised heading into the new year. Full-time employment dropped by 41,800 people in the month, according to the Australian Bureau of Statistics. But this was more than offset by a big increase in part-time employment, of 59,700. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T00:36:27+00:00"
+    },
+    {
+      "id": "4d3b1eb9cb4a73b91d60",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T00:30:57+00:00"
+    },
+    {
+      "id": "6e68675eb90e6328dd5a",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T00:18:13+00:00"
+    },
+    {
+      "id": "273056dde9f61344472e",
+      "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+      "summary": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing Tony Blair wished to “create a firm basis for doing business” with Vladimir Putin despite international concerns over civilian casualties in Russia’s war against Chechnya at the time, newly released files show. The two men first spoke on the telephone in December 1999, four months after Putin, then a relative unknown, was appointed prime minister, and shortly before he became acting president of the Russian Federation upon Boris Yeltsin’s surprise New Year’s Eve resignation. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T00:01:58+00:00"
+    },
+    {
       "id": "a7196ac01eebb18abdd1",
       "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-      "summary": "Corals around the world are at risk as well, a new report says, with 30% of Australia’s world heritage site under threat Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals under threat. Continue reading...",
+      "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals under threat. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-16T23:09:10+00:00"
-    },
-    {
-      "id": "f60684537abbcc68d182",
-      "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
-      "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks, with Woolworths online shopping to remain down until 2027. Follow the latest news about data breaches today. Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet peo",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T23:01:34+00:00"
     },
     {
       "id": "63d8af381f7ad77d83a7",
@@ -90,15 +144,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-16T22:36:48+00:00"
-    },
-    {
-      "id": "6e68675eb90e6328dd5a",
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T22:33:13+00:00"
     },
     {
       "id": "6d721de0fa0856ae97f6",
@@ -180,15 +225,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-16T20:48:09+00:00"
-    },
-    {
-      "id": "26c198d2b25344c027b9",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T20:46:34+00:00"
     },
     {
       "id": "f33e8792a6c87d2d2244",
@@ -4518,42 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-12T18:35:31+00:00"
-    },
-    {
-      "id": "b11c4ccd53ab259046f4",
-      "title": "Mistænkelig genstand i Hundested var en ufarlig kuffert",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/rykket-ud-til-mistaenkelig-genstand-i-hundested",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-12T18:31:13+00:00"
-    },
-    {
-      "id": "9ed3d431fdd1f8cfe2ea",
-      "title": "How to use the Knight Sword in Path of Exile 2",
-      "summary": "It yearns to be returned to its rightful master.",
-      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T18:23:00+00:00"
-    },
-    {
-      "id": "d6de880a49c53e3cf4ac",
-      "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
-      "summary": "A classy gesture.",
-      "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T18:06:18+00:00"
-    },
-    {
-      "id": "593156d36d6989357402",
-      "title": "Grand Theft Auto: Vice City review (2003)",
-      "summary": "Viva anarchy - it's the finest, Day-Glo-est hour yet for the Grand Theft Auto series",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T18:00:00+00:00"
     }
   ]
 }
