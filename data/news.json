@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:58:00.515086+00:00",
+  "updated_at": "2026-12-17T14:02:51.519816+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 27,
       "status": "ok"
     },
     {
@@ -56,6 +56,114 @@
   ],
   "articles": [
     {
+      "id": "4d229bb1c48a9d3b1c32",
+      "title": "ECB hæver renten",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T13:38:04+00:00"
+    },
+    {
+      "id": "0f0eb1532d2c25e5f242",
+      "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
+      "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining negotiation clusters. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T13:36:13+00:00"
+    },
+    {
+      "id": "ce64eaae49d56da3fd02",
+      "title": "Overwatch's ranked 6v6 role queue is proving to be a popular addition, as Aaron Keller reveals that 'around 15% of all play hours in Overwatch are now within this mode'",
+      "summary": "Welcome back 6v6 role queue—you were missed.",
+      "url": "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T13:33:34+00:00"
+    },
+    {
+      "id": "18c01ca0d97ebde701fd",
+      "title": "HSBC prevents AI agents from accessing customer accounts",
+      "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which has 41 million global customers, said banking needs a “safe route” for agents before it fully embraces the technology and lets customers connect a third party’s AI tools to their accounts. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T13:33:05+00:00"
+    },
+    {
+      "id": "777da29eddf0c7505cba",
+      "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+      "summary": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from their Caracas home in January. Their lawyers will make oral arguments aimed at winning dismissal of an indictment that was updated in October to accuse the couple of leading a state-sponsored repression campaign that resulted in the torture of numerous victims, including three Americans. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T13:24:54+00:00"
+    },
+    {
+      "id": "9dc286079f9210ee11e3",
+      "title": "Imran Rashid er ny formand for Børnerådet",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/imran-rashid-er-ny-formand-boerneraadet",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T13:09:01+00:00"
+    },
+    {
+      "id": "9ac4a1f35fb93c8c6262",
+      "title": "Fluctuating blood pressure may be more dangerous than previously thought",
+      "summary": "Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels. People with type 2 diabetes and large blood pressure fluctuations faced nearly three times the risk of death compared with those with normal blood sugar and low variability.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-17T13:07:29+00:00"
+    },
+    {
+      "id": "4ed3184ae4930d40629a",
+      "title": "England's esports team crowned champions of Europe",
+      "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T13:05:17+00:00"
+    },
+    {
+      "id": "01c0ecb41d5f0e6ee712",
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T13:00:01+00:00"
+    },
+    {
+      "id": "3d79d7c2c40b883c9ca1",
+      "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+      "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-17T12:58:10+00:00"
+    },
+    {
+      "id": "96ad9a5a5bb7e9366152",
+      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+      "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T12:55:51+00:00"
+    },
+    {
+      "id": "95cba2051bb819032eb4",
+      "title": "Your pet may not be the stress reliever you think it is",
+      "summary": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-17T12:49:19+00:00"
+    },
+    {
       "id": "859d22202abc17d748ce",
       "title": "From a $190 Million Vincent van Gogh Painting to a 535-Pound Fish, These Objects Shattered Auction Records in 2026",
       "summary": "Iconic artworks, \"Star Wars\" props and more sold for eye-popping sums this year",
@@ -81,15 +189,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-17T12:41:30+00:00"
-    },
-    {
-      "id": "4ed3184ae4930d40629a",
-      "title": "England's esports team crowned champions of Europe",
-      "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T12:38:36+00:00"
     },
     {
       "id": "f2bebdd8973d426b9b8b",
@@ -137,6 +236,15 @@
       "published": "2026-12-17T12:17:34+00:00"
     },
     {
+      "id": "e2a23dd08d83df522a69",
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-17T12:15:25+00:00"
+    },
+    {
       "id": "9b550e3fb1ddce7f832e",
       "title": "ESA member states approve 1% of funding required for human spaceflight program",
       "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
@@ -164,15 +272,6 @@
       "published": "2026-12-17T12:02:40+00:00"
     },
     {
-      "id": "0f0eb1532d2c25e5f242",
-      "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
-      "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining negotiation clusters. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T12:01:08+00:00"
-    },
-    {
       "id": "6950c301013f4a4ace83",
       "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
       "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service. The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in early 2027 in the Hampden community of Baltimore, though Apple workers are planning on launching workshops throughout the community before a formal opening. Continue reading...",
@@ -198,6 +297,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-17T11:43:50+00:00"
+    },
+    {
+      "id": "af794cbfc82c1828dfe8",
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-17T11:43:09+00:00"
     },
     {
       "id": "bbe49d28d878d5b0327c",
@@ -234,6 +342,15 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-17T11:30:32+00:00"
+    },
+    {
+      "id": "caff6e4ca7cd6ffade27",
+      "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
+      "summary": "Offshore wind farms are quietly reshaping the North Sea, redistributing up to 1.5 million tons of mud and its associated carbon every year. Scientists warn that these changes could have increasingly significant consequences for marine ecosystems, coastal stability, and the ocean’s ability to store carbon as wind energy expands.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-17T11:24:06+00:00"
     },
     {
       "id": "41f263f1f9520db58802",
@@ -326,6 +443,15 @@
       "published": "2026-12-17T10:38:15+00:00"
     },
     {
+      "id": "588f1c7fa9ab1f57ee40",
+      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T10:12:48+00:00"
+    },
+    {
       "id": "114f877197fa559c2b98",
       "title": "A company has been hacked and my data has been stolen - what should I do?",
       "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
@@ -396,6 +522,15 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-17T08:36:01+00:00"
+    },
+    {
+      "id": "0be2ea131d9deeeec10a",
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-17T08:16:48+00:00"
     },
     {
       "id": "609425b263c9912a45f1",
@@ -515,6 +650,15 @@
       "published": "2026-12-17T05:51:47+00:00"
     },
     {
+      "id": "597785f35050c22ddfba",
+      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-17T05:50:58+00:00"
+    },
+    {
       "id": "6d41dc156fca3ef76470",
       "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
       "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Continue reading...",
@@ -630,6 +774,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T02:05:08+00:00"
+    },
+    {
+      "id": "4007391fed8c4dbe6ff7",
+      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+      "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-17T02:04:31+00:00"
     },
     {
       "id": "196d926af7a05a700dfc",
@@ -4401,159 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-14T01:08:22+00:00"
-    },
-    {
-      "id": "25aad6f57aa5e4a1718c",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T01:08:02+00:00"
-    },
-    {
-      "id": "f070ff10fe8a434d6fa0",
-      "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
-      "summary": "\"The technology part became the noose that's tightening,\" as Daniel Thron said.",
-      "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T01:00:46+00:00"
-    },
-    {
-      "id": "354e588c3df7883c72f4",
-      "title": "Should India's bank customers be worried about their money?",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-13T23:34:11+00:00"
-    },
-    {
-      "id": "cca05023ef9348a0cdc7",
-      "title": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
-      "summary": "The man who was once young Batman (and Sonic, and Ezio) may just be regular Batman in games to come.",
-      "url": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-13T22:58:37+00:00"
-    },
-    {
-      "id": "87c7077105eea5e59476",
-      "title": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4",
-      "summary": "I want your love and I want to play Gwent—you and me could write a critically acclaimed Polish fantasy novel series.",
-      "url": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-13T22:58:21+00:00"
-    },
-    {
-      "id": "e658fc86b9d87f233077",
-      "title": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
-      "summary": "Our favorite screen alternatives, including guided watercolor books, jigsaw puzzles and a Mexican cookbook The best holiday gifts – obsessively tested Logging off is en vogue. From touting analog bags to playing vinyl records , many of us are tired of living life behind a screen. So 2026 may be the ideal year to gift some low-tech entertainment instead of the newest iPhone. These days, we’re all trying to connect with the “real world” more, and the latest string of tech outages has been a good nudge to buy stuff that won’t glitch. Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and a guide to cozy gifts . Continue reading...",
-      "url": "https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-13T22:15:47+00:00"
-    },
-    {
-      "id": "31a7fcfc12e1d5f635ad",
-      "title": "Thomas Frank forværrer Manchester Uniteds krise med forløsende sejr",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039648#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-13T20:59:47+00:00"
-    },
-    {
-      "id": "bd63981ee732bb58207c",
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T20:59:41+00:00"
-    },
-    {
-      "id": "f8d4a15620189699c542",
-      "title": "What we know about the deadly Serbia factory blast",
-      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 14 people and injured hundreds.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T20:26:25+00:00"
-    },
-    {
-      "id": "38bb0c03a678f21c92c0",
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T20:10:42+00:00"
-    },
-    {
-      "id": "84240f2911de0eb56b57",
-      "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-      "summary": "UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intends not to leave the room but to confront him about the scale of the death toll in Ukraine. The prime minister said he hoped to speak directly to the Russian president and call for a ceasefire in Ukraine, after thousands were killed in Russia’s recent heavy bombardment of Ukrainian cities. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T20:00:12+00:00"
-    },
-    {
-      "id": "481936c8838294ec5c00",
-      "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
-      "summary": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the early days of Doom's development.",
-      "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-13T19:31:40+00:00"
-    },
-    {
-      "id": "19bc1501153085516af1",
-      "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T19:22:18+00:00"
-    },
-    {
-      "id": "0bd615c7995b0526edae",
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T19:02:42+00:00"
-    },
-    {
-      "id": "6d42f68ed0900e887e4a",
-      "title": "Klasseforskel: Midtjylland tæver FCK igen",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039060#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-13T18:52:44+00:00"
-    },
-    {
-      "id": "a4b0907b50abd81f9038",
-      "title": "Brand i nedlagt virksomhed ved Nykøbing Sjælland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/brand-i-nedlagt-virksomhed-ved-nykoebing-sjaelland",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-13T18:51:16+00:00"
-    },
-    {
-      "id": "33946a4068058edefdfd",
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T18:45:13+00:00"
     }
   ]
 }
