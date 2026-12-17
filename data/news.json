@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:45:34.580292+00:00",
+  "updated_at": "2026-12-17T22:41:50.847106+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -62,12 +62,39 @@
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-17T21:29:58+00:00"
+      "published": "2026-12-17T22:21:37+00:00"
+    },
+    {
+      "id": "00829b1abdf4ece199e0",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T22:13:02+00:00"
+    },
+    {
+      "id": "9addc4355fb1343c4e8d",
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T21:58:47+00:00"
+    },
+    {
+      "id": "7861a2e65be39e795e7f",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T21:45:45+00:00"
     },
     {
       "id": "8b76c9ab02743720f7e0",
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
@@ -90,6 +117,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-17T21:02:52+00:00"
+    },
+    {
+      "id": "97507544ee099f833903",
+      "title": "BBC Inside Science",
+      "summary": "Backstage at the Ig Nobel Prizes where science first makes you laugh, then makes you think",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-17T21:00:00+00:00"
     },
     {
       "id": "d8c95f32a4ac17913c64",
@@ -174,7 +210,7 @@
     },
     {
       "id": "738c5c87d066f5fc3dad",
-      "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+      "title": "A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
       "summary": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
       "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
       "source": "PC Gamer",
@@ -252,15 +288,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-17T17:03:13+00:00"
-    },
-    {
-      "id": "97507544ee099f833903",
-      "title": "BBC Inside Science",
-      "summary": "Backstage at the Ig Nobel Prizes where science first makes you laugh, then makes you think",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-17T17:00:00+00:00"
     },
     {
       "id": "c1fde2abb516648485e7",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T11:44:39+00:00"
-    },
-    {
-      "id": "9c4a6e4ad1182f7647b8",
-      "title": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
-      "summary": "Nexfibre’s takeover of Netomnia could have led to higher prices and worse services, says CMA Business live – latest updates The UK competition watchdog has blocked a £2bn takeover proposed by the owners of Virgin Media O2 to buy the country’s fourth largest broadband operator, dashing plans to create a rival to challenge BT-owned Openreach. The Competition and Markets Authority (CMA) said the proposed takeover of Netomnia by Nexfibre would have substantially reduced competition in the wholesale broadband market because of the overlap in the two companies’ networks. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T11:35:29+00:00"
-    },
-    {
-      "id": "6896021aacae4a068178",
-      "title": "Tiny wires that outperform copper could revolutionize computer chips",
-      "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-14T11:31:17+00:00"
-    },
-    {
-      "id": "10c1d6cd9f334c1701e0",
-      "title": "Corleone cracks down on ‘macabre’ selfie tourism at graves of mafia bosses",
-      "summary": "Mayor of Sicilian town, birthplace of notorious mob bosses, says tourists taking selfies face fines of up to €500 Tourists who take selfies at the graves of mafia bosses in Corleone’s cemetery will face fines of up to €500 (£420), the mayor of the Sicilian town has announced. Italian media reported last week that hundreds of selfies and live streams of tourists posing at the graves of some of Cosa Nostra’s most notorious bosses, including Totò Riina and Bernardo Provenzano, had been circulating on social media. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T11:26:05+00:00"
     }
   ]
 }
