@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:46:18.066454+00:00",
+  "updated_at": "2026-12-17T21:45:34.580292+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,13 +56,13 @@
   ],
   "articles": [
     {
-      "id": "daecdb2cff8034d35b19",
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T19:51:27+00:00"
+      "id": "fc4eec59049231af98b6",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T21:29:58+00:00"
     },
     {
       "id": "8b76c9ab02743720f7e0",
@@ -71,7 +71,52 @@
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-17T19:29:17+00:00"
+      "published": "2026-12-17T21:20:29+00:00"
+    },
+    {
+      "id": "d7c05171e85a9a57fe45",
+      "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+      "summary": "Strategy publisher doubles down on AI use following recent controversy, mandating it company-wide.",
+      "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T21:04:26+00:00"
+    },
+    {
+      "id": "7ac033a56bb2e91d3798",
+      "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+      "summary": "The hardcore ruleset is available for testing right now before it launches next year.",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T21:02:52+00:00"
+    },
+    {
+      "id": "d8c95f32a4ac17913c64",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T20:51:14+00:00"
+    },
+    {
+      "id": "1ca92453e84336ae5cad",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-17T20:51:07+00:00"
+    },
+    {
+      "id": "daecdb2cff8034d35b19",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T19:51:27+00:00"
     },
     {
       "id": "171559de3d3a80ac2a28",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T11:26:05+00:00"
-    },
-    {
-      "id": "5d6007b8e418678ea5d2",
-      "title": "19-årig kendt skyldig for våbenbesiddelse og medvirken til drabsforsøg",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/19-aarig-kendt-skyldig-vaabenbesiddelse-og-medvirken-til-drabsforsoeg",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T11:23:24+00:00"
-    },
-    {
-      "id": "85c8a9a2b531b2d76dab",
-      "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
-      "summary": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed. More than 40,000 users reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, , according to outage tracker site Downdetector. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T11:20:45+00:00"
-    },
-    {
-      "id": "79b273d8e5fe97a713c4",
-      "title": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
-      "summary": "The extraction shooter is experiencing \"unexpected technical issues on the backend\".",
-      "url": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T11:13:39+00:00"
-    },
-    {
-      "id": "ba7f08fda9d144ec0aad",
-      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-      "summary": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified their diets when preferred foods became scarce.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-14T10:57:00+00:00"
-    },
-    {
-      "id": "0ab8913622c0a2e2c1ec",
-      "title": "Kom fra julemarked: Syv rensdyr beslaglagt",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/kom-fra-julemarked-syv-rensdyr-beslaglagt",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T10:53:07+00:00"
     }
   ]
 }
