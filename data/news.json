@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:54:28.500189+00:00",
+  "updated_at": "2026-12-17T15:47:34.718544+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "8c1f8d8bf3857bec3545",
+      "title": "Thief VR developer entered administration after making £100,000 instead of the £2 million it expected",
+      "summary": "Maze Theory Limited sold its business and assets for just £40,000 …. to another company called Maze Theory.",
+      "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T15:29:46+00:00"
+    },
+    {
+      "id": "5d8ad46abdeef189c209",
+      "title": "Lidl tilbagekalder ænder",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/lidl-tilbagekalder-aender",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T15:17:39+00:00"
+    },
+    {
+      "id": "dffa897806aa08bdd6e4",
+      "title": "RuneScape now has an official launcher for Linux, the best and coolest PC gaming operating system",
+      "summary": "Okay, family of operating systems. No one can leave a pedantic comment now.",
+      "url": "https://www.pcgamer.com/games/mmo/runescape-now-has-an-official-launcher-for-linux-the-best-and-coolest-pc-gaming-operating-system/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T15:14:58+00:00"
+    },
+    {
+      "id": "0fdbe4994b61e49ea571",
+      "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+      "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’ The aim, as one city councillor put it, was to “aspire to that traditional Christmas, that Christian Christmas we’ve always known” as the local authority set out plans for outdoor eating and drinking in the southern Spanish city of Murcia. This week, however, officials in the municipality scrambled to reassure restaurants and bar owners that there will be no crackdown on those who defy their orders to play only Christmas-themed music. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T15:12:49+00:00"
+    },
+    {
+      "id": "c80e1d0b7b66f8e954b2",
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T15:09:39+00:00"
+    },
+    {
+      "id": "63cfa04e8668d9c8ebcb",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T14:55:05+00:00"
+    },
+    {
+      "id": "0f0eb1532d2c25e5f242",
+      "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+      "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining negotiation clusters. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T14:54:44+00:00"
+    },
+    {
       "id": "936728991a6643e2624c",
       "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
       "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
@@ -63,15 +126,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T14:42:20+00:00"
-    },
-    {
-      "id": "0f0eb1532d2c25e5f242",
-      "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
-      "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining negotiation clusters. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T14:32:56+00:00"
     },
     {
       "id": "90e5a068c00275de9186",
@@ -144,6 +198,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T14:00:40+00:00"
+    },
+    {
+      "id": "c7e65d5a9493b9edf986",
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T13:52:29+00:00"
     },
     {
       "id": "4d229bb1c48a9d3b1c32",
@@ -488,15 +551,6 @@
       "published": "2026-12-17T10:59:20+00:00"
     },
     {
-      "id": "63cfa04e8668d9c8ebcb",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T10:58:14+00:00"
-    },
-    {
       "id": "0aa197b21e427a808bce",
       "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
       "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
@@ -504,15 +558,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T10:55:00+00:00"
-    },
-    {
-      "id": "c80e1d0b7b66f8e954b2",
-      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-      "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T10:38:15+00:00"
     },
     {
       "id": "588f1c7fa9ab1f57ee40",
@@ -859,7 +904,7 @@
     {
       "id": "196d926af7a05a700dfc",
       "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
       "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T05:00:25+00:00"
-    },
-    {
-      "id": "81cdaf8cc7a1091ab2ca",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T04:45:19+00:00"
-    },
-    {
-      "id": "ea85ad9be19635bd9d8c",
-      "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
-      "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a week after a major cyber-attack knocked its online shopping portal offline and crippled internal systems, Australia’s biggest supermarket chain has said. The food retailer warned on Monday of further losses until its digital storefront and internal systems were back up and running. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T04:29:59+00:00"
-    },
-    {
-      "id": "a949164b542d125ea45e",
-      "title": "‘An insult’: traditional owners not told about plan to rename K’gari to ‘Fraser Island (K’gari)’",
-      "summary": "Queensland government argues K’gari is ‘confusing’ and proposes renaming island just three years after it was given traditional name Get our breaking news email , free app or daily news podcast The traditional owners of world heritage-listed K’gari say the Queensland government did not consult them before proposing a plan to bring back its colonial name, Fraser Island, just three years after the island was formally given its traditional name. The island, about 300km north of Brisbane, is one of Queensland’s most popular tourist attractions, visited by hundreds of thousands of people every year. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T04:27:28+00:00"
-    },
-    {
-      "id": "685bcef1eb615c6f611c",
-      "title": "Woman, 32, allegedly linked to Islamic State granted bail in Sydney",
-      "summary": "Court hears Janai Samarra Safar, arrested in May after returning to Australia from Syria, had ‘long rejected’ extremism and violence Get our breaking news email , free app or daily news podcast A woman who allegedly married two fighters linked to Islamic State has been released on bail after a court heard she had “long rejected” extremism and violence. Janai Samarra Safar, 32, was arrested in May after landing in Australia with other women and children who had been living in a Syrian detention camp. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T04:22:26+00:00"
-    },
-    {
-      "id": "3f89736b13e4ef1101fb",
-      "title": "Diamonds aren’t forever at eight times the speed of sound",
-      "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-14T04:16:38+00:00"
     }
   ]
 }
