@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:04:26.631383+00:00",
+  "updated_at": "2026-12-17T08:57:28.821901+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 33,
       "status": "ok"
     },
     {
@@ -56,13 +56,13 @@
   ],
   "articles": [
     {
-      "id": "5fb3ab95932136e59c87",
-      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
-      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
-      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "id": "0f0eb1532d2c25e5f242",
+      "title": "Zelenskyy visits Brussels to discuss continued financial support for Ukraine – Europe live",
+      "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for aid as relationship with US falters Zelenskyy gets welcomed by the European Commission president, Ursula von der Leyen, and the European Council president, António Costa , as they attempt their (now regular; they did the same with Britain’s Burnham) weird three-way handshake. Someone shouts to ask what’s his wish for 2027 , and without hesitating for a second, he says: “Peace.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+      "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-17T07:52:54+00:00"
+      "published": "2026-12-17T08:43:52+00:00"
     },
     {
       "id": "1d62149ad2ce4da39f24",
@@ -71,7 +71,61 @@
       "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-17T07:32:21+00:00"
+      "published": "2026-12-17T08:39:29+00:00"
+    },
+    {
+      "id": "0aa197b21e427a808bce",
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T08:37:35+00:00"
+    },
+    {
+      "id": "609425b263c9912a45f1",
+      "title": "Nyt stenrev har på et år skabt liv på havbunden",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/nyt-stenrev-har-paa-et-aar-skabt-liv-paa-havbunden",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T08:16:41+00:00"
+    },
+    {
+      "id": "9686f2fb8c209b37f6a3",
+      "title": "TV 2 bliver medejer af Ritzau",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tv-2-bliver-medejer-af-ritzau",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T08:14:16+00:00"
+    },
+    {
+      "id": "878232fffff2055968fe",
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T08:13:32+00:00"
+    },
+    {
+      "id": "bb5f3031f508037a3874",
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T07:58:48+00:00"
+    },
+    {
+      "id": "5fb3ab95932136e59c87",
+      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T07:52:54+00:00"
     },
     {
       "id": "8884c3b0b4f66bf4e344",
@@ -117,6 +171,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T06:01:05+00:00"
+    },
+    {
+      "id": "f13cd29cb1cd63251ce3",
+      "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+      "summary": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter. The actor Bowen Yang, in the role of Nvidia boss Jensen Huang, said that in his evidence to Congress he would be making two points very clear: “One, I am the only person who can run my company. And two, I have no idea how that company works … like many of the smartest men in the world I am one of the dumbest men in the world.” The careless genius cut a hapless figure on Capitol Hill, where he was questioned on whether he had helped China get hold of precious GPU chips and unwittingly shared goodness knows what other tech secrets with his lover, Alice Huang, alleged to be a Chinese intelligence asset. Just yesterday, he reportedly admitted to having more affairs with foreign nationals . The world’s greatest business leader was also the world’s biggest billion-dollar schmuck. This should be a useful lesson, disabusing more credulous onlookers about the supposedly superhuman powers of certain chief executives. (The publishers of Time magazine are k",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T06:00:05+00:00"
     },
     {
       "id": "f60684537abbcc68d182",
@@ -558,6 +621,15 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-16T19:09:31+00:00"
+    },
+    {
+      "id": "f80b7ea8dde3f6eb5dcd",
+      "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+      "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators announced on Tuesday. Fontana police said officers intercepted the stolen vehicle on a freeway in Ontario, California, last week. A specialized cargo theft taskforce subsequently located another stolen trailer in Palmdale. Two suspects have been arrested in connection with the investigation. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-16T18:58:28+00:00"
     },
     {
       "id": "57d64e86778ee4937794",
@@ -4482,78 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-13T07:34:29+00:00"
-    },
-    {
-      "id": "caccaaee304c3fe8b2d7",
-      "title": "Download with care: fake mobile apps can cost you dear",
-      "summary": "Icons in Google Play Store are faked to resemble Roblox, PayPal or Netflix – and the scam is often aimed at children Your son wants to play Roblox on your phone. You don’t have the app installed so you hand over the handset and let him download it and sign in. Shortly afterwards, he asks you for your credit card details saying he wants to buy more coins. You look at the phone and see that there is a request for $49.99 (£38.73) waiting to be processed. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-13T07:00:01+00:00"
-    },
-    {
-      "id": "54774f70e33ff5dadcce",
-      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-      "summary": "South-east Queensland, Adelaide and inner Melbourne are worst-hit areas for supply disruptions Get our breaking news email , free app or daily news podcast Shoppers have been faced with empty shelves at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks that caused widespread disruption to supplies. The chain’s stores in Queensland are the worst hit by gaps in key grocery and food items but Victoria, South Australia and the Northern Territory have also been affected, Woolworths said. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T06:43:25+00:00"
-    },
-    {
-      "id": "d69d68e5fe4a36630bd9",
-      "title": "Can Europe create a rival to Elon Musk’s Starlink?",
-      "summary": "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications Last year, a Vodafone engineer camped out overnight on a snowy mountain in Wales and made the first ever video call via satellite using a standard smartphone. It was the first small step in Europe’s growing efforts to challenge the dominance of Elon Musk’s Starlink in the communications space race. In May, the European Commission took up the baton with a proposal to ringfence for European players part of the spectrum band that allows mobile phones to connect directly to satellites. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T06:00:05+00:00"
-    },
-    {
-      "id": "ed5c88ddb9b695eee410",
-      "title": "Creatine may help build muscle and strength even without exercise",
-      "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could help counter age-related muscle loss and support healthier weight loss.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-13T05:47:39+00:00"
-    },
-    {
-      "id": "09fd3735bb097736e1f2",
-      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-      "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-13T05:47:04+00:00"
-    },
-    {
-      "id": "524ff77d0b2f2ea50142",
-      "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
-      "summary": "Denham residents in Western Australia are used to seeing the birds but this father’s parental responsibilities go above and beyond As Brittany McIntosh was reversing out of her driveway, she could see 10 little emu heads emerging out of the bushland. “Then there’s another 10 – all of them just walking out,” she said. “I counted maybe 37 of them in the end. It was unreal.” Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T05:28:50+00:00"
-    },
-    {
-      "id": "6c0c3bf527b1d3c8f9f2",
-      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-      "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T04:13:21+00:00"
-    },
-    {
-      "id": "d4b1c804eab2052d2fb5",
-      "title": "‘Finally, a real parmi’: the 12-year adventure that took Australian around the world without flying",
-      "summary": "Tyral Dalitz, 39, left Australia in 2014 by sailboat and has become the first person to circumnavigate the globe without flying Get our breaking news email , free app or daily news podcast An Australian man will become the first to circumnavigate the globe without flying as he returns home after 12 years. Tyral Dalitz, 39, grew up in rural New South Wales and left Australia in 2014 by sailboat from Darwin, winding his way through south-east Asia. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/finally-a-real-parmi-12-year-adventure-that-took-australian-around-the-world-without-flying",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T04:11:27+00:00"
     }
   ]
 }
