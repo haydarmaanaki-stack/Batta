@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:57:28.821901+00:00",
+  "updated_at": "2026-12-17T09:54:05.415726+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 33,
+      "count": 32,
       "status": "ok"
     },
     {
@@ -56,13 +56,31 @@
   ],
   "articles": [
     {
+      "id": "0d9ce327a8cee5fb5f8d",
+      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+      "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official X account this week, describing the Anti-Homosexuality Act (AHA) as impractical. Continue reading...",
+      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T09:45:09+00:00"
+    },
+    {
       "id": "0f0eb1532d2c25e5f242",
-      "title": "Zelenskyy visits Brussels to discuss continued financial support for Ukraine – Europe live",
-      "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for aid as relationship with US falters Zelenskyy gets welcomed by the European Commission president, Ursula von der Leyen, and the European Council president, António Costa , as they attempt their (now regular; they did the same with Britain’s Burnham) weird three-way handshake. Someone shouts to ask what’s his wish for 2027 , and without hesitating for a second, he says: “Peace.” Continue reading...",
+      "title": "Zelenskyy says peace is his wish for 2027 as he meets EU leaders in Brussels – Europe live",
+      "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for support as relationship with US falters Irish European affairs minister Thomas Byrne has just confirmed that “all EU member states have this morning formally agreed to open the remaining EU accession clusters for Ukraine and Moldova.” “Tomorrow, I will chair an Intergovernmental Conference with Ukraine and Moldova and Member States to formally open Clusters 4 and 5. This marks a significant moment for our Union, and the EU path of both countries, reached under the Irish EU Presidency.” “ When the President of the United States says that the President of Russia – the aggressor president who attacked us – wants to end the war, while the President of Ukraine does not, that is nonsense. It shows that he is taking Russia’s side. These are dangerous signals that are clearly not what mediation should look like. It is simply easier to make a smaller country pay the price for ending the war . Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-17T08:43:52+00:00"
+      "published": "2026-12-17T09:39:58+00:00"
+    },
+    {
+      "id": "878232fffff2055968fe",
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T09:33:39+00:00"
     },
     {
       "id": "1d62149ad2ce4da39f24",
@@ -71,7 +89,25 @@
       "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-17T08:39:29+00:00"
+      "published": "2026-12-17T09:31:08+00:00"
+    },
+    {
+      "id": "c80e1d0b7b66f8e954b2",
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "summary": "Thousands of riot police deployed as opposing groups of demonstrators gather for verdict against daughter of Rodrigo Duterte Philippine senators have found vice-president Sara Duterte guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 14 of 20 senators present at the verdict voted against Duterte, who was accused of amassing unexplained wealth as vice-president, based on what prosecutors said were clear discrepancies in her financial records and asset declarations. The senate impeachment court said Duterte was guilty of unexplained wealth and that the penalty of “removal from office and disqualification to hold any office under the Republic of the Philippines is hereby imposed”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T09:29:10+00:00"
+    },
+    {
+      "id": "044013feadf49fec00da",
+      "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
+      "summary": "FTSE 100 firm tells investors that bid from Altria and Japan Tobacco ‘significantly undervalues’ company Imperial Brands has rejected a £28.8bn cash takeover offer from its rivals Altria and Japan Tobacco , telling its investors that the bid “significantly undervalues” the cigarette maker. The FTSE 100 company, which owns Davidoff cigarettes and Blu vapes, said it was “willing to consider any further proposal”, as it confirmed that it had already rejected two prior offers from its rivals. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T09:21:13+00:00"
     },
     {
       "id": "0aa197b21e427a808bce",
@@ -80,7 +116,16 @@
       "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-17T08:37:35+00:00"
+      "published": "2026-12-17T09:14:43+00:00"
+    },
+    {
+      "id": "9895fb33177b38e85bc1",
+      "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+      "summary": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same. At some point in the past six months, every high street and every shop in the country became indistinguishable from one another. Look at your own town or city – how many restaurants, takeaways, corner shops or pizza places have new signs in their windows, new flyers on their counters, new menus on their walls, all with the exact same aesthetic? How about in your schools or workplaces or pubs – have the flyers for Bonfire Nights, pub quizzes and Christmas raffles all started to look identical? That’ll be AI’s doing. And you’ll know it when you see it. Big, bold, brushstroke fonts, always in whites, yellows and reds against black backgrounds, with perfectly lit, hyperreal images of burgers and pizzas and fireworks. The colours are so warm, the messaging so clear, the imagery so perfect – it’s so right, so familiar, that it feels somehow unreal. They’re too perfect, so good they immediately signal to every viewer that no human would have made this. Continue reading...",
+      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T08:36:01+00:00"
     },
     {
       "id": "609425b263c9912a45f1",
@@ -99,15 +144,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-17T08:14:16+00:00"
-    },
-    {
-      "id": "878232fffff2055968fe",
-      "title": "Nigeria hit by nationwide blackout after power grid collapse",
-      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T08:13:32+00:00"
     },
     {
       "id": "bb5f3031f508037a3874",
@@ -162,6 +198,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T06:45:48+00:00"
+    },
+    {
+      "id": "d0ecc2c8f228fc2d54d5",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T06:22:05+00:00"
     },
     {
       "id": "4696b22a7b32e2985283",
@@ -390,7 +435,7 @@
     },
     {
       "id": "28b4e425902e12fa90be",
-      "title": "UK to have warmest year ever in 2026, Met Office says",
+      "title": "2026 expected to be UK's warmest year on record, Met Office says",
       "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
       "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -1293,8 +1338,8 @@
       "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
       "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found. The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project (EIP). Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
+      "source": "The Guardian World",
+      "category": "International politik",
       "published": "2026-12-16T11:01:36+00:00"
     },
     {
@@ -4509,51 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-13T11:33:40+00:00"
-    },
-    {
-      "id": "38fbe20c5917b4c1f27a",
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T10:38:08+00:00"
-    },
-    {
-      "id": "497e318ecee65e65c01d",
-      "title": "Taxa kørt ind i fitnesscenter i Aarhus",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/taxa-koert-ind-i-fitnesscenter-i-aarhus",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-13T09:20:43+00:00"
-    },
-    {
-      "id": "05e208aac2c4990acb06",
-      "title": "Vestjyder får flere direkte tog til hovedstaden",
-      "summary": "En ny køreplan fordobler antallet af direkte tog mellem Struer og København",
-      "url": "https://www.dr.dk/nyheder/seneste/vestjyder-faar-flere-direkte-tog-til-hovedstaden",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-13T09:19:59+00:00"
-    },
-    {
-      "id": "dbeb11cc57149846cdff",
-      "title": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
-      "summary": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached Plans to allow British and Danish young people to travel, work or study in each other’s countries are to be discussed at talks between the UK and Denmark after the Scandinavian state was omitted from Andy Burnham’s recent reset with the EU . Under the current deal young Danes cannot come to the UK when the new youth experience scheme (YES) comes into force because of a special opt-out obtained by Denmark after the Maastricht treaty in 1992. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T08:40:09+00:00"
-    },
-    {
-      "id": "df2ac9e656811b104042",
-      "title": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
-      "summary": "Harm minimisation advocates call for year-round drug-checking services in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in hospital after a music festival in Sydney , police say. About 1am on Sunday, officers were called to Westmead hospital after a 22-year-old man was taken there from the Epik dance music festival. He later died, police said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T07:34:29+00:00"
     }
   ]
 }
