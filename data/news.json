@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:57:17.903258+00:00",
+  "updated_at": "2026-12-17T02:52:22.175258+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,58 @@
   ],
   "articles": [
     {
+      "id": "f60684537abbcc68d182",
+      "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
+      "summary": "With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these eve",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T02:43:29+00:00"
+    },
+    {
       "id": "995c0b925577e57216f7",
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-17T01:55:34+00:00"
+      "published": "2026-12-17T02:23:09+00:00"
+    },
+    {
+      "id": "92ae51003c55783cdddf",
+      "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+      "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’, according to his wife Get our breaking news email , free app or daily news podcast Daniel Duggan has been extradited from Australia to the US, his wife said in a statement on Thursday, to face charges over allegedly training Chinese fighter pilots. The US has sought the extradition of Duggan, a former US military pilot who became an Australian citizen in 2012, on charges of arms trafficking and money laundering arising from his alleged training of Chinese fighter pilots more than a decade ago. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T02:05:08+00:00"
+    },
+    {
+      "id": "d0aab06d5853633a41e0",
+      "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+      "summary": "Space drama, Matthew McConaughey, and close encounters of the romantic kind.",
+      "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T01:59:34+00:00"
+    },
+    {
+      "id": "3f85a719e84b693bd13b",
+      "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
+      "summary": "Amanda Bardwell says it will take weeks to restore systems after cyber-attacks Get our breaking news email , free app or daily news podcast Woolworths has shed more than $7bn in market value after cyber-attacks compromised millions of customer records and crippled its internal systems, forcing online shopping offline until 2027 and leaving shelves bare. The operational upheaval at Australia’s biggest supermarket chain has been the most disruptive in a sweeping wave of AI-enhanced cyber-attacks that has hit dozens of prominent businesses in recent days, and sparked warnings from world leaders to stockpile essentials. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T01:52:18+00:00"
+    },
+    {
+      "id": "a354d9aa5a80c02abb69",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T01:51:07+00:00"
     },
     {
       "id": "44aafd19c9724eff9e15",
@@ -72,24 +117,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T01:42:43+00:00"
-    },
-    {
-      "id": "92ae51003c55783cdddf",
-      "title": "Former US marines pilot Daniel Duggan extradited from Australia to US – reports",
-      "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’ according to his wife Daniel Duggan has been extradited from Australia to the US, his wife said in a statement on Thursday, to face charges over allegedly training Chinese fighter pilots. The US has sought the extradition of Duggan, a former US military pilot who became an Australian citizen in 2012, on charges of arms trafficking and money laundering arising from his alleged training of Chinese fighter pilots more than a decade ago. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T01:41:50+00:00"
-    },
-    {
-      "id": "f60684537abbcc68d182",
-      "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ tells customers they’re ‘absolutely safe’",
-      "summary": "With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these eve",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T01:39:48+00:00"
     },
     {
       "id": "e47c3bb9931042181e14",
@@ -112,7 +139,7 @@
     {
       "id": "29fa2eb3d56a13717ac5",
       "title": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
-      "summary": "Former Bachelor star has been in custody since being charged with two domestic violence offences while the couple were on holiday in Noosa Former Bachelor star Sam Wood has pleaded guilty to strangling and assaulting his wife Snezana on a Queensland holiday in October. Wood has been in custody since 4 October, when he was charged with two domestic violence offences: assault occasioning bodily harm and strangulation in a domestic setting. Continue reading...",
+      "summary": "Former Bachelor star has been in custody since being charged with two domestic violence offences while the couple were on holiday in Noosa Get our breaking news email , free app or daily news podcast Former Bachelor star Sam Wood has pleaded guilty to strangling and assaulting his wife Snezana on a Queensland holiday in October. Wood has been in custody since 4 October, when he was charged with two domestic violence offences: assault occasioning bodily harm and strangulation in a domestic setting. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-12T22:59:55+00:00"
-    },
-    {
-      "id": "6e2dfc56a89615df09b5",
-      "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
-      "summary": "I'm telling you, The Legend of Melda has Lore Implications.",
-      "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T21:02:18+00:00"
-    },
-    {
-      "id": "23cfd4b0e07104370294",
-      "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
-      "summary": "It's also considering options for a potential acquisition, as a treat.",
-      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-12T20:41:42+00:00"
-    },
-    {
-      "id": "65c2ed05b43f83f3ef37",
-      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-      "summary": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he was committed to ending the war being waged by Russia in his country. In a tense 50-minute phone call, reported by the Financial Times, Trump pressed Zelenskyy to “go to Moscow” to strike a deal with Vladimir Putin, the Russian president who instigated the attempted, ongoing invasion of Ukraine in 2022. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-12T20:15:54+00:00"
     }
   ]
 }
