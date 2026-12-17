@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:54:05.415726+00:00",
+  "updated_at": "2026-12-17T10:50:21.096793+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 32,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "0f0eb1532d2c25e5f242",
+      "title": "Zelenskyy says peace is his wish for 2027 as he meets EU leaders in Brussels – Europe live",
+      "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for support as relationship with US falters Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining negotiation clusters. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T10:39:53+00:00"
+    },
+    {
+      "id": "c80e1d0b7b66f8e954b2",
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found vice-president Sara Duterte guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T10:38:15+00:00"
+    },
+    {
+      "id": "114f877197fa559c2b98",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T10:07:16+00:00"
+    },
+    {
+      "id": "e903d325bb462524cbe0",
+      "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+      "summary": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in strikes against targets in Iraq in 2001 after the bombs had already begun to fall, it has emerged. Tony Blair, then the UK’s prime minister, and the newly inaugurated US president, George W Bush, were caught on the hop by the airstrikes involving their planes that February, newly released Cabinet Office papers show. Blair saw them on CNN, and Bush had to be briefed while he was on a call with his Mexican counterpart. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T10:00:10+00:00"
+    },
+    {
+      "id": "47fee1cf8483d90c1781",
+      "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
+      "summary": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better • The best mattresses, tested • The best mattresses for side sleepers Two years ago, I put in months of hard sleep to test this bed-in-a-box Simba mattress. I found it so instantly and soporifically comfortable that I told everyone it was the best mattress I’d ever reviewed. It ultimately lost that crown to the Otty Original Hybrid but, goodness me, it gave me some glorious sleep along the way. As with other hybrid mattresses, the Simba Hybrid Pro combines pocket springs with various types of memory foam to offer a balance of support and softness. Its outstanding motion isolation makes it a particularly fine choice for couples who need some peace from each other’s nocturnal fidgeting. Continue reading...",
+      "url": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T10:00:08+00:00"
+    },
+    {
+      "id": "692b0a19e45b7cd261d3",
+      "title": "Filippinernes vicepræsident fundet skyldig ved rigsret",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/filippinernes-vicepraesident-fundet-skyldig-ved-rigsret",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T09:59:41+00:00"
+    },
+    {
       "id": "0d9ce327a8cee5fb5f8d",
       "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
       "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official X account this week, describing the Anti-Homosexuality Act (AHA) as impractical. Continue reading...",
@@ -63,15 +117,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T09:45:09+00:00"
-    },
-    {
-      "id": "0f0eb1532d2c25e5f242",
-      "title": "Zelenskyy says peace is his wish for 2027 as he meets EU leaders in Brussels – Europe live",
-      "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for support as relationship with US falters Irish European affairs minister Thomas Byrne has just confirmed that “all EU member states have this morning formally agreed to open the remaining EU accession clusters for Ukraine and Moldova.” “Tomorrow, I will chair an Intergovernmental Conference with Ukraine and Moldova and Member States to formally open Clusters 4 and 5. This marks a significant moment for our Union, and the EU path of both countries, reached under the Irish EU Presidency.” “ When the President of the United States says that the President of Russia – the aggressor president who attacked us – wants to end the war, while the President of Ukraine does not, that is nonsense. It shows that he is taking Russia’s side. These are dangerous signals that are clearly not what mediation should look like. It is simply easier to make a smaller country pay the price for ending the war . Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T09:39:58+00:00"
     },
     {
       "id": "878232fffff2055968fe",
@@ -90,15 +135,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T09:31:08+00:00"
-    },
-    {
-      "id": "c80e1d0b7b66f8e954b2",
-      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-      "summary": "Thousands of riot police deployed as opposing groups of demonstrators gather for verdict against daughter of Rodrigo Duterte Philippine senators have found vice-president Sara Duterte guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 14 of 20 senators present at the verdict voted against Duterte, who was accused of amassing unexplained wealth as vice-president, based on what prosecutors said were clear discrepancies in her financial records and asset declarations. The senate impeachment court said Duterte was guilty of unexplained wealth and that the penalty of “removal from office and disqualification to hold any office under the Republic of the Philippines is hereby imposed”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T09:29:10+00:00"
     },
     {
       "id": "044013feadf49fec00da",
@@ -207,6 +243,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T06:22:05+00:00"
+    },
+    {
+      "id": "0095acd76c42707c89d7",
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T06:05:08+00:00"
     },
     {
       "id": "4696b22a7b32e2985283",
@@ -382,7 +427,7 @@
     {
       "id": "a354d9aa5a80c02abb69",
       "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
       "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-13T12:24:13+00:00"
-    },
-    {
-      "id": "e33ab3ee9dd5618e0c8b",
-      "title": "Paven udpeger syv nye kardinaler til februar",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/paven-udpeger-syv-nye-kardinaler-til-februar",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-13T12:22:45+00:00"
-    },
-    {
-      "id": "0586026ff2fcd96e1b81",
-      "title": "Astronomers discover a record-breaking pair of supermassive black holes",
-      "summary": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-13T12:14:08+00:00"
-    },
-    {
-      "id": "827ef607c600fa1672c2",
-      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-13T12:05:14+00:00"
-    },
-    {
-      "id": "018d20cc2d39455fcc77",
-      "title": "Restoring Britain’s lost rainforests could slash flood peaks by 40%",
-      "summary": "Restoring temperate rainforests could slash downstream flood peaks by up to 40%, according to pioneering research from the University of Leeds. Their lush layers of mosses, ferns, and lichens act like giant natural sponges, offering a powerful defense against extreme rainfall.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-13T11:59:39+00:00"
-    },
-    {
-      "id": "f9884ee7c775223f46ae",
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T11:33:40+00:00"
     }
   ]
 }
