@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T04:53:13.579969+00:00",
+  "updated_at": "2026-12-17T05:49:32.308510+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -57,12 +57,39 @@
   "articles": [
     {
       "id": "f60684537abbcc68d182",
-      "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
-      "summary": "Follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these events and cyber is just a new sort of more prevalent and public threat ",
+      "title": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
+      "summary": "Follow the latest news about data breaches today Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are go",
       "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-17T04:43:46+00:00"
+      "published": "2026-12-17T05:30:17+00:00"
+    },
+    {
+      "id": "1d62149ad2ce4da39f24",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T05:07:15+00:00"
+    },
+    {
+      "id": "d436b562e74086b1ac19",
+      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+      "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, hoping to build on a landmark climate litigation precedent. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T05:00:05+00:00"
+    },
+    {
+      "id": "eece90d29fd02ce87734",
+      "title": "Skat skærper identitetstjek efter CPR-læk",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/skat-skaerper-identitetstjek-efter-cpr-laek",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T04:51:03+00:00"
     },
     {
       "id": "26c198d2b25344c027b9",
@@ -81,6 +108,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T04:40:14+00:00"
+    },
+    {
+      "id": "c7b9b5232ff12ac785ab",
+      "title": "Queensland health service apologises after wrong body buried due to hospital mix-up",
+      "summary": "Urgent review into how Logan hospital incorrectly identified deceased patient ordered by health minister Get our breaking news email , free app or daily news podcast A Queensland health service has apologised and the state government has ordered an urgent investigation after it was discovered the wrong body had been buried in a Brisbane cemetery after a mix-up in a south-east Queensland hospital. Metro South hospital and health service chief executive, Noelle Cridland, said Queensland Health had commissioned “a comprehensive external review by an independent clinical expert” after a “deceased patient was incorrectly identified” at the Logan hospital and “released for burial”. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/queensland-health-service-apologises-after-wrong-body-buried-due-to-hospital-mix-up",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T04:35:14+00:00"
     },
     {
       "id": "ba93c5b4df15a32762a5",
@@ -112,7 +148,7 @@
     {
       "id": "3f85a719e84b693bd13b",
       "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
-      "summary": "Amanda Bardwell says it will take weeks to restore systems after cyber-attacks LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Woolworths has shed more than $7bn in market value after cyber-attacks compromised millions of customer records and crippled its internal systems, forcing online shopping offline until 2027 and leaving shelves bare. The operational upheaval at Australia’s biggest supermarket chain has been the most disruptive in a sweeping wave of AI-enhanced cyber-attacks that has hit dozens of prominent businesses in recent days, and sparked warnings from world leaders to stockpile essentials. Continue reading...",
+      "summary": "Amanda Bardwell says it will take weeks to restore systems after cyber-attacks LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Australians should “only buy what they require” to avoid shortages in the lead-up to Christmas, the cyber security minister, Tony Burke, has warned the nation. Addressing reporters in Canberra on Thursday afternoon, Burke said he had been speaking with the Woolworths CEO, Amanda Bardwell, at least once a day about the impacts of the ongoing cyber security breach on the supermarket giant. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4518,42 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-13T02:00:44+00:00"
-    },
-    {
-      "id": "65529aa1a7a1d3a4082e",
-      "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
-      "summary": "Thou shalt not.",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-13T01:41:30+00:00"
-    },
-    {
-      "id": "1109c73c5d27f66e0cdb",
-      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-      "summary": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva Iskra defence industry factory that produced TNT and other high explosives in Barič, a town with a population of about 6,600. The explosion could be heard for several kilometres, lighting up the sky and triggering several smaller explosions. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T01:18:17+00:00"
-    },
-    {
-      "id": "d81f8ce178198846d2d4",
-      "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
-      "summary": "Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet Get our breaking news email , free app or daily news podcast The second multi-state heatwave just two weeks into summer has continued to build on Sunday, as millions of Australians were warned of severe heat – and worse to come on Monday for most of New South Wales. Temperatures were expected to be between 6C and 15C above average across heatwave-affected areas, the Bureau of Meteorology said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T01:13:28+00:00"
-    },
-    {
-      "id": "2df161d34a02842bb169",
-      "title": "A forgotten part of the female body may hold clues to infertility and cancer",
-      "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-13T00:55:40+00:00"
     }
   ]
 }
