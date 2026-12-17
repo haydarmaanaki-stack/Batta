@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:41:50.847106+00:00",
+  "updated_at": "2026-12-17T23:39:18.515507+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "8b76c9ab02743720f7e0",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T23:22:33+00:00"
+    },
+    {
+      "id": "60bde0f1e118b25c5503",
+      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-17T22:52:38+00:00"
+    },
+    {
+      "id": "92ae51003c55783cdddf",
+      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+      "summary": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email , free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States Department of Justice has confirmed, after he was extradited from Australia over charges of allegedly training Chinese fighter pilots. Duggan, a former US military pilot who became an Australian citizen in 2012, was taken to the US on Thursday. The US has sought the extradition of Duggan on charges of arms trafficking and money laundering arising from his alleged training of Chinese fighter pilots more than a decade ago. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T22:51:33+00:00"
+    },
+    {
       "id": "fc4eec59049231af98b6",
       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
@@ -90,15 +117,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-17T21:45:45+00:00"
-    },
-    {
-      "id": "8b76c9ab02743720f7e0",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T21:20:29+00:00"
     },
     {
       "id": "d7c05171e85a9a57fe45",
@@ -1199,15 +1217,6 @@
       "published": "2026-12-17T02:23:09+00:00"
     },
     {
-      "id": "92ae51003c55783cdddf",
-      "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
-      "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’, according to his wife Get our breaking news email , free app or daily news podcast Daniel Duggan has been extradited from Australia to the US, his wife said in a statement on Thursday, to face charges over allegedly training Chinese fighter pilots. The US has sought the extradition of Duggan, a former US military pilot who became an Australian citizen in 2012, on charges of arms trafficking and money laundering arising from his alleged training of Chinese fighter pilots more than a decade ago. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T02:05:08+00:00"
-    },
-    {
       "id": "4007391fed8c4dbe6ff7",
       "title": "Ancient cave walls have been hiding human DNA for thousands of years",
       "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
@@ -1650,7 +1659,7 @@
     },
     {
       "id": "0e8e1d17bc913de2c5c6",
-      "title": "They were laid off in the AI boom. But they’re still betting on tech",
+      "title": "Tech is booming. Its laid-off workers are scrambling",
       "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning, 31 March, confirmed her fears – she and thousands of her co-workers were out of a job. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
       "source": "The Guardian Technology",
@@ -4545,15 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-14T11:48:03+00:00"
-    },
-    {
-      "id": "3e881bc22755437af383",
-      "title": "From dawn to dusk, survivors and families find light after darkness of Bondi terror attack",
-      "summary": "Around 1,000 people gather at the site of the massacre, while a new Sefer Torah is dedicated to victims at Sydney’s Great Synagogue Get our breaking news email , free app or daily news podcast At 6:42pm on Bondi Beach, with the evening sun overhead, close to 1,000 stood in silence. Some stared forward, determined. Others bowed their head, or, like Australia’s acting prime minister, Richard Marles, closed their eyes. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/from-dawn-to-dusk-survivors-and-families-find-light-after-darkness-of-bondi-terror-attack-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T11:44:39+00:00"
     }
   ]
 }
