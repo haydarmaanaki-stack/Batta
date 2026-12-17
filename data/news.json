@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:43:52.869287+00:00",
+  "updated_at": "2026-12-17T18:51:26.153916+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 25,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -55,6 +55,96 @@
     }
   ],
   "articles": [
+    {
+      "id": "f22d05d4be80f1e0889a",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T18:46:25+00:00"
+    },
+    {
+      "id": "01f5ace1845ce5e19faa",
+      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+      "summary": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
+      "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T18:36:14+00:00"
+    },
+    {
+      "id": "10e7ff2737fac42d5a05",
+      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T18:26:09+00:00"
+    },
+    {
+      "id": "738c5c87d066f5fc3dad",
+      "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+      "summary": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
+      "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T18:14:30+00:00"
+    },
+    {
+      "id": "2d7bdf5cb0f46c03a7ca",
+      "title": "The Steam Winter Sale returns for 2026",
+      "summary": "Big discounts on thousands of games, plus Steam Award voting and more.",
+      "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T18:01:07+00:00"
+    },
+    {
+      "id": "717392017f6ffd5e62f2",
+      "title": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul",
+      "summary": "The rule of cool.",
+      "url": "https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T18:00:00+00:00"
+    },
+    {
+      "id": "34e1ed75e7e5349f797b",
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "summary": "Is it worth putting some extra power into a standard commuter bike package?",
+      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T17:57:09+00:00"
+    },
+    {
+      "id": "777da29eddf0c7505cba",
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+      "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country. Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T17:52:54+00:00"
+    },
+    {
+      "id": "878232fffff2055968fe",
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T17:46:04+00:00"
+    },
+    {
+      "id": "1379a46ff23fa3b5b444",
+      "title": "Mindst 13 omkommet i mudderskred i Peru",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T17:45:15+00:00"
+    },
     {
       "id": "bd2fca5aae0c88386e98",
       "title": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'",
@@ -101,15 +191,6 @@
       "published": "2026-12-17T16:51:38+00:00"
     },
     {
-      "id": "878232fffff2055968fe",
-      "title": "Nigeria hit by nationwide blackout after power grid collapse",
-      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T16:49:08+00:00"
-    },
-    {
       "id": "201aa8edfdda04700605",
       "title": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'",
       "summary": "CD Projekt isn't ready to talk about it just now, but the conjunction of the spheres may play a role.",
@@ -129,7 +210,7 @@
     },
     {
       "id": "469d93b3f8dc51d2a912",
-      "title": "Five countries to receive first ever payouts from UN climate fund",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
       "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -378,15 +459,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-17T13:33:05+00:00"
-    },
-    {
-      "id": "777da29eddf0c7505cba",
-      "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
-      "summary": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from their Caracas home in January. Their lawyers will make oral arguments aimed at winning dismissal of an indictment that was updated in October to accuse the couple of leading a state-sponsored repression campaign that resulted in the torture of numerous victims, including three Americans. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T13:24:54+00:00"
     },
     {
       "id": "9dc286079f9210ee11e3",
@@ -4482,78 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T09:19:52+00:00"
-    },
-    {
-      "id": "d6174dd29332604f21f1",
-      "title": "Burnham says he will call out Putin if he joins G20 via video",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T09:15:49+00:00"
-    },
-    {
-      "id": "bf4f762a17dab7ba2021",
-      "title": "'Farlig eskalering' siger Kuwait om iransk droneangreb",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/farlig-eskalering-siger-kuwait-om-iransk-droneangreb",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T08:44:38+00:00"
-    },
-    {
-      "id": "94fd469e465689e5ac88",
-      "title": "Hundreds observe minute’s silence at Bondi beach to mark one year since terror attack – as it happened",
-      "summary": "This blog is now closed Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T08:32:52+00:00"
-    },
-    {
-      "id": "e9df9a9f1c7e4de2be7c",
-      "title": "Geminid meteor shower peaks in one of the most active displays of the year",
-      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
-      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-14T08:12:34+00:00"
-    },
-    {
-      "id": "05070c916eb40097ec9b",
-      "title": "Big Build inquiry hears CFMEU became ‘more akin to a bikie club’ than union, as Mick Gatto attends as spectator",
-      "summary": "Union administrator Michael Crosby gives frank assessment to royal commission into alleged corruption in Victoria’s construction sector Get our breaking news email , free app or daily news podcast The man tasked with reforming the CFMEU has told Victoria’s Big Build royal commission it had begun to resemble a bikie club more than a union. The union administrator, Michael Crosby, gave a frank assessment of the CFMEU’s organised crime links to the royal commission into alleged corruption in Victoria’s construction sector on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T08:07:21+00:00"
-    },
-    {
-      "id": "758949de3a42620c1cf8",
-      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-      "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy systems, the UK has said, the first known strike of its kind against Britain by a state-sponsored hacking group linked to Russian intelligence. Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in June, promising a “robust response” to the attack. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T08:05:06+00:00"
-    },
-    {
-      "id": "0529e8b2baebfc3eb848",
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T07:54:07+00:00"
-    },
-    {
-      "id": "71c29b77c60a5d661885",
-      "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
-      "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver. In such a “hot” conflict, the destruction comes from missiles and drones, leaving populations stressed and demoralised. But in the cooler “grey zone” conflict that many analysts believe Russia is now waging against the west, it deploys more furtive cyber-attacks that intimidate and spread anxiety even when thwarted. The UK government’s announcement that Russia – through a group named FSB Centre 16 – was almost certainly behind a cyber-attack on a British energy target in June is the first time Moscow has been officially blamed for a cyber-attack of that kind. But it is just the latest twist in an ongoing hybrid conflict involving what strategists call “sub-threshold” acts. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T07:41:12+00:00"
     }
   ]
 }
