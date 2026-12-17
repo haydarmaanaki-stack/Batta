@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:02:51.519816+00:00",
+  "updated_at": "2026-12-17T14:54:28.500189+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 27,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -56,13 +56,13 @@
   ],
   "articles": [
     {
-      "id": "4d229bb1c48a9d3b1c32",
-      "title": "ECB hæver renten",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T13:38:04+00:00"
+      "id": "936728991a6643e2624c",
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T14:42:20+00:00"
     },
     {
       "id": "0f0eb1532d2c25e5f242",
@@ -71,7 +71,88 @@
       "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-17T13:36:13+00:00"
+      "published": "2026-12-17T14:32:56+00:00"
+    },
+    {
+      "id": "90e5a068c00275de9186",
+      "title": "21-årig tiltalt for at fremme terror på sociale medier",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/21-aarig-tiltalt-fremme-terror-paa-sociale-medier",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T14:31:18+00:00"
+    },
+    {
+      "id": "05e699c179f24c831e71",
+      "title": "Flere anholdt efter knivstikkeri i Nysted på Lolland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/flere-anholdt-efter-knivstikkeri-i-nysted-paa-lolland",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T14:19:26+00:00"
+    },
+    {
+      "id": "eb0c327905af5daddeb7",
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T14:10:45+00:00"
+    },
+    {
+      "id": "1f48d1b778860cc75489",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T14:03:48+00:00"
+    },
+    {
+      "id": "d2ccdccdcda2d62d8a11",
+      "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+      "summary": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily news podcast At a barbecue on Saturday afternoon, I had the sinking feeling of being unprepared. In the broiling summer heat, the usual Canberra mix of public servants, staffers and journalists were discussing the wave of AI-fuelled hacking incidents targeting Australian businesses . Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T14:00:42+00:00"
+    },
+    {
+      "id": "4dd5fee7e31aee35d552",
+      "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
+      "summary": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original Get our weekend culture and lifestyle email Nas Nakarus’s video game is tedious – which is why it’s kind of genius. It’s called Needle in a Haystack Simulator. The goal is right there in the title: to win, you must sort through 5m strands of hay to locate a single needle. When I speak to Nakarus, who leads Studio BitDot in the UK, it’s past midnight in mid-November and he’s hard at work, putting some of the final touches on it before launch. He wanted to poke fun at an emerging genre he dubs “sort-slop”, where players “do mundane things like stack shelves or sort books in a library ”. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T14:00:42+00:00"
+    },
+    {
+      "id": "59d592051dc34cce55c0",
+      "title": "A disabled 13-year-old has been locked in a Brisbane house for 18 months. Queensland authorities have fought to keep him there",
+      "summary": "Child safety department says ‘restrictive practices’ necessary as Office of the Public Guardian argues boy’s treatment amounts to ‘executive detention’ Get our breaking news email , free app or daily news podcast A Queensland tribunal has rejected a bid to end the indefinite confinement of a disabled First Nations boy who has been kept in a locked Brisbane house for more than 18 months by the Queensland child safety department. The 13-year-old, who cannot be identified but is referred to in a tribunal judgment by the pseudonym “Tama”, was taken 1,400km from his home in north Queensland by child safety authorities in June last year and placed in a secure facility at Wacol near Brisbane’s cluster of prisons and detention centres. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/disabled-13-year-old-locked-in-brisbane-house-18-months-queensland-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T14:00:41+00:00"
+    },
+    {
+      "id": "d4902641281918cb8bae",
+      "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
+      "summary": "Exclusive: Transparency experts say Allan Doensen’s payments expose ‘massive loophole’ in state donation laws, which place no cap on candidates’ contributions to their own campaigns Victorian election results: map and seat counts Get our daily political email , free app or daily news podcast A One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat, according to public disclosures. Transparency experts have described the payments as the legal exploitation of a “massive loophole” in Victoria’s donation laws that should be urgently reviewed by the new Wilson government. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T14:00:40+00:00"
+    },
+    {
+      "id": "4d229bb1c48a9d3b1c32",
+      "title": "ECB hæver renten",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T13:38:04+00:00"
     },
     {
       "id": "ce64eaae49d56da3fd02",
@@ -85,11 +166,20 @@
     {
       "id": "18c01ca0d97ebde701fd",
       "title": "HSBC prevents AI agents from accessing customer accounts",
-      "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which has 41 million global customers, said banking needs a “safe route” for agents before it fully embraces the technology and lets customers connect a third party’s AI tools to their accounts. Continue reading...",
+      "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which has 41 million global customers, said banking needed a “safe route” for agents before it fully embraced the technology and let customers connect a third party’s AI tools to their accounts. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-17T13:33:05+00:00"
+    },
+    {
+      "id": "37e08adebce28da5f147",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T13:27:38+00:00"
     },
     {
       "id": "777da29eddf0c7505cba",
@@ -216,15 +306,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-17T12:29:58+00:00"
-    },
-    {
-      "id": "1f48d1b778860cc75489",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T12:29:05+00:00"
     },
     {
       "id": "4431699864578531e16f",
@@ -360,15 +441,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T11:23:09+00:00"
-    },
-    {
-      "id": "936728991a6643e2624c",
-      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T11:22:57+00:00"
     },
     {
       "id": "3e0dd0d05e05b3787f3d",
@@ -561,8 +633,8 @@
     },
     {
       "id": "5fb3ab95932136e59c87",
-      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
-      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
       "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -985,7 +1057,7 @@
     {
       "id": "eb6b36e81acb350bbfcd",
       "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”. Continue reading...",
+      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4482,78 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-14T04:16:38+00:00"
-    },
-    {
-      "id": "1a356e08e4dfa30b9d4e",
-      "title": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates",
-      "summary": "Researchers estimate that nearly three-quarters of former NFL players who died between 2008 and 2023 had CTE, a degenerative brain disease associated with repeated head impacts. The striking findings reveal the potential extent of football’s long-term neurological toll and highlight the urgent need for better diagnosis, treatment, and prevention.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035430.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-14T03:34:29+00:00"
-    },
-    {
-      "id": "53dcbe3ca99dc8dec778",
-      "title": "Teenager in Australia admits to helping plot murder for notorious violent crime syndicate",
-      "summary": "Sweden-based Foxtrot network recruits young people via social media to commit offences including contract killings A teenager in Australia has pleaded guilty for his role in plotting violent crimes overseas including attempting to solicit a murder at the direction of a Swedish transnational crime group, the Foxtrot network. The teenager, who cannot be named, pleaded guilty in children’s court to three counts of committing offences at the direction of the criminal network – all on a mobile phone from a suburb in New South Wales. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/teenager-in-australia-pleads-guilty-foxtrot-criminal-network-sweden-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T02:44:08+00:00"
-    },
-    {
-      "id": "557f81f581884d2efba2",
-      "title": "Coalition secures largest parliamentary majority in Victoria’s history as final lower house seats decided",
-      "summary": "Liberal and National parties win 74 of 88 seats in Legislative Assembly as Labor reduced to just three while the Greens take nine and One Nation two Full Victorian election results: votes tracker and seat counts Get our daily political email , free app or daily news podcast The Coalition has secured the largest parliamentary majority in Victorian history, with Labor all but wiped out as the final lower house seats were called. Following the full distribution of preferences at the weekend, the remaining closely contested seats were decided, including the regional seat of Eureka for One Nation, the outer-suburban seat of Melton for the Liberals and the once-safe Labor seat of Broadmeadows for the Greens . Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/victoria-election-final-seats-count-coalition-secures-majority-in-history-labor-wiped-out",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T02:29:09+00:00"
-    },
-    {
-      "id": "af0c7fbf2e3f9e7d7cc3",
-      "title": "Scientists uncover a surprising reason why some children struggle with math",
-      "summary": "Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills. The findings could transform how educators identify and address the underlying causes of mathematical difficulties.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-14T02:02:12+00:00"
-    },
-    {
-      "id": "de743ea7f991abf594b6",
-      "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
-      "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
-      "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T01:45:17+00:00"
-    },
-    {
-      "id": "132984f1419a2c6bc581",
-      "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-      "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06 The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the Liberal party, served as Canada’s 21st prime minister from 2003 to 2006. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T01:24:02+00:00"
-    },
-    {
-      "id": "4f3fc5fff94ab863c1fa",
-      "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-      "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
-      "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-14T01:09:17+00:00"
-    },
-    {
-      "id": "1f2c7d5e00a81acd60f6",
-      "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
-      "summary": "A widely prescribed osteoarthritis drug has failed a major clinical test, providing no meaningful improvement in knee pain, physical function, or joint inflammation. The unexpected findings have sent researchers back to the drawing board in their search for more effective treatments.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-14T01:08:22+00:00"
     }
   ]
 }
