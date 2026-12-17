@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:50:21.096793+00:00",
+  "updated_at": "2026-12-17T11:45:57.281191+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,18 +56,153 @@
   ],
   "articles": [
     {
+      "id": "d9a75788f4fc034ac4da",
+      "title": "Til februar bliver de første spadestik taget til Københavns nye metrolinje",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/til-februar-bliver-de-foerste-spadestik-taget-til-koebenhavns-nye-metrolinje",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T11:43:50+00:00"
+    },
+    {
+      "id": "bbe49d28d878d5b0327c",
+      "title": "Københavns Politi jagter fem gerningsmænd efter røveri mod guldsmed",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/koebenhavns-politi-jagter-fem-gerningsmaend-efter-roeveri-mod-guldsmed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T11:42:10+00:00"
+    },
+    {
+      "id": "508f51c6750d5ab8b7c7",
+      "title": "Why it matters that 2026 will become UK's warmest year on record",
+      "summary": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
+      "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-17T11:41:37+00:00"
+    },
+    {
+      "id": "1f48d1b778860cc75489",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T11:38:23+00:00"
+    },
+    {
+      "id": "5d84a92810348958baab",
+      "title": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
+      "summary": "We don't yet have a release date or price.",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T11:34:29+00:00"
+    },
+    {
+      "id": "918355a0c28bcee8d16b",
+      "title": "EU vedtager den 22. sanktionspakke mod Rusland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/eu-vedtager-den-22-sanktionspakke-mod-rusland",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-17T11:30:32+00:00"
+    },
+    {
       "id": "0f0eb1532d2c25e5f242",
       "title": "Zelenskyy says peace is his wish for 2027 as he meets EU leaders in Brussels – Europe live",
       "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for support as relationship with US falters Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining negotiation clusters. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-17T10:39:53+00:00"
+      "published": "2026-12-17T11:25:52+00:00"
+    },
+    {
+      "id": "41f263f1f9520db58802",
+      "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
+      "summary": "Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption Europe live – latest updates EU anti-corruption prosecutors are searching the Madrid headquarters of Spain’s far-right Vox party as part of an investigation into possible fraud, forgery and misappropriation of public funds. The search, which was announced by the European Public Prosecutor’s Office (EPPO) on Thursday morning, appears to be part of an investigation into contracts relating to assistants within Vox’s delegation to the parliament. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T11:23:09+00:00"
+    },
+    {
+      "id": "936728991a6643e2624c",
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T11:22:57+00:00"
+    },
+    {
+      "id": "3e0dd0d05e05b3787f3d",
+      "title": "Sara Duterte ousted as Philippines Vice-President and banned from politics",
+      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T11:20:14+00:00"
+    },
+    {
+      "id": "a0c77b07069d9e88d51a",
+      "title": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
+      "summary": "YoYoGames revealed it was shifting to a new licensing model earlier this year.",
+      "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T11:04:09+00:00"
+    },
+    {
+      "id": "11279da3ba46eec89491",
+      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+      "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat. Yet for the desperate people who arrive here, hoping to be delivered from what they believe to be demonic possession, it is a battleground. Sitting on his yellow-painted veranda, a brown cross hanging above his head, St Rose explains why he believes there is a mounting war between a divine God and satanic forces intent on destroying human beings. “I have seen a woman transform into a pig, right before my eyes,” he says. Satan, he adds, has the ability to “incarnate himself” in a human being. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T11:00:40+00:00"
+    },
+    {
+      "id": "e360f4286a726630b7e6",
+      "title": "Fire historier er nomineret til Cavlingprisen",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fire-historier-er-nomineret-til-cavlingprisen",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T10:59:57+00:00"
+    },
+    {
+      "id": "4db56cb9b77c9ea93d32",
+      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T10:59:20+00:00"
+    },
+    {
+      "id": "63cfa04e8668d9c8ebcb",
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T10:58:14+00:00"
+    },
+    {
+      "id": "0aa197b21e427a808bce",
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T10:55:00+00:00"
     },
     {
       "id": "c80e1d0b7b66f8e954b2",
       "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-      "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found vice-president Sara Duterte guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading...",
+      "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
       "source": "The Guardian World",
       "category": "International politik",
@@ -144,15 +279,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T09:21:13+00:00"
-    },
-    {
-      "id": "0aa197b21e427a808bce",
-      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-      "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T09:14:43+00:00"
     },
     {
       "id": "9895fb33177b38e85bc1",
@@ -306,15 +432,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T05:18:05+00:00"
-    },
-    {
-      "id": "63cfa04e8668d9c8ebcb",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T05:13:55+00:00"
     },
     {
       "id": "d436b562e74086b1ac19",
@@ -4437,123 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-13T15:54:54+00:00"
-    },
-    {
-      "id": "c82afa0ae6df1fb6cd0e",
-      "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
-      "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory Advocates say the decision by the Trump administration ’s Federal Communications Commission (FCC) to approve the permit request for SpaceX ’s Starmind network of a million orbital datacenters is “stunning” because, they allege, the agency is required by federal law to order an environmental review under National Environmental Policy Act (Nepa). The FCC in its approval dismissed that claim, in part stating that space is not US territory. It granted a 15-year permit. Jeff Bezos’s Blue Origin and others are also seeking similar FCC authorization amid the early stages of a boom in the commercial space industry. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-13T15:54:09+00:00"
-    },
-    {
-      "id": "1525fd5cac5949766e87",
-      "title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
-      "summary": "A new upgrade system for shells is also coming in 2027.",
-      "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-13T15:50:27+00:00"
-    },
-    {
-      "id": "c2ffa42effd0bbe44146",
-      "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
-      "summary": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned eight-hour hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Canada’s Crown Mountain when he found himself stuck on its “Widowmaker” ledge without appropriate gear. The common thread through each of the disasters: the hikers had planned their routes with the assistance of AI chatbots. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-13T15:00:07+00:00"
-    },
-    {
-      "id": "2ee2f2400bcc5496ee34",
-      "title": "Dawn of War 4 has made me embrace evil, immortal machines",
-      "summary": "These cold, uncaring automatons have wormed their way into my heart.",
-      "url": "https://www.pcgamer.com/games/rts/dawn-of-war-4-has-made-me-embrace-evil-immortal-machines/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-13T15:00:00+00:00"
-    },
-    {
-      "id": "0e443bb9ad196b7a25a1",
-      "title": "Efterforsker mulig sabotage mod ny togrute mellem Holland og Tyskland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/efterforsker-mulig-sabotage-mod-ny-togrute-mellem-holland-og-tyskland",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-13T14:38:23+00:00"
-    },
-    {
-      "id": "43b1478be74011223bb1",
-      "title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
-      "summary": "The sourceport has largely been supplanted by UZDoom over the last twelve months.",
-      "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-13T14:15:48+00:00"
-    },
-    {
-      "id": "f393cb5603185b93bae1",
-      "title": "Zelenskyj: Norge vil tale Ukraines sag til G20-topmøde",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/zelenskyj-norge-vil-tale-ukraines-sag-til-g20-topmoede",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-13T14:01:44+00:00"
-    },
-    {
-      "id": "fdf338c701e8d2ebc21b",
-      "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
-      "summary": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional monitoring and dietary guidance that could compromise patients’ long-term health.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-13T13:25:51+00:00"
-    },
-    {
-      "id": "639e2c43a01dace37917",
-      "title": "Time itself may have a tiny flaw that no clock can escape",
-      "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-13T13:13:20+00:00"
-    },
-    {
-      "id": "2c5924d5c36d4527405d",
-      "title": "Rare species of spider found in Wales for the first time",
-      "summary": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-13T12:50:20+00:00"
-    },
-    {
-      "id": "57d44736536105fa5c0b",
-      "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
-      "summary": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid and may be disturbing Graphic images of Afghans killed by SAS soldiers 15 years ago are to be forensically examined for the first time early next year by a public inquiry, intensifying accusations of cold-blooded killing by the elite British unit. About 10,000 photographs, taken from reviews conducted after night raids in Helmand province, have been obtained by the inquiry, some appearing to suggest that Afghans were shot in the head while in bed or sleeping. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-13T12:47:24+00:00"
-    },
-    {
-      "id": "a2aa58c24f58995463a1",
-      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
-      "summary": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-13T12:28:40+00:00"
-    },
-    {
-      "id": "0803be54356edc57a656",
-      "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
-      "summary": "Passwords and payment information remain secure, according to developer Fenris Creations.",
-      "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-13T12:24:13+00:00"
     }
   ]
 }
