@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:49:47.870692+00:00",
+  "updated_at": "2026-12-17T17:43:52.869287+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "bd2fca5aae0c88386e98",
+      "title": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'",
+      "summary": "\"I saw that urge in him to write a little more classic, Tolkien-esque fantasy.\"",
+      "url": "https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T17:08:16+00:00"
+    },
+    {
+      "id": "17c72e9ec794e7ce4548",
+      "title": "Caution: That typeface could be hazardous to your driving",
+      "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T17:03:13+00:00"
+    },
+    {
+      "id": "97507544ee099f833903",
+      "title": "BBC Inside Science",
+      "summary": "Backstage at the Ig Nobel Prizes where science first makes you laugh, then makes you think",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "c1fde2abb516648485e7",
+      "title": "Repræsentanternes Hus stemmer for forbud mod kinesiske biler",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/repraesentanternes-hus-stemmer-forbud-mod-kinesiske-biler",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T16:52:04+00:00"
+    },
+    {
+      "id": "f9519bed6417cde002b2",
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T16:51:38+00:00"
+    },
+    {
       "id": "878232fffff2055968fe",
       "title": "Nigeria hit by nationwide blackout after power grid collapse",
       "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
@@ -74,8 +119,17 @@
       "published": "2026-12-17T16:40:06+00:00"
     },
     {
+      "id": "1ebfb561c4b70e101b58",
+      "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+      "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The opposition leader called the penalty a “slap on the wrist”. On Wednesday, the conflict of interest and ethics commissioner, Konrad von Finckenstein, said his office had levied the penalty against the prime minister over a decades-long relationship with the chief executive of Telesat, Dan Goldberg. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T16:38:44+00:00"
+    },
+    {
       "id": "469d93b3f8dc51d2a912",
-      "title": "First ever climate loss and damage funds handed to five countries",
+      "title": "Five countries to receive first ever payouts from UN climate fund",
       "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -93,8 +147,8 @@
     },
     {
       "id": "b493a3413bcd776dfa86",
-      "title": "Macron condemns antisemitism and lauds Holocaust survivor at tribute attended by National Rally",
-      "summary": "French president says Ginette Kolinka, who died last week aged 101, was a ‘voice against oblivion’ Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last Holocaust survivors that was attended, against her family’s wishes, by two far-right lawmakers. Presiding over the ceremony in Paris on Thursday, the French president praised Ginette Kolinka, who died last week aged 101, as a “voice against oblivion” who “spoke out to ensure nothing would fade from our memories”. Continue reading...",
+      "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
+      "summary": "President references Jean-Marie Le Pen’s remarks about gas chambers, as far-right politicians attend tribute to Ginette Kolinka against her family’s wishes Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last Holocaust survivors that was attended, against her family’s wishes, by two far-right lawmakers. Presiding over the ceremony in Paris on Thursday, the French president praised Ginette Kolinka, who died last week aged 101, as a “voice against oblivion” who “spoke out to ensure nothing would fade from our memories”. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
       "source": "The Guardian World",
       "category": "International politik",
@@ -175,7 +229,7 @@
     {
       "id": "0fdbe4994b61e49ea571",
       "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
-      "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’ The aim, as one city councillor put it, was to “aspire to that traditional Christmas, that Christian Christmas we’ve always known” as the local authority set out plans for outdoor eating and drinking in the southern Spanish city of Murcia. This week, however, officials in the municipality scrambled to reassure restaurants and bar owners that there will be no crackdown on those who defy their orders to play only Christmas-themed music. Continue reading...",
+      "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’ The aim, as one city councillor put it, was to “aspire to that traditional Christmas, that Christian Christmas we’ve always known” as the local authority set out plans for outdoor eating and drinking in the southern Spanish city of Murcia. This week, however, officials in the municipality scrambled to reassure restaurants and bar owners that there would be no crackdown on those who defy their orders to play only Christmas-themed music. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
       "source": "The Guardian World",
       "category": "International politik",
@@ -498,7 +552,7 @@
     },
     {
       "id": "6950c301013f4a4ace83",
-      "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+      "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
       "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service. The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in early 2027 in the Hampden community of Baltimore, though Apple workers are planning on launching workshops throughout the community before a formal opening. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
       "source": "The Guardian Technology",
@@ -642,7 +696,7 @@
     },
     {
       "id": "588f1c7fa9ab1f57ee40",
-      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
       "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
       "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -1570,7 +1624,7 @@
     {
       "id": "6712cbdea7675c7d924f",
       "title": "The 16 best gifts for minimalists who don’t need more clutter – from a slim backpack to better bath towels",
-      "summary": "From a sleek laptop backpack to the only knife set you need, these gifts will replace inferior alternatives – and last for years The best holiday gifts – tested by the Guardian Stuck on what to gift? Your questions answered If the minimalist in your life swears they don’t need any more gifts to add to their existing clutter, our picks may change their tune. We’ve been sourcing the very best things that will last years, if not a lifetime, or that will scratch a very deep itch for a high-quality item that can’t be duped. Below, find an indestructible multitool, the bath towels to replace all bath towels and more. Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full array of guides , including a gift guide for the person who has everything and gifts under $50 . Cozy gifts for cold people Self-care gifts for stressed people Personalized gift ideas Gifts for someone with everything Screen-free gift ideas Gifts under $10 and gifts under $50 Continue reading...",
+      "summary": "From a sleek laptop backpack to the only knife set you need, these gifts will replace inferior alternatives – and last for years The best holiday gifts – tested by the Guardian Stuck on what to gift? Your questions answered If the minimalist in your life swears they don’t need any more gifts to add to their existing clutter, our picks may change their tune. We’ve been sourcing the very best things that will last years, if not a lifetime, or that will scratch a very deep itch for a high-quality item that can’t be duped. Below, find an indestructible multitool, the bath towels to replace all bath towels and more. *** 2026 ultimate holiday gift guide Tiny gifts (stocking stuffers) Teens, tweens , moms , dads Minimalist gifts , low-tech gifts Gifts our readers love Under $100 , under $50 Under $25 , under $10 For sleeping , for stress relief For homebodies , home decor For cat lovers , for cold people For travelers , for runners Coffee , food and drink Gifts that last a decade+ Global gifts for Americans For personalization , handmade For someone with everything For someone hard to shop for Advent calendars: The ‘Best’ , drinks , food , chocolate , coffee , beauty Continue reading...",
       "url": "https://www.theguardian.com/thefilter-us/2026/dec/02/best-holiday-gifts-ideas-minimalists",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4500,60 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-14T07:41:12+00:00"
-    },
-    {
-      "id": "61e82b987ab993e13e03",
-      "title": "Knap en fjerdedel af borgerne i Danmark vil i 2070 være indvandrere eller efterkommere",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/knap-en-fjerdedel-af-borgerene-i-danmark-vil-i-2070-vaere-indvandrere-eller-efterkommere",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T07:29:33+00:00"
-    },
-    {
-      "id": "bcd4b42c5cbb70aa7690",
-      "title": "'Næsten sikkert', at Rusland stod bag cyberangreb",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/naesten-sikkert-rusland-stod-bag-cyberangreb",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-14T07:28:31+00:00"
-    },
-    {
-      "id": "1722791af3764f5890d4",
-      "title": "Nacc finds ‘serious corrupt conduct’ by agency head who gave $77,000 contract to friend he had ‘romantic’ feelings for",
-      "summary": "Former health official John Dicer did not declare conflict of interest with consultant despite lending her $46,000 to buy property, anti-corruption watchdog report finds Get our breaking news email , free app or daily news podcast A former aged care agency head engaged in “serious corrupt conduct” after rubber stamping a $77,000 consultancy contract for a close personal friend, and then offering her a role as his deputy, the anti-corruption watchdog has found. The former aged care pricing commissioner (ACPC), John Dicer, had also not declared any conflicts of interest with the consultant, despite loaning her $46,000 to buy a property in Sydney and confessing of his “romantic” feelings for her. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T07:21:16+00:00"
-    },
-    {
-      "id": "dc5c0061c0a7997a3214",
-      "title": "Gina Rinehart pledges to triple donations to Advance ahead of January cap on political gifts",
-      "summary": "Australia’s richest woman aims to unseat Anthony Albanese in part through donations drive before electoral law changes Get our daily political email , free app or daily news podcast Australia’s richest woman, Gina Rinehart, is pledging millions to conservative campaign group Advance, in a campaign explicitly promoted to remove Anthony Albanese from office through a donation drive timed before new political fundraising laws take effect in January. Rinehart, who has also donated a $1.5m plane and other assistance to One Nation this year, criticised what she called the “government’s socialist policies” when approached for comment. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T07:07:25+00:00"
-    },
-    {
-      "id": "5026d20b9775ac931eee",
-      "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T06:57:45+00:00"
-    },
-    {
-      "id": "abd432956b0db7dd89a7",
-      "title": "Rekordmange pensionister i arbejde",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/rekordmange-pensionister-i-arbejde",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T06:51:34+00:00"
     }
   ]
 }
