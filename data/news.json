@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:47:34.718544+00:00",
+  "updated_at": "2026-12-17T16:49:47.870692+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -55,6 +55,96 @@
     }
   ],
   "articles": [
+    {
+      "id": "878232fffff2055968fe",
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T16:49:08+00:00"
+    },
+    {
+      "id": "201aa8edfdda04700605",
+      "title": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'",
+      "summary": "CD Projekt isn't ready to talk about it just now, but the conjunction of the spheres may play a role.",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T16:40:06+00:00"
+    },
+    {
+      "id": "469d93b3f8dc51d2a912",
+      "title": "First ever climate loss and damage funds handed to five countries",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-17T16:38:34+00:00"
+    },
+    {
+      "id": "6d0ba97481eb96a44aa4",
+      "title": "Nationalbanken følger ECB og hæver renten",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T16:10:44+00:00"
+    },
+    {
+      "id": "b493a3413bcd776dfa86",
+      "title": "Macron condemns antisemitism and lauds Holocaust survivor at tribute attended by National Rally",
+      "summary": "French president says Ginette Kolinka, who died last week aged 101, was a ‘voice against oblivion’ Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last Holocaust survivors that was attended, against her family’s wishes, by two far-right lawmakers. Presiding over the ceremony in Paris on Thursday, the French president praised Ginette Kolinka, who died last week aged 101, as a “voice against oblivion” who “spoke out to ensure nothing would fade from our memories”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T16:09:50+00:00"
+    },
+    {
+      "id": "f5db86d80b7201d4953c",
+      "title": "Over $200 million worth of stolen Nvidia chips recovered from the back of two trucks in California",
+      "summary": "Any dip for all those chips?",
+      "url": "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T16:02:45+00:00"
+    },
+    {
+      "id": "6e73c212c8616d9a0458",
+      "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/formodet-bagmand-i-narkosag-udleveret-fra-dubai-og-varetaegtsfaengslet",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T15:57:43+00:00"
+    },
+    {
+      "id": "37e08adebce28da5f147",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T15:55:52+00:00"
+    },
+    {
+      "id": "420d8676b423d56ee79d",
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T15:54:00+00:00"
+    },
+    {
+      "id": "7c4b95230a26b2a60546",
+      "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
+      "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware and household items, later fashion, furniture and almost everything else in between. It has traditionally celebrated Christmas with its historic facade decked with colourful lights and animated window displays drawing crowds of enchanted children. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T15:49:29+00:00"
+    },
     {
       "id": "8c1f8d8bf3857bec3545",
       "title": "Thief VR developer entered administration after making £100,000 instead of the £2 million it expected",
@@ -234,15 +324,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-17T13:33:05+00:00"
-    },
-    {
-      "id": "37e08adebce28da5f147",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T13:27:38+00:00"
     },
     {
       "id": "777da29eddf0c7505cba",
@@ -612,15 +693,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T09:45:09+00:00"
-    },
-    {
-      "id": "878232fffff2055968fe",
-      "title": "Nigeria hit by nationwide blackout after power grid collapse",
-      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T09:33:39+00:00"
     },
     {
       "id": "044013feadf49fec00da",
@@ -4482,78 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-14T06:51:34+00:00"
-    },
-    {
-      "id": "0610f712e984f52e4e27",
-      "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
-      "summary": "Architect Renzo Piano backs €4.3m restoration project ‘to build a more open and supportive city’ When Valerio Carocci and his fellow former squatters re-entered an abandoned, 1950s cinema in Trastevere, they found it exactly as they had left it when they were evicted, even finding underwear, socks and postcards from supporters. The activists had occupied Cinema America between 2012 and 2014 – fighting against plans for it to be bulldozed and transformed into luxury flats. And, as young people from the poorer outskirts of Rome, they were seeking access to the historic centre and its cultural life. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T06:00:26+00:00"
-    },
-    {
-      "id": "3caeb1362744e9e0cafc",
-      "title": "Landslip leaves 3ft cracks on fast-eroding coast",
-      "summary": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
-      "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-14T05:59:52+00:00"
-    },
-    {
-      "id": "76d02dce16654ec40c12",
-      "title": "Tre nye naturområder er nu i spil til at blive naturnationalparker",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/tre-nye-naturomraader-er-nu-i-spil-til-blive-naturnationalparker",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T05:59:04+00:00"
-    },
-    {
-      "id": "648d900fcd60ac0e4b34",
-      "title": "Somalia's national airline takes off again after 35 years on the ground",
-      "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
-      "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T05:18:43+00:00"
-    },
-    {
-      "id": "0b0cfa385be18bb5dad2",
-      "title": "Trump to host new Israeli PM in Florida next week",
-      "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T05:17:58+00:00"
-    },
-    {
-      "id": "4ccba151aa3759f5fdbf",
-      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-      "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with our very survival on the planet”. As the prime minister, Anthony Albanese, met the bosses of OpenAI and Anthropic in Miami, Shoebridge said Australia should join with allies to limit “recursive self-improvement” (RSI) – when AI creates better versions of itself – a major concern for those frontier labs and tech experts. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T05:10:05+00:00"
-    },
-    {
-      "id": "8d7896e056a154dfbabc",
-      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-      "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Council meeting in Brussels on Sunday. Both sides were seeking to deepen ties at a time of acute volatility in the Middle East. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T05:00:27+00:00"
-    },
-    {
-      "id": "4b54898742eccd89292f",
-      "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-      "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, analysis of its remnants has revealed. The attack, one of the deadliest since fighting resumed in Yemen this summer, hit the Houthi-run detention centre in Saada, about 100 miles north of the capital, Sana’a, on Friday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T05:00:25+00:00"
     }
   ]
 }
