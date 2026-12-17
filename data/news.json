@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:51:26.153916+00:00",
+  "updated_at": "2026-12-17T19:45:18.097508+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "8b76c9ab02743720f7e0",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T19:29:17+00:00"
+    },
+    {
+      "id": "171559de3d3a80ac2a28",
+      "title": "The first 10 GTA 6 mods we want when it comes to PC",
+      "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-17T19:28:13+00:00"
+    },
+    {
+      "id": "ea46a6670cc52a498bb1",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T19:18:22+00:00"
+    },
     {
       "id": "f22d05d4be80f1e0889a",
       "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
@@ -4527,33 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-14T10:31:34+00:00"
-    },
-    {
-      "id": "05d20490505b3db26765",
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T09:57:54+00:00"
-    },
-    {
-      "id": "58966fcc9d2ee9294396",
-      "title": "Pomegranate compound boosts heart function by up to 80% in early tests",
-      "summary": "A natural compound produced after eating pomegranates could hold the key to treating a common and notoriously difficult form of heart failure. Researchers discovered that urolithin A improved measures of heart function by up to 80% in animal models while reducing scarring and harmful enlargement of the heart. The compound also improved relaxation in engineered human heart tissue.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-14T09:27:03+00:00"
-    },
-    {
-      "id": "038885f07184d5e9ef0a",
-      "title": "Scores killed as earthquake strikes mountainous Chinese region",
-      "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
-      "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T09:19:52+00:00"
     }
   ]
 }
