@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-17T07:03:23.121525+00:00",
-  "feeds_ok": 9,
+  "updated_at": "2026-12-17T08:04:26.631383+00:00",
+  "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 0,
-      "status": "empty_or_unavailable"
+      "count": 20,
+      "status": "ok"
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -56,13 +56,58 @@
   ],
   "articles": [
     {
+      "id": "5fb3ab95932136e59c87",
+      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T07:52:54+00:00"
+    },
+    {
       "id": "1d62149ad2ce4da39f24",
       "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
       "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-17T06:10:50+00:00"
+      "published": "2026-12-17T07:32:21+00:00"
+    },
+    {
+      "id": "8884c3b0b4f66bf4e344",
+      "title": "2026 will be UK's hottest year on record",
+      "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+      "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-17T07:12:25+00:00"
+    },
+    {
+      "id": "1aa2e8bc8f31824be693",
+      "title": "Beredskaber får også ny kommunikationskanal",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/beredskaber-faar-ogsaa-ny-kommunikationskanal",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-17T07:04:00+00:00"
+    },
+    {
+      "id": "e9d9f2373ce4750a721b",
+      "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+      "summary": "Vessels used in centuries-long wars between Russian and Ottoman empires ‘burned to ashes’ during airstrike Three unique 18th-century ships, the jewels of the collection of the Chaika maritime museum in south-eastern Ukraine, have been destroyed by a Russian drone attack. The priceless vessels were “burned to ashes” in the strike, according to the historian and heritage expert Leonid Marushchak, who investigated the scene on Monday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T07:00:07+00:00"
+    },
+    {
+      "id": "a7196ac01eebb18abdd1",
+      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+      "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals under threat. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-17T06:45:48+00:00"
     },
     {
       "id": "4696b22a7b32e2985283",
@@ -108,6 +153,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T05:18:05+00:00"
+    },
+    {
+      "id": "63cfa04e8668d9c8ebcb",
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T05:13:55+00:00"
     },
     {
       "id": "d436b562e74086b1ac19",
@@ -306,15 +360,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T00:01:58+00:00"
-    },
-    {
-      "id": "a7196ac01eebb18abdd1",
-      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-      "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals under threat. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T23:09:10+00:00"
     },
     {
       "id": "63d8af381f7ad77d83a7",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-13T04:11:27+00:00"
-    },
-    {
-      "id": "76eb186294e7ffdd4e57",
-      "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
-      "summary": "Vote for Ulala, you cowards.",
-      "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-13T04:00:56+00:00"
-    },
-    {
-      "id": "f79f67223aa6c7ab80a9",
-      "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
-      "summary": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime minister heads to the G20 leaders’ summit, hosted across two of the US president’s own properties in Florida. The prime minister touched down in Miami on Sunday for a meeting of the world’s 20 biggest economies , hosted by Donald Trump. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-13T03:46:04+00:00"
-    },
-    {
-      "id": "854566d146b42003fd7b",
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-13T03:36:30+00:00"
-    },
-    {
-      "id": "be8f280f1016979333c3",
-      "title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/republikanerne-snupper-de-sidste-mandater-i-repraesentanternes-hus",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-13T03:31:23+00:00"
-    },
-    {
-      "id": "f0c222c9eb51bbb710b2",
-      "title": "Escaped tiger recaptured alive in India after a week on loose",
-      "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-13T02:25:54+00:00"
     }
   ]
 }
