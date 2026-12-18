@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T03:52:35.948849+00:00",
+  "updated_at": "2026-12-18T04:53:41.154816+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,31 @@
   ],
   "articles": [
     {
-      "id": "3b1f51cefdf13ed70129",
-      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-      "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as saying: “The United States does not support the views and actions of the leader of the Taiwan region.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "id": "26864e031804252a06d3",
+      "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
+      "summary": "Federal opposition criticises antisemitism and social cohesion report recommendations although he says some are ‘clearly sensible’ The federal opposition has criticised several aspects of the royal commission into antisemitism as “not good enough”, including that no recommendations specifically addressed Islamic extremism and that it did not take a tougher approach to universities. The criticisms were not repeated by the leaders of Australia’s leading Jewish groups, which welcomed the report as a vindication for their communities and as a starting point to reduce antisemitism across the country. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-18T03:33:59+00:00"
+      "published": "2026-12-18T04:46:56+00:00"
+    },
+    {
+      "id": "1aff2ccb3e08555cdef3",
+      "title": "Mudderskred dræber mindst 19 ved bjerge i Peru",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mudderskred-draeber-mindst-19-ved-bjerge-i-peru",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T04:28:09+00:00"
+    },
+    {
+      "id": "bae9ed1ca5bf535bc18d",
+      "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
+      "summary": "Tourist bitten by juvenile saltwater crocodile at Welcome Bay on Thursday, leaving tourism industry uneasy Get our breaking news email , free app or daily news podcast A woman is recovering in hospital after being bitten by a crocodile at Fitzroy Island, in what the tourism industry says is the first recorded incident at the popular destination. The woman was bitten by a juvenile saltwater crocodile while swimming at Welcome Bay, about 20km east of Cairns, at around 1pm on Thursday, according to the Fitzroy Island Resort. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T04:22:24+00:00"
     },
     {
       "id": "6cf63f30032d16e1d219",
@@ -71,7 +89,16 @@
       "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-18T03:18:18+00:00"
+      "published": "2026-12-18T04:02:24+00:00"
+    },
+    {
+      "id": "3b1f51cefdf13ed70129",
+      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as saying: “The United States does not support the views and actions of the leader of the Taiwan region.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T03:33:59+00:00"
     },
     {
       "id": "7a8779ea8c0c15ab8806",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T13:45:09+00:00"
-    },
-    {
-      "id": "b48dcbb4c3b618487ee6",
-      "title": "I installed wheels on my gaming desk and this tiny upgrade has made a huge difference",
-      "summary": "I've tested a few of Secretlab's new Magnus accessories and it's the casters I'm impressed with most.",
-      "url": "https://www.pcgamer.com/hardware/gaming-desks/i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-has-made-a-huge-difference/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T13:36:54+00:00"
-    },
-    {
-      "id": "3e87d7f85f288871328c",
-      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T13:33:39+00:00"
-    },
-    {
-      "id": "a289326dd862768588a1",
-      "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
-      "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular disease within just two weeks. The medication also reprogrammed immune cells toward a healthier, less inflammatory state.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-14T13:19:35+00:00"
     }
   ]
 }
