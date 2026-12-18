@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:42:03.257681+00:00",
+  "updated_at": "2026-12-18T22:40:46.121676+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "39305413e142e258c8fd",
+      "title": "Australian of the year Katherine Bennell-Pegg knocked back for mission to International Space Station",
+      "summary": "A serious mission for the first Australian flagged astronaut to the ISS would be ‘the STEM and productivity catalyst Australia most needs’, peak body says Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The science minister, Tim Ayres, cited “competing pressures” on the federal budget had complicated the government’s ESA offer. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T22:26:37+00:00"
+    },
+    {
+      "id": "0d77e1e7bbb07b5787c0",
+      "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+      "summary": "Rules for third-party events on Steam are being changed to make things better for organizers, and to avoid the problem that brought down the Next Fest planned for February.",
+      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T22:18:01+00:00"
+    },
+    {
+      "id": "fe4cbae8cf994029532b",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T21:59:31+00:00"
+    },
+    {
+      "id": "3040a44c85de53a00293",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T21:45:15+00:00"
+    },
     {
       "id": "deb8c23ed4713a26cd30",
       "title": "Så faldt dommen for omstridt direktørdrab: 35 års fængsel til Luigi Mangione",
@@ -216,15 +252,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-18T18:41:54+00:00"
-    },
-    {
-      "id": "3040a44c85de53a00293",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T18:22:59+00:00"
     },
     {
       "id": "e542089ac2515f097a8e",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T10:24:52+00:00"
-    },
-    {
-      "id": "1caa06d35df1205cb633",
-      "title": "Afgangsskærme på stationer landet over virker igen",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/der-er-fejl-paa-afgangsskaerme-paa-stationer-landet-over",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-15T10:13:59+00:00"
-    },
-    {
-      "id": "8afe160ed4fc2d6fd107",
-      "title": "Odense-spiller straffes for adskillige knytnæveslag mod spiller i forsvarsløs position",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/odense-spiller-straffes-adskillige-knytnaeveslag-mod-spiller-i-forsvarsloes-position",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-15T10:10:24+00:00"
-    },
-    {
-      "id": "9de16ee1f69277914aaf",
-      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-      "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T10:00:20+00:00"
     }
   ]
 }
