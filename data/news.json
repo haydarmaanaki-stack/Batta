@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:44:09.756111+00:00",
+  "updated_at": "2026-12-18T17:42:06.717966+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,8 +56,98 @@
   ],
   "articles": [
     {
+      "id": "1afaa5f070ef643bd410",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T17:23:52+00:00"
+    },
+    {
+      "id": "e523391aa1ccacaa0690",
+      "title": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
+      "summary": "CD Projekt wants you to be fully immersed in \"being a professional monster hunter.\"",
+      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T17:20:22+00:00"
+    },
+    {
+      "id": "3f4636f97b13a4025a50",
+      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provided no criteria to guide their decisions about whom to stop. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T17:18:16+00:00"
+    },
+    {
+      "id": "c0c75ce481783ce1ab73",
+      "title": "Miliband warns US against renewing hostilities against Iran",
+      "summary": "Foreign secretary underlined impact of Iran conflict on cost of living during meeting of EU and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, said Ed Miliband, the UK foreign secretary, on Friday in an attempt to send a clear warning to the US that renewed military hostilities will not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin, Miliband underlined the continuing impact of the war on the cost of living in the UK, but also said Iran must not acquire a nuclear bomb and that freedom of navigation must be restored in the strait of Hormuz. In remarks that contrast with Donald Trump’s claim that the economic impact of the war is effectively over, Miliband said: “People in Britain and across the world are paying higher energy bills as a result of the continuing Iran conflict.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T17:17:44+00:00"
+    },
+    {
+      "id": "1ca92453e84336ae5cad",
+      "title": "At least 21 killed by mudslide in Peruvian Andes",
+      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-18T17:01:26+00:00"
+    },
+    {
+      "id": "871e1fd4c74dc5a7a6ba",
+      "title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
+      "summary": "I hope The Groom makes an appearance.",
+      "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T17:01:25+00:00"
+    },
+    {
+      "id": "0da433588fc01a3c0ee3",
+      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+      "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has warned that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and municipal landscape gardeners. In the week since Eisenkot took power, anti-government protests have escalated repeatedly into mob assaults, by crowds chanting “Death to Arabs”, “May their villages burn” and other far-right slogans. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T17:00:44+00:00"
+    },
+    {
+      "id": "fac4abea06e12d06f2c6",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T17:00:22+00:00"
+    },
+    {
+      "id": "6ccbd78e87bbc27d93b7",
+      "title": "Edible \"battery noodles\" used to power implants",
+      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T17:00:17+00:00"
+    },
+    {
+      "id": "5e749fd25465e5836ae1",
+      "title": "Fire varetægtsfængslet for millionkup mod guldsmed",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fire-varetaegtsfaengslet-millionkup-mod-guldsmed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T16:53:04+00:00"
+    },
+    {
       "id": "079f19b76519cc9c95f1",
-      "title": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
       "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
       "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
       "source": "Ars Technica",
@@ -999,15 +1089,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-17T20:51:14+00:00"
-    },
-    {
-      "id": "1ca92453e84336ae5cad",
-      "title": "At least 13 killed by mudslide in Peruvian Andes",
-      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-17T20:51:07+00:00"
     },
     {
       "id": "daecdb2cff8034d35b19",
@@ -4473,87 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-15T04:00:10+00:00"
-    },
-    {
-      "id": "3fe0b9655d046f143928",
-      "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
-      "summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-15T03:49:38+00:00"
-    },
-    {
-      "id": "3704bd07936f9decb707",
-      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-15T02:53:57+00:00"
-    },
-    {
-      "id": "e0bd0be78c937ccee8b3",
-      "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
-      "summary": "As one of Australia’s two biggest supermarkets remained offline following a cyber-attack that has so far cost it $180m, and reports of breaches continued to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answered your questions Australian reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Vole_Canoe asks: What are the barriers to rolling out a nation wide implementation of something like Solid (from Internet creator, Tim Berners-Lee)? https://solidproject.org/ Josh Taylor: It’s a good idea, though the main barriers would be buy-in from the political level to community level. In theory, people do want to have more control over their personal information, but actually making that happen is another thing. Well-informed and privacy conscious people will likely be looking at something like this, but I just don’t think they’ll get the scale of mass uptake to make it something that will likely be adopted nationally. Continue reading...",
-      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T02:33:11+00:00"
-    },
-    {
-      "id": "b43a7461902c5cdb6105",
-      "title": "First major redesign of euro banknotes revealed",
-      "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
-      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T02:21:05+00:00"
-    },
-    {
-      "id": "3293407bf49e5833d1d6",
-      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-      "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
-      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T02:18:29+00:00"
-    },
-    {
-      "id": "ef033353336bfd34e572",
-      "title": "Judge throws out classified leak case against former FBI boss James Comey",
-      "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
-      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T02:06:56+00:00"
-    },
-    {
-      "id": "9df36167c22f6f78bef6",
-      "title": "Nauru Airlines accused of serious safety risk as regulator urged to ground fleet",
-      "summary": "The airline is key to Australia’s $2.5bn offshore detention deal with Pacific island nation Get our breaking news email , free app or daily news podcast The airline responsible for transporting immigration detainees to Naoero – previously known as Nauru – poses a serious safety risk and should be grounded, a legal advocacy group has claimed. Nauru Airlines, the island nation’s national airline, is critical to Australia’s $2.5bn offshore detention arrangement and is the only carrier to offer regular services between the small Pacific nation and Brisbane. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T02:05:24+00:00"
-    },
-    {
-      "id": "029e93a4ee8f73510cc4",
-      "title": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
-      "summary": "BookTok star and former rugby league player says he hopes to bring his debut fantasy novel to ‘every single person’, after being criticised for inaccessible pricing Get our weekend culture and lifestyle email Former rugby league footballer turned BookTok star Luke Bateman has postponed the book tour for his debut novel after a backlash over the ticket prices, including a $250 meet-and-greet tier. Bateman, who became popular as a book reviewer on TikTok after retiring from playing for the Canberra Raiders in 2020, landed a two-book deal with Simon &amp; Schuster last year, sparking a debate about the opportunities afforded to celebrities by the publishing industry. Continue reading...",
-      "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T01:15:09+00:00"
-    },
-    {
-      "id": "05d230e0a09635e5a5dd",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T00:57:29+00:00"
     }
   ]
 }
