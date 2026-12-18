@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:53:41.154816+00:00",
+  "updated_at": "2026-12-18T05:49:08.197843+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,67 @@
   ],
   "articles": [
     {
+      "id": "fc4eec59049231af98b6",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T05:44:39+00:00"
+    },
+    {
+      "id": "49c7c5aac71782f6c02e",
+      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "summary": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government said. A ​1.2km (nearly 1 mile) stretch of a passage in the mine is proving difficult for the rescue teams to cross because of ⁠the presence of carbon monoxide and methane and the risk of further explosions, authorities said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T05:33:27+00:00"
+    },
+    {
       "id": "26864e031804252a06d3",
       "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
       "summary": "Federal opposition criticises antisemitism and social cohesion report recommendations although he says some are ‘clearly sensible’ The federal opposition has criticised several aspects of the royal commission into antisemitism as “not good enough”, including that no recommendations specifically addressed Islamic extremism and that it did not take a tougher approach to universities. The criticisms were not repeated by the leaders of Australia’s leading Jewish groups, which welcomed the report as a vindication for their communities and as a starting point to reduce antisemitism across the country. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-18T04:46:56+00:00"
+      "published": "2026-12-18T05:31:04+00:00"
+    },
+    {
+      "id": "f4bb866747ac9c520281",
+      "title": "Varsel om tæt tåge på hele Sjælland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/varsel-om-taet-taage-paa-hele-sjaelland",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T05:30:13+00:00"
+    },
+    {
+      "id": "d97146b9181c8569bd07",
+      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+      "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead. Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T05:00:03+00:00"
+    },
+    {
+      "id": "ac88cdf95f3c729d2366",
+      "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+      "summary": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and Russian prisoners . Witkoff, appointed as Donald Trump’s special envoy, had, after all, recently praised Vladimir Putin as a great humanitarian, and the Christmas prisoner exchange helped confirm Witkoff in this Pollyanna-like worldview of the Russian leader. Earlier in the week, at the G20 in Florida , Witkoff found himself in a less comfortable position when he was asked about Putin’s claim by video to world leaders that there was no invasion of Russian troops into Ukraine. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T05:00:03+00:00"
+    },
+    {
+      "id": "dace14ed05854e9e608d",
+      "title": "Victoria police investigating new Liberal MP over allegations he groomed a teenager",
+      "summary": "Unnamed MP being investigated over report of historical sexual assault dating back almost two decades Get our breaking news email , free app or daily news podcast Victoria police are investigating allegations a newly elected Victorian Liberal MP groomed a teenager. The allegations, first reported by the Herald Sun, relate to a complainant who was a teenager at the time and date back almost two decades. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T04:55:49+00:00"
     },
     {
       "id": "1aff2ccb3e08555cdef3",
@@ -216,15 +270,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-18T00:02:50+00:00"
-    },
-    {
-      "id": "fc4eec59049231af98b6",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T23:57:19+00:00"
     },
     {
       "id": "8b76c9ab02743720f7e0",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-14T14:00:53+00:00"
-    },
-    {
-      "id": "fddf28da7785c44c6b5d",
-      "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
-      "summary": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami The UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates-backed candidate. The leaders of the five permanent members of the security council will try to thrash out a deal on a candidate during the summit in Miami or agree to appoint a caretaker for an indefinite period. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T14:00:53+00:00"
-    },
-    {
-      "id": "be78933de55326870c84",
-      "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
-      "summary": "\"Muchu shaka paka.\"",
-      "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T14:00:00+00:00"
-    },
-    {
-      "id": "ed62f7e0d227c13e54f3",
-      "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
-      "summary": "Unclear if I'll still be slamming the Power Attack button as much as I used to.",
-      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T14:00:00+00:00"
-    },
-    {
-      "id": "6f3ca7dd61afb9346b49",
-      "title": "Pragmata's early builds were so rough that Capcom's QA team asked for 'that development time back' because it had been wasted",
-      "summary": "\"One good thing about the QA team at Capcom is they will give you very honest feedback.\"",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T13:48:00+00:00"
-    },
-    {
-      "id": "a9f9f3bad1fbbbdaa15e",
-      "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
-      "summary": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed, calling his crimes “extremely despicable”. The public broadcaster NHK said it was the first time the death sentence had been imposed for robberies resulting in one rather than a number of deaths. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T13:45:09+00:00"
     }
   ]
 }
