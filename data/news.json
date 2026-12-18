@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:57:46.321062+00:00",
+  "updated_at": "2026-12-18T02:52:37.841503+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,40 @@
   ],
   "articles": [
     {
+      "id": "10e7ff2737fac42d5a05",
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T02:38:57+00:00"
+    },
+    {
       "id": "2da1f4c9cce7464eb832",
       "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
-      "summary": "Virginia Bell’s report into antisemitism and social cohesion makes series of recommendations, including that all police forces establish armed rapid-response capacity Get our breaking news email , free app or daily news podcast The Bondi royal commission says failures by New South Wales police and firearms licensing contributed to the Bondi beach terror attack, but cleared intelligence agencies including Asio and the federal police of deficiencies in counter-terrorism. The report into antisemitism and social cohesion by former high court justice Virginia Bell said there was “no reasonable basis” for finding the Bondi attack might have been prevented if not for intelligence gaps, or if more resources had been allocated to counter-terrorism. Continue reading...",
+      "summary": "Virginia Bell’s report into antisemitism and social cohesion makes series of recommendations, including that all police forces establish armed rapid-response capacity Get our breaking news email , free app or daily news podcast The royal commission into antisemitism says failures by New South Wales police and firearms licensing contributed to the Bondi beach terror attack, but cleared Asio and the federal police of deficiencies in counter-terrorism. The final report from the inquiry led by former high court justice Virginia Bell said there was “no reasonable basis” for finding intelligence gaps failed to prevent the Bondi attack, or that more resources for counter-terrorism would have stopped the deaths of 15 people and wounding of dozens at a Hanukah celebration. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-18T01:50:02+00:00"
+      "published": "2026-12-18T02:21:28+00:00"
+    },
+    {
+      "id": "868651828eac864b4f75",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T02:13:28+00:00"
+    },
+    {
+      "id": "c3b3de301092ad17d3c0",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T02:02:10+00:00"
     },
     {
       "id": "c8f74c7e16a490f34a0a",
@@ -72,15 +99,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T01:34:24+00:00"
-    },
-    {
-      "id": "10e7ff2737fac42d5a05",
-      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T00:42:48+00:00"
     },
     {
       "id": "48e66eda3dd5bcb7b36e",
@@ -4536,24 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-14T12:53:07+00:00"
-    },
-    {
-      "id": "1577a0d0e74ab0f80066",
-      "title": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
-      "summary": "The Japanese X account is either warning gamers it's going to get even tougher... or is just, y'know, marketing.",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T12:40:08+00:00"
-    },
-    {
-      "id": "6aa7c74730a1f6c33481",
-      "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
-      "summary": "Berlin says ‘abrupt’ change in how countries can be found in breach of duty to prevent genocide exposes it to legal claims over Gaza Germany, one of Israel’s main arms suppliers, has rounded on the international court of justice, arguing that its ruling that Myanmar was responsible for committing genocide has unfairly exposed Berlin to legal claims that it failed to act to prevent a genocide in Gaza. The court ruled last month that countries can be found to be in breach of their obligation to prevent a genocide even when a genocide is not ultimately found to have taken place. The ruling was part of the ICJ judgment on 19 November that the Myanmar government had committed a genocide against the Rohingya people, and had breached its obligation to prevent it. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T12:26:24+00:00"
     }
   ]
 }
