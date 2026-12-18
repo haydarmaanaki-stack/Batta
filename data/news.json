@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:52:37.841503+00:00",
+  "updated_at": "2026-12-18T03:52:35.948849+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,40 @@
   ],
   "articles": [
     {
-      "id": "10e7ff2737fac42d5a05",
-      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "id": "3b1f51cefdf13ed70129",
+      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as saying: “The United States does not support the views and actions of the leader of the Taiwan region.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-18T02:38:57+00:00"
+      "published": "2026-12-18T03:33:59+00:00"
+    },
+    {
+      "id": "6cf63f30032d16e1d219",
+      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Coles has urged customers to get their Christmas grocery shopping done this weekend, as supply lines are stretched even further while Woolworths struggles to recover from cyber-attacks . About 30% more milk, bread and fresh produce was being pushed into Coles stores ahead of the pre-Christmas weekend, which the company said was traditionally one of the busiest shopping weekends of the year. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T03:18:18+00:00"
+    },
+    {
+      "id": "7a8779ea8c0c15ab8806",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T03:17:44+00:00"
+    },
+    {
+      "id": "96316d26c7ef943ee5d1",
+      "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
+      "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia. More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T03:04:53+00:00"
     },
     {
       "id": "2da1f4c9cce7464eb832",
@@ -71,7 +98,25 @@
       "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-18T02:21:28+00:00"
+      "published": "2026-12-18T03:03:05+00:00"
+    },
+    {
+      "id": "0963e88e40d409d914a0",
+      "title": "Gabrielle Williams elected new Victorian Labor leader after crushing state election loss",
+      "summary": "Natalie Suleyman named deputy leader as party of just nine MPs seeks to rebuild Get our breaking news email , free app or daily news podcast The former Victorian deputy premier, Gabrielle Williams , has been elected to lead the Labor party following its crushing state election loss. The diminished Labor caucus met on Friday morning to elevate Williams to leader and St Albans MP, Natalie Suleyman, to deputy, while upper house MPs Ryan Batchelor and Sheena Watt were elected leader and deputy leaders in their chamber. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T03:02:25+00:00"
+    },
+    {
+      "id": "10e7ff2737fac42d5a05",
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T02:38:57+00:00"
     },
     {
       "id": "868651828eac864b4f75",
@@ -126,15 +171,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-18T00:27:20+00:00"
-    },
-    {
-      "id": "6cf63f30032d16e1d219",
-      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
-      "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Coles has urged customers to get their Christmas grocery shopping done this weekend, as supply lines are stretched even further while Woolworths struggles to recover from cyber-attacks . About 30% more milk, bread and fresh produce was being pushed into Coles stores ahead of the pre-Christmas weekend, which the company said was traditionally one of the busiest shopping weekends of the year. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T00:18:36+00:00"
     },
     {
       "id": "3612b96fe5ab576bd1b9",
@@ -4518,42 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-14T13:19:35+00:00"
-    },
-    {
-      "id": "41772e7da0c39750f364",
-      "title": "The secret to deeper, more restorative sleep may begin long before bedtime",
-      "summary": "Getting more bright light during the day could be a surprisingly simple way to improve sleep at night. Researchers found that people with brighter daytime light exposure tended to fall asleep earlier, while those with more consistent light routines experienced deeper, more restorative sleep. The findings suggest that modern indoor lighting habits may be interfering with the body's natural rhythms.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-14T13:10:00+00:00"
-    },
-    {
-      "id": "95e3b0bf2f5bd57c7bb3",
-      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-      "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-14T13:02:35+00:00"
-    },
-    {
-      "id": "b432fd8496bcc0cddaaa",
-      "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
-      "summary": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden cosmic structures and investigate some of the universe’s greatest mysteries.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-14T12:54:38+00:00"
-    },
-    {
-      "id": "e6d3c5a3a9868d9163c6",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T12:53:07+00:00"
     }
   ]
 }
