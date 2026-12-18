@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:44:44.924229+00:00",
+  "updated_at": "2026-12-18T16:44:09.756111+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,78 @@
   ],
   "articles": [
     {
+      "id": "079f19b76519cc9c95f1",
+      "title": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T16:33:45+00:00"
+    },
+    {
+      "id": "e53cf84bf1adf7cdec04",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T16:25:48+00:00"
+    },
+    {
+      "id": "3367a3b49017c3f605a8",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T16:24:32+00:00"
+    },
+    {
+      "id": "1b67c5bc9e8b3de0081e",
+      "title": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
+      "summary": "\"Thank you so much for all the support!\"",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T16:11:57+00:00"
+    },
+    {
+      "id": "d6c9f7c9ce842bdf0016",
+      "title": "Teenagere dømt for voldtægt af mindreårige",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/teenagere-doemt-voldtaegt-af-mindreaarige",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T15:59:08+00:00"
+    },
+    {
+      "id": "98b3216cadce4f2657ee",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T15:51:58+00:00"
+    },
+    {
+      "id": "a06b89879a69ae479e68",
+      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "summary": "Is one-handed use obsolete?",
+      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T15:47:52+00:00"
+    },
+    {
+      "id": "52ba0b0cf9137c23920a",
+      "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
+      "summary": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
+      "url": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T15:46:31+00:00"
+    },
+    {
       "id": "9cd452b58db6d03354d9",
       "title": "A First Light sequel is in the works, and IO Interactive is making it",
       "summary": "Announcement arrives after speculation that Amazon might take over the series.",
@@ -111,8 +183,8 @@
     },
     {
       "id": "83b6f2c766231f46f17e",
-      "title": "German states appoint working group to examine banning the AfD",
-      "summary": "Twelve of the 16 federal states vote in the Bundesrat to explore constitutional grounds for a prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move could bolster support for the party, which won its first state leadership earlier this month. A large majority – 12 of the 16 federal states – voted “yes” on Friday to the motion in which the Bundesrat – Germany’s upper house – said it noted “with great concern the ongoing radicalisation and anti-constitutional tendencies within Alternative für Deutschland”. Two states abstained, while Saxony-Anhalt – home to the new AfD-led government – along with Bavaria, rejected the motion. Continue reading...",
+      "title": "German states appoint working group to examine possible AfD ban",
+      "summary": "Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move could bolster support for the party, which won its first state leadership earlier this month. Twelve of the 16 federal states voted “yes” on Friday to the motion in which the Bundesrat – Germany’s upper house – said it noted “with great concern the ongoing radicalisation and anti-constitutional tendencies within Alternative für Deutschland”. Two states abstained, while Saxony-Anhalt – home to the new AfD-led government – along with Bavaria rejected the motion. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
       "source": "The Guardian World",
       "category": "International politik",
@@ -135,15 +207,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-18T14:13:16+00:00"
-    },
-    {
-      "id": "98b3216cadce4f2657ee",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T14:01:45+00:00"
     },
     {
       "id": "ace164b97ed47beb2438",
@@ -315,24 +378,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-18T12:00:01+00:00"
-    },
-    {
-      "id": "3367a3b49017c3f605a8",
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T11:57:00+00:00"
-    },
-    {
-      "id": "e53cf84bf1adf7cdec04",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T11:56:13+00:00"
     },
     {
       "id": "9a00a9dda7f8386f7517",
@@ -4509,51 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T00:57:29+00:00"
-    },
-    {
-      "id": "a3c172be46a151013c66",
-      "title": "How India became the world's 'protest capital'",
-      "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T00:31:52+00:00"
-    },
-    {
-      "id": "49d0bae04a3da0ea527a",
-      "title": "Experimental cancer drug could strengthen bones and fight weight gain after menopause",
-      "summary": "Scientists have discovered that an experimental cancer drug can strengthen bones and reduce body fat in mice experiencing menopause-like hormonal changes, even without a reduction in food intake. The findings raise hopes for a future treatment that could simultaneously combat osteoporosis and menopause-related weight gain.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261211205658.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-15T00:23:49+00:00"
-    },
-    {
-      "id": "9b3f5107501d4776cd66",
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T00:03:13+00:00"
-    },
-    {
-      "id": "361218ba224152ec54cd",
-      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-      "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T23:08:01+00:00"
-    },
-    {
-      "id": "a187fe82ff9bf8fe0d8b",
-      "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
-      "summary": "PM hopes to finalise deal on international safeguards when UK hosts G20 next year but says getting US and China onboard will be ‘challenge’ Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He was due to meet the Chinese president, Xi Jinping, for talks later on Monday, having earlier said it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T22:54:36+00:00"
     }
   ]
 }
