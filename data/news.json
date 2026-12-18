@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:58:12.308522+00:00",
+  "updated_at": "2026-12-18T13:57:46.935951+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,78 @@
   ],
   "articles": [
     {
+      "id": "0b966022eff40036553b",
+      "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
+      "summary": "\"The best time to adjust as a game developer was a year or two ago, and the second best time is now.\"",
+      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T13:27:54+00:00"
+    },
+    {
+      "id": "f1691b64f938d15b75f4",
+      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+      "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the parallel roadway. The attacks led to a suspension of rail traffic but initial reports suggest the damage was not severe. Russia’s transport ministry said train traffic had been restarted after a halt of what appears to have been a few hours. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T13:22:23+00:00"
+    },
+    {
+      "id": "307c7707cf85f86d5917",
+      "title": "Eksperter vil se på muligt forbud mod AfD",
+      "summary": "Tyske politikere har besluttet, at eksperter skal undersøge mulighederne for at forbyde det tyske højreparti.",
+      "url": "https://www.dr.dk/nyheder/udland/eksperter-vil-se-paa-muligt-forbud-mod-afd",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T13:17:00+00:00"
+    },
+    {
+      "id": "3040a44c85de53a00293",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T13:12:29+00:00"
+    },
+    {
+      "id": "650f343a00565d100c12",
+      "title": "Scientists reveal the hidden cost of losing weight too quickly",
+      "summary": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet. This loss could affect skeletal muscle and vital organs, potentially compromising strength and physical function.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-18T13:09:37+00:00"
+    },
+    {
+      "id": "d144613ccacb802de056",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T13:07:59+00:00"
+    },
+    {
+      "id": "3e9d7462b68b4f6ea373",
+      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying headphones, which Israel bans from entering the territory. Amal Rifi, a mother of 12, was evacuated in early October for urgent care in Egypt, where doctors told her that her cancer was terminal. She decided to return to Gaza to spend the time she had left with her family and continue chemotherapy to slow the progression of the disease. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T13:06:17+00:00"
+    },
+    {
+      "id": "3e6967fbb22b9b5c3e2f",
+      "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
+      "summary": "Fed up with state of highway in Extremadura, local man sends tongue-in-cheek message to Italian PM What have the Romans ever done for the south-western Spanish region of Extremadura? Apart from bequeathing it a magnificent theatre and aqueduct in Mérida, a rare four-sided arch in Cáparra , and an imposing stone bridge in Alcántara , they also built a road known as the “ calzada romana ”, which is now a ragged, potholed and dangerous shadow of its former imperial glory. Fed up with bureaucratic impasses in Spain, one local man from the nearby town of Valdelacalzada has written a tongue-in-cheek letter to Italy’s prime minister, Giorgia Meloni, asking her to oversee the repair of the thoroughfare her ancestors constructed. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T12:57:51+00:00"
+    },
+    {
       "id": "49931463c4a3cbe8df91",
       "title": "Tortillabrød tilbagekaldes efter fund af dyrelort",
       "summary": "",
@@ -65,6 +137,24 @@
       "published": "2026-12-18T12:54:37+00:00"
     },
     {
+      "id": "a693be942688524055c2",
+      "title": "AI could spot early signs of Alzheimer’s in under a minute",
+      "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-18T12:53:19+00:00"
+    },
+    {
+      "id": "62653ffbd287b23bfc59",
+      "title": "Doctors fear AI could hurt patients, but they’re still training it",
+      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has its draw. “I can at least try my best to ensure the safety of these models and ideally improve patient care,” he said. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T12:51:48+00:00"
+    },
+    {
       "id": "98b3216cadce4f2657ee",
       "title": "German states back commission to assess possible AfD ban",
       "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
@@ -72,6 +162,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-18T12:44:35+00:00"
+    },
+    {
+      "id": "657e882212e830b6e2db",
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "summary": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-18T12:40:54+00:00"
     },
     {
       "id": "627b4c9aa33f874dca3d",
@@ -84,7 +183,7 @@
     },
     {
       "id": "dfee04f9c211a56cff69",
-      "title": "Eight people die as floods hit Tanzanian capital",
+      "title": "Eight people die as floods hit Tanzania's main city",
       "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
       "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -128,6 +227,15 @@
       "published": "2026-12-18T11:56:13+00:00"
     },
     {
+      "id": "9a00a9dda7f8386f7517",
+      "title": "Engineers create revolutionary new sound technology that could transform music",
+      "summary": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-18T11:53:27+00:00"
+    },
+    {
       "id": "5ce86b425a413df5e5ca",
       "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
       "summary": "Chip render 'die shot' shows a Nova Lake-S BFC chip with an absolutely monstrous amount of L3 cache in the compute tile.",
@@ -155,6 +263,15 @@
       "published": "2026-12-18T11:33:20+00:00"
     },
     {
+      "id": "45aaf8f7deb3c86486f6",
+      "title": "How prehistoric poop may have changed life on Earth forever",
+      "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-18T11:32:48+00:00"
+    },
+    {
       "id": "8da33e0ce8a6127b249e",
       "title": "Volunteer 'goat checkers' wanted in city park",
       "summary": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
@@ -171,15 +288,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-18T11:23:49+00:00"
-    },
-    {
-      "id": "f1691b64f938d15b75f4",
-      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-      "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the parallel roadway. The attacks led to a suspension of rail traffic but initial reports suggest the damage was not severe. Russia’s transport ministry said train traffic had been restarted after a halt of what appears to have been a few hours. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T11:22:10+00:00"
     },
     {
       "id": "b5636027d9afb1a8c269",
@@ -209,13 +317,13 @@
       "published": "2026-12-18T11:00:06+00:00"
     },
     {
-      "id": "3040a44c85de53a00293",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T10:55:10+00:00"
+      "id": "746304958b930b5013aa",
+      "title": "Your voice may reveal how fast your brain and body are aging",
+      "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-18T10:47:39+00:00"
     },
     {
       "id": "fc4eec59049231af98b6",
@@ -461,6 +569,15 @@
       "published": "2026-12-18T05:00:03+00:00"
     },
     {
+      "id": "3e9906fe4f0b4bc36853",
+      "title": "A few days of high-fat eating could fuel inflammation for weeks",
+      "summary": "Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation independently of body weight.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-18T04:48:39+00:00"
+    },
+    {
       "id": "1aff2ccb3e08555cdef3",
       "title": "Mudderskred dræber mindst 19 ved bjerge i Peru",
       "summary": "",
@@ -468,6 +585,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-18T04:28:09+00:00"
+    },
+    {
+      "id": "5f605c0264f8daed3b48",
+      "title": "This australian frog has a hidden color-shifting superpower",
+      "summary": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-18T04:27:59+00:00"
     },
     {
       "id": "bae9ed1ca5bf535bc18d",
@@ -497,15 +623,6 @@
       "published": "2026-12-18T03:33:59+00:00"
     },
     {
-      "id": "d144613ccacb802de056",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T03:13:59+00:00"
-    },
-    {
       "id": "96316d26c7ef943ee5d1",
       "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
       "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia. More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period. Continue reading...",
@@ -531,6 +648,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T03:02:25+00:00"
+    },
+    {
+      "id": "b279562453baf2660cfe",
+      "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+      "summary": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-18T02:54:17+00:00"
     },
     {
       "id": "10e7ff2737fac42d5a05",
@@ -576,6 +702,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-18T01:30:09+00:00"
+    },
+    {
+      "id": "857d678da4ebf5b86c75",
+      "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+      "summary": "Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24. Scientists suspect that persistent changes to the gut microbiome may help explain this connection, with certain antibiotics showing particularly strong associations.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-18T00:41:36+00:00"
     },
     {
       "id": "48e66eda3dd5bcb7b36e",
@@ -4419,141 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-14T20:17:01+00:00"
-    },
-    {
-      "id": "2953881e0e5cefdb07ee",
-      "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-      "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the Mebêngôkre Indigenous people, known to outsiders as the Kayapó. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T20:12:46+00:00"
-    },
-    {
-      "id": "4d9d358f842ec7481852",
-      "title": "The looming shortage of astronaut transportation is no longer theoretical",
-      "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
-      "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T20:12:41+00:00"
-    },
-    {
-      "id": "8b70d33330a219970260",
-      "title": "Amazonas-høvding kendt for global kamp for regnskoven er død",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/amazonas-hoevding-kendt-global-kamp-regnskoven-er-doed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T20:04:54+00:00"
-    },
-    {
-      "id": "97181b81c82cf152efad",
-      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T19:47:27+00:00"
-    },
-    {
-      "id": "a9378f802720e9b2fe4e",
-      "title": "UK prepares new war plan in event of Russian attack",
-      "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as it emerged Kremlin hackers had targeted the UK’s electricity network last summer. Sir Rich Knighton said the “price of peace is increasing” and argued that the UK could only deter a future conflict by showing leadership in Nato and generating “war-fighting readiness” across the British military. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T19:46:47+00:00"
-    },
-    {
-      "id": "c97333c5aca0bcec6921",
-      "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-      "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
-      "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T19:42:07+00:00"
-    },
-    {
-      "id": "d036da5c672727bc1599",
-      "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-      "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T19:37:42+00:00"
-    },
-    {
-      "id": "9f0b7bcd7f9f5f9ba1ee",
-      "title": "Svensk minister vil forbyde tørklæder for piger under 14 år",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/svensk-minister-vil-forbyde-toerklaeder-piger-under-14-aar",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T19:33:16+00:00"
-    },
-    {
-      "id": "7e3aada017512c398e9e",
-      "title": "Thousands dress up as Santa for annual Mexico City race",
-      "summary": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.",
-      "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T19:31:20+00:00"
-    },
-    {
-      "id": "e4f0ce110a4b15c2a922",
-      "title": "New environment minister appointed to tackle climate change challenge",
-      "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
-      "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-14T19:30:30+00:00"
-    },
-    {
-      "id": "95e7e2d28e8ef03d44f0",
-      "title": "Saber Interactive chief hopes the Knights of the Old Republic remake 'will be the biggest remake ever'",
-      "summary": "Aim high, right?",
-      "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T18:42:09+00:00"
-    },
-    {
-      "id": "7f33479e3ef286b68934",
-      "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
-      "summary": "Issues affected Word, Teams, Powerpoint and Outlook in Europe while India’s largest airline cancelled 287 flights Microsoft service outages in India and western Europe hit business operations and forced India’s largest airline to cancel nearly 300 flights on Monday. In India, the tech giant’s Azure cloud computing service suffered outages. In Europe, “network-level issues” affected Microsoft’s 365 services, which include Word, Teams, PowerPoint and Outlook, according to a statement from the company. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T18:26:54+00:00"
-    },
-    {
-      "id": "f0675d5c23e29d92d2e9",
-      "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
-      "summary": "Police escort evacuees wearing protective gear as investigation continues into explosions that killed at least 14 people Residents have attempted to retrieve belongings from devastated homes as Serbian police sealed off a state-owned explosives factory amid an investigation into a series of blasts that killed at least 14 people and injured more than 1,700. The pre-dawn explosions on Saturday at the Prva Iskra-Namenska Proizvodnja complex in the Belgrade suburb of Barič tore roofs, windows and doors off hundreds of buildings, cutting off power and water and forcing nearly 6,000 people to evacuate. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T18:18:03+00:00"
-    },
-    {
-      "id": "c2d6ef829520a0353fed",
-      "title": "Strudsefugl løs i Vendsyssel",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/strudsfugl-loes-i-vendsyssel",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T18:17:50+00:00"
-    },
-    {
-      "id": "0d8653f3e47b8613e9cd",
-      "title": "At least 13 killed in armed attack in Colombia, president says",
-      "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T18:16:02+00:00"
     }
   ]
 }
