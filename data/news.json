@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:40:46.121676+00:00",
+  "updated_at": "2026-12-18T23:37:24.761483+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 21,
+      "count": 22,
       "status": "ok"
     },
     {
@@ -56,9 +56,63 @@
   ],
   "articles": [
     {
+      "id": "5a4aabd9d1c060c314d8",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T23:23:02+00:00"
+    },
+    {
+      "id": "da1a2bfb0891841bf69b",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T23:17:49+00:00"
+    },
+    {
+      "id": "ef7369546fc05a52ddf4",
+      "title": "Trump truer med at trække soldater ud af Sydkorea",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/trump-truer-med-traekke-soldater-ud-af-sydkorea",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-18T23:08:15+00:00"
+    },
+    {
+      "id": "c2124e05d806c046bde8",
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "summary": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T23:01:59+00:00"
+    },
+    {
+      "id": "a24cd2b82a0086e6cd40",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T22:55:08+00:00"
+    },
+    {
+      "id": "aec9b3356666164c21e0",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T22:41:40+00:00"
+    },
+    {
       "id": "39305413e142e258c8fd",
-      "title": "Australian of the year Katherine Bennell-Pegg knocked back for mission to International Space Station",
-      "summary": "A serious mission for the first Australian flagged astronaut to the ISS would be ‘the STEM and productivity catalyst Australia most needs’, peak body says Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The science minister, Tim Ayres, cited “competing pressures” on the federal budget had complicated the government’s ESA offer. Continue reading...",
+      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The science minister, Tim Ayres, said “competing pressures” on the federal budget had complicated the government’s ESA offer. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
       "source": "The Guardian World",
       "category": "International politik",
@@ -2848,7 +2902,7 @@
     {
       "id": "0e8e1d17bc913de2c5c6",
       "title": "Tech is booming. Its laid-off workers are scrambling",
-      "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning, 31 March, confirmed her fears – she and thousands of her co-workers were out of a job. Continue reading...",
+      "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that the software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning, 31 March, confirmed her fears – she and thousands of her co-workers were out of a job. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4500,60 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-15T11:11:52+00:00"
-    },
-    {
-      "id": "1ce3af0b708636de091a",
-      "title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
-      "summary": "\"We wanted these changes to make Palworld better to play now and give us a stronger foundation for what comes next.\"",
-      "url": "https://www.pcgamer.com/games/survival-crafting/palworld-1-1-brings-better-base-management-and-lets-you-recruit-every-tower-boss-as-a-companion-weve-focused-on-adding-things-youve-been-asking-us-for/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T11:10:41+00:00"
-    },
-    {
-      "id": "88a3143ff244468b3d57",
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T11:08:09+00:00"
-    },
-    {
-      "id": "d9e9025b04c75020d1d6",
-      "title": "OpenAI claims its new ChatGPT feature is better at using your computer than you",
-      "summary": "New autonomous Skydive feature can \"complete complex tasks in a fraction of the time it would take a human.\"",
-      "url": "https://www.pcgamer.com/software/ai/openai-claims-its-new-chatgpt-feature-is-better-at-using-your-computer-than-you/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T11:02:22+00:00"
-    },
-    {
-      "id": "c126289503879ec7f70b",
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T11:00:17+00:00"
-    },
-    {
-      "id": "07c4be3b8688dc92bd8e",
-      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-      "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-15T10:38:55+00:00"
-    },
-    {
-      "id": "d177aaf9f4383fdaddf0",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T10:24:52+00:00"
     }
   ]
 }
