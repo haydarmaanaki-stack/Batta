@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:43:33.865231+00:00",
+  "updated_at": "2026-12-18T21:42:03.257681+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "deb8c23ed4713a26cd30",
+      "title": "Så faldt dommen for omstridt direktørdrab: 35 års fængsel til Luigi Mangione",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/saa-faldt-dommen-omstridt-direktoerdrab-35-aars-faengsel-til-luigi-mangione",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T21:29:08+00:00"
+    },
+    {
+      "id": "79ec5dcd8c9bf25fb6b4",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T21:18:24+00:00"
+    },
+    {
+      "id": "2e4fa935b2851ec2a123",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T21:06:44+00:00"
+    },
+    {
+      "id": "123b9482e17e056a4973",
+      "title": "Syv brandmænd dømt for dødsbrande i Chile",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/syv-brandmaend-doemt-doedsbrande-i-chile",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T21:05:42+00:00"
+    },
+    {
+      "id": "712927d025db74dd1f1b",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T20:48:59+00:00"
+    },
+    {
+      "id": "c629a0fcb6a1042f9054",
+      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the Hollywood Reporter . “She loved two things above all, her family and cinema. That devotion never wavered. She taught us to be true to ourselves and to walk our own path, a lesson evident in both her work and the way she lived her life. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T20:48:02+00:00"
+    },
+    {
       "id": "ce4f5c93d251e836ddd1",
       "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
       "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
@@ -67,7 +121,7 @@
     {
       "id": "edf81b5f95d8019d8f8d",
       "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "summary": "Filimon Ghirmay had sought refuge in the US after fleeing and despite being granted protection against removal, was deported An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight has been booked for his deportation back to Eritrea on Sunday. Continue reading...",
+      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight had been booked for his deportation back to Eritrea on Sunday. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4500,60 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-15T10:00:20+00:00"
-    },
-    {
-      "id": "fbddb3ea2b02727995c2",
-      "title": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
-      "summary": "Our fitness expert clocked up the indoor miles on 13 exercise bikes, from simple studio machines to gym-quality kit, to find the ones worth the floor space • The best treadmills for your home, tested Cycling can benefit your health in myriad ways, whether it’s the mood-boosting properties of inhaling fresh air , the social element of riding with friends or the simple act of improving cardiovascular fitness with every pedal stroke. The UK weather doesn’t always play ball, though, so for those who don’t want a dire forecast to result in a missed workout, indoor training replicates the exercise (if not the fresh air). Continue reading...",
-      "url": "https://www.theguardian.com/thefilter/2026/jan/09/best-exercise-bike-uk",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T10:00:12+00:00"
-    },
-    {
-      "id": "55725020b90391c0a001",
-      "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
-      "summary": "A number of people have become ‘severely ill’ in NSW and Victoria after having the unapproved treatments, the TGA and Ahpra say Get our breaking news email , free app or daily news podcast Federal health agencies have issued a national safety warning after a number of reported hospitalisations in New South Wales and Victoria among people who became “severely ill” after receiving IV “wellness” infusions. The Therapeutic Goods Administration (TGA) and the Australian Health Practitioner Regulation Agency (Ahpra) warned the solutions have been created through a process called pharmacy compounding, meaning they are custom-made, unapproved medicines. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T09:45:43+00:00"
-    },
-    {
-      "id": "af9294b8f4bb874c85ca",
-      "title": "Statens It var ramt af netværksproblemer",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/statens-it-er-ramt-af-it-problemer",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-15T09:35:55+00:00"
-    },
-    {
-      "id": "7b7dfaf5ce40a87240a0",
-      "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
-      "summary": "New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already Full Victorian election results: votes tracker and seat counts Get our daily political email , free app or daily news podcast The Greens said they would replace Labor. Now they have – becoming the official opposition in Victorian parliament. On Tuesday, they marked the moment at a venue steeped in Labor history. The opposition leader, Ellen Sandell , addressed about 850 people gathered at Trades Hall, the spiritual home of the labour movement, vowing to be the “people’s opposition” to loud applause. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T09:21:28+00:00"
-    },
-    {
-      "id": "15f35c074b7e41eb3203",
-      "title": "Even AI agents get distracted by video games, study finds",
-      "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris , Pong or Frogger, sometimes giving up on their main task entirely and deciding the game is all that matters. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T09:00:16+00:00"
-    },
-    {
-      "id": "04f749c4cfbb9f826646",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T08:47:52+00:00"
     }
   ]
 }
