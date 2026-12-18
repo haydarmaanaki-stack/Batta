@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:50:39.237362+00:00",
+  "updated_at": "2026-12-18T11:47:44.545990+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "6da6336db90d134a2334",
+      "title": "Millionbøde til Realkredit Danmark",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T11:37:24+00:00"
+    },
+    {
+      "id": "e5b2a82db5766abdba37",
+      "title": "Rand Miller, creator of Myst, is retiring from Cyan Worlds",
+      "summary": "Co-studio head Hannah Gamiel to become new CEO.",
+      "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T11:33:20+00:00"
+    },
+    {
+      "id": "8da33e0ce8a6127b249e",
+      "title": "Volunteer 'goat checkers' wanted in city park",
+      "summary": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
+      "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-18T11:27:07+00:00"
+    },
+    {
+      "id": "a0b28f3296fa6b4aba7a",
+      "title": "Ursid meteor shower to light up the night sky this week",
+      "summary": "How, when and where can I best view the Ursid meteor shower?",
+      "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-18T11:23:49+00:00"
+    },
+    {
+      "id": "f1691b64f938d15b75f4",
+      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+      "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the parallel roadway. The attacks led to a suspension of rail traffic but initial reports suggest the damage was not severe. Russia’s transport ministry said train traffic had been restarted after a halt of what appears to have been a few hours. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T11:22:10+00:00"
+    },
+    {
+      "id": "b5636027d9afb1a8c269",
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado touched down in Port Orange, causing minor damage to several homes. Heavy rainfall also triggered flood warnings along several rivers, with some areas north of Tampa receiving up to 10 inches of rain. Vehicles were left stranded in flood water along US Route 19 in Holiday. Continue reading...",
+      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T11:17:06+00:00"
+    },
+    {
+      "id": "dba658b9cbb779ee9f91",
+      "title": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
+      "summary": "A paid Steam release is planned for the future.",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T11:08:45+00:00"
+    },
+    {
+      "id": "0ffde932d11266bf4b49",
+      "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with scientists who read the documents at the Guardian’s request. What Kennedy – then a leader of an anti-vaccine advocacy group – proposed doing there would not have helped the Samoan people, the scientists said. Instead, some of them told the Guardian, they believe he took advantage of a vaccination crisis to try to manufacture scientific-seeming evidence to support a false narrative: that vaccines are not very safe. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T11:00:06+00:00"
+    },
+    {
+      "id": "3040a44c85de53a00293",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T10:55:10+00:00"
+    },
+    {
       "id": "fc4eec59049231af98b6",
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
@@ -63,15 +144,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-18T10:44:25+00:00"
-    },
-    {
-      "id": "f1691b64f938d15b75f4",
-      "title": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
-      "summary": "Train traffic on railway section of the bridge suspended as Russian transport ministry describes ‘overnight attack’ Ukrainian drones on Friday attacked the bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month caused severe damage and halted road traffic. The multibillion-dollar 19km (12 mile) bridge is seen as a symbol of Vladimir Putin’s rule over the region which was seized from Ukraine in 2014. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T10:34:15+00:00"
     },
     {
       "id": "c929b88fad84cdc18178",
@@ -101,13 +173,13 @@
       "published": "2026-12-18T10:00:03+00:00"
     },
     {
-      "id": "3040a44c85de53a00293",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T09:30:56+00:00"
+      "id": "9a83adf2e6c918b591b8",
+      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+      "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in its “flawed” system. The Home Office said 2.5m images from its internal immigration IT systems were taken “from across different demographics” for the tests. Continue reading...",
+      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T09:00:02+00:00"
     },
     {
       "id": "0e7fdcc344fa7f0a9df6",
@@ -3287,15 +3359,6 @@
       "published": "2026-12-15T16:35:09+00:00"
     },
     {
-      "id": "a0b28f3296fa6b4aba7a",
-      "title": "Ursid meteor shower to light up the night sky this week",
-      "summary": "How, when and where can I best view the Ursid meteor shower?",
-      "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-15T16:26:57+00:00"
-    },
-    {
       "id": "439cc46fed71a004e105",
       "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
       "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions Let’s bring you a bit more on the AfD’s controversial media plans, which will be discussed tomorrow… As they continue their Q&amp;A, I will keep an eye on their exchanges, but also look for other topics to bring you from across Europe. Continue reading...",
@@ -4491,69 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T17:55:28+00:00"
-    },
-    {
-      "id": "94cda3e655948403832a",
-      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-      "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
-      "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T17:53:53+00:00"
-    },
-    {
-      "id": "ef3bb4821cbc4e7be790",
-      "title": "The Nissan Sentra review: Someone remembered how to make a good car",
-      "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
-      "url": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T17:20:58+00:00"
-    },
-    {
-      "id": "d0ad7a661a2da103d07a",
-      "title": "Japanese choose 'storm' as nation's word of the year",
-      "summary": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
-      "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T17:17:00+00:00"
-    },
-    {
-      "id": "375d85cd08ee87162bcf",
-      "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-      "summary": "Evidence suggests they identify an upper bounds on the best possible result.",
-      "url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T17:10:12+00:00"
-    },
-    {
-      "id": "89c2f170fe24c70ce34b",
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T17:00:04+00:00"
-    },
-    {
-      "id": "c87a177456d535167e82",
-      "title": "The age of tech-dread is here – and I am ready to be more analogue than ever | Zoe Williams",
-      "summary": "Hackers are coming for our savings, our data and our fridges, while I’m suddenly dreaming of vinyl records, battery-fuelled torches and five-pound notes On a true crime podcast the other day, someone was describing the amazing breakthroughs in DNA detection. Where once a perpetrator would have had to leave a full hair neatly on their victim in order to be identified, we’re getting towards the point where you could pick up a coffee cup, put it down, someone else could pick it up, drive 200 miles and throw it in a service-station bin, and traces of you would be detectable on multiple items in that bin. Some advances are both staggering and not that helpful. The minute precision could put you in places that you absolutely weren’t – so you’d better hope you have an alibi. But proof works both ways, and ultimately, the more refined this technology is, the less convincing. Better, surely, to go back to the old – in this case, medieval – ways while we wait to see where things land. Continue reading...",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/age-of-tech-dread-shift-to-analogue",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T16:51:13+00:00"
-    },
-    {
-      "id": "454810d91f0ee7de4e45",
-      "title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
-      "summary": "The closure was announced by the company's CEO on LinkedIn.",
-      "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T16:42:23+00:00"
     }
   ]
 }
