@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:53:28.461941+00:00",
+  "updated_at": "2026-12-18T19:50:14.959640+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "a61e93944664ea591fad",
+      "title": "This green-glowing necklace is made from bioluminescent wood",
+      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T19:40:03+00:00"
+    },
+    {
+      "id": "041a8a88be46b8ec3bfb",
+      "title": "Landslide kills 20 in Peru as El Niño continues to devastate Latin America",
+      "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T19:23:13+00:00"
+    },
+    {
+      "id": "1b7917a4d81d2aef2c68",
+      "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
+      "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks to a London rare book dealer nearly 30 years after it was stolen from a Polish reading room. The copy of Copernicus’s De Revolutionibus Orbium Coelestium (On the Revolutions of the Heavenly Spheres) – one of only a few hundred known to survive – vanished in 1998 when a man posing as a scientist under a false identity is believed to have smuggled it out of a reading room in Kraków. Continue reading...",
+      "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T19:16:22+00:00"
+    },
+    {
+      "id": "19d02f67c5ff2e20e2e6",
+      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+      "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to a previous Tibetan leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiration. China’s Film Bureau, the regulatory body overseeing its film industry, notified local cinemas on Friday to call off the first screenings of Denis Villeneuve’s latest film, which were scheduled to take place over the weekend, several sources in Beijing told the Hollywood Reporter. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T19:13:43+00:00"
+    },
+    {
+      "id": "4faab88f81e4b72e1411",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T19:09:26+00:00"
+    },
+    {
+      "id": "f4b1b8eb968196288d47",
+      "title": "USA betegner NVE-netværk som terrororganisation",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-betegner-nve-netvaerk-som-terrororganisation",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-18T19:03:11+00:00"
+    },
+    {
       "id": "8938ba185c47231cdbdd",
       "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
       "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
@@ -92,15 +146,6 @@
       "published": "2026-12-18T18:08:57+00:00"
     },
     {
-      "id": "4faab88f81e4b72e1411",
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T18:08:12+00:00"
-    },
-    {
       "id": "9ec05198730dfd61df46",
       "title": "The spirit of '90s FMV games is alive and well in China",
       "summary": "The road to empress is long and winding.",
@@ -121,7 +166,7 @@
     {
       "id": "e5a6deb84fd91da3f8e4",
       "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine. Years later, after Donald Trump picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators raised concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of an anti-vaccination crisis. January Foia production February Foia production April Foia production May Foia production June Foia production July Foia production August Foia production September Foia production October Foia production November Foia production Complaint filed by Reporters Committee on behalf of the AP and Smith Foia request and commu",
+      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine. Years later, after Donald Trump picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators presented concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of an anti-vaccination crisis. January Foia production February Foia production April Foia production May Foia production June Foia production July Foia production August Foia production September Foia production October Foia production November Foia production Complaint filed by Reporters Committee on behalf of the AP and Smith Foia request and co",
       "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4509,51 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T07:42:28+00:00"
-    },
-    {
-      "id": "328397db9bcc8b05d5a8",
-      "title": "Burnham plans to embed AI across UK public services and economy",
-      "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a “foundational” layer for the next decade. The document will say the NHS should use AI for cancer screening, schools could use it for tutoring, and councils could use it to make planning decisions and to assess the support needed for school pupils. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T07:33:37+00:00"
-    },
-    {
-      "id": "bbad1fdd7855bb90a2a3",
-      "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
-      "summary": "Long before social media gave fans access to celebrities’ lives, Garewal asked the biggest stars, from Rekha to Ratan Tata, questions that most wouldn’t • Don’t get This is India delivered to your inbox? Sign up here Simi Garewal asked questions most interviewers would hesitate to put to India’s biggest names. On Rendezvous with Simi Garewal, which first aired in 1997, the intimate conversations with her celebrity guests, along with the show’s all-white set and Garewal’s signature white ensembles, led news outlets to dub her India’s Oprah Winfrey. It is hard to overstate the show’s cultural impact in the pre-Instagram era, when television offered one of the few windows into the lives of celebrities. For a generation of viewers, Rendezvous became part of how they saw and understood the stars they admired. The very nature of the celebrity interview has changed fundamentally since Rendezvous was on air. If the show’s premise was about getting to know the real person behind the headlines, today’s celebrity sit-downs seem increasingly like clickbait. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T07:30:14+00:00"
-    },
-    {
-      "id": "4b90cdfbb20732791911",
-      "title": "First area opens in nature reserve expansion project",
-      "summary": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-15T06:11:26+00:00"
-    },
-    {
-      "id": "b669dc53eeb92f0426ba",
-      "title": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
-      "summary": "After two young men died at Sydney’s Epik festival, there’s renewed pressure on the state government to change police tactics Get our breaking news email , free app or daily news podcast By the time Alex Ross-King and her friends reached the gates of a Sydney festival seven years ago, they were dripping in sweat. The temperature peaked at 33C by 3pm. The 19-year-old, a coronial inquest heard in 2019, had taken almost three caps of MDMA. The inquest found there was “clear evidence” she did this to avoid police discovering the drugs, with sniffer dogs deployed at the festival. Ross-King died of MDMA toxicity. Her death formed part of a joint inquest that also examined five other young people who died at music festivals between 2017 and 2019. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T06:08:23+00:00"
-    },
-    {
-      "id": "a377e2861b120d1e188d",
-      "title": "Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions",
-      "summary": "Employees write letter after Guardian reported that ex-boss was being investigated over relationship with female colleague The trade body for the $1tn (£780bn) global aviation industry has been urged to launch a wide-ranging investigation into alleged governance issues including bullying and poor working conditions, in an open letter from members of staff. Employees wrote to Saadia Zahidi, the director general of the International Air Transport Association (Iata) after the Guardian revealed that her predecessor, Willie Walsh , was the subject of an investigation into his conduct after the emergence of a relationship with a female colleague. bullying by senior staff amid a “culture of fear”; improper hiring and firing practices; burnout among overworked staff. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T06:00:15+00:00"
     }
   ]
 }
