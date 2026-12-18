@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:57:46.935951+00:00",
+  "updated_at": "2026-12-18T14:53:09.855874+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 22,
+      "count": 21,
       "status": "ok"
     },
     {
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "3040a44c85de53a00293",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T14:44:23+00:00"
+    },
+    {
+      "id": "83b6f2c766231f46f17e",
+      "title": "German states appoint working group to examine banning the AfD",
+      "summary": "Twelve of the 16 federal states vote in the Bundesrat to explore constitutional grounds for a prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move could bolster support for the party, which won its first state leadership earlier this month. A large majority – 12 of the 16 federal states – voted “yes” on Friday to the motion in which the Bundesrat – Germany’s upper house – said it noted “with great concern the ongoing radicalisation and anti-constitutional tendencies within Alternative für Deutschland”. Two states abstained, while Saxony-Anhalt – home to the new AfD-led government – along with Bavaria, rejected the motion. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T14:39:08+00:00"
+    },
+    {
+      "id": "63b195ec733b9c8ce813",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T14:21:37+00:00"
+    },
+    {
+      "id": "87d8b8469b3f7c2deb16",
+      "title": "Carlsberg sælger sin canadiske forretning",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/carlsberg-saelger-sin-canadiske-forretning",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T14:13:16+00:00"
+    },
+    {
+      "id": "98b3216cadce4f2657ee",
+      "title": "German states back commission to assess possible AfD ban",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T14:01:45+00:00"
+    },
+    {
+      "id": "ace164b97ed47beb2438",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T14:00:56+00:00"
+    },
+    {
+      "id": "ed3d530e0a02fb172441",
+      "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+      "summary": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup Hakan Abrak looks delighted, and he has every reason to: his game studio, IO Interactive, released a huge hit game this year in the form of 007 First Light . Lauded as the best Bond game since GoldenEye 007 in the 1990s, First Light has sold five million copies so far. At LA’s Game Awards in December, it was announced that Doja Cat is starring in an upcoming new mission, alongside Patrick Gibson as the game’s younger, rougher-around-the-edges Bond. Today, it’s also been announced that a sequel is in the works, and Abrak tells me that the development team couldn’t be happier about it. “A thousand wild horses couldn’t drag them away from this project,” he says. There’s no release window yet, but Gibson returns as the star, and the game will take him further down the road as an MI6 agent. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T14:00:10+00:00"
+    },
+    {
+      "id": "bfd45dfdc9477fb12759",
+      "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
+      "summary": "Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’ Get our breaking news email , free app or daily news podcast Australians using expensive weight-loss drugs to manage obesity will have to continue doing so at private cost, after the nation’s pharmaceutical expert body rejected an amended push to subsidise the medications. The Pharmaceutical Benefits Advisory Committee (PBAC) published on Friday the outcomes from its November meeting, where it decided not to recommend Novo Nordisk’s revised proposal to list Wegovy for established cardiovascular disease with obesity. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T14:00:08+00:00"
+    },
+    {
+      "id": "bc36e9e554bbbfe01d90",
+      "title": "Anthropic paid UK staff £1.2m on average last year",
+      "summary": "AI developer known for chatbot Claude spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year prior, when the average package stood at £560,000. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T13:45:00+00:00"
+    },
+    {
       "id": "0b966022eff40036553b",
       "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
       "summary": "\"The best time to adjust as a game developer was a year or two ago, and the second best time is now.\"",
@@ -81,15 +162,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-18T13:17:00+00:00"
-    },
-    {
-      "id": "3040a44c85de53a00293",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T13:12:29+00:00"
     },
     {
       "id": "650f343a00565d100c12",
@@ -121,7 +193,7 @@
     {
       "id": "3e6967fbb22b9b5c3e2f",
       "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
-      "summary": "Fed up with state of highway in Extremadura, local man sends tongue-in-cheek message to Italian PM What have the Romans ever done for the south-western Spanish region of Extremadura? Apart from bequeathing it a magnificent theatre and aqueduct in Mérida, a rare four-sided arch in Cáparra , and an imposing stone bridge in Alcántara , they also built a road known as the “ calzada romana ”, which is now a ragged, potholed and dangerous shadow of its former imperial glory. Fed up with bureaucratic impasses in Spain, one local man from the nearby town of Valdelacalzada has written a tongue-in-cheek letter to Italy’s prime minister, Giorgia Meloni, asking her to oversee the repair of the thoroughfare her ancestors constructed. Continue reading...",
+      "summary": "Fed up with state of highway in Extremadura, man sends tongue-in-cheek message to Italian PM asking her to fix it What have the Romans ever done for the south-western Spanish region of Extremadura? Apart from bequeathing it a magnificent theatre and aqueduct in Mérida, a rare four-sided arch in Cáparra , and an imposing stone bridge in Alcántara , they also built a road known as the “ calzada romana ”, which is now a ragged, potholed and dangerous shadow of its former imperial glory. Fed up with bureaucratic impasses in Spain, one local man from the nearby town of Valdelacalzada has written a tongue-in-cheek letter to Italy’s prime minister, Giorgia Meloni, asking her to oversee the repair of the thoroughfare her ancestors constructed. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
       "source": "The Guardian World",
       "category": "International politik",
@@ -155,13 +227,13 @@
       "published": "2026-12-18T12:51:48+00:00"
     },
     {
-      "id": "98b3216cadce4f2657ee",
-      "title": "German states back commission to assess possible AfD ban",
-      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "id": "234294418701ea6b53f2",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-18T12:44:35+00:00"
+      "published": "2026-12-18T12:49:23+00:00"
     },
     {
       "id": "657e882212e830b6e2db",
@@ -297,6 +369,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T11:17:06+00:00"
+    },
+    {
+      "id": "5f04430cd8b4ef1aa7d9",
+      "title": "Kanye West settles lawsuit over house music sample on Donda 2",
+      "summary": "The rapper, now known as Ye, had been accused of using a 1980s house track without permission.",
+      "url": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T11:17:04+00:00"
     },
     {
       "id": "dba658b9cbb779ee9f91",
@@ -4473,87 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T21:38:18+00:00"
-    },
-    {
-      "id": "83953c9eafac13db26b8",
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "summary": "The NemesIIS fallout is still very much in play.",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T21:38:06+00:00"
-    },
-    {
-      "id": "23ece08bd33ea3bbca43",
-      "title": "Crowning the greatest FPS mode of all time through 1v1 combat—THE FINALS!",
-      "summary": "It all comes down to this: Team Deathmatch or Capture the Flag?",
-      "url": "https://www.pcgamer.com/games/fps/crowning-the-greatest-fps-mode-of-all-time-through-1v1-combat-the-finals/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T21:33:23+00:00"
-    },
-    {
-      "id": "7647fe34323c01d83c71",
-      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-      "summary": "\"The booster is meant to land with tiny residuals.\"",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T21:28:02+00:00"
-    },
-    {
-      "id": "0646b92207dd20a6cce0",
-      "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
-      "summary": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email , free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his war”, isolating the absent Russian leader further, as another piecemeal ceasefire was secured. The US president, Donald Trump, announced an additional Christmas ceasefire in the conflict from 24 to 26 December but said he wanted to bring an end to the “ridiculous war”. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T21:23:43+00:00"
-    },
-    {
-      "id": "87231c3d4532340d7963",
-      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-      "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T21:18:21+00:00"
-    },
-    {
-      "id": "ade235b8fa60cb0a017e",
-      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-      "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
-      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T21:00:25+00:00"
-    },
-    {
-      "id": "e301e18eb05de2c1fffa",
-      "title": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
-      "summary": "Gamers: The original Little Monsters.",
-      "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T20:38:16+00:00"
-    },
-    {
-      "id": "f3bf85794dd60bf7ee16",
-      "title": "My hour with Wuthering Waves' big 4.0 update",
-      "summary": "Embers of the Everbright is the gacha RPG's biggest update yet.",
-      "url": "https://www.pcgamer.com/games/rpg/my-hour-with-wuthering-waves-big-4-0-update/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T20:21:23+00:00"
-    },
-    {
-      "id": "550df64e2c3a1d2bc97e",
-      "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new foreward by Gabe Newell",
-      "summary": "The updated edition of what is probably the best videogame book of all time will also feature new material on Half Life 2: Episode One and Two.",
-      "url": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T20:17:01+00:00"
     }
   ]
 }
