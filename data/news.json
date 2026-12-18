@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:49:08.197843+00:00",
+  "updated_at": "2026-12-18T07:05:04.418098+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "6d0738193baebb1b6fc9",
+      "title": "Heath's restoration to 'cut fire and flood risk'",
+      "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-18T06:15:31+00:00"
+    },
+    {
+      "id": "9b356c6119b47195635c",
+      "title": "Volunteers claim secrecy is slowing nurdle clean up",
+      "summary": "Nurdle clean-up volunteers say they are not being told how decisions are made or how they can help.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-18T06:10:03+00:00"
+    },
+    {
+      "id": "60bde0f1e118b25c5503",
+      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-18T06:03:26+00:00"
+    },
+    {
+      "id": "c8bbc600a2cdf3eb924c",
+      "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/foerste-gang-i-72-aar-flere-mennesker-fraflytter-usa-end-indvandrer",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-18T05:53:31+00:00"
+    },
+    {
+      "id": "a16592ea2c8b633ad74e",
+      "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
+      "summary": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our breaking news email , free app or daily news podcast Conservationists have accused the South Australian government of “significantly increasing” the chance of extinction for two native birds after it amended environment regulations to permit clearing for a rocket launch facility on the Eyre peninsula. The South Australian government said first works for the controversial “orbital launch complex” at Whalers Way would begin in 2027. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T05:48:48+00:00"
+    },
+    {
       "id": "fc4eec59049231af98b6",
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
@@ -76,7 +121,7 @@
     {
       "id": "26864e031804252a06d3",
       "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
-      "summary": "Federal opposition criticises antisemitism and social cohesion report recommendations although he says some are ‘clearly sensible’ The federal opposition has criticised several aspects of the royal commission into antisemitism as “not good enough”, including that no recommendations specifically addressed Islamic extremism and that it did not take a tougher approach to universities. The criticisms were not repeated by the leaders of Australia’s leading Jewish groups, which welcomed the report as a vindication for their communities and as a starting point to reduce antisemitism across the country. Continue reading...",
+      "summary": "Federal opposition criticises antisemitism and social cohesion report recommendations although he says some are ‘clearly sensible’ Get our breaking news email , free app or daily news podcast The federal opposition has criticised several aspects of the royal commission into antisemitism as “not good enough”, including that no recommendations specifically addressed Islamic extremism and that it did not take a tougher approach to universities. The criticisms were not repeated by the leaders of Australia’s leading Jewish groups, which welcomed the report as a vindication for their communities and as a starting point to reduce antisemitism across the country. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -237,7 +282,7 @@
     },
     {
       "id": "e53cf84bf1adf7cdec04",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
@@ -279,15 +324,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-17T23:22:33+00:00"
-    },
-    {
-      "id": "60bde0f1e118b25c5503",
-      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
-      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-17T22:52:38+00:00"
     },
     {
       "id": "92ae51003c55783cdddf",
@@ -4518,42 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-14T14:08:28+00:00"
-    },
-    {
-      "id": "ed63824337b1679c644e",
-      "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
-      "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the bereaved that Benjamin Netanyahu fiercely resisted. Launching an independent inquiry into the deadliest day in Israel’s history was a key campaign promise of the prime minister, Gadi Eisenkot, and many of his allies. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T14:07:45+00:00"
-    },
-    {
-      "id": "7524313ed780c763ba2d",
-      "title": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
-      "summary": "The pair were arrested at Sydney airport over what the FBI claims is a multimillion-dollar crypto crime operation Two Russian cryptocurrency operators arrested in Australia after being alleged by the FBI to have helped North Korean state-sponsored cybercriminals steal hundreds of millions of dollars are fighting extradition to the US. Little is known about the arrest of the two men, Roman Vitalyevich Ostapenko and Alexander Evgenievich Oleynik, why they were in Australia, and the role of the Australian federal police in their capture. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T14:00:56+00:00"
-    },
-    {
-      "id": "ec1d297632ddc388a22e",
-      "title": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
-      "summary": "Pups and adults will receive the jab to protect the endangered population from ‘potentially catastrophic risk’ of H5N1 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A group of Australian sea lions and their “irresistibly cute” pups will receive their first shot of H5 bird flu vaccine this week on South Australia’s picturesque Kangaroo Island. The trial on 15 animals at Seal Bay will test the vaccine, which was initially licensed for use in cattle, as a tool to protect the endangered sea lion population. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T14:00:54+00:00"
-    },
-    {
-      "id": "5c232dfa55fd4fb0a779",
-      "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
-      "summary": "State of the Climate says every decade since 1950 was warmer than one before and 10 of 11 hottest years have been since 2013 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Temperatures across land and ocean in Australia have smashed records while dangerous heat is worsening, ocean levels and extreme tides are rising, bushfire-friendly weather is increasing and rainfall patterns are shifting, according to the government’s flagship State of the Climate report. Since 1950, every decade in Australia has been warmer than the one before and 10 of the 11 hottest years on record have come since 2013, according to the report produced every two years by the CSIRO and the Bureau of Meteorology. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T14:00:53+00:00"
     }
   ]
 }
