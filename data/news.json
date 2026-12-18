@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:10:58.624588+00:00",
+  "updated_at": "2026-12-18T08:56:25.504211+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "0e7fdcc344fa7f0a9df6",
+      "title": "Udenlandske ænder ompakket og solgt som danske",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/udenlandske-aender-ompakket-og-solgt-som-danske",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T08:47:57+00:00"
+    },
+    {
+      "id": "bb818bde29da6b465a2c",
+      "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
+      "summary": "Broadcaster’s barrister concluded week-long closing statement on Friday, with judge to deliver decision on 31 March Get our breaking news email , free app or daily news podcast Former broadcaster Alan Jones is free to travel around the country during a months-long wait for a verdict in his marathon sexual abuse trial. Sydney’s longtime top-rating breakfast host has maintained his silence for the past 20 weeks after pleading not guilty to 21 charges of indecent assault and sexual touching without consent. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T08:30:13+00:00"
+    },
+    {
+      "id": "6249acce71ee4211bedc",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T08:22:27+00:00"
+    },
+    {
+      "id": "fe11bd47df5c7eb0e85e",
+      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record. After the supermarket Sainsbury’s , the fashion retailer New Look and the investment platform AJ Bell became the latest household names struck by hackers, the Information Commissioner’s Office (ICO) said the number of reported hacks of personal information has reached 3,270 for the first nine months of this year, almost surpassing the total for 2025 with three months still to be counted. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T08:22:11+00:00"
+    },
+    {
+      "id": "dace14ed05854e9e608d",
+      "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
+      "summary": "David Kitchen takes leave after Bayswater MP identifies himself as subject of police investigation, rejecting ‘defamatory’ allegations Get our breaking news email , free app or daily news podcast The Victorian premier, Jess Wilson, has ordered one of her party’s newly elected MPs to take leave after police launched an investigation into allegations he groomed a teenager. The allegations against the member for Bayswater, David Kitchen, first reported by the Herald Sun, which did not name him, relate to a complainant who was a teenager at the time and date back almost two decades. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T08:18:30+00:00"
+    },
+    {
+      "id": "b461306a3ddf3fd1f0a7",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T08:12:12+00:00"
+    },
+    {
+      "id": "3040a44c85de53a00293",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T08:07:32+00:00"
+    },
+    {
       "id": "a428e90197a28775ec41",
       "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
       "summary": "Southern Arrernte people, many of them women, collected rare animal specimens long credited to European telegraph operator In the 1890s, hundreds of specimens of desert animals that were largely unknown to western science were distributed to museums around the world from a remote telegraph station in the Red Centre of Australia. The extraordinary specimens included rare marsupials that are now extinct, such as the lesser bilby and the pig-footed bandicoot, and had been collected by up to 150 Southern Arrernte people in the outback. Continue reading...",
@@ -63,6 +126,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T08:00:04+00:00"
+    },
+    {
+      "id": "146deaf09a70d9527db9",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T07:48:21+00:00"
     },
     {
       "id": "c83a86e60b516cff724b",
@@ -90,15 +162,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-18T07:05:36+00:00"
-    },
-    {
-      "id": "fe11bd47df5c7eb0e85e",
-      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-      "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record. After the supermarket Sainsbury’s , the fashion retailer New Look and the investment platform AJ Bell became the latest household names struck by hackers, the Information Commissioner’s Office (ICO) said the number of reported hacks of personal information has reached 3,270 for the first nine months of this year, almost surpassing the total for 2025 with three months still to be counted. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T07:00:02+00:00"
     },
     {
       "id": "a56cc5364847ca90aa9b",
@@ -191,15 +254,6 @@
       "published": "2026-12-18T05:30:13+00:00"
     },
     {
-      "id": "6249acce71ee4211bedc",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T05:18:13+00:00"
-    },
-    {
       "id": "d97146b9181c8569bd07",
       "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
       "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead. Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated. Continue reading...",
@@ -216,15 +270,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T05:00:03+00:00"
-    },
-    {
-      "id": "dace14ed05854e9e608d",
-      "title": "Victoria police investigating new Liberal MP over allegations he groomed a teenager",
-      "summary": "Unnamed MP being investigated over report of historical sexual assault dating back almost two decades Get our breaking news email , free app or daily news podcast Victoria police are investigating allegations a newly elected Victorian Liberal MP groomed a teenager. The allegations, first reported by the Herald Sun, relate to a complainant who was a teenager at the time and date back almost two decades. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T04:55:49+00:00"
     },
     {
       "id": "1aff2ccb3e08555cdef3",
@@ -524,6 +569,15 @@
       "published": "2026-12-17T19:18:22+00:00"
     },
     {
+      "id": "4aabe6b5cf891da8fff3",
+      "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+      "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Senators from both parties pressed Lutnick on why the Singaporean cloud computing company Megaspeed, which is accused of diverting chips to China, was not put on a government trade blacklist sooner. Lutnick spent the majority of the hearing deferring the responsibility for that decision to US trade representatives. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T19:15:50+00:00"
+    },
+    {
       "id": "f22d05d4be80f1e0889a",
       "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
       "summary": "TikTok plans to appeal the Digital Services Act ruling.",
@@ -531,6 +585,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-17T18:46:25+00:00"
+    },
+    {
+      "id": "eda3a64afbeed330c502",
+      "title": "Smartphone ban and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+      "summary": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus travel for 16- and 17-year-olds were among measures intended to “reclaim childhood” in Andy Burnham’s 10-year plan. The prime minister told children and young adults “we are backing you as a country” as he announced his blueprint for government. He also vowed to improve the life satisfaction of young people, who are among the unhappiest in Europe. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T18:44:07+00:00"
     },
     {
       "id": "01f5ace1845ce5e19faa",
@@ -909,6 +972,15 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-17T13:33:05+00:00"
+    },
+    {
+      "id": "2e4d7e40a4f249324240",
+      "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+      "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially minors and vulnerable adults, leading to “excessive and compulsive use of the app”. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-17T13:16:11+00:00"
     },
     {
       "id": "9dc286079f9210ee11e3",
@@ -4482,78 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T16:03:02+00:00"
-    },
-    {
-      "id": "e7fb4cf5ece8ce15c372",
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T15:57:56+00:00"
-    },
-    {
-      "id": "dd002f3b7ebc656727e8",
-      "title": "Swen Vincke sniffs lizard semen and throws his dev team into a cauldron to announce Larian will reveal Divinity gameplay at PAX East",
-      "summary": "\"Over an hour\" of gameplay coming in August.",
-      "url": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T15:52:12+00:00"
-    },
-    {
-      "id": "80f79616bb889479f310",
-      "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-      "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
-      "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T15:38:29+00:00"
-    },
-    {
-      "id": "926d73d337ff90f2336f",
-      "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-      "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known offensive cyber-attack against Britain” by the Russian state. The revelation comes amid a growing drumbeat of cyber-attacks across Europe carried out by various actors, including Iran and Russia. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T15:35:35+00:00"
-    },
-    {
-      "id": "d0d62f9bbf7fb730af2c",
-      "title": "EU split over Russian tourism ban – as it happened",
-      "summary": "Italian foreign minister Antonio Tajani says he opposes a total ban despite pressure for move from Denmark and Finland Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments from some other ministers. “ It’s great that it’s now going through because obviously we can’t have Russia participate in hockey or other tournaments just like that , because their own behaviour is far away from the spirit of sports, which is peace and … the friendly settlement of disputes, which clearly is, far away from what the Russia is showing in Ukraine.” Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T15:33:29+00:00"
-    },
-    {
-      "id": "eed7b795e3616cf12b67",
-      "title": "Lupin actor Omar Sy fined over dog muzzle row with French rail worker",
-      "summary": "Paris court fines Netflix star €1,000 after argument broke out when he was told to muzzle his pet to board a train A French court has fined the star of Netflix’s hit heist series Lupin, Omar Sy , €1,000 (£830) for insulting a railway employee who wanted him to muzzle his dog. On the morning of 22 May 2025, a train controller at Paris’s Gare de Lyon reproached Sy because his staffordshire bull terrier was not wearing a muzzle, as required for boarding the high-speed train to the southern town of Avignon. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T15:22:48+00:00"
-    },
-    {
-      "id": "12891b34ea17b32de1fd",
-      "title": "To mænd idømt fængsel efter slagsmål på station",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/maend-idoemt-faengsel-efter-slagsmaal-paa-station",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T15:19:37+00:00"
-    },
-    {
-      "id": "6c8d373c4070c01cbcda",
-      "title": "Forsyningsselskab advarer kunder efter sikkerhedsbrud",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/forsyningsselskab-advarer-kunder-efter-sikkerhedsbrud",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T15:08:31+00:00"
     }
   ]
 }
