@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:53:09.855874+00:00",
+  "updated_at": "2026-12-18T15:44:44.924229+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,58 @@
   ],
   "articles": [
     {
+      "id": "9cd452b58db6d03354d9",
+      "title": "A First Light sequel is in the works, and IO Interactive is making it",
+      "summary": "Announcement arrives after speculation that Amazon might take over the series.",
+      "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T15:34:33+00:00"
+    },
+    {
+      "id": "08639beefc81235c2a8d",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T15:20:54+00:00"
+    },
+    {
       "id": "3040a44c85de53a00293",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-18T14:44:23+00:00"
+      "published": "2026-12-18T15:16:26+00:00"
+    },
+    {
+      "id": "0230b8da7f45135961e3",
+      "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tre-varetaegtsfaengslet-knivstikkeri-i-nysted",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T14:57:49+00:00"
+    },
+    {
+      "id": "34be2c13933b0c9f45d7",
+      "title": "Te tilbagekaldes",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/te-tilbagekaldes",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T14:55:13+00:00"
+    },
+    {
+      "id": "754860a9ef5076b4d5e7",
+      "title": "US man who faced nine execution dates told by judge he can walk free from court",
+      "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T14:43:54+00:00"
     },
     {
       "id": "83b6f2c766231f46f17e",
@@ -93,7 +138,7 @@
     },
     {
       "id": "98b3216cadce4f2657ee",
-      "title": "German states back commission to assess possible AfD ban",
+      "title": "German states back commission to assess possible ban on far-right AfD",
       "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
       "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -261,15 +306,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-18T12:34:50+00:00"
-    },
-    {
-      "id": "08639beefc81235c2a8d",
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T12:26:05+00:00"
     },
     {
       "id": "e297fc9192f6624ce790",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-14T22:54:36+00:00"
-    },
-    {
-      "id": "e1940ecfbd16be876bc0",
-      "title": "Morocco appoints first ambassador to Israel to deepen ties",
-      "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said the Israeli prime minister, ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T22:54:23+00:00"
-    },
-    {
-      "id": "8fb91060d7af638dc435",
-      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-      "summary": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T22:25:15+00:00"
-    },
-    {
-      "id": "4f0ff3cafcba6672e175",
-      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-      "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
-      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T22:17:46+00:00"
-    },
-    {
-      "id": "ddaad4235b126fa48290",
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T21:38:18+00:00"
     }
   ]
 }
