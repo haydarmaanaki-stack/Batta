@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:05:04.418098+00:00",
+  "updated_at": "2026-12-18T08:10:58.624588+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 22,
       "status": "ok"
     },
     {
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "a428e90197a28775ec41",
+      "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
+      "summary": "Southern Arrernte people, many of them women, collected rare animal specimens long credited to European telegraph operator In the 1890s, hundreds of specimens of desert animals that were largely unknown to western science were distributed to museums around the world from a remote telegraph station in the Red Centre of Australia. The extraordinary specimens included rare marsupials that are now extinct, such as the lesser bilby and the pig-footed bandicoot, and had been collected by up to 150 Southern Arrernte people in the outback. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T08:00:04+00:00"
+    },
+    {
+      "id": "c83a86e60b516cff724b",
+      "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
+      "summary": "The federal member for Indi thanked emergency services and said she was ‘thankful to be alive’ after losing both her legs Get our breaking news email , free app or daily news podcast The independent MP Helen Haines has described her recovery and rehabilitation after she was hit by a car as the “toughest battle of my life” and thanked first responders in a message to her supporters. The federal member for Indi in regional Victoria lost both of her legs after she was allegedly attacked by a man outside her electorate office in Victoria in October. Haines was in hospital for four weeks, before being discharged on 16 November, and has undergone rehabilitation. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T07:31:00+00:00"
+    },
+    {
+      "id": "7a8779ea8c0c15ab8806",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T07:06:04+00:00"
+    },
+    {
+      "id": "fc55831806b10546185c",
+      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T07:05:36+00:00"
+    },
+    {
+      "id": "fe11bd47df5c7eb0e85e",
+      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record. After the supermarket Sainsbury’s , the fashion retailer New Look and the investment platform AJ Bell became the latest household names struck by hackers, the Information Commissioner’s Office (ICO) said the number of reported hacks of personal information has reached 3,270 for the first nine months of this year, almost surpassing the total for 2025 with three months still to be counted. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T07:00:02+00:00"
+    },
+    {
+      "id": "a56cc5364847ca90aa9b",
+      "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
+      "summary": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court Get our breaking news email , free app or daily news podcast Adelaide University is investigating more than 300 files concerning the anti-abortion activist Joanna Howe, with the seven misconduct letters sent to her by the university called a “form of harassment” by her lawyer. Howe launched legal action in the federal court against her employer in October, alleging the university breached the Fair Work Act multiple times and threatened her academic freedom, which the university denies. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T06:58:38+00:00"
+    },
+    {
       "id": "6d0738193baebb1b6fc9",
       "title": "Heath's restoration to 'cut fire and flood risk'",
       "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
@@ -75,7 +129,7 @@
     },
     {
       "id": "60bde0f1e118b25c5503",
-      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
       "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
       "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -135,6 +189,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-18T05:30:13+00:00"
+    },
+    {
+      "id": "6249acce71ee4211bedc",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T05:18:13+00:00"
     },
     {
       "id": "d97146b9181c8569bd07",
@@ -200,13 +263,13 @@
       "published": "2026-12-18T03:33:59+00:00"
     },
     {
-      "id": "7a8779ea8c0c15ab8806",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T03:17:44+00:00"
+      "id": "d144613ccacb802de056",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T03:13:59+00:00"
     },
     {
       "id": "96316d26c7ef943ee5d1",
@@ -272,6 +335,15 @@
       "published": "2026-12-18T01:34:24+00:00"
     },
     {
+      "id": "fafb8b482d1a387cfe0a",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T01:30:09+00:00"
+    },
+    {
       "id": "48e66eda3dd5bcb7b36e",
       "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
       "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
@@ -333,6 +405,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T22:51:33+00:00"
+    },
+    {
+      "id": "4c217354bc319de9513b",
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
+      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T22:41:04+00:00"
     },
     {
       "id": "00829b1abdf4ece199e0",
@@ -4473,87 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-14T15:08:31+00:00"
-    },
-    {
-      "id": "361eab2883d63888f659",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T15:03:43+00:00"
-    },
-    {
-      "id": "ae5a079d9bc196cdd02e",
-      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-      "summary": "\"We look forward to working with NASA.\"",
-      "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T14:59:03+00:00"
-    },
-    {
-      "id": "ccac8020193c9022706a",
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T14:56:59+00:00"
-    },
-    {
-      "id": "8c120c57b3bc73b148ca",
-      "title": "International politiaktion mod russisk hackergruppe",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/international-politiaktion-mod-russisk-hackergruppe",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T14:50:49+00:00"
-    },
-    {
-      "id": "d992e1d2e95a97c5168a",
-      "title": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
-      "summary": "Merriam-Webster’s editor at large says the word speaks to a ‘fundamental understanding of what it means to be human’ In a year of AI doomsday scenarios that prompted some people to stockpile food, water and generators, Merriam-Webster chose a word of the year aligned with those fears: “agency”. While Merriam-Webster’s dictionary lists multiple definitions of “agency”, the key one in this context is the “ability to create an effect or result through one’s actions” – and especially “the ability and freedom to exert one’s own will.” It is a decidedly more existential word of the year than 2025’s, which was “ slop ” – the low-quality content produced by AI. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T14:41:21+00:00"
-    },
-    {
-      "id": "8106669e658f8c4c62ac",
-      "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-      "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president, Abelardo de la Espriella, to clamp down. De la Espriella, in power since August, has launched raids on guerrillas, cartels and groups with paramilitary origins, intensifying the worst wave of violence in a decade. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T14:34:54+00:00"
-    },
-    {
-      "id": "5a835203be36a42a90aa",
-      "title": "Ciri's actor for The Witcher 4 says she's been 'battling with my own imposter syndrome' but that 'it ties in quite well with Ciri's path to becoming a Witcher'",
-      "summary": "Steel cloud, silver lining.",
-      "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T14:21:26+00:00"
-    },
-    {
-      "id": "65984f12365e9ddb5283",
-      "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
-      "summary": "Cattle farmers ‘are the ones that are going to be bearing the brunt’ of the backlog in meat supply chain, NSW online meat retailer says Get our breaking news email , free app or daily news podcast Independent greengrocers and produce retailers have seen a surge in customers as shoppers seek alternative sources of fresh food as the knock-on effects of cyber-attacks continue to affect Woolworths’ supply chain. The owner of MNM Fruit at Melbourne’s Preston Market, Dom Mollica, said his shop had seen an influx of new customers in recent days, and there had been extra stock on the floor of Melbourne’s wholesale market in Epping as some wholesalers were unable to deliver to distribution centres. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T14:12:53+00:00"
-    },
-    {
-      "id": "183cb9cd5001b2070e9d",
-      "title": "Endnu en politikreds advarer mod pirattaxaer",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/endnu-en-politikreds-advarer-mod-pirattaxaer",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T14:08:28+00:00"
     }
   ]
 }
