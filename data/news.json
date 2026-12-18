@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:42:06.717966+00:00",
+  "updated_at": "2026-12-18T18:53:28.461941+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,105 @@
   ],
   "articles": [
     {
+      "id": "8938ba185c47231cdbdd",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T18:41:54+00:00"
+    },
+    {
+      "id": "3040a44c85de53a00293",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T18:22:59+00:00"
+    },
+    {
+      "id": "e542089ac2515f097a8e",
+      "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+      "summary": "Epic hasn't said what kind of issue, whether technical or administrative, has created the problem.",
+      "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T18:10:17+00:00"
+    },
+    {
+      "id": "ace164b97ed47beb2438",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T18:08:57+00:00"
+    },
+    {
+      "id": "4faab88f81e4b72e1411",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T18:08:12+00:00"
+    },
+    {
+      "id": "9ec05198730dfd61df46",
+      "title": "The spirit of '90s FMV games is alive and well in China",
+      "summary": "The road to empress is long and winding.",
+      "url": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T18:00:00+00:00"
+    },
+    {
+      "id": "7006916e2d14286c238a",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T17:59:32+00:00"
+    },
+    {
+      "id": "e5a6deb84fd91da3f8e4",
+      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine. Years later, after Donald Trump picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators raised concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of an anti-vaccination crisis. January Foia production February Foia production April Foia production May Foia production June Foia production July Foia production August Foia production September Foia production October Foia production November Foia production Complaint filed by Reporters Committee on behalf of the AP and Smith Foia request and commu",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T17:58:54+00:00"
+    },
+    {
+      "id": "7050fff25b086265eb5e",
+      "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
+      "summary": "Why must we aim down sights?",
+      "url": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T17:51:53+00:00"
+    },
+    {
+      "id": "3e9d7462b68b4f6ea373",
+      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying headphones, which Israel bans from entering the territory. Amal Rifi, a mother of 12, was evacuated in early October for urgent care in Egypt, where doctors told her that her cancer was terminal. She decided to return to Gaza to spend the time she had left with her family and continue chemotherapy to slow the progression of the disease. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T17:51:44+00:00"
+    },
+    {
+      "id": "0b36b43c7ba8af461b73",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T17:45:32+00:00"
+    },
+    {
       "id": "1afaa5f070ef643bd410",
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
       "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
@@ -85,7 +184,7 @@
     {
       "id": "c0c75ce481783ce1ab73",
       "title": "Miliband warns US against renewing hostilities against Iran",
-      "summary": "Foreign secretary underlined impact of Iran conflict on cost of living during meeting of EU and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, said Ed Miliband, the UK foreign secretary, on Friday in an attempt to send a clear warning to the US that renewed military hostilities will not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin, Miliband underlined the continuing impact of the war on the cost of living in the UK, but also said Iran must not acquire a nuclear bomb and that freedom of navigation must be restored in the strait of Hormuz. In remarks that contrast with Donald Trump’s claim that the economic impact of the war is effectively over, Miliband said: “People in Britain and across the world are paying higher energy bills as a result of the continuing Iran conflict.” Continue reading...",
+      "summary": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin on Friday, Miliband underlined the continuing impact of the war on the cost of living in the UK, but also said Iran must not acquire a nuclear bomb and that freedom of navigation must be restored in the strait of Hormuz. In remarks that contrast with Donald Trump’s claim that the economic impact of the war is in effect over, Miliband said: “People in Britain and across the world are paying higher energy bills as a result of the continuing Iran conflict.” Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
       "source": "The Guardian World",
       "category": "International politik",
@@ -112,7 +211,7 @@
     {
       "id": "0da433588fc01a3c0ee3",
       "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-      "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has warned that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and municipal landscape gardeners. In the week since Eisenkot took power, anti-government protests have escalated repeatedly into mob assaults, by crowds chanting “Death to Arabs”, “May their villages burn” and other far-right slogans. Continue reading...",
+      "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and municipal landscape gardeners. In the week since Eisenkot took power, anti-government protests have escalated repeatedly into mob assaults by crowds chanting “Death to Arabs”, “May their villages burn” and other far-right slogans. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
       "source": "The Guardian World",
       "category": "International politik",
@@ -236,15 +335,6 @@
       "published": "2026-12-18T15:20:54+00:00"
     },
     {
-      "id": "3040a44c85de53a00293",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T15:16:26+00:00"
-    },
-    {
       "id": "0230b8da7f45135961e3",
       "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
       "summary": "",
@@ -297,15 +387,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-18T14:13:16+00:00"
-    },
-    {
-      "id": "ace164b97ed47beb2438",
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T14:00:56+00:00"
     },
     {
       "id": "ed3d530e0a02fb172441",
@@ -378,15 +459,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-18T13:07:59+00:00"
-    },
-    {
-      "id": "3e9d7462b68b4f6ea373",
-      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying headphones, which Israel bans from entering the territory. Amal Rifi, a mother of 12, was evacuated in early October for urgent care in Egypt, where doctors told her that her cancer was terminal. She decided to return to Gaza to spend the time she had left with her family and continue chemotherapy to slow the progression of the disease. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T13:06:17+00:00"
     },
     {
       "id": "3e6967fbb22b9b5c3e2f",
@@ -562,7 +634,7 @@
     {
       "id": "0ffde932d11266bf4b49",
       "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
-      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with scientists who read the documents at the Guardian’s request. What Kennedy – then a leader of an anti-vaccine advocacy group – proposed doing there would not have helped the Samoan people, the scientists said. Instead, some of them told the Guardian, they believe he took advantage of a vaccination crisis to try to manufacture scientific-seeming evidence to support a false narrative: that vaccines are not very safe. Continue reading...",
+      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Guardian publishes US government records on RFK Jr’s trip to Samoa Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with scientists who read the documents at the Guardian’s request. What Kennedy – then a leader of an anti-vaccine advocacy group – proposed doing there would not have helped the Samoan people, the scientists said. Instead, some of them told the Guardian, they believe he took advantage of a vaccination crisis to try to manufacture scientific-seeming evidence to support a false narrative: that vaccines are not very safe. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4482,78 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-15T06:00:15+00:00"
-    },
-    {
-      "id": "e5dcd8ef78edf1a2744d",
-      "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
-      "summary": "AfD hopes withdrawal from ‘woke, manipulative’ regional MDR could be repeated across Germany The new far-right leaders of Saxony-Anhalt hope to start the process of withdrawing the east German state from the regional public broadcaster this week in a move the nationalist Alternative für Deutschland (AfD) wants to be repeated across the country. The parliament of Saxony-Anhalt is scheduled to debate and vote on a motion filed last week by the AfD, which has taken power in the small eastern state under the former fragrance salesman Ulrich Siegmund , marking the first time a far-right party has headed a regional government in the country since 1945 . Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T06:00:14+00:00"
-    },
-    {
-      "id": "be6816bf432e3d30e66c",
-      "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
-      "summary": "Mehri Talebi Darestani detained after growing criticism of government as leaders seek to sustain wartime consensus A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perceived extremists at a time when they are seeking wartime consensus. Mehri Talebi Darestani, a former official at the Tehran Headquarters for the Promotion of Virtue and Prevention of Vice, was arrested on Sunday for “propaganda activity” after she defied judicial instructions not to use social media to attack the government. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T06:00:12+00:00"
-    },
-    {
-      "id": "9c061187da5fb8592296",
-      "title": "Graphic texts from Alan Jones were banter between friends, broadcaster’s defence tells court",
-      "summary": "The 85-year-old’s barrister argued a message from Jones was taken out of context, and that he was replying to a sexually suggestive text Listen to the podcast Alan Jones on Trial Get our breaking news email , free app or daily news podcast Texts about genitals sent by Alan Jones were not admissions of sexual attraction but just a joke between friends, his lawyer argues. The 85-year-old former top-rating radio host is accused of acting on his sexual interest in men decades younger than himself by kissing or groping them without consent. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/alan-jones-trial-court-text-messages-banter-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T05:28:47+00:00"
-    },
-    {
-      "id": "a591c79fa47d340a8322",
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele*. “It’s the hardest thing a woman can experience.” Continue reading...",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T05:00:12+00:00"
-    },
-    {
-      "id": "6e1432cd12c232a465a7",
-      "title": "One of the biggest assumptions about dark matter may be wrong",
-      "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-15T04:26:28+00:00"
-    },
-    {
-      "id": "1e2817a59633b505e942",
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-15T04:14:31+00:00"
-    },
-    {
-      "id": "4a816152430d7747e5ac",
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T04:05:57+00:00"
-    },
-    {
-      "id": "057e328098aaf285e8cb",
-      "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
-      "summary": "Andy Burnham is taking action and Australian public transport authorities are getting more complaints, but vanishingly few fines are issued Reader callout: tell us your experiences of ‘headphone dodgers’ on Australian public transport Commute in an Australian city by bus, train, ferry, tram or light rail and you’ve surely encountered the not-so-mythical but oh-so-annoying fellow passenger: the “headphone dodger”. The British prime minister, Andy Burnham, recently announced a crackdown on the so-called nuisances, allowing local transport authorities to levy fines of up to £100 ($198) on bus and train passengers disrupting the comfort of others. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T04:00:10+00:00"
     }
   ]
 }
