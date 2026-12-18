@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:50:14.959640+00:00",
+  "updated_at": "2026-12-18T20:43:33.865231+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,8 +56,53 @@
   ],
   "articles": [
     {
+      "id": "ce4f5c93d251e836ddd1",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T20:23:54+00:00"
+    },
+    {
+      "id": "edf81b5f95d8019d8f8d",
+      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "summary": "Filimon Ghirmay had sought refuge in the US after fleeing and despite being granted protection against removal, was deported An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight has been booked for his deportation back to Eritrea on Sunday. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T20:06:26+00:00"
+    },
+    {
+      "id": "d807ac94cbb9f5848984",
+      "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+      "summary": "Fly before you buy.",
+      "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T20:04:21+00:00"
+    },
+    {
+      "id": "112950f810608be66474",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T19:57:35+00:00"
+    },
+    {
+      "id": "2c631a0759f50e9a1a8f",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T19:55:02+00:00"
+    },
+    {
       "id": "a61e93944664ea591fad",
-      "title": "This green-glowing necklace is made from bioluminescent wood",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
       "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
       "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
       "source": "Ars Technica",
@@ -66,8 +111,8 @@
     },
     {
       "id": "041a8a88be46b8ec3bfb",
-      "title": "Landslide kills 20 in Peru as El Niño continues to devastate Latin America",
-      "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "source": "The Guardian World",
       "category": "International politik",
@@ -85,7 +130,7 @@
     {
       "id": "19d02f67c5ff2e20e2e6",
       "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-      "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to a previous Tibetan leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiration. China’s Film Bureau, the regulatory body overseeing its film industry, notified local cinemas on Friday to call off the first screenings of Denis Villeneuve’s latest film, which were scheduled to take place over the weekend, several sources in Beijing told the Hollywood Reporter. Continue reading...",
+      "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiration. China’s Film Bureau, the regulatory body overseeing its film industry, notified local cinemas on Friday to call off the first screenings of Denis Villeneuve’s latest film, which were scheduled to take place over the weekend, several sources in Beijing told the Hollywood Reporter. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
       "source": "The Guardian World",
       "category": "International politik",
@@ -389,6 +434,15 @@
       "published": "2026-12-18T14:57:49+00:00"
     },
     {
+      "id": "bc36e9e554bbbfe01d90",
+      "title": "Anthropic paid UK staff £1.2m on average last year",
+      "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T14:57:29+00:00"
+    },
+    {
       "id": "34be2c13933b0c9f45d7",
       "title": "Te tilbagekaldes",
       "summary": "",
@@ -450,15 +504,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T14:00:08+00:00"
-    },
-    {
-      "id": "bc36e9e554bbbfe01d90",
-      "title": "Anthropic paid UK staff £1.2m on average last year",
-      "summary": "AI developer known for chatbot Claude spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year prior, when the average package stood at £560,000. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T13:45:00+00:00"
     },
     {
       "id": "0b966022eff40036553b",
@@ -4509,51 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T08:47:52+00:00"
-    },
-    {
-      "id": "86ee426e920130991f2c",
-      "title": "Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
-      "summary": "Hacks continue more than 10 days after Woolworths first revealed the data of millions of Australians had been exposed Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast NIB travel – as well as NSW police, Legal Aid and Tafe – are the latest high profile organisations to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. NSW police said its cybercrime squad was alerted on Sunday to a potential data breach of a third-party service provider accessible on the police website. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T08:12:43+00:00"
-    },
-    {
-      "id": "3daa357794503b00b26f",
-      "title": "Inquiry hears Big Build was like ‘pot of honey to a flock of bees’ to bikies, as Mick Gatto returns",
-      "summary": "Victoria police Det Supt Wayne Cheesman says outlaw motorcycle gangs were like ‘fat cats’ looking for ‘any opportunity to make money’ Get our breaking news email , free app or daily news podcast There was so much money sloshing around Victoria’s Big Build that outlaw motorcycle clubs put their differences aside to maintain a slice of the pie, a royal commission has heard. Victoria police’s leading authority on outlaw motorcycle gangs, Det Supt Wayne Cheesman, gave evidence to the royal commission into alleged corruption in the state’s construction sector on Tuesday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T08:08:33+00:00"
-    },
-    {
-      "id": "d8387917be5b53386adf",
-      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T07:53:41+00:00"
-    },
-    {
-      "id": "e4e5140575e0bec18e98",
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T07:53:08+00:00"
-    },
-    {
-      "id": "4c6c64e5bbc716c641ce",
-      "title": "'Some of them I do not like': Trump on G20 leaders",
-      "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T07:42:28+00:00"
     }
   ]
 }
