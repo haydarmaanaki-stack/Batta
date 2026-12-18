@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:56:25.504211+00:00",
+  "updated_at": "2026-12-18T09:53:04.191625+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "fc4eec59049231af98b6",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T09:47:36+00:00"
+    },
+    {
+      "id": "3040a44c85de53a00293",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T09:30:56+00:00"
+    },
+    {
       "id": "0e7fdcc344fa7f0a9df6",
       "title": "Udenlandske ænder ompakket og solgt som danske",
       "summary": "",
@@ -110,15 +128,6 @@
       "published": "2026-12-18T08:12:12+00:00"
     },
     {
-      "id": "3040a44c85de53a00293",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T08:07:32+00:00"
-    },
-    {
       "id": "a428e90197a28775ec41",
       "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
       "summary": "Southern Arrernte people, many of them women, collected rare animal specimens long credited to European telegraph operator In the 1890s, hundreds of specimens of desert animals that were largely unknown to western science were distributed to museums around the world from a remote telegraph station in the Red Centre of Australia. The extraordinary specimens included rare marsupials that are now extinct, such as the lesser bilby and the pig-footed bandicoot, and had been collected by up to 150 Southern Arrernte people in the outback. Continue reading...",
@@ -156,7 +165,7 @@
     },
     {
       "id": "fc55831806b10546185c",
-      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
       "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
       "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -216,15 +225,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T05:48:48+00:00"
-    },
-    {
-      "id": "fc4eec59049231af98b6",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T05:44:39+00:00"
     },
     {
       "id": "49c7c5aac71782f6c02e",
@@ -399,7 +399,7 @@
     },
     {
       "id": "e53cf84bf1adf7cdec04",
-      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
@@ -588,7 +588,7 @@
     },
     {
       "id": "eda3a64afbeed330c502",
-      "title": "Smartphone ban and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+      "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
       "summary": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus travel for 16- and 17-year-olds were among measures intended to “reclaim childhood” in Andy Burnham’s 10-year plan. The prime minister told children and young adults “we are backing you as a country” as he announced his blueprint for government. He also vowed to improve the life satisfaction of young people, who are among the unhappiest in Europe. Continue reading...",
       "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
       "source": "The Guardian Technology",
