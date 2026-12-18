@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:39:18.515507+00:00",
+  "updated_at": "2026-12-18T01:02:02.123786+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "2da1f4c9cce7464eb832",
+      "title": "Flawed processes led to firearms licence being granted to Bondi beach shooter, royal commission finds",
+      "summary": "Virginia Bell’s report into antisemitism makes series of recommendations, including calls for all police forces to establish armed rapid-response capacity Get our breaking news email , free app or daily news podcast The Bondi royal commission says failures by New South Wales police and firearms licensing contributed to the Bondi beach terror attack, but cleared intelligence agencies including Asio and the federal police of deficiencies in counter terrorism. The report into antisemitism and social cohesion by former high court justice Virginia Bell says there is “no reasonable basis” for finding the Bondi attack might have been prevented if not for intelligence gaps, or if more resources had been allocated to counter-terrorism. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T00:43:22+00:00"
+    },
+    {
+      "id": "10e7ff2737fac42d5a05",
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T00:42:48+00:00"
+    },
+    {
+      "id": "48e66eda3dd5bcb7b36e",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T00:34:48+00:00"
+    },
+    {
+      "id": "e53cf84bf1adf7cdec04",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T00:32:48+00:00"
+    },
+    {
+      "id": "f236740877dd2372b516",
+      "title": "6 underappreciated games to buy in the Steam Winter Sale",
+      "summary": "It's that time of year again! Here are some of our less obvious suggestions for your Steam Sale shopping cart.",
+      "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T00:27:20+00:00"
+    },
+    {
+      "id": "6cf63f30032d16e1d219",
+      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Coles has urged customers to get their Christmas grocery shopping done this weekend, as supply lines are stretched even further while Woolworths struggles to recover from cyber-attacks . About 30% more milk, bread and fresh produce was being pushed into Coles stores ahead of the pre-Christmas weekend, which the company said was traditionally one of the busiest shopping weekends of the year. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-18T00:18:36+00:00"
+    },
+    {
+      "id": "3612b96fe5ab576bd1b9",
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T00:17:57+00:00"
+    },
+    {
+      "id": "01e3cb4434992eb609d1",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T00:02:50+00:00"
+    },
+    {
+      "id": "fc4eec59049231af98b6",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-17T23:57:19+00:00"
+    },
+    {
       "id": "8b76c9ab02743720f7e0",
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
@@ -81,15 +162,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T22:51:33+00:00"
-    },
-    {
-      "id": "fc4eec59049231af98b6",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T22:21:37+00:00"
     },
     {
       "id": "00829b1abdf4ece199e0",
@@ -216,15 +288,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T18:36:14+00:00"
-    },
-    {
-      "id": "10e7ff2737fac42d5a05",
-      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-      "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T18:26:09+00:00"
     },
     {
       "id": "738c5c87d066f5fc3dad",
@@ -4491,69 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-14T12:16:46+00:00"
-    },
-    {
-      "id": "6b954fedf1e3b116ffde",
-      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-      "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T12:09:25+00:00"
-    },
-    {
-      "id": "98cb62bde7e76e145a13",
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T12:00:59+00:00"
-    },
-    {
-      "id": "a39e4db7509a0f006482",
-      "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
-      "summary": "The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act More than two decades after a former boyfriend leaked an intimate video of her online without her consent, Paris Hilton is now at the forefront of the fight against deepfake pornography. In recent months, the 45-year-old has repeatedly joined lawmakers on Capitol Hill to urge Congress to pass the bipartisan Defiance Act, which originated in response to explicit deepfake images of Taylor Swift that went viral in 2024. The proposed legislation, which has passed the Senate, would allow victims of sexually explicit deepfakes to seek civil damages from the people who created or distributed the AI-generated images. Continue reading...",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T12:00:52+00:00"
-    },
-    {
-      "id": "ef9ffdd1a3ea4be45130",
-      "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-      "summary": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The leaders of G20 middle powers Australia, Canada, Germany and Mexico met with top tech CEOs including OpenAI’s Sam Altman, Anthropic’s Dario Amodei and Google’s Sundar Pichai on Sunday, calling on them to help governments resist cyber-attacks being supercharged by frontier AI models. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T12:00:22+00:00"
-    },
-    {
-      "id": "731f10b679e5c2114918",
-      "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
-      "summary": "Ciara Berkeley's been getting her mocap legs.",
-      "url": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T11:55:31+00:00"
-    },
-    {
-      "id": "23345856afad75ad7368",
-      "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
-      "summary": "Think of my precious gigabytes.",
-      "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T11:48:25+00:00"
-    },
-    {
-      "id": "21e132a44b035154e5ff",
-      "title": "Seks anholdt ved julemarked i København",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/seks-anholdt-ved-julemarked-i-koebenhavn",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-14T11:48:03+00:00"
     }
   ]
 }
