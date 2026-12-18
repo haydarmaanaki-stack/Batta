@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:47:44.545990+00:00",
+  "updated_at": "2026-12-18T12:58:12.308522+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "49931463c4a3cbe8df91",
+      "title": "Tortillabrød tilbagekaldes efter fund af dyrelort",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tortillabroed-tilbagekaldes-efter-fund-af-dyrelort",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-18T12:54:37+00:00"
+    },
+    {
+      "id": "98b3216cadce4f2657ee",
+      "title": "German states back commission to assess possible AfD ban",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T12:44:35+00:00"
+    },
+    {
+      "id": "627b4c9aa33f874dca3d",
+      "title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
+      "summary": "\"This is actually the best possible outcome.\"",
+      "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T12:39:00+00:00"
+    },
+    {
+      "id": "dfee04f9c211a56cff69",
+      "title": "Eight people die as floods hit Tanzanian capital",
+      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-18T12:34:50+00:00"
+    },
+    {
+      "id": "08639beefc81235c2a8d",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T12:26:05+00:00"
+    },
+    {
+      "id": "e297fc9192f6624ce790",
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T12:00:01+00:00"
+    },
+    {
+      "id": "3367a3b49017c3f605a8",
+      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T11:57:00+00:00"
+    },
+    {
+      "id": "e53cf84bf1adf7cdec04",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T11:56:13+00:00"
+    },
+    {
+      "id": "5ce86b425a413df5e5ca",
+      "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
+      "summary": "Chip render 'die shot' shows a Nova Lake-S BFC chip with an absolutely monstrous amount of L3 cache in the compute tile.",
+      "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-18T11:45:34+00:00"
+    },
+    {
       "id": "6da6336db90d134a2334",
       "title": "Millionbøde til Realkredit Danmark",
       "summary": "",
@@ -103,7 +184,7 @@
     {
       "id": "b5636027d9afb1a8c269",
       "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado touched down in Port Orange, causing minor damage to several homes. Heavy rainfall also triggered flood warnings along several rivers, with some areas north of Tampa receiving up to 10 inches of rain. Vehicles were left stranded in flood water along US Route 19 in Holiday. Continue reading...",
+      "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado (one measuring 0 on the Enhanced Fujita scale) touched down in Port Orange, causing minor damage to several homes. Heavy rainfall also triggered flood warnings along several rivers, with some areas north of Tampa receiving up to 25cm (10in) of rain. Vehicles were left stranded in flood water along US Route 19 in Holiday. Continue reading...",
       "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
       "source": "The Guardian World",
       "category": "International politik",
@@ -504,15 +585,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-18T00:34:48+00:00"
-    },
-    {
-      "id": "e53cf84bf1adf7cdec04",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T00:32:48+00:00"
     },
     {
       "id": "f236740877dd2372b516",
@@ -4482,78 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-14T18:16:02+00:00"
-    },
-    {
-      "id": "137557bad2a0c6b9935d",
-      "title": "Storks and kingfishers to feature on redesigned euro banknotes",
-      "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the European Central Bank. The design – which features birds and rivers on one side of the notes and the buildings of the EU’s main political, legal and financial institutions on the other – was the “overwhelming choice” of the almost 10 million people who took part in a survey, the ECB’s president, Christine Lagarde, said on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-14T18:13:02+00:00"
-    },
-    {
-      "id": "2678f3701056d23597b4",
-      "title": "Satellite images reveal scale of Serbia blast damage",
-      "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
-      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T18:07:22+00:00"
-    },
-    {
-      "id": "ed8c8e639e5902914146",
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T18:06:30+00:00"
-    },
-    {
-      "id": "ddef363a3cd82ce60faf",
-      "title": "Mass Effect actor Mark Meer hasn't finished the series because he left his saves at BioWare: 'I will do a complete trilogy playthrough when I have 300 hours to spare'",
-      "summary": "Meer also hasn't experienced the DLC because he 'didn't have those' when he first played the games.",
-      "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T18:05:05+00:00"
-    },
-    {
-      "id": "f5b14b76da41e6b06873",
-      "title": "Steam Frame owner uses Gemini to fix 6 GHz wireless connection issues, hardware writer forced to admit AI can be useful sometimes once again",
-      "summary": "Fair's fair.",
-      "url": "https://www.pcgamer.com/hardware/vr-hardware/steam-frame-owner-uses-gemini-to-fix-6-ghz-wireless-connection-issues-hardware-writer-forced-to-admit-ai-can-be-useful-sometimes-once-again/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T17:59:07+00:00"
-    },
-    {
-      "id": "ce7886e4d9bd017d9dad",
-      "title": "Foundational boomer shooter Dusk is about to get a co-op mode after almost 10 years",
-      "summary": "Grab a bud and draw some blood as the retro FPS phenom expands its multiplayer options.",
-      "url": "https://www.pcgamer.com/games/fps/foundational-boomer-shooter-dusk-is-about-to-get-a-co-op-mode-after-almost-10-years/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-14T17:59:05+00:00"
-    },
-    {
-      "id": "017143eb5312d28e29af",
-      "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-      "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
-      "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-14T17:55:56+00:00"
-    },
-    {
-      "id": "661000f2e3a521123512",
-      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-      "summary": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
-      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-14T17:55:28+00:00"
     }
   ]
 }
