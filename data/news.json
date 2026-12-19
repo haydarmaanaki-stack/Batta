@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:39:26.022313+00:00",
+  "updated_at": "2026-12-19T11:39:17.309535+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "d62fab58e86f9161b94b",
+      "title": "Designs sought for new public art trail",
+      "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
+      "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-19T11:22:34+00:00"
+    },
+    {
+      "id": "d4961e4ea9eb63da54ce",
+      "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+      "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in Rio de Janeiro. “They’re filthy people, people whose faces you look at and want to run away,” she said. “And I’m horrified to look at these people and realise they’re from the same country as me, that they’re Brazilian. Horrified! They’re not Brazilian, man! [It’s] a sub-race!” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T11:00:36+00:00"
+    },
+    {
+      "id": "60736fd67cf2bbb38e48",
+      "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+      "summary": "Toss your friends in Vampire Party.",
+      "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-19T11:00:27+00:00"
+    },
     {
       "id": "b6d5238d36caf1d101be",
       "title": "Cyklist i kritisk tilstand efter påkørsel: Formodet flugtbilist anholdt",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-15T13:00:09+00:00"
-    },
-    {
-      "id": "803e9addcab6e6d15f61",
-      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-      "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-15T12:52:46+00:00"
-    },
-    {
-      "id": "047ceb0e3f2ed509c8cd",
-      "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
-      "summary": "\"We do things the way we do them.\"",
-      "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T12:51:24+00:00"
-    },
-    {
-      "id": "765319ab7a216516253d",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T12:51:18+00:00"
     }
   ]
 }
