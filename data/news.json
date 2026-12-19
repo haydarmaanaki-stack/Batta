@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:52:12.398245+00:00",
+  "updated_at": "2026-12-19T13:44:56.071504+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "a7de8fb3f0fdbacc0a8f",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-19T13:01:23+00:00"
+    },
     {
       "id": "9221ae2c3c768e942d4d",
       "title": "Dune apologises for costume designer's comments after China premiere cancelled",
@@ -4545,15 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-15T13:24:02+00:00"
-    },
-    {
-      "id": "9908bd47c1758c7e50ba",
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T13:21:46+00:00"
     }
   ]
 }
