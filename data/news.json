@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:57:30.912193+00:00",
+  "updated_at": "2026-12-19T02:49:46.180507+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,15 @@
   ],
   "articles": [
     {
+      "id": "374e92f1621e3ab50d80",
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-19T01:58:10+00:00"
+    },
+    {
       "id": "d453f1556a6807ba0236",
       "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
       "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit. Continue reading...",
@@ -103,7 +112,7 @@
     {
       "id": "39305413e142e258c8fd",
       "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The science minister, Tim Ayres, said “competing pressures” on the federal budget had complicated the government’s ESA offer. Continue reading...",
+      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T11:21:45+00:00"
-    },
-    {
-      "id": "b2c8d537cbdc2b248e0a",
-      "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
-      "summary": "Patch 12.2 is getting delayed, and further patches might take more time, too.",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T11:21:21+00:00"
     }
   ]
 }
