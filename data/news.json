@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:38:32.926439+00:00",
+  "updated_at": "2026-12-19T22:38:39.544591+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "0c3f8b3731467d2c4d15",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-19T21:46:30+00:00"
+    },
     {
       "id": "231f0c25082d262625e2",
       "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T17:02:38+00:00"
-    },
-    {
-      "id": "882f9ea8ebdf709b732c",
-      "title": "Total War: Warhammer 40k gives us our first look at the Aeldari and Orks going toe-to-toe, including Ghazghkull Thraka",
-      "summary": "This is the first time we've seen the Ghazghkull.",
-      "url": "https://www.pcgamer.com/games/strategy/total-war-warhammer-40k-gives-us-our-first-look-at-the-aeldari-and-orks-going-toe-to-toe-including-ghazghkull-thraka/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T16:59:00+00:00"
     }
   ]
 }
