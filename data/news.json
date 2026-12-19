@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:51:23.241661+00:00",
+  "updated_at": "2026-12-19T08:46:03.348255+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "9221ae2c3c768e942d4d",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T08:04:25+00:00"
+    },
+    {
+      "id": "cb97c1e13fbaf770e9b9",
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T07:27:23+00:00"
+    },
+    {
       "id": "fa9f1db169fa9958e6ce",
       "title": "The growing appeal of a handmade Christmas",
       "summary": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
@@ -93,7 +111,7 @@
     },
     {
       "id": "943e880f403458565d7e",
-      "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
       "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict. In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
       "source": "The Guardian World",
@@ -4536,24 +4554,6 @@
       "source": "Smithsonian History",
       "category": "Historie og arkæologi",
       "published": "2026-12-15T12:45:00+00:00"
-    },
-    {
-      "id": "da3151acf43bbb2edc77",
-      "title": "Report says Lenovo's Legion Go Gen 2 will be getting Intel's top-of-the-line mobile chip, but there's a pricing-shaped elephant in the room",
-      "summary": "It is a very impressive chip.",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T12:37:35+00:00"
-    },
-    {
-      "id": "2c317b16da8d7ba2e83c",
-      "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
-      "summary": "Ancient crystals from Western Australia have revealed compelling evidence that Earth may have been forming continents and recycling its crust more than 4 billion years ago. The discovery challenges longstanding theories about the young planet and suggests that habitable environments emerged remarkably early in Earth's history.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-15T12:37:07+00:00"
     }
   ]
 }
