@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:46:44.726535+00:00",
+  "updated_at": "2026-12-19T04:46:31.049352+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "6c241f526a098afdb4c2",
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-19T04:11:40+00:00"
+    },
+    {
+      "id": "80e66cf9c5a8ae67eba9",
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T03:33:24+00:00"
+    },
+    {
+      "id": "8f57fdb11ffa581b80d4",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T03:10:23+00:00"
+    },
+    {
+      "id": "9dd0d84b1735f53e539e",
+      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "summary": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-19T02:35:19+00:00"
+    },
     {
       "id": "374e92f1621e3ab50d80",
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
@@ -4518,42 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-15T12:07:40+00:00"
-    },
-    {
-      "id": "cf9e8ab7e2ccc131a9bd",
-      "title": "NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza",
-      "summary": "Ahmad Alborno’s wife cannot join him in UK because of requirement for impossible-to-obtain biometric data An NHS doctor has said he has been “failed by the system” after UK government red tape left him unable to reunite with his wife, who is stuck in Gaza, where Israeli strikes continue unabated . Ahmad Alborno, a Palestinian doctor working in the NHS, has been unable to reunite with his wife, Israa Haboush, because of a Home Office requirement for biometric data for a visa application. It is a bureaucratic issue that has come under fire for making it impossible for people stranded in war zones to reunite with family in the UK. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T12:00:07+00:00"
-    },
-    {
-      "id": "3b85852b8c1b3c11938c",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T11:32:52+00:00"
-    },
-    {
-      "id": "9a5aaed08a2eab96ad9e",
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T11:29:12+00:00"
-    },
-    {
-      "id": "376a2a301006b058b16e",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T11:21:45+00:00"
     }
   ]
 }
