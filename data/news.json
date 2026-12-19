@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:37:24.761483+00:00",
+  "updated_at": "2026-12-19T01:01:45.159719+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,40 @@
   ],
   "articles": [
     {
-      "id": "5a4aabd9d1c060c314d8",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T23:23:02+00:00"
+      "id": "ce4f5c93d251e836ddd1",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T00:33:50+00:00"
+    },
+    {
+      "id": "50b3a0211ab55a1d5753",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T00:28:59+00:00"
+    },
+    {
+      "id": "46caf4f167d91de22bfc",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T00:16:22+00:00"
+    },
+    {
+      "id": "39305413e142e258c8fd",
+      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The science minister, Tim Ayres, said “competing pressures” on the federal budget had complicated the government’s ESA offer. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T00:16:00+00:00"
     },
     {
       "id": "da1a2bfb0891841bf69b",
@@ -71,7 +98,43 @@
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-18T23:17:49+00:00"
+      "published": "2026-12-19T00:12:39+00:00"
+    },
+    {
+      "id": "f8e43d2b78eb0a8390f5",
+      "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "summary": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
+      "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-19T00:11:02+00:00"
+    },
+    {
+      "id": "57d123a7e115ce434bfe",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T00:01:55+00:00"
+    },
+    {
+      "id": "aec9b3356666164c21e0",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-18T23:54:54+00:00"
+    },
+    {
+      "id": "5a4aabd9d1c060c314d8",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-18T23:23:02+00:00"
     },
     {
       "id": "ef7369546fc05a52ddf4",
@@ -99,24 +162,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-18T22:55:08+00:00"
-    },
-    {
-      "id": "aec9b3356666164c21e0",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T22:41:40+00:00"
-    },
-    {
-      "id": "39305413e142e258c8fd",
-      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The science minister, Tim Ayres, said “competing pressures” on the federal budget had complicated the government’s ESA offer. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T22:26:37+00:00"
     },
     {
       "id": "0d77e1e7bbb07b5787c0",
@@ -198,15 +243,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T20:48:02+00:00"
-    },
-    {
-      "id": "ce4f5c93d251e836ddd1",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T20:23:54+00:00"
     },
     {
       "id": "edf81b5f95d8019d8f8d",
@@ -4518,42 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T11:19:06+00:00"
-    },
-    {
-      "id": "ede5efc41baa41038fb3",
-      "title": "Task Manager might have been telling you the wrong CPU speeds since last month, according to MS",
-      "summary": "The bug doesn't affect CPU performance, apparently.",
-      "url": "https://www.pcgamer.com/hardware/task-manager-might-have-been-telling-you-the-wrong-cpu-speeds-since-last-month-according-to-ms/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T11:17:08+00:00"
-    },
-    {
-      "id": "adcbce63d3eed24a7d3a",
-      "title": "Massive search operation after mine explosion in West Bengal",
-      "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-      "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T11:15:07+00:00"
-    },
-    {
-      "id": "c62b72439a9b37f4bab9",
-      "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-      "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weapons UK politics live – latest updates Business live – latest updates Demis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urged Downing Street to increase the use of AI in Britain’s defence. Amid rising concern over the fast-advancing technology’s potential to cause widespread damage through cyber-attacks and biological weapons, Hassabis has raised the issue directly with the cabinet secretary, Antonia Romeo. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T11:11:55+00:00"
-    },
-    {
-      "id": "1541a8b65747fd2dacda",
-      "title": "Nvidia confirms how to pronounce ‘en-vid-ee-uh’ after politicians kept getting it wrong at Jensen Huang’s congress hearing",
-      "summary": "One for the oldies, perhaps?",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T11:11:52+00:00"
     }
   ]
 }
