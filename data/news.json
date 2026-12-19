@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:43:46.781587+00:00",
+  "updated_at": "2026-12-19T17:36:46.258845+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -62,7 +62,16 @@
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-19T16:20:25+00:00"
+      "published": "2026-12-19T17:22:40+00:00"
+    },
+    {
+      "id": "28df1c94ed232f68671c",
+      "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
+      "summary": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed.",
+      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-19T17:00:00+00:00"
     },
     {
       "id": "1e70a1480f35fc563609",
@@ -117,6 +126,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-19T15:00:40+00:00"
+    },
+    {
+      "id": "72d3a8f29bc8e4fb3227",
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+      "summary": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden curls flowing out from under a striped handkerchief. Next to him a sign read: “Hunger strike: day 25.” His spot is directly in front of Anthropic’s headquarters – a glittery skyscraper a stone’s throw from offices for Google, Meta, Salesforce and a dozen AI startups. Across the street is a Chipotle; next door is a nightclub. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-19T14:00:39+00:00"
     },
     {
       "id": "9335ff311ec513f8029f",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-15T14:46:27+00:00"
-    },
-    {
-      "id": "0d362fdeb40d6694db37",
-      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-      "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
-      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T14:32:10+00:00"
-    },
-    {
-      "id": "1bf79d0078658ad42b82",
-      "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
-      "summary": "The PM’s line at the G20 was reassurance on western goals, in terms already used by the head of MI6 and Nato Andy Burnham had intended to arrive at the G20 in Miami having landed a tough message blaming Russia for a cyber-attack on the UK energy sector in June, and to be at the forefront of European leaders criticising Putin. So he will have been shocked to find himself criticised for going soft on Russia by the former prime minister Boris Johnson. He was also criticised by Johnson’s close ally, the former defence secretary Ben Wallace. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T14:31:26+00:00"
     }
   ]
 }
