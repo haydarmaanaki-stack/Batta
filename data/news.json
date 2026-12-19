@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:39:17.309535+00:00",
+  "updated_at": "2026-12-19T12:52:12.398245+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "9221ae2c3c768e942d4d",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T12:37:58+00:00"
+    },
+    {
+      "id": "b9c5d632b50296153a39",
+      "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+      "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
+      "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-19T12:16:41+00:00"
+    },
+    {
+      "id": "24956d640872dca656ca",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-19T12:15:32+00:00"
+    },
+    {
+      "id": "eaaea642f3a4bf026378",
+      "title": "‘It’s me but not me’: can AI give good beauty advice?",
+      "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I&nbsp;open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I&nbsp;look younger and healthier without surgery, please!” I don’t say that I have been awake since 6am, nor do I provide my age. And, while I want to know if the drab light is the reason I looked so peaky, I also want the unvarnished truth. I add “please” to my prompt because I&nbsp;hope it will be nicer. I’ve arrived at this point after noticing a number of women giving similar prompts to AI, before charting their progress on social media. On my phone, I watched one stranger seemingly turn into a supermodel simply by darkening her hair. Another with poreless skin was&nbsp;utterly convincing about what could be achieved with protein and sleep. The results, they claimed, came from following AI-suggested tweaks to their diets, skincare and lifestyle – and, crucially, no fillers or surgery. If I began sceptical, I was soon mesmerised. It all seemed so … doable. Continue reading...",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-19T12:00:38+00:00"
+    },
+    {
       "id": "d62fab58e86f9161b94b",
       "title": "Designs sought for new public art trail",
       "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
@@ -90,15 +126,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-19T09:33:57+00:00"
-    },
-    {
-      "id": "9221ae2c3c768e942d4d",
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T08:04:25+00:00"
     },
     {
       "id": "cb97c1e13fbaf770e9b9",
@@ -273,7 +300,7 @@
     },
     {
       "id": "da1a2bfb0891841bf69b",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
       "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -327,7 +354,7 @@
     },
     {
       "id": "c2124e05d806c046bde8",
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
       "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4527,33 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-15T13:21:46+00:00"
-    },
-    {
-      "id": "39ba5d5669a1c791dd0e",
-      "title": "Norway names World Cup chant ‘ro!’ word of the year",
-      "summary": "Country’s language council says term, meaning ‘row!’, has acquired a new meaning far from water and boats The Norwegian language council has named ro! – meaning “row!” – its word of the year after the country rallied around the Viking-inspired chant during the World Cup. The command, usually led by a drum and performed seated on the ground in tandem with a rowing action, was popularised over the summer when the Arsenal midfielder Martin Ødegaard led Norway to the quarterfinals for the first time in the team’s history. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T13:12:01+00:00"
-    },
-    {
-      "id": "5d29bf062db57d11d44c",
-      "title": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows",
-      "summary": "Cotality analysis shows capital cities with highest growth in 2025 most affected by combination of interest rate rises and property tax changes Get our breaking news email , free app or daily news podcast Perth and Brisbane’s house price declines have overtaken Sydney’s as Australia’s housing downturn accelerates towards the end of the year. The smaller capital cities, which recorded the fastest upswings in 2025, are now on track for the most severe corrections as home sales slip, property data business Cotality reported on Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T13:01:08+00:00"
-    },
-    {
-      "id": "8509dede6b63180b7585",
-      "title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
-      "summary": "From prediction markets and LLMs to Spotify and p(doom), probabilistic thinking is everywhere – and I resent it I’m not sure when it happened, but at some point this year, I started to feel like there was simply too much probability going on everywhere. Perhaps it was the Golden Globes, where CBS and Polymarket “unlock[ed] a groundbreaking new frontier” by incorporating prediction market odds directly into the awards show broadcast. Or the World Cup coverage on Fox, where the “ Match Momentum ” graphic lent mathematical import to an observation (which team looks more threatening) that can only otherwise be perceived by watching the game. Or the US midterm elections, where political discourse was increasingly dominated by discussion of Moneyball-esque baseball statistics such as “wins above replacement” , that seek to apply the lessons of an extraordinarily repetitive game to biennial election cycles; and where on the one night of the year that produces real-world data about voter preference, the New York Times’s coverage is given over to “ the Needle ”, which projects the likely outcome of as-yet-uncounted votes. Continue reading...",
-      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T13:00:09+00:00"
     }
   ]
 }
