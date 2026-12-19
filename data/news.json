@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:38:39.544591+00:00",
+  "updated_at": "2026-12-19T23:36:42.107994+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "4e3d67c685016ee3165e",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-19T23:05:29+00:00"
+    },
+    {
+      "id": "ac2a4c6e123a51281b2b",
+      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
+      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-19T22:50:57+00:00"
+    },
+    {
+      "id": "5a67859e8aca3bd970a2",
+      "title": "Six police injured during Tel Aviv protests against new Israeli government",
+      "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Six Israeli police officers were wounded on Saturday, the force said, as supporters of the former prime minister Benjamin Netanyahu rallied in Tel Aviv against his newly elected replacement, Gadi Eisenkot. Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T22:46:48+00:00"
+    },
+    {
+      "id": "91a0182dca9570ebdb33",
+      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+      "summary": "Don't take it Persona-lly.",
+      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-19T22:41:42+00:00"
+    },
+    {
+      "id": "4bfbc25febad2d768466",
+      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+      "summary": "CD Projekt and BioWare have a lot of shared history.",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-19T22:41:17+00:00"
+    },
     {
       "id": "0c3f8b3731467d2c4d15",
       "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-15T17:38:10+00:00"
-    },
-    {
-      "id": "a323e623be4db5289bc3",
-      "title": "Total War: Warhammer's new siege rework includes gates that fight back, rats climbing walls, and ghost units ignoring them entirely",
-      "summary": "The rework is coming in update 9.1 planned for February.",
-      "url": "https://www.pcgamer.com/games/strategy/total-war-warhammers-new-siege-rework-includes-gates-that-fight-back-rats-climbing-walls-and-ghost-units-ignoring-them-entirely/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T17:37:24+00:00"
-    },
-    {
-      "id": "a0f505e76cb7757cb0df",
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T17:32:27+00:00"
-    },
-    {
-      "id": "0ceb571d64b3abd1211e",
-      "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-      "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century. The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T17:31:49+00:00"
-    },
-    {
-      "id": "a2d9889e42ef9c221496",
-      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
-      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T17:03:32+00:00"
-    },
-    {
-      "id": "87fe5fc055bb88741f58",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T17:02:38+00:00"
     }
   ]
 }
