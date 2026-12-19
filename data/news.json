@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:01:45.159719+00:00",
+  "updated_at": "2026-12-19T01:57:30.912193+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "d453f1556a6807ba0236",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T01:17:07+00:00"
+    },
+    {
+      "id": "bae3f6c690142d015c36",
+      "title": "Tech Now",
+      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-19T01:00:00+00:00"
+    },
     {
       "id": "ce4f5c93d251e836ddd1",
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
@@ -148,7 +166,7 @@
     {
       "id": "c2124e05d806c046bde8",
       "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-      "summary": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-15T11:21:21+00:00"
-    },
-    {
-      "id": "29511be87a9a871e1494",
-      "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-      "summary": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and planetary systems.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-15T11:21:03+00:00"
-    },
-    {
-      "id": "e6e37e6d51e6b8afa525",
-      "title": "South Africa's poet laureate Wally Serote dies aged 82",
-      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T11:19:06+00:00"
     }
   ]
 }
