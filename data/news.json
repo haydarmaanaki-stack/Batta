@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:42:59.276143+00:00",
+  "updated_at": "2026-12-19T06:55:02.205309+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "041a8a88be46b8ec3bfb",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "summary": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T06:49:56+00:00"
+    },
+    {
+      "id": "f2b9530fa7cc72686ddf",
+      "title": "British man deported from Sweden ended up sleeping rough in UK",
+      "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children himself, does not have family in the UK and had no home to go to when he was expelled from Sweden, where he had lived for almost 10 years. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T06:00:29+00:00"
+    },
+    {
       "id": "3040a44c85de53a00293",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
@@ -63,15 +81,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-19T05:13:33+00:00"
-    },
-    {
-      "id": "041a8a88be46b8ec3bfb",
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "summary": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T05:08:46+00:00"
     },
     {
       "id": "943e880f403458565d7e",
@@ -210,7 +219,7 @@
     },
     {
       "id": "f8e43d2b78eb0a8390f5",
-      "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
       "summary": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
       "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
       "source": "PC Gamer",
@@ -4545,15 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-15T12:27:29+00:00"
-    },
-    {
-      "id": "ad642eabd4edf308af96",
-      "title": "Sicilian politician charters plane to fly northern Italy workers home for Christmas",
-      "summary": "Ismaele La Vardera, leader of opposition party Controcorrente, takes action as fares soar A Sicilian politician has chartered an Airbus A320 to fly students and workers based in northern Italy home for Christmas free of charge, as soaring airfares put the journey beyond the reach of many. Christmas airfares from northern Italy to Sicily have risen sharply in recent years , putting the journey home beyond the reach of hundreds of students and workers already squeezed by the cost of living, and forcing many of them to spend Christmas alone. A flight to Catania from one of northern Italy’s main airports costs at least €561 (£470) for travel from 23 December to 6 January, according to the consumer group Assoutenti . Most trains to Sicily from the north are already fully booked, with fares for the roughly 16-hour journey starting at €240. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/sicilian-politician-charters-plane-to-fly-northern-italy-workers-home-for-christmas",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T12:25:32+00:00"
     }
   ]
 }
