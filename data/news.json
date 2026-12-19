@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:46:32.971810+00:00",
+  "updated_at": "2026-12-19T19:41:35.231623+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "64a8b4cce722925fb644",
+      "title": "Police and courts crack down on France’s pre-Christmas protests",
+      "summary": "Courts ban planned march through Paris, while police check bags at train stations and use teargas in clashes with protesters French police using teargas clashed with protesters Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before Christmas. Police, who stepped up checks of people and bags notably at large train stations, apprehended 370 people nationwide, the interior ministry said. It also published figures that showed turnout at 73,000 nationwide was down on previous weekends of protest. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T19:19:10+00:00"
+    },
+    {
+      "id": "e6bf2665b2c4a5ce1513",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "summary": "Parts of the country were under drought status for a total of 148 days.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-19T19:17:14+00:00"
+    },
+    {
+      "id": "863b5ae581e82e8f7a41",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T19:12:38+00:00"
+    },
+    {
+      "id": "2e74b245d747babd5174",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T19:07:20+00:00"
+    },
+    {
+      "id": "99d48993b037e6ce21e8",
+      "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+      "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T19:00:45+00:00"
+    },
+    {
+      "id": "401a5b648ed8d0a9c4f8",
+      "title": "Nye sammenstød i Bangladesh koster mindst fem livet",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/nye-sammenstoed-i-bangladesh-koster-mindst-fem-livet",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-19T18:59:40+00:00"
+    },
+    {
       "id": "168bb7775f8b00bcaf28",
       "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
       "summary": "Like a Thanksgiving meal, the sides are the best part.",
@@ -76,7 +130,7 @@
     {
       "id": "812b19e6255fe14e8cf8",
       "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. Three also died in the nearby major port city of Manta, also in Manabi. Continue reading...",
+      "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. Three also died in the nearby port city of Manta, also in Manabí. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4500,60 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-15T16:49:01+00:00"
-    },
-    {
-      "id": "04cee20fad8a8e22c6d7",
-      "title": "Generations of AMD Radeon GPUs have a potentially nasty vBIOS vulnerability but only a handful of cards will actually get a fix for it",
-      "summary": "RX 7000-series cards can get a firmware update to fix, though.",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T16:45:47+00:00"
-    },
-    {
-      "id": "82b8182ebe079bbda4cf",
-      "title": "KOTOR Remake devs say they aren't using AI, even for coding",
-      "summary": "\"We like to say that we love Droids, but we don't use AI,\" says one of the game directors.",
-      "url": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T16:41:36+00:00"
-    },
-    {
-      "id": "abacc55840b26145c0e3",
-      "title": "Wikipedia's hardware costs tripled this year 'with no sign of easing in the near future' as 'costly bot and scraper traffic' hit",
-      "summary": "The memory crisis is truly hitting everyone.",
-      "url": "https://www.pcgamer.com/hardware/wikipedias-hardware-costs-tripled-this-year-with-no-sign-of-easing-in-the-near-future-as-costly-bot-and-scraper-traffic-hit/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T16:35:09+00:00"
-    },
-    {
-      "id": "439cc46fed71a004e105",
-      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
-      "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions Let’s bring you a bit more on the AfD’s controversial media plans, which will be discussed tomorrow… As they continue their Q&amp;A, I will keep an eye on their exchanges, but also look for other topics to bring you from across Europe. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T16:13:42+00:00"
-    },
-    {
-      "id": "d216e4fc753f29a631e1",
-      "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-      "summary": "UK’s second biggest supermarket chain says breach linked to specialist site used to pre-order Christmas food Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed including names and addresses. The UK’s second biggest supermarket chain said the hack was linked to its Christmas food pre-ordering site, where shoppers can order turkey, cheeses and desserts for pick-up in store. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T16:08:57+00:00"
-    },
-    {
-      "id": "6cde74a891c5335252c6",
-      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-      "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
-      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T15:33:28+00:00"
     }
   ]
 }
