@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:46:31.049352+00:00",
+  "updated_at": "2026-12-19T05:42:59.276143+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "3040a44c85de53a00293",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T05:13:33+00:00"
+    },
+    {
+      "id": "041a8a88be46b8ec3bfb",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "summary": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T05:08:46+00:00"
+    },
+    {
+      "id": "943e880f403458565d7e",
+      "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+      "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict. In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T05:00:28+00:00"
+    },
+    {
+      "id": "5ade427e8484f38f3081",
+      "title": "Cyklist i kritisk tilstand efter påkørsel i Aarhus",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-i-aarhus",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-19T04:51:23+00:00"
+    },
+    {
+      "id": "85a9cb64731de3813837",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T04:47:47+00:00"
+    },
     {
       "id": "6c241f526a098afdb4c2",
       "title": "Honeybee semen contains a secret weapon against a deadly parasite",
@@ -245,15 +290,6 @@
       "published": "2026-12-18T21:59:31+00:00"
     },
     {
-      "id": "3040a44c85de53a00293",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T21:45:15+00:00"
-    },
-    {
       "id": "deb8c23ed4713a26cd30",
       "title": "Så faldt dommen for omstridt direktørdrab: 35 års fængsel til Luigi Mangione",
       "summary": "",
@@ -351,15 +387,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-18T19:40:03+00:00"
-    },
-    {
-      "id": "041a8a88be46b8ec3bfb",
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T19:23:13+00:00"
     },
     {
       "id": "1b7917a4d81d2aef2c68",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-15T12:25:32+00:00"
-    },
-    {
-      "id": "ec230b0c7865adf9ea2c",
-      "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-      "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T12:17:43+00:00"
-    },
-    {
-      "id": "32195cc10019a1dbd2c5",
-      "title": "Scientists give robots glowing skin that lights up with every move",
-      "summary": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-15T12:17:26+00:00"
-    },
-    {
-      "id": "7b048ca2aee034923f0a",
-      "title": "A simple five-minute ultrasound could reveal hidden heart disease",
-      "summary": "Hidden heart disease may leave detectable clues in the arteries of the neck and legs long before symptoms develop or coronary calcium appears. Researchers found that more than 90% of people with early, non-calcified coronary plaques had peripheral plaques detectable using a simple ultrasound.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-15T12:07:40+00:00"
     }
   ]
 }
