@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:41:35.231623+00:00",
+  "updated_at": "2026-12-19T20:41:30.444265+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "f0818f5586994fa0a73d",
+      "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+      "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-19T20:09:16+00:00"
+    },
     {
       "id": "64a8b4cce722925fb644",
       "title": "Police and courts crack down on France’s pre-Christmas protests",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T16:49:17+00:00"
-    },
-    {
-      "id": "a3e06395f55a444e9ede",
-      "title": "Europe votes to develop independent astronaut programme",
-      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-15T16:49:01+00:00"
     }
   ]
 }
