@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:39:41.636397+00:00",
+  "updated_at": "2026-12-19T16:43:46.781587+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 25,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "d4d299a5fe2315f5085f",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T16:20:25+00:00"
+    },
+    {
+      "id": "1e70a1480f35fc563609",
+      "title": "My Christmas list of dream MMOs that'll probably never happen",
+      "summary": "On the first day of Christmas, my true love game to me.",
+      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-19T16:00:00+00:00"
+    },
+    {
+      "id": "64173852d5ae617c93c8",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T15:59:59+00:00"
+    },
+    {
+      "id": "7b229934b7741b95fb17",
+      "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+      "summary": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Friday, citing ⁠state department documents. A ​state department spokesperson told Reuters the administration had moved ahead with notifying Congress of 13 arms sales cases, totaling $7.775bn, ⁠to four countries. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T15:55:16+00:00"
+    },
+    {
+      "id": "ce9cc35dd3b06213128a",
+      "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+      "summary": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic role in 2024 after he was dismissed from his post as Ukraine’s top military commander by the president, Volodymyr Zelenskyy. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T15:44:06+00:00"
+    },
+    {
       "id": "19e69579c98629b3bb9f",
       "title": "Milliarddyrt dansk James Bond-spil får en efterfølger",
       "summary": "",
@@ -63,24 +108,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-19T15:38:20+00:00"
-    },
-    {
-      "id": "ce9cc35dd3b06213128a",
-      "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-      "summary": "Former military chief Valerii Zaluzhnyi was shown to be President Zelenskyy’s leading political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic role in 2024 after he was dismissed from his post as Ukraine’s top military commander by the president, Volodymyr Zelenskyy. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T15:12:04+00:00"
-    },
-    {
-      "id": "d4d299a5fe2315f5085f",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T15:05:05+00:00"
     },
     {
       "id": "75834125c0193bc47cb6",
@@ -174,7 +201,7 @@
     },
     {
       "id": "d4961e4ea9eb63da54ce",
-      "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+      "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
       "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in Rio de Janeiro. “They’re filthy people, people whose faces you look at and want to run away,” she said. “And I’m horrified to look at these people and realise they’re from the same country as me, that they’re Brazilian. Horrified! They’re not Brazilian, man! [It’s] a sub-race!” Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
       "source": "The Guardian World",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-15T14:31:26+00:00"
-    },
-    {
-      "id": "6986923f5328a69e8e65",
-      "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
-      "summary": "Rescuers are navigating deep tunnels filled with toxic gas as relatives of missing miners clash with police Dangerously high levels of toxic gases ⁠and difficulties reaching miners trapped deep in a coalmine in eastern India have complicated rescue efforts, more than 40 hours after an explosion cut off at least 50 miners and killed one, officials said on Tuesday. Rescue efforts had been hampered by hazardous conditions underground, damaged ventilation infrastructure ⁠and difficulties clearing debris from the mine’s ⁠roadways, officials overseeing the operation told ​Reuters on condition of anonymity. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T14:29:54+00:00"
-    },
-    {
-      "id": "e7e3cdea0208a038fdc4",
-      "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-      "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
-      "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-15T14:10:23+00:00"
-    },
-    {
-      "id": "2f833277792ac8b79f3d",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T14:06:38+00:00"
     }
   ]
 }
