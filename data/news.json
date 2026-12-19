@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:40:40.770715+00:00",
+  "updated_at": "2026-12-19T15:39:41.636397+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 24,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "19e69579c98629b3bb9f",
+      "title": "Milliarddyrt dansk James Bond-spil får en efterfølger",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/milliarddyrt-dansk-james-bond-spil-faar-en-efterfoelger",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-19T15:38:20+00:00"
+    },
+    {
+      "id": "ce9cc35dd3b06213128a",
+      "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+      "summary": "Former military chief Valerii Zaluzhnyi was shown to be President Zelenskyy’s leading political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic role in 2024 after he was dismissed from his post as Ukraine’s top military commander by the president, Volodymyr Zelenskyy. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T15:12:04+00:00"
+    },
+    {
+      "id": "d4d299a5fe2315f5085f",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-19T15:05:05+00:00"
+    },
+    {
+      "id": "75834125c0193bc47cb6",
+      "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+      "summary": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addiction in an NHS trial where they will be remotely monitored at home instead of spending weeks in rehabilitation. The £2m study, which is about to launch, will examine if that approach helps people who drink dangerously large amounts of alcohol to dramatically reduce their consumption or quit altogether. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T15:00:40+00:00"
+    },
     {
       "id": "9335ff311ec513f8029f",
       "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
@@ -4518,42 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-15T14:06:38+00:00"
-    },
-    {
-      "id": "1071d16e68812da39a0d",
-      "title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
-      "summary": "Exclusive : Daughter of Geoffrey Victor Skinner wants his body exhumed and buried with his son in family’s plot Get our breaking news email , free app or daily news podcast A Sydney father was mistakenly buried in an unmarked grave with six strangers, including a dead baby, prompting his devastated family to demand urgent reforms to Australia’s destitute burial system. Geoffrey Victor Skinner, 72, died of pancreatic cancer in 2018. He was deemed a “person without means” – someone too poor to afford their own funeral. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T14:00:05+00:00"
-    },
-    {
-      "id": "a5e2a2ff23ca9d239201",
-      "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
-      "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries. Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be worse again. But in a rare silver lining for Labor, the vast majority of Australians want house prices to keep falling or level out, with only a slim minority wanting property to increase again. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T14:00:03+00:00"
-    },
-    {
-      "id": "5f52f89fe7ecbf412db0",
-      "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
-      "summary": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers Nearly 300 people were recorded to have been killed between 2-10 December in a security operation against criminal gangs in Carrefour, Haiti, the UN has said, adding that the true figures were likely to be higher. The UN human rights chief, Volker Türk, said the soaring toll raised questions about “the manner in which these operations were conducted”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T13:59:12+00:00"
-    },
-    {
-      "id": "cfc990e660b96c55cde2",
-      "title": "Saros actor Rahul Kohli isn't looking for another videogame role after toxic fans have put him off the industry: 'I don't like the community'",
-      "summary": "\"It takes the fun out of it when you have to justify your existence.\"",
-      "url": "https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T13:57:31+00:00"
     }
   ]
 }
