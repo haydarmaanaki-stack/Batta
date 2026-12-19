@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T09:43:39.606201+00:00",
-  "feeds_ok": 9,
+  "updated_at": "2026-12-19T10:39:26.022313+00:00",
+  "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 0,
-      "status": "empty_or_unavailable"
+      "count": 20,
+      "status": "ok"
     },
     {
       "source": "BBC World",
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "b6d5238d36caf1d101be",
+      "title": "Cyklist i kritisk tilstand efter påkørsel: Formodet flugtbilist anholdt",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-formodet-flugtbilist-anholdt",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-19T09:33:57+00:00"
+    },
     {
       "id": "9221ae2c3c768e942d4d",
       "title": "Chinese premiere of Dune: Part Three cancelled",
@@ -147,7 +156,7 @@
     },
     {
       "id": "80e66cf9c5a8ae67eba9",
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
       "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
       "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T12:51:18+00:00"
-    },
-    {
-      "id": "04cb0f7be6ac257fa474",
-      "title": "During Prohibition, the U.S. Government Laced Industrial Alcohol With Toxic Chemicals. Around 10,000 Americans Died From Drinking the Poisoned Booze",
-      "summary": "The denaturing process was designed to discourage bootleggers from selling alcohol that wasn't meant for human consumption. But many illicit manufacturers simply passed the tainted liquid off as drinkable liquor",
-      "url": "https://www.smithsonianmag.com/history/during-prohibition-the-us-government-laced-industrial-alcohol-with-toxic-chemicals-around-10000-americans-died-from-drinking-the-poisoned-booze-180989991/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-12-15T12:45:00+00:00"
     }
   ]
 }
