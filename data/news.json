@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T08:46:03.348255+00:00",
-  "feeds_ok": 10,
+  "updated_at": "2026-12-19T09:43:39.606201+00:00",
+  "feeds_ok": 9,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 20,
-      "status": "ok"
+      "count": 0,
+      "status": "empty_or_unavailable"
     },
     {
       "source": "BBC World",
