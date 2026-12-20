@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:52:19.336051+00:00",
+  "updated_at": "2026-12-20T23:46:02.101263+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "91e565871f88497588ba",
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”. In the Oval Office that day, the US president signed the order at his desk, beside a map propped up on an easel that bore the slogan: “Making the Great Lakes Even Greater”. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T23:07:02+00:00"
+    },
     {
       "id": "c6dcc552771270a9db49",
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-16T09:47:16+00:00"
-    },
-    {
-      "id": "5904e6bca5c8a88287a4",
-      "title": "35-årig dømt for drab",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/35-aarig-doemt-drab",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T09:46:30+00:00"
     }
   ]
 }
