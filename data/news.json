@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:47:18.216926+00:00",
+  "updated_at": "2026-12-20T04:47:09.676537+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 22,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -58,7 +58,7 @@
     {
       "id": "0018ab300eade4c0b22f",
       "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-      "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flying. Continue reading...",
+      "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
       "source": "The Guardian World",
       "category": "International politik",
@@ -81,6 +81,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-20T02:27:23+00:00"
+    },
+    {
+      "id": "7a999d1910d1afa212dd",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T02:00:53+00:00"
     },
     {
       "id": "9847d56283c04034947d",
@@ -112,7 +121,7 @@
     {
       "id": "7982955d9ae659f5100c",
       "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. A notice on the government department’s website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
       "source": "The Guardian World",
       "category": "International politik",
@@ -135,6 +144,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-20T00:17:49+00:00"
+    },
+    {
+      "id": "b0897459b50d50a26590",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T00:05:23+00:00"
     },
     {
       "id": "99d48993b037e6ce21e8",
@@ -4536,24 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-15T19:07:27+00:00"
-    },
-    {
-      "id": "aa74797187b444ee2bed",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T18:49:20+00:00"
-    },
-    {
-      "id": "5a287fc2f45223e6b1d2",
-      "title": "Europe takes €260m step towards becoming independent space power",
-      "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to become an independent space power amid geopolitical and security tensions. They gave the green light to a €260m fund during a summit of ministers from member states of the European Space Agency (Esa), including the UK, in Rome on Tuesday. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T18:24:28+00:00"
     }
   ]
 }
