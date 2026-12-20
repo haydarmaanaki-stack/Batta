@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T09:42:02.371557+00:00",
+  "updated_at": "2026-12-20T10:40:01.116317+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "e0459914fad7c13c4fab",
+      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The former leader had been expected in person at the rally but didn’t attend in the end. Instead he appeared on a video live-stream from what appeared to be a nearby location to the Kaplan street rally. He continued his argument that the vote had been “stolen”, and again called for protests to continue until Eisenkot’s government is brought down. We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence. We will uphold the truth of our people. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T10:33:55+00:00"
+    },
     {
       "id": "abe1efc0d9f714b4ca3b",
       "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -4545,15 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-15T23:32:02+00:00"
-    },
-    {
-      "id": "024b36ea3595e9ec4e6f",
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T23:08:57+00:00"
     }
   ]
 }
