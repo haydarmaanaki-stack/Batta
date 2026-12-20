@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:39:46.844328+00:00",
+  "updated_at": "2026-12-20T12:55:11.722682+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -50,11 +50,56 @@
     },
     {
       "source": "Smithsonian History",
-      "count": 22,
+      "count": 21,
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "2dc92387a63d8cbacb8d",
+      "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+      "summary": "DaniDev is vedinad.",
+      "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-20T12:41:58+00:00"
+    },
+    {
+      "id": "ed4ffc6b7ac02ebfdcc0",
+      "title": "Påkørt cyklist uden for livsfare",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-20T12:34:35+00:00"
+    },
+    {
+      "id": "e0459914fad7c13c4fab",
+      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The new government is under siege by Netanyahu – Saturday’s rally is the fourth the former prime minister has called for and he’s urged supporters to turn out again next week to “bring down” the government. So what does it look like at the moment? Attempts to set the streets of Israel ablaze are dangerous and could exact a heavy toll in blood. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T12:18:54+00:00"
+    },
+    {
+      "id": "c50df3ec948c9e90edf9",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-20T12:05:36+00:00"
+    },
+    {
+      "id": "59607649b962756f6303",
+      "title": "Dansk rekord slået med 0,01 sekund",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-20T11:59:44+00:00"
+    },
     {
       "id": "f301033b92724c771dea",
       "title": "Jordan executes three men over deadly church shooting",
@@ -63,15 +108,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-20T11:32:25+00:00"
-    },
-    {
-      "id": "e0459914fad7c13c4fab",
-      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu On Saturday, protesters had surrounded the house of Mansour Abbas, leader of the Arab-Israeli Ra’am party which supports the government. In Tel Aviv, demonstrators chanted “May your village burn” and “Death to [Arab lawmaker] Ahmad Tibi” as they started a bonfire in the street. Attempts to set the streets of Israel ablaze are dangerous and could exact a heavy toll in blood. The police officers are not the enemies of the people – they are the people. They are our sons and daughters, and they are the ones who stand on the front lines every day to protect the safety of all Israeli citizens. Netanyahu should be ashamed of himself. I hold him responsible for the consequences of his incitement and for any harm to police officers resulting from it. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T11:30:12+00:00"
     },
     {
       "id": "a130e07d7e6bbb527db7",
@@ -84,7 +120,7 @@
     },
     {
       "id": "b0897459b50d50a26590",
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-16T01:36:31+00:00"
-    },
-    {
-      "id": "6cd7ccce9ed8aa46dcf1",
-      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-      "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T00:25:42+00:00"
-    },
-    {
-      "id": "7db2c7af46595c628fab",
-      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-      "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T00:23:55+00:00"
-    },
-    {
-      "id": "3364086f3d8903aac148",
-      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-      "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-16T00:19:24+00:00"
-    },
-    {
-      "id": "d933257d418baec1cce0",
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T00:07:01+00:00"
     }
   ]
 }
