@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:52:59.738744+00:00",
+  "updated_at": "2026-12-20T19:44:03.024599+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "7982955d9ae659f5100c",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T19:07:28+00:00"
+    },
     {
       "id": "299b219c6c0fd9486f06",
       "title": "Storm to cause 'problems with Christmas travel' in the US",
@@ -157,7 +166,7 @@
     {
       "id": "f4efc6327d3401e27086",
       "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -405,15 +414,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-20T05:26:43+00:00"
-    },
-    {
-      "id": "7982955d9ae659f5100c",
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T05:14:36+00:00"
     },
     {
       "id": "0018ab300eade4c0b22f",
