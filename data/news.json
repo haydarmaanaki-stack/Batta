@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:40:01.116317+00:00",
+  "updated_at": "2026-12-20T11:39:46.844328+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 23,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -56,13 +56,49 @@
   ],
   "articles": [
     {
+      "id": "f301033b92724c771dea",
+      "title": "Jordan executes three men over deadly church shooting",
+      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T11:32:25+00:00"
+    },
+    {
       "id": "e0459914fad7c13c4fab",
       "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The former leader had been expected in person at the rally but didn’t attend in the end. Instead he appeared on a video live-stream from what appeared to be a nearby location to the Kaplan street rally. He continued his argument that the vote had been “stolen”, and again called for protests to continue until Eisenkot’s government is brought down. We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence. We will uphold the truth of our people. Continue reading...",
+      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu On Saturday, protesters had surrounded the house of Mansour Abbas, leader of the Arab-Israeli Ra’am party which supports the government. In Tel Aviv, demonstrators chanted “May your village burn” and “Death to [Arab lawmaker] Ahmad Tibi” as they started a bonfire in the street. Attempts to set the streets of Israel ablaze are dangerous and could exact a heavy toll in blood. The police officers are not the enemies of the people – they are the people. They are our sons and daughters, and they are the ones who stand on the front lines every day to protect the safety of all Israeli citizens. Netanyahu should be ashamed of himself. I hold him responsible for the consequences of his incitement and for any harm to police officers resulting from it. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-20T10:33:55+00:00"
+      "published": "2026-12-20T11:30:12+00:00"
+    },
+    {
+      "id": "a130e07d7e6bbb527db7",
+      "title": "Iran forbyder GTA 6",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-20T11:26:46+00:00"
+    },
+    {
+      "id": "b0897459b50d50a26590",
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T11:14:22+00:00"
+    },
+    {
+      "id": "5792d1422d1ecb46210e",
+      "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+      "summary": "Stratagem bouncing and hellpod steering will be fixed in February next year.",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-20T11:09:28+00:00"
     },
     {
       "id": "abe1efc0d9f714b4ca3b",
@@ -72,15 +108,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-20T09:37:08+00:00"
-    },
-    {
-      "id": "b0897459b50d50a26590",
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T09:24:29+00:00"
     },
     {
       "id": "d783b4025447af13eee3",
@@ -94,7 +121,7 @@
     {
       "id": "12439cd08f0e4c973a72",
       "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
-      "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading...",
+      "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-16T00:07:01+00:00"
-    },
-    {
-      "id": "a7d8fd053488d586da81",
-      "title": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
-      "source": "DR",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T23:57:48+00:00"
-    },
-    {
-      "id": "10e5102cbbcce1bf1478",
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T23:33:33+00:00"
-    },
-    {
-      "id": "530d98f00fee3013704e",
-      "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
-      "summary": "Look, having Spirit City: Lofi Sessions on in the background all day makes me more productive, I swear.",
-      "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T23:32:02+00:00"
     }
   ]
 }
