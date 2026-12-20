@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:55:11.722682+00:00",
+  "updated_at": "2026-12-20T13:57:49.214738+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 24,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "e0459914fad7c13c4fab",
+      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters. Ibrahim Amash: The resident of Jisr az-Zarqa said his armed attackers beat him, shouted racist slogans and extensively damaged his car, and despite his calls for help, police only arrived after considerable delay. They also refused to register his complaint after he was discharged from hospital. Nouran Farra was with her husband and two children in their car when they were surrounded by attacker who identified her by her hijab. “The attackers surrounded their car, attempted to open its doors and shouted racist slogans. When a bystander urged them to stop because young children were inside, they responded: ‘They’re Arabs’ children, let them die too’, the NGO says. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T13:42:38+00:00"
+    },
+    {
+      "id": "6ce64278ddd02f005d48",
+      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "summary": "Series of incidents in Europe signal an apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched a fresh attack on the Kerch bridge connecting annexed Crimea to Russia on Sunday for the second time in three days, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv. The attack, reportedly involving about 200 drones and rockets, brought train traffic to a halt on the bridge that links Russia and the peninsula, according to Sergey Aksyonov, the region’s Moscow-installed leader. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T13:30:12+00:00"
+    },
+    {
+      "id": "c688ef8cffa743b3c72e",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T13:11:23+00:00"
+    },
+    {
+      "id": "5285a20104872dba38e2",
+      "title": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
+      "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by Florida’s surgeon general, Joseph Ladapo, now has an active medical license in Florida and is recommending antiparasitics and industrial bleach for illnesses on social media. He made a name for himself online by recommending unproven treatments, like the antiparasitic drug ivermectin, for treating Covid and cancer, and he also blamed Covid vaccines for cancer rates that began rising before the pandemic. Makis recently recommended that the more than 700,000 people who follow him on X turn to chlorine dioxide, a harmful industrial disinfectant, to help with flu and Covid, and he previously suggested it as a potential treatment for cancer. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T13:00:06+00:00"
+    },
+    {
       "id": "2dc92387a63d8cbacb8d",
       "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
       "summary": "DaniDev is vedinad.",
@@ -74,15 +110,6 @@
       "published": "2026-12-20T12:34:35+00:00"
     },
     {
-      "id": "e0459914fad7c13c4fab",
-      "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The new government is under siege by Netanyahu – Saturday’s rally is the fourth the former prime minister has called for and he’s urged supporters to turn out again next week to “bring down” the government. So what does it look like at the moment? Attempts to set the streets of Israel ablaze are dangerous and could exact a heavy toll in blood. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T12:18:54+00:00"
-    },
-    {
       "id": "c50df3ec948c9e90edf9",
       "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
       "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
@@ -90,6 +117,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-20T12:05:36+00:00"
+    },
+    {
+      "id": "060a7d18b484284fd022",
+      "title": "How long can organisations keep your data, and should you be concerned?",
+      "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their information had been stolen. You may have moved on – either by not buying from a retailer for years, or by closing or transferring an account – but there’s a chance your data is still lurking on a system somewhere. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-20T12:00:05+00:00"
     },
     {
       "id": "59607649b962756f6303",
@@ -4518,42 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-16T02:42:29+00:00"
-    },
-    {
-      "id": "cf9831afa9b378958909",
-      "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
-      "summary": "Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics. The breakthrough could unlock a new generation of electronic devices capable of operating in environments far too hot for conventional silicon chips.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-16T01:53:22+00:00"
-    },
-    {
-      "id": "1b8b5752478dc230b4f7",
-      "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-      "summary": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats. The country’s central bank has also urged the public to set up a second account with a different bank in case an attack took financial institutions offline. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T01:50:29+00:00"
-    },
-    {
-      "id": "2186d160e5c365505fb8",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T01:44:27+00:00"
-    },
-    {
-      "id": "a66b5da8e2a0110f2c73",
-      "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
-      "summary": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies Get our weekend culture and lifestyle email Warning: Aboriginal and Torres Strait Islander readers are advised that this article contains images and names of Indigenous Australians who have died. Kunmanara (Betty) Muffler, the Pitjantjatjara and Yankunytjatjara senior artist and ngangkari (traditional healer), has died aged 82. Sign up for our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T01:36:31+00:00"
     }
   ]
 }
