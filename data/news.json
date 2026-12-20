@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:44:03.024599+00:00",
+  "updated_at": "2026-12-20T20:59:46.537617+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,36 @@
   ],
   "articles": [
     {
+      "id": "b25d7037d81c75d32f33",
+      "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+      "summary": "Grand Theft Articuno.",
+      "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-20T20:41:10+00:00"
+    },
+    {
+      "id": "70400e5d27a099a1b97c",
+      "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+      "summary": "What could it mean?",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-20T19:59:36+00:00"
+    },
+    {
+      "id": "d457871117ff125797fd",
+      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New South Wales, Victoria, Tasmania, South Australia and Western Australia. On Tuesday, Melbourne residents can expect a 41C day ahead of relief and a cool change on Wednesday. Temperatures in the low 40Cs are expected across Victoria on Tuesday before easing on Wednesday, including in Bendigo, Ballarat, Horsham and Traralgon. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T19:53:55+00:00"
+    },
+    {
       "id": "7982955d9ae659f5100c",
       "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
       "source": "The Guardian World",
       "category": "International politik",
@@ -229,11 +256,20 @@
     {
       "id": "969b3507bb99782255d2",
       "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
-      "summary": "One year ago, the government held an election-winning lead. If votes were cast today, Anthony Albanese would be packing his bags Get our breaking news email , free app or daily news podcast Anthony Albanese and his Labor government end the year bruised and on-the-nose with voters. One year ago, they held an election-winning lead, according to the Guardian Essential poll . But if votes were cast today, Albanese would be packing his bags to leave the Lodge. Albanese and Labor were tracking well in the last poll of 2025, taken shortly before the Bondi terror attack. Soon afterward, polls found both votes had tanked. They only got worse as 2026 rolled on. Continue reading...",
+      "summary": "One year ago, the government held an election-winning lead. If votes were cast today, Anthony Albanese would be packing his bags Get our breaking news email , free app or daily news podcast Anthony Albanese and his Labor government end the year bruised and on the nose with voters. One year ago, they held an election-winning lead, according to the Guardian Essential poll . But if votes were cast today, Albanese would be packing his bags to leave the Lodge. Albanese and Labor were tracking well in the last poll of 2025, taken shortly before the Bondi terror attack. Soon afterward, polls found votes had tanked. They only got worse as 2026 rolled on. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-20T14:00:10+00:00"
+    },
+    {
+      "id": "7530bb27ab524f9222fd",
+      "title": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
+      "summary": "Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking news email , free app or daily news podcast Betty Zhang began working in a university neuroscience lab at the age of 15, and has dedicated herself to scientific research, innovation and investment ever since. The daughter of two academics, Zhang always believed she would complete a PhD. She took time away from study to work in venture capital, funding emerging research, and save enough money to return to university. But a government decision this month to cut funding to the PhD scholarships and postdoctoral research grants has her second-guessing. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T14:00:09+00:00"
     },
     {
       "id": "f88d8592bdb42e746a8d",
@@ -283,7 +319,7 @@
     {
       "id": "c50df3ec948c9e90edf9",
       "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
       "source": "Ars Technica",
       "category": "Teknologi og AI",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-16T08:00:33+00:00"
-    },
-    {
-      "id": "1d4bf704f89bfd59f4ed",
-      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T07:42:40+00:00"
-    },
-    {
-      "id": "912a0daed4ad3a6865f0",
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T07:38:40+00:00"
-    },
-    {
-      "id": "df7c9f8363d444be5b1b",
-      "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
-      "summary": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, including elections in France. The prime minister said that he still believed it was the right path for Britain to forge closer ties with the EU – and that his 10-year plan would set out new options for a deeper relationship. But speaking to reporters at the G20 summit in Miami, he said he was now torn about whether he still believed the UK should rejoin the EU in his lifetime. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T07:12:46+00:00"
-    },
-    {
-      "id": "2a670a0bd905684bc7eb",
-      "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
-      "summary": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessor Israel’s new security minister has committed to improving conditions in prisons, as the country’s supreme court investigates an outbreak of scabies, an easily treatable disease that has maimed and likely killed Palestinian detainees. Yair Golan promised to review detention policy “as soon as possible” and act swiftly to tackle violations and hold abusers accountable. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T07:00:32+00:00"
     }
   ]
 }
