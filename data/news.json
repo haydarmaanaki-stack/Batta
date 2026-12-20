@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:36:42.107994+00:00",
+  "updated_at": "2026-12-20T00:59:46.629811+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "c1d9eef13a2530744d5d",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T00:49:44+00:00"
+    },
+    {
+      "id": "bc50a72f23ca1c14dd8e",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-20T00:40:33+00:00"
+    },
+    {
+      "id": "7982955d9ae659f5100c",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. A notice on the government department’s website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T00:29:45+00:00"
+    },
+    {
+      "id": "d44d18cae3edfbd96f7a",
+      "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+      "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
+      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-20T00:19:38+00:00"
+    },
+    {
+      "id": "fa1a8a4339e85bbca388",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-20T00:17:49+00:00"
+    },
+    {
+      "id": "99d48993b037e6ce21e8",
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T23:43:01+00:00"
+    },
+    {
+      "id": "7f215e8425b62f213ec4",
+      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Sydney has been revealed as the 2027 host city for the Earthshot prize , the prestigious environmental award founded by Prince William. The event is being hailed as a special celebration of Australia, New Zealand and the Pacific Islands amid a global call to arms for environmental leadership. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-19T23:39:51+00:00"
+    },
+    {
       "id": "4e3d67c685016ee3165e",
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
@@ -75,8 +138,8 @@
     },
     {
       "id": "5a67859e8aca3bd970a2",
-      "title": "Six police injured during Tel Aviv protests against new Israeli government",
-      "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Six Israeli police officers were wounded on Saturday, the force said, as supporters of the former prime minister Benjamin Netanyahu rallied in Tel Aviv against his newly elected replacement, Gadi Eisenkot. Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”. Continue reading...",
+      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+      "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and 20 rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected replacement, Gadi Eisenkot, turned violent. Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
       "source": "The Guardian World",
       "category": "International politik",
@@ -111,7 +174,7 @@
     },
     {
       "id": "231f0c25082d262625e2",
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -162,15 +225,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-19T19:07:20+00:00"
-    },
-    {
-      "id": "99d48993b037e6ce21e8",
-      "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-      "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T19:00:45+00:00"
     },
     {
       "id": "401a5b648ed8d0a9c4f8",
@@ -546,8 +600,8 @@
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
       "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
+      "source": "BBC World",
+      "category": "International politik",
       "published": "2026-12-19T01:58:10+00:00"
     },
     {
@@ -4500,60 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-15T17:50:41+00:00"
-    },
-    {
-      "id": "70c85e5ab09c04c9ac4e",
-      "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-      "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for suggesting it was a weakening of the UK’s position. Burnham insisted he took a firm line against Russia’s invasion of Ukraine during the G20 summit and said the former prime minister was not correct to interpret it as a softening of language. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T17:42:51+00:00"
-    },
-    {
-      "id": "53c0d85767b99638c31c",
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T17:42:03+00:00"
-    },
-    {
-      "id": "a06b89b61e7221e2ac19",
-      "title": "Amerikansk tidligere missionær idømmes 33 års fængsel for overgreb mod børn",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/amerikansk-tidligere-missionaer-idoemmes-33-aars-faengsel-overgreb-mod-boern",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-15T17:41:38+00:00"
-    },
-    {
-      "id": "6940d3b1ddb679a504e3",
-      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-      "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
-      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T17:39:31+00:00"
-    },
-    {
-      "id": "33ca2416dce81cba070c",
-      "title": "Marvel Rivals has a throwing epidemic, but NetEase has acted quickly, banning 'several accounts' found guilty of intentional deranking",
-      "summary": "It's a minefield out there.",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T17:39:14+00:00"
-    },
-    {
-      "id": "d5415f8d04b74630eb45",
-      "title": "Xbox Labs' first project is a faster PC app, which the company claims improves initial load times by up to 60%",
-      "summary": "Some suspect the app has been vibe-coded.",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T17:38:10+00:00"
     }
   ]
 }
