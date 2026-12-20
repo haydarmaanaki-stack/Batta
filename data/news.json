@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:59:46.537617+00:00",
+  "updated_at": "2026-12-20T21:52:22.653460+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "10177249e1a31a9a68b4",
+      "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+      "summary": "\"It's a great example of the saying, 'a rising tide lifts all boats.'\"",
+      "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-20T21:27:12+00:00"
+    },
     {
       "id": "b25d7037d81c75d32f33",
       "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
@@ -4542,15 +4551,6 @@
       "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
       "summary": "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’ Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative stone at industrial speed and scale. Its founder says the new technology will help revive a dwindling heritage craft by creating new work for skilled masons and making the profession more accessible to women, people with disabilities and older workers. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T08:00:33+00:00"
-    },
-    {
-      "id": "b5ecbb2caab9ad07acbb",
-      "title": "Have you protected your passwords? What to do if you’re caught in a data hack",
-      "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Cyber-attacks are on the rise: how are you adapting? Hardly a day goes by without a data hack affecting a well-known organisation. The investment platforms Hargreaves Lansdown and AJ Bell have been hit by cyber-attacks that exposed the personal information of some clients. Retailers New Look, B&amp;Q, Wickes, Travis Perkins, Tesco and Sainsbury’s have also been attacked by criminals. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-16T08:00:33+00:00"
