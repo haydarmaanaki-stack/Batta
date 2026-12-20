@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:55:20.383795+00:00",
+  "updated_at": "2026-12-20T18:52:59.738744+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "299b219c6c0fd9486f06",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-20T18:20:30+00:00"
+    },
+    {
+      "id": "10d42dd2b0bd7e3318f2",
+      "title": "The Witcher review (2007)",
+      "summary": "Something slightly tedious this way comes",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "id": "f2c7b1dc7847d4ece28d",
+      "title": "What's your top videogame track of 2026?",
+      "summary": "Looking back on the year.",
+      "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "id": "50f4f841bb86c3a572c3",
+      "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
+      "summary": "The artist and games designer talks us through the games on her PC.",
+      "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "id": "d660e0c81e4a6d29e7bd",
+      "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+      "summary": "Ocean House Hotel, is that you?",
+      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "id": "399748b67a3cac3af0c2",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T17:57:08+00:00"
+    },
+    {
       "id": "231f0c25082d262625e2",
       "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
@@ -81,15 +135,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-20T16:00:00+00:00"
-    },
-    {
-      "id": "399748b67a3cac3af0c2",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T15:59:49+00:00"
     },
     {
       "id": "e0459914fad7c13c4fab",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-16T07:00:32+00:00"
-    },
-    {
-      "id": "e3f940939fdf5e8274ea",
-      "title": "‘Thrust into the dark ages’: the chaos behind the scenes at one Woolworths supermarket after double cyber-attack",
-      "summary": "Staff have been dealing with no deliveries for a week, manual rosters, hand-printed labels, store phones not working and offline CCTV Woolworths says online shopping won’t return until 2027 after cyber-attacks Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks It has been a week since a cyber-attack shut down Woolworths . Supermarket staff left to cope say they feel thrown into mayhem and as though they “cannot do anything”. One employee at a Victorian store told Guardian Australia of the “chaos” in stores, calling it “new territory for everyone”. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T06:46:05+00:00"
-    },
-    {
-      "id": "d87762daed7aaf9b1c7b",
-      "title": "To ishockeystjerner blandt finalisterne til Årets Sportsnavn",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/seneste-sport/ishockeystjerner-blandt-finalisterne-til-aarets-sportsnavn",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T06:29:03+00:00"
-    },
-    {
-      "id": "660eb7ba47311ead1716",
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-16T06:21:05+00:00"
-    },
-    {
-      "id": "63fc7f2de7a1dd9ed3b2",
-      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T06:09:13+00:00"
-    },
-    {
-      "id": "8dc1441169ad86618c4b",
-      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-      "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned there was potential for a catastrophic event to happen within weeks. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T06:02:47+00:00"
     }
   ]
 }
