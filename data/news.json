@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:59:46.629811+00:00",
+  "updated_at": "2026-12-20T01:51:13.148125+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "9847d56283c04034947d",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T01:15:27+00:00"
+    },
     {
       "id": "c1d9eef13a2530744d5d",
       "title": "This family share a home with young offenders - and say it's tougher than regular prison",
@@ -4545,15 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-15T18:00:31+00:00"
-    },
-    {
-      "id": "131cb1e243f22c525c57",
-      "title": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
-      "summary": "\"I always keep the A, B, C version of a battle plan.\"",
-      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T17:50:41+00:00"
     }
   ]
 }
