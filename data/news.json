@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:49:19.666486+00:00",
+  "updated_at": "2026-12-20T09:42:02.371557+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 22,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "abe1efc0d9f714b4ca3b",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T09:37:08+00:00"
+    },
+    {
+      "id": "b0897459b50d50a26590",
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T09:24:29+00:00"
+    },
+    {
+      "id": "d783b4025447af13eee3",
+      "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+      "summary": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
+      "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-20T09:23:15+00:00"
+    },
+    {
+      "id": "12439cd08f0e4c973a72",
+      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+      "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T08:58:49+00:00"
+    },
+    {
       "id": "d3285a3a285733eb3746",
       "title": "Ancient woodland purchase expands nature reserve",
       "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
@@ -63,6 +99,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-20T07:05:49+00:00"
+    },
+    {
+      "id": "a70a507dbaa90b8ba85e",
+      "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+      "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family’s safe word. At that point the phone line goes dead. Continue reading...",
+      "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-20T07:00:03+00:00"
     },
     {
       "id": "c7111e515f5f20441328",
@@ -90,15 +135,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-20T05:49:20+00:00"
-    },
-    {
-      "id": "b0897459b50d50a26590",
-      "title": "Dozens injured as Israel anti-government protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T05:48:41+00:00"
     },
     {
       "id": "778e40f0153db4d9ed7d",
@@ -4518,42 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-15T23:08:57+00:00"
-    },
-    {
-      "id": "52c6ea19cfe264e26cda",
-      "title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
-      "summary": "Matchmaking is coming back to Splitgate, Arena Reloaded, and Empulse, new projects \"across multiple genres\" are being prototyped, and some lessons have been learned.",
-      "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T22:25:04+00:00"
-    },
-    {
-      "id": "b09b5a84b968df3a2a16",
-      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-      "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee in New South Wales has been rejected by the state’s planning commission because of unacceptable risks to human health. Residents of the village of Lue, who have fought the proposal for years, said the Independent Planning Commission had made “the right decision” in rejecting the Bowdens silver project, which sought to extract and process up to 30m tonnes of ore over 23 years. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T22:06:06+00:00"
-    },
-    {
-      "id": "08c0a842f80791fd63de",
-      "title": "Australia’s most complained about commercials revealed",
-      "summary": "Lyka’s ad for dog food depicting a messy poo pickup garnered the most individual complaints Get our breaking news email , free app or daily news podcast Australians do not want to see dog poo at dinner or laugh with a telco, according to newly revealed viewer feedback. Commercials regulator Ad Standards received nearly 6,000 complaints this year, with gripes covering hygiene, violence and simply unpleasant imagery. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T21:44:15+00:00"
-    },
-    {
-      "id": "67e71d84aae1ce3214ae",
-      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-      "summary": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about the international pact the prime minister hopes to broker at the UK’s G20 summit. Donald Trump formally handed over the presidency of the G20 to the UK on Tuesday, giving Burnham a ceremonial gavel. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-15T21:42:25+00:00"
     }
   ]
 }
