@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:47:16.695094+00:00",
+  "updated_at": "2026-12-20T03:47:18.216926+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "0018ab300eade4c0b22f",
+      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flying. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T03:19:54+00:00"
+    },
+    {
+      "id": "7f215e8425b62f213ec4",
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize , an award founded by the prince that gives winners grants to continue their environmental work. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T03:07:36+00:00"
+    },
     {
       "id": "c2d8c901aa55df0c01d7",
       "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
@@ -126,15 +144,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-19T23:43:01+00:00"
-    },
-    {
-      "id": "7f215e8425b62f213ec4",
-      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Sydney has been revealed as the 2027 host city for the Earthshot prize , the prestigious environmental award founded by Prince William. The event is being hailed as a special celebration of Australia, New Zealand and the Pacific Islands amid a global call to arms for environmental leadership. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T23:39:51+00:00"
     },
     {
       "id": "4e3d67c685016ee3165e",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-15T18:24:28+00:00"
-    },
-    {
-      "id": "0fc3a1fa2cbcfea61dbf",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-15T18:22:58+00:00"
     }
   ]
 }
