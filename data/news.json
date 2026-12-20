@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:52:22.653460+00:00",
+  "updated_at": "2026-12-20T22:52:19.336051+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "c6dcc552771270a9db49",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T22:19:15+00:00"
+    },
+    {
+      "id": "e97b379b932b878e11f9",
+      "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+      "summary": "The Path's a little more crowded than it was before.",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-20T22:13:44+00:00"
+    },
+    {
+      "id": "57f23171afb913589db2",
+      "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+      "summary": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast. This sounds like a joke and it is, but only because if I don’t make one I will have a panic attack. This is very, very serious. In the old days (2025), hackers were mostly interested in stealing data. With only a few key details, digital criminals could withdraw your money, take out loans in your name and steal your identity. Sign up for a weekly email featuring our best reads Anna Spargo-Ryan is the author of A Kind of Magic, The Gulf and The Paper House, and a winner of the Horne prize Continue reading...",
+      "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-20T22:03:31+00:00"
+    },
     {
       "id": "10177249e1a31a9a68b4",
       "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
@@ -191,15 +218,6 @@
       "published": "2026-12-20T15:52:00+00:00"
     },
     {
-      "id": "c6dcc552771270a9db49",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T15:50:30+00:00"
-    },
-    {
       "id": "f4efc6327d3401e27086",
       "title": "Vance calls out hecklers as he's booed at conservative conference",
       "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
@@ -219,7 +237,7 @@
     },
     {
       "id": "09f9970277e7acf651bf",
-      "title": "Dang, League of Legends players sure do love ARAM Mayehm",
+      "title": "Dang, League of Legends players sure do love ARAM Mayhem",
       "summary": "Sometimes I forget just how many people play this game.",
       "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
       "source": "PC Gamer",
@@ -4536,24 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-16T09:46:30+00:00"
-    },
-    {
-      "id": "5285be445386dea15a24",
-      "title": "Ni mænd anholdt i stor narkoaktion",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/ni-maend-anholdt-i-stor-narkoaktion",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T08:25:19+00:00"
-    },
-    {
-      "id": "26fcb81932fb7fb5f47d",
-      "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
-      "summary": "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’ Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative stone at industrial speed and scale. Its founder says the new technology will help revive a dwindling heritage craft by creating new work for skilled masons and making the profession more accessible to women, people with disabilities and older workers. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T08:00:33+00:00"
     }
   ]
 }
