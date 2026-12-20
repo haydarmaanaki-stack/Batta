@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:41:56.436713+00:00",
+  "updated_at": "2026-12-20T06:57:02.553372+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "c7111e515f5f20441328",
+      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, predominantly with people who identify as Ogiek”. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T06:00:59+00:00"
+    },
+    {
+      "id": "f742a573fc623154daab",
+      "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
+      "summary": "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spike over what a rightwing government could mean for the nearly 1.2 million people who have applied to regularise their status. “Our phones haven’t stopped ringing,” said Victoria Columba, a spokesperson for the Regularisation Now movement in Catalonia. “People are anxious, they’re calling us crying. People put everything they had into applying for this regularisation.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T06:00:59+00:00"
+    },
+    {
+      "id": "6a364afba1f6dc46383f",
+      "title": "Jordan henretter flere terrordømte",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-20T05:49:20+00:00"
+    },
+    {
+      "id": "b0897459b50d50a26590",
+      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T05:48:41+00:00"
+    },
     {
       "id": "778e40f0153db4d9ed7d",
       "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
@@ -171,15 +207,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-20T00:16:54+00:00"
-    },
-    {
-      "id": "b0897459b50d50a26590",
-      "title": "Police officers injured as Israel anti-government protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T00:05:23+00:00"
     },
     {
       "id": "99d48993b037e6ce21e8",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-15T21:32:38+00:00"
-    },
-    {
-      "id": "9a91cac4e909e775473c",
-      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-      "summary": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasion of the country – hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister Sergei Lavrov. Donald Trump scrambled to get the summit back on track after rambling speeches and a late night at his Mar-a-Lago club on Monday, where Rubio, the US secretary of state, and the US vice-president had friendly exchanges with Lavrov that attracted widespread criticism. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T21:00:08+00:00"
-    },
-    {
-      "id": "8ca6e10c42a2c2c3ceb9",
-      "title": "New Israeli foreign minister promises to crack down on settler violence",
-      "summary": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-15T20:31:46+00:00"
-    },
-    {
-      "id": "41c42acfb0b1fdc6cbdb",
-      "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
-      "summary": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
-      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-15T20:18:58+00:00"
     }
   ]
 }
