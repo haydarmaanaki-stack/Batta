@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:54:43.222047+00:00",
+  "updated_at": "2026-12-21T16:54:04.103935+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 32,
+      "count": 33,
       "status": "ok"
     },
     {
@@ -56,6 +56,78 @@
   ],
   "articles": [
     {
+      "id": "1ee7a3ad851236fb1f63",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T16:47:35+00:00"
+    },
+    {
+      "id": "7897fa763b3e6ea7e0be",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T16:45:04+00:00"
+    },
+    {
+      "id": "cf6380ea1269cc019e1e",
+      "title": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'",
+      "summary": "The prototype biotic \"was designed as a versatile secondary ability\".",
+      "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T16:40:47+00:00"
+    },
+    {
+      "id": "70e8a04e88aba1d9f89c",
+      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers for decades, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T16:37:32+00:00"
+    },
+    {
+      "id": "7c7d83e37f003af8b199",
+      "title": "Logitech G Pro X3 Superstrike review",
+      "summary": "More speedy clicks, for more money.",
+      "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T16:37:30+00:00"
+    },
+    {
+      "id": "a8e25a7f4e627a0f998e",
+      "title": "Anglo American mine’s toxic spill into Chile river prompts environmental crisis",
+      "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills contaminating waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho river, which flows through the country’s capital, Santiago. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T16:32:03+00:00"
+    },
+    {
+      "id": "103d175ecc33b4d177b9",
+      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+      "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T16:00:33+00:00"
+    },
+    {
+      "id": "6055157d4cefa543bd6b",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T15:54:41+00:00"
+    },
+    {
       "id": "deb3f086b8464cb3d823",
       "title": "Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'",
       "summary": "'Congratulations', I say through my teeth.",
@@ -63,15 +135,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T15:51:38+00:00"
-    },
-    {
-      "id": "7897fa763b3e6ea7e0be",
-      "title": "Thousands without power in northwest US as winter storm snarls travel before Christmas",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T15:50:04+00:00"
     },
     {
       "id": "5aee33a0549534d80f2c",
@@ -112,7 +175,7 @@
     {
       "id": "beaf8d95c4131e0069fc",
       "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
-      "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend upcoming tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets. A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020. Continue reading...",
+      "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets. A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
       "source": "The Guardian World",
       "category": "International politik",
@@ -153,15 +216,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T14:31:15+00:00"
-    },
-    {
-      "id": "6055157d4cefa543bd6b",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T14:30:59+00:00"
     },
     {
       "id": "0146ceecd72dcc2e6e5c",
@@ -396,15 +450,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-21T11:47:01+00:00"
-    },
-    {
-      "id": "70e8a04e88aba1d9f89c",
-      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry announced his death in a statement that described Mounir, known as the King throughout his decades-long career, as a unique artist who often blended his Nubian heritage into modern music, songs that resonated across generations. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T11:31:55+00:00"
     },
     {
       "id": "81f479dfcb07910b1037",
@@ -756,15 +801,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T04:56:57+00:00"
-    },
-    {
-      "id": "a8e25a7f4e627a0f998e",
-      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-      "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response Service, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T04:51:16+00:00"
     },
     {
       "id": "e7d3ea81a3db082e8d35",
@@ -1498,7 +1534,7 @@
     {
       "id": "0c3f8b3731467d2c4d15",
       "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.",
       "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
       "source": "Ars Technica",
       "category": "Teknologi og AI",
@@ -4518,42 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T00:30:57+00:00"
-    },
-    {
-      "id": "6e68675eb90e6328dd5a",
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T00:18:13+00:00"
-    },
-    {
-      "id": "273056dde9f61344472e",
-      "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
-      "summary": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing Tony Blair wished to “create a firm basis for doing business” with Vladimir Putin despite international concerns over civilian casualties in Russia’s war against Chechnya at the time, newly released files show. The two men first spoke on the telephone in December 1999, four months after Putin, then a relative unknown, was appointed prime minister, and shortly before he became acting president of the Russian Federation upon Boris Yeltsin’s surprise New Year’s Eve resignation. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T00:01:58+00:00"
-    },
-    {
-      "id": "63d8af381f7ad77d83a7",
-      "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
-      "summary": "Liberals and Nationals fall short of 21 seats needed for upper house majority as results for Legislative Council declared Victorian election results: map and seat counts See all our Victoria state election coverage The Victorian Coalition government will need support from One Nation, the Greens or Labor to pass legislation, with the final makeup of the upper house now decided. The Victorian Electoral Commission declared the results for all eight regions of the Legislative Council on Thursday, after a computerised count of preferences to determine which candidates had reached the required quotas. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T22:50:11+00:00"
-    },
-    {
-      "id": "927de9eec247474e3204",
-      "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
-      "summary": "Dwarf WHAT?",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T22:36:48+00:00"
     }
   ]
 }
