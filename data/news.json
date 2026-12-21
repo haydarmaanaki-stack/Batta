@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T09:06:33.917429+00:00",
-  "feeds_ok": 9,
+  "updated_at": "2026-12-21T10:05:11.560005+00:00",
+  "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 0,
-      "status": "empty_or_unavailable"
+      "count": 20,
+      "status": "ok"
     },
     {
       "source": "BBC World",
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "1414f22906af4aa72733",
+      "title": "Ombudsmand: Systemet svigtede op til indsats død",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ombudsmand-systemet-svigtede-op-til-indsats-doed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T10:03:06+00:00"
+    },
+    {
+      "id": "e785296d1ab1bdb1e84f",
+      "title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
+      "summary": "Crushing hordes of enemies with damaging diction like CUDDLES (11 pts) and REPUBLICANIZING (32 pts).",
+      "url": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T10:00:00+00:00"
+    },
+    {
+      "id": "c6dcc552771270a9db49",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T09:41:29+00:00"
+    },
+    {
+      "id": "0ca4d268aee1a2db6fa6",
+      "title": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/efter-skandaler-pave-leo-kommer-med-opfordring-til-kardinaler",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T09:34:13+00:00"
+    },
+    {
+      "id": "cda59aa5513af2394f6c",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T09:28:34+00:00"
+    },
+    {
+      "id": "1f8de3bbd3b6fe2e3acc",
+      "title": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
+      "summary": "Dar es Salaam suffers a deluge and Galicia sees 100mph winds. Plus, temperatures due to plunge in the western United States Much of the western coastline of Spain and Portugal has been in a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday evening, Diane produced waves of a size rarely measured even in the Atlantic off the coast of Galicia, with the highest individual waves measured at 21.19 metres by the Estaca de Bares deep-water buoy. Estaca de Bares, Spain’s northernmost point, also recorded the strongest gust on Saturday of 156km/h (approximately 97mph) with many other sites recording gusts of over 100km/h (62mph) including Puig Sesolles located on the eastern coast on Spain, just north of Barcelona, that recorded a maximum wind gust of 121.7km/h (approximately 76mph) on Saturday evening. Much of the north and western coastline remained under a red level warning for coastal events, the highest issued, into Sunday with eight stretches of Portugal also under red level until Sunday afternoon. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T09:28:17+00:00"
+    },
+    {
       "id": "1d1c361dbe11b8af7db2",
       "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
       "summary": "Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry Get our breaking news email , free app or daily news podcast Well-known Melbourne identity Mick Gatto has denied any wrongdoing after he and his wife were charged with fraud offences, and claimed the allegations relate to demerit points. Gatto, 70, and his wife, Cheryl, 72, were charged as part of a broader police investigation into alleged criminal activity in Victoria’s construction industry. Continue reading...",
@@ -72,6 +126,24 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T08:31:35+00:00"
+    },
+    {
+      "id": "46f2e6ba0e296b3503d3",
+      "title": "Forbrugertilliden er i fremgang, men stadig i minus",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/forbrugertilliden-er-i-fremgang-men-stadig-i-minus",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T07:51:47+00:00"
+    },
+    {
+      "id": "058dd784d7239f052cb6",
+      "title": "Teenageres varetægtsfængsling i Hadsten-sag forlænges",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/teenageres-varetaegtsfaengsling-i-hadsten-sag-forlaenges",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T07:45:01+00:00"
     },
     {
       "id": "77d998b08e2756913117",
@@ -101,6 +173,15 @@
       "published": "2026-12-21T07:10:55+00:00"
     },
     {
+      "id": "95608c9319f2376ca41c",
+      "title": "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
+      "summary": "Donald Trump’s wrecking ball has destroyed the old world order – and opened up the freedoms and possibilities of an internet that works for all of us When the Guardian asked me to pick my best ever year, there was no contest: it was this year, 2026, the year we created the policy space to build something truly different – and better. The year started with a bang. Canadian prime minister (and recovering central banker) Mark Carney travelled to Davos to blow the minds of a hall full of finance ghouls and politicians, announcing that the world order had ruptured . That much was self-evident to anyone who’d kept even a cursory eye on the headlines since Donald Trump retook office the year before. But plenty of the people in that room were doubtless wishcasting that after Trump left office (or keeled over from a Big Mac-induced blockage) things would go back to normal. Cory Doctorow is a science fiction author, activist and journalist. He is the author of dozens of books, most recently The Reverse Centaur’s Guide to Life After AI Continue reading...",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T07:00:30+00:00"
+    },
+    {
       "id": "578b376c989f13807aaf",
       "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
       "summary": "Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwide In an old plastic pipe factory on the outskirts of Durham, a robot zips along a rail running around the ceiling of a new clean room. A box on a wire drops down, and feeds a wafer of semiconducting material into a large machine. Inside, ultraviolet light beams down on the wafer through £3m lenses, drawing a pattern of transistors that are the building blocks of computer chips. The factory is making chips, with a literal twist: they can bend without breaking. The manufacturer, Pragmatic Semiconductor, is hoping the chips will at first be used as a stamp of authenticity in luxury handbags, and a seal to make sure that expensive alcohol or medicines have not been tampered with. Continue reading...",
@@ -117,15 +198,6 @@
       "source": "DR",
       "category": "Kultur og filosofi",
       "published": "2026-12-21T06:49:42+00:00"
-    },
-    {
-      "id": "c6dcc552771270a9db49",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T06:32:34+00:00"
     },
     {
       "id": "5c275c6ece1da43f7a5c",
@@ -210,7 +282,7 @@
     },
     {
       "id": "8ad5f5688b48b59e1966",
-      "title": "Four Seasons singer Frankie Valli has died aged 92",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
       "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
       "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -291,7 +363,7 @@
     },
     {
       "id": "4a3bd1a27d734686e829",
-      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
       "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
       "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -405,15 +477,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-20T21:27:12+00:00"
-    },
-    {
-      "id": "cda59aa5513af2394f6c",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T21:06:14+00:00"
     },
     {
       "id": "b25d7037d81c75d32f33",
@@ -4491,69 +4554,6 @@
       "source": "DR",
       "category": "Teknologi og AI",
       "published": "2026-12-16T15:00:03+00:00"
-    },
-    {
-      "id": "b15b969e2a1cf9e5d1fc",
-      "title": "Everyone's pivoting to military space—except this deep space startup",
-      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T14:43:16+00:00"
-    },
-    {
-      "id": "679d6c5e20192c771689",
-      "title": "35-årig idømmes forvaring for seksuelt motiveret drab på 79-årig",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/35-aarig-idoemmes-forvaring-seksuelt-motiveret-drab-paa-79-aarig",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T14:27:25+00:00"
-    },
-    {
-      "id": "35cdc5e19a42b6b18497",
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T14:22:58+00:00"
-    },
-    {
-      "id": "5d6cb807ce8439660c16",
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T14:21:56+00:00"
-    },
-    {
-      "id": "984ba19ec44a93aa13d2",
-      "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
-      "summary": "Changes will be implemented \"over the coming days\".",
-      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T14:06:53+00:00"
-    },
-    {
-      "id": "7824221c9676c806225a",
-      "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-      "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after voluntary blood tests detected elevated metal levels in some people living in its vicinity. Members of the Cadia Community Sustainability Network (CCSN) have been concerned about potential air, land and water pollution emanating from the Cadia goldmine near Orange in the state’s central west. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T14:00:41+00:00"
-    },
-    {
-      "id": "fc0ef08b363b0affdd1c",
-      "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
-      "summary": "Price of most categories of gifts rising at fraction of broader inflation – apart from one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones to books, buy them some new clothes or sports gear … and steer them gently away from expecting that new Nintendo or video game. While the cost of living is proving perpetually punishing for Australians, the price of most categories of gifts has been rising at a fraction of broader inflation. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T14:00:40+00:00"
     }
   ]
 }
