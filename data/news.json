@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:46:02.101263+00:00",
+  "updated_at": "2026-12-21T01:34:14.646267+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "e7d3ea81a3db082e8d35",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In the thousands they came. Battling a sharp Melbourne sun, holding signs and draped in flags, they descended on Victoria’s parliament. Inside, the new premier, Jess Wilson was celebrating the first day of the 61st parliament – but packed outside from Collins Street to La Trobe Street like sardines, tens of thousands had come to roar. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T01:18:53+00:00"
+    },
+    {
+      "id": "15c51b4ee6c75adcc6ba",
+      "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+      "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
+      "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T01:05:14+00:00"
+    },
+    {
+      "id": "fd8075ce181970da7ad9",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T00:19:42+00:00"
+    },
+    {
+      "id": "d457871117ff125797fd",
+      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New South Wales, Victoria, Tasmania, South Australia and Western Australia. On Tuesday, Melbourne residents can expect a 41C day ahead of relief and a cool change on Wednesday. Temperatures in the low 40Cs are expected across Victoria on Tuesday before easing on Wednesday, including in Bendigo, Ballarat, Horsham and Traralgon. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T00:09:06+00:00"
+    },
+    {
+      "id": "2073fd2874a868085179",
+      "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+      "summary": "Despite an inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast More than 12 years after three-year-old William Tyrrell disappeared, his family still do not have any answers as to what may have happened to him. William vanished from the house belonging to the mother of his female foster carer in Kendall on the New South Wales mid-north coast on 12 September 2014. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-20T23:31:20+00:00"
+    },
     {
       "id": "91e565871f88497588ba",
       "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
@@ -117,15 +162,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-20T19:59:36+00:00"
-    },
-    {
-      "id": "d457871117ff125797fd",
-      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New South Wales, Victoria, Tasmania, South Australia and Western Australia. On Tuesday, Melbourne residents can expect a 41C day ahead of relief and a cool change on Wednesday. Temperatures in the low 40Cs are expected across Victoria on Tuesday before easing on Wednesday, including in Bendigo, Ballarat, Horsham and Traralgon. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T19:53:55+00:00"
     },
     {
       "id": "7982955d9ae659f5100c",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-16T11:01:36+00:00"
-    },
-    {
-      "id": "7d355cb6eae89f9f1988",
-      "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-      "summary": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit challenging US military aid to Israel, arguing that the state department cannot evade a law barring assistance to foreign military units implicated in gross human rights violations. In a brief filed on 25 November, Senators Chris Van Hollen, Jeff Merkley and Peter Welch asked the court to reject the government’s latest bid to dismiss the case and to allow limited discovery, including judicial review of a classified state department inspector general report. They are not asking the judge to halt military assistance or take control of foreign policy. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T11:00:37+00:00"
-    },
-    {
-      "id": "d5aa058ef884a21eb9db",
-      "title": "The secret to a longer life may involve less protein, not fewer calories",
-      "summary": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central to this process is a hormone called FGF21, which signals the brain when protein is scarce and helps orchestrate changes throughout the body.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-16T10:42:12+00:00"
-    },
-    {
-      "id": "751a9a2c623a52f97e00",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T10:02:36+00:00"
-    },
-    {
-      "id": "9fc5b4e2c7921fbabe09",
-      "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
-      "summary": "Revelations expected to raise further questions over suitability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Nvidia’s Jensen Huang has reportedly admitted to having more affairs with foreign nationals than previously acknowledged in public. Huang told a closed-door session of the US House intelligence committee last Thursday that he had a sexual relationship with a woman from Taiwan and at least one other foreign national, according to reports from Reuters and the New York Times. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T09:47:16+00:00"
     }
   ]
 }
