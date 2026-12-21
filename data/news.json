@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:06:28.395766+00:00",
+  "updated_at": "2026-12-21T14:10:27.905628+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "ea166f07c1d3f904432c",
+      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "summary": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge. Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section. The full scale of the damage was not immediately clear. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T13:49:18+00:00"
+    },
+    {
+      "id": "8ad5f5688b48b59e1966",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T13:26:08+00:00"
+    },
+    {
+      "id": "609a106f44bd4f81a363",
+      "title": "Preben Elkjær stopper på Viaplay efter 29 år",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T13:23:40+00:00"
+    },
+    {
+      "id": "6055157d4cefa543bd6b",
+      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T13:12:53+00:00"
+    },
+    {
+      "id": "339251766dec0dc51484",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T13:08:30+00:00"
+    },
+    {
+      "id": "3dab71cd59219e475be7",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T13:01:36+00:00"
+    },
+    {
+      "id": "e5d4304ca01d9b55bb43",
+      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+      "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-21T13:00:53+00:00"
+    },
+    {
       "id": "d34e4c7469c0758f9ced",
       "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
       "summary": "",
@@ -74,18 +137,9 @@
       "published": "2026-12-21T12:57:45+00:00"
     },
     {
-      "id": "339251766dec0dc51484",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T12:51:24+00:00"
-    },
-    {
       "id": "902a14027f43702a434e",
       "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-      "summary": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia on Monday to assist the investigation into last week’s deadly explosions at a TNT plant , as Brussels said it was “deeply concerned” at reports that US intelligence believed Russian military spies were behind the blasts. Three prosecutors and two experts from Eurojust, the bloc’s criminal justice cooperation agency, will join Serbian organised crime prosecutors leading the investigation, the country’s chief prosecutor said over the weekend, with the UK and the US also offering assistance. Continue reading...",
+      "summary": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the investigation into last week’s deadly explosions at a TNT plant , as Brussels says it is “deeply concerned” at reports that US intelligence believed Russian military spies were behind the blasts. Three prosecutors and two experts from Eurojust, the bloc’s criminal justice cooperation agency, would join Serbian organised crime prosecutors leading the investigation on Monday, the country’s chief prosecutor said over the weekend, with the UK and the US also offering assistance. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
       "source": "The Guardian World",
       "category": "International politik",
@@ -99,6 +153,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-21T12:47:35+00:00"
+    },
+    {
+      "id": "63135e3b91c726b69204",
+      "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+      "summary": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 other genes, many connected to the immune system. The breakthrough could reveal previously unknown mechanisms behind type 1 diabetes and open the door to new treatment strategies.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-21T12:46:52+00:00"
     },
     {
       "id": "7897fa763b3e6ea7e0be",
@@ -126,15 +189,6 @@
       "source": "Smithsonian History",
       "category": "Historie og arkæologi",
       "published": "2026-12-21T12:45:00+00:00"
-    },
-    {
-      "id": "6055157d4cefa543bd6b",
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T12:40:14+00:00"
     },
     {
       "id": "ca102551d418d06547e6",
@@ -171,6 +225,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T12:27:40+00:00"
+    },
+    {
+      "id": "579b2fd93b5821002335",
+      "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
+      "summary": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-21T12:23:15+00:00"
     },
     {
       "id": "d619b2ce32909553a8df",
@@ -236,6 +299,15 @@
       "published": "2026-12-21T11:17:03+00:00"
     },
     {
+      "id": "e1b115a0cf3deb5be44e",
+      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+      "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe’s oldest stars.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-21T11:10:21+00:00"
+    },
+    {
       "id": "d781f7b5ba46c6fb7774",
       "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
       "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
@@ -270,6 +342,15 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-21T10:22:56+00:00"
+    },
+    {
+      "id": "de224a170f7c05aff2df",
+      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+      "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-21T10:18:40+00:00"
     },
     {
       "id": "f76769c78d5a2fda6d59",
@@ -342,6 +423,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T09:28:17+00:00"
+    },
+    {
+      "id": "e6b09a79cac3462a6d4f",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-21T08:45:11+00:00"
     },
     {
       "id": "1d1c361dbe11b8af7db2",
@@ -515,15 +605,6 @@
       "published": "2026-12-21T05:45:55+00:00"
     },
     {
-      "id": "8ad5f5688b48b59e1966",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T05:35:00+00:00"
-    },
-    {
       "id": "0c8ee9d7fbe6ec2b8544",
       "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
       "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
@@ -578,6 +659,15 @@
       "published": "2026-12-21T04:07:50+00:00"
     },
     {
+      "id": "7732771a7324a39d610d",
+      "title": "Scientists discover a better way to make materials glow in the dark",
+      "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-21T04:01:18+00:00"
+    },
+    {
       "id": "399748b67a3cac3af0c2",
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
@@ -603,6 +693,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T02:00:16+00:00"
+    },
+    {
+      "id": "8f2b6343fc0e328aba8a",
+      "title": "These 3 common sleep habits may be quietly aging your brain",
+      "summary": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs for long-term brain health.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-21T01:24:24+00:00"
     },
     {
       "id": "15c51b4ee6c75adcc6ba",
@@ -857,6 +956,15 @@
       "published": "2026-12-20T14:27:09+00:00"
     },
     {
+      "id": "b7994406445fb6fb2dbe",
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-20T14:22:17+00:00"
+    },
+    {
       "id": "2e1049ee5c351c98051d",
       "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
       "summary": "Why make one Renegade successor when you can make two?",
@@ -911,6 +1019,24 @@
       "published": "2026-12-20T14:00:07+00:00"
     },
     {
+      "id": "f031d56b713e22f826e5",
+      "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+      "summary": "Scientists have identified a protein released by the brain’s immune cells that helps Parkinson’s disease spread from neuron to neuron. Blocking this protein with antibodies prevented the spread of damage in laboratory experiments, opening a promising path toward slowing disease progression.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-20T13:44:02+00:00"
+    },
+    {
+      "id": "7313421eb5567358498b",
+      "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
+      "summary": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-20T13:24:00+00:00"
+    },
+    {
       "id": "c688ef8cffa743b3c72e",
       "title": "Maldives says it has documents showing historic claim to Chagos Islands",
       "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
@@ -936,6 +1062,24 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-20T12:34:35+00:00"
+    },
+    {
+      "id": "45200b9b0575fc2c945f",
+      "title": "Scientists discover a hidden weakness in “forever chemicals”",
+      "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-20T12:30:54+00:00"
+    },
+    {
+      "id": "643d22224585059776ba",
+      "title": "Two natural molecules could rival Ozempic with fewer side effects",
+      "summary": "Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs of nausea. The findings could pave the way for more targeted weight-loss drugs with fewer unwanted side effects.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-20T12:06:44+00:00"
     },
     {
       "id": "c50df3ec948c9e90edf9",
@@ -1073,6 +1217,15 @@
       "published": "2026-12-20T05:26:43+00:00"
     },
     {
+      "id": "76ac614972dc607cc062",
+      "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
+      "summary": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in aging mice, offering a promising new avenue for combating age-related physical decline.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-20T03:56:33+00:00"
+    },
+    {
       "id": "0018ab300eade4c0b22f",
       "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
       "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. Continue reading...",
@@ -1107,6 +1260,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-20T02:00:53+00:00"
+    },
+    {
+      "id": "6a7d75c1b36f99a4f8a6",
+      "title": "Why do some people develop an irregular heartbeat 40 years too early?",
+      "summary": "Scientists have uncovered how rare mutations and common variations in our DNA can combine to disrupt the heart’s natural rhythm, potentially triggering atrial fibrillation at a surprisingly young age. The discovery could pave the way for earlier detection and prevention of life-threatening strokes.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005702.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-20T01:45:32+00:00"
     },
     {
       "id": "9847d56283c04034947d",
@@ -1424,6 +1586,24 @@
       "published": "2026-12-19T15:00:40+00:00"
     },
     {
+      "id": "362d5a5d1c53f92da17c",
+      "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
+      "summary": "Researchers have developed an AI system that can make everyday meals healthier and more affordable by swapping just one to three ingredients. Computational tests showed that these simple changes could improve nutritional quality by 10% while reducing meal costs by up to 34%.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-19T14:54:13+00:00"
+    },
+    {
+      "id": "8f39cf18c0cbda4369e5",
+      "title": "AI can predict your risk of death from just one photo of your face",
+      "summary": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill patients who might otherwise go unnoticed while opening new possibilities for studying biological aging.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-19T14:42:02+00:00"
+    },
+    {
       "id": "72d3a8f29bc8e4fb3227",
       "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
       "summary": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden curls flowing out from under a striped handkerchief. Next to him a sign read: “Hunger strike: day 25.” His spot is directly in front of Anthropic’s headquarters – a glittery skyscraper a stone’s throw from offices for Google, Meta, Salesforce and a dozen AI startups. Across the street is a Chipotle; next door is a nightclub. Continue reading...",
@@ -1449,6 +1629,15 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-19T14:00:38+00:00"
+    },
+    {
+      "id": "1e5f0d01e67813e2af29",
+      "title": "Mars may still be capable of supporting life today, scientists say",
+      "summary": "Mars repeatedly experienced conditions capable of supporting life over billions of years, alternating between warm, wet environments and cold, dry landscapes. Scientists are now exploring whether hidden pockets of habitability could persist today, raising intriguing possibilities for the discovery of Martian life.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-19T13:56:59+00:00"
     },
     {
       "id": "552bcd52cad607de4209",
@@ -3980,6 +4169,15 @@
       "published": "2026-12-17T06:00:05+00:00"
     },
     {
+      "id": "a59e488b4575ad498e03",
+      "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+      "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-17T05:57:12+00:00"
+    },
+    {
       "id": "f60684537abbcc68d182",
       "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
       "summary": "This blog is now closed Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and w",
@@ -4356,204 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-16T19:46:55+00:00"
-    },
-    {
-      "id": "ae612bb68b89a31b942f",
-      "title": "Israel approves new settlement expansion in occupied West Bank",
-      "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel has approved the construction of thousands of homes in the occupied West Bank and given official status to three “outposts”, the wildcat settlements linked to most extremist violence against Palestinians. The defence minister, Avidgor Lieberman, a settler himself, welcomed the first settlement expansion under Israel’s new government on Wednesday and promised more construction in occupied Palestine. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T19:45:50+00:00"
-    },
-    {
-      "id": "31444211a1a419f23133",
-      "title": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
-      "summary": "Google reverses decision to disable search for schools that reject its AI tools after FTC hits it with a $1 billion fine.",
-      "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T19:40:48+00:00"
-    },
-    {
-      "id": "946c17d80ac459f3e977",
-      "title": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/dansk-skuespiller-nomineret-til-fornem-filmpris-i-sverige",
-      "source": "DR",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-16T19:35:02+00:00"
-    },
-    {
-      "id": "681d7a594c0e172635e5",
-      "title": "Familie til afdød fransk Holocaust-overlever deltager i hyldestceremoni",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/familie-til-afdoed-fransk-holocaust-overlever-deltager-i-hyldestceremoni",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T19:26:47+00:00"
-    },
-    {
-      "id": "7c15e3ed50154570db03",
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T19:26:16+00:00"
-    },
-    {
-      "id": "b9a9e3ffd653c0a11408",
-      "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-      "summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists because of their unmistakable appearance. Now the aesthetically challenged worms are helping to redraw the tree of life, revealing new secrets within 500m years of evolution. The first complete chromosome-level sequencing of genomes of two priapulid species – originally named by the Swedish biologist Carl Linnaeus after the Greek god of fertility – has revealed remarkable continuity in the worms’ evolution. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T19:11:48+00:00"
-    },
-    {
-      "id": "511237dd3721b9737628",
-      "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-      "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products meant for schools. As part of the agreement with the US Federal Trade Commission, the tech company agreed to allow US schools to use a version of Google Search that does not include generative artificial intelligence. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T19:09:31+00:00"
-    },
-    {
-      "id": "f80b7ea8dde3f6eb5dcd",
-      "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-      "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators announced on Tuesday. Fontana police said officers intercepted the stolen vehicle on a freeway in Ontario, California, last week. A specialized cargo theft taskforce subsequently located another stolen trailer in Palmdale. Two suspects have been arrested in connection with the investigation. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T18:58:28+00:00"
-    },
-    {
-      "id": "57d64e86778ee4937794",
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T18:47:34+00:00"
-    },
-    {
-      "id": "b3b97ac3473883abf7fc",
-      "title": "Meta planned to scan and destroy books to train AI systems, documents show",
-      "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company by authors and publishers. Under the project, codenamed Project Vellum, the company allegedly set out to buy and digitise as many as 20m books. The physical copies were set to be destroyed in a process known as “destructive scanning”, in which a book’s spine is cut off so its pages can be fed through a scanner. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T18:39:55+00:00"
-    },
-    {
-      "id": "4e5070ccad16cf7d22c2",
-      "title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
-      "summary": "Tainted Grail: A King Foretold comes out next year.",
-      "url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T18:31:07+00:00"
-    },
-    {
-      "id": "c235cee4153216de5caa",
-      "title": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY",
-      "summary": "In which we learn the origin of the 'nubbins,' and a little bit about House House's plans for the future.",
-      "url": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T18:28:38+00:00"
-    },
-    {
-      "id": "a6c00f2c63544ae4de00",
-      "title": "Knivstikkeri i Nysted på Lolland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/knivstikkeri-i-nysted-paa-lolland",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T18:27:12+00:00"
-    },
-    {
-      "id": "fc3425478b7282a8a7ef",
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T18:10:29+00:00"
-    },
-    {
-      "id": "27df7d1a8424c1a876b6",
-      "title": "Marathon's fantastic Symbiosis update sets the stage for a true Bungie comeback",
-      "summary": "Bungie's new FPS had a turbulent first year, but it has only gotten better in Symbiosis.",
-      "url": "https://www.pcgamer.com/games/fps/marathons-fantastic-symbiosis-update-sets-the-stage-for-a-true-bungie-comeback/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T18:01:00+00:00"
-    },
-    {
-      "id": "6cb439645477d8e78a43",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T17:49:10+00:00"
-    },
-    {
-      "id": "222ff2e2ee43dcbf17e3",
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T17:46:06+00:00"
-    },
-    {
-      "id": "486b8d9a3ab6237552ca",
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T17:45:34+00:00"
-    },
-    {
-      "id": "be81d55635d449653e82",
-      "title": "The Witcher 4's game director was sad that Iorveth didn't appear in The Witcher 3, and brought him back for the sequel because 'he fits the moment'",
-      "summary": "\"It's literally the role written for him.\"",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T17:33:09+00:00"
-    },
-    {
-      "id": "389ba2c45734b8e5df96",
-      "title": "Over 50 million smartphones are forecast to get refurbished memory in 2027, and here's hoping us PC gamers benefit from the initiative",
-      "summary": "If manufacturers have to make compromises, hopefully we see the benefits.",
-      "url": "https://www.pcgamer.com/hardware/memory/over-50-million-smartphones-are-forecast-to-get-refurbished-memory-in-2027-and-heres-hoping-us-pc-gamers-benefit-from-the-initiative/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T17:26:19+00:00"
-    },
-    {
-      "id": "210dfcead952acef6520",
-      "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
-      "summary": "Teacher was not justified in resorting to ‘humiliating violations’ because of high noise levels, court rules A Swedish court has ordered a teacher to pay 91,000 kronor (£6,700) in fines and damages for taping shut the mouths of some of her six-year-old pupils. The 54-year-old teacher taped the mouths of five children because of the high noise level in the classroom and stuck notes on the foreheads of two other children, the Gothenburg court of appeal said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T17:25:18+00:00"
-    },
-    {
-      "id": "0e8e1d17bc913de2c5c6",
-      "title": "Tech is booming. Its laid-off workers are scrambling",
-      "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that the software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning, 31 March, confirmed her fears – she and thousands of her co-workers were out of a job. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T17:00:49+00:00"
     }
   ]
 }
