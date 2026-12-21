@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-21T07:28:50.187273+00:00",
-  "feeds_ok": 10,
+  "updated_at": "2026-12-21T09:06:33.917429+00:00",
+  "feeds_ok": 9,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 20,
-      "status": "ok"
+      "count": 0,
+      "status": "empty_or_unavailable"
     },
     {
       "source": "BBC World",
-      "count": 22,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "1d1c361dbe11b8af7db2",
+      "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
+      "summary": "Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry Get our breaking news email , free app or daily news podcast Well-known Melbourne identity Mick Gatto has denied any wrongdoing after he and his wife were charged with fraud offences, and claimed the allegations relate to demerit points. Gatto, 70, and his wife, Cheryl, 72, were charged as part of a broader police investigation into alleged criminal activity in Victoria’s construction industry. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T08:42:47+00:00"
+    },
+    {
+      "id": "47524380ffaf694bd300",
+      "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+      "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Business live – latest updates Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack of a big European rail operator in recent weeks. The rail company, which runs services connecting the UK, France, Belgium, the Netherlands and Germany, said its systems had detected unauthorised activity. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T08:31:35+00:00"
+    },
     {
       "id": "77d998b08e2756913117",
       "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
@@ -137,6 +155,15 @@
       "published": "2026-12-21T06:12:59+00:00"
     },
     {
+      "id": "6e5d39d474bd6b09e149",
+      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+      "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T06:10:07+00:00"
+    },
+    {
       "id": "02ce1b6342c383b2d65c",
       "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
       "summary": "Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in droves Get our breaking news email , free app or daily news podcast Should Australia crack down on so-called “headphone dodgers”? We asked, and readers answered. The UK recently announced a new campaign to address the scourge of public transport passengers who fail to use headphones when listening to music or watching obnoxious videos on their phones. The trains and trams are where I’ve encountered a few passengers treating the carriage like a personal DJ booth. To me, the most annoying is when someone is watching short-form videos … without headphones on PT. They’ll replay a video several times just so they can read the full caption whilst everyone is listening to the same 10 second soundbite on repeat. After a few minutes of hoping he would get bored and move to another app, I asked him if he had headphones he could use. He argued with me that the sound wasn’t that loud and that no one else was disturbed! I was pretty shocked by that attitude, that if no one is saying anything out loud, it’s OK. I reported it to Yarra Trams via social media on an app they mon",
@@ -182,6 +209,24 @@
       "published": "2026-12-21T05:45:55+00:00"
     },
     {
+      "id": "8ad5f5688b48b59e1966",
+      "title": "Four Seasons singer Frankie Valli has died aged 92",
+      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T05:35:00+00:00"
+    },
+    {
+      "id": "0c8ee9d7fbe6ec2b8544",
+      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+      "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T05:29:11+00:00"
+    },
+    {
       "id": "ab4e672c8afe49c9a030",
       "title": "Region Østdanmark får to akutnumre",
       "summary": "",
@@ -189,6 +234,24 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-21T05:17:58+00:00"
+    },
+    {
+      "id": "339251766dec0dc51484",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T05:14:59+00:00"
+    },
+    {
+      "id": "7f77c5dc4bd0dcb34889",
+      "title": "China detains 60 people in diseased pork scandal",
+      "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T05:06:46+00:00"
     },
     {
       "id": "e7ce2640cd55c537fe9f",
@@ -234,15 +297,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T02:48:47+00:00"
-    },
-    {
-      "id": "1d1c361dbe11b8af7db2",
-      "title": "Mick Gatto charged with fraud and weapons offences",
-      "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email , free app or daily news podcast The underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a Victoria police investigation into criminal behaviour in the construction sector. A home in Mount Martha, in Melbourne’s south-east, and a property in the city centre were raided in June over allegations a 70-year-old man and 72-year-old woman dishonestly reduced debts owed to a government agency, police said on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T02:38:07+00:00"
     },
     {
       "id": "7897fa763b3e6ea7e0be",
@@ -4500,60 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-16T14:00:40+00:00"
-    },
-    {
-      "id": "6a455837c5b778cec9d8",
-      "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
-      "summary": "\"This time we're not even trying to hide how much content we packed into the expansion.\"",
-      "url": "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T13:49:23+00:00"
-    },
-    {
-      "id": "be9b6d6e3c46cdb62ee2",
-      "title": "Meta launches changes for teens in US following $18bn settlement",
-      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T13:31:55+00:00"
-    },
-    {
-      "id": "77082d89a0e9abf7a689",
-      "title": "Influenzatilfælde stiger og er nu på et højt niveau",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/influenzatilfaelde-stiger-og-er-nu-paa-et-hoejt-niveau",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T13:31:37+00:00"
-    },
-    {
-      "id": "d41e10d756e799e50c75",
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T13:27:46+00:00"
-    },
-    {
-      "id": "2322410c98d4ccaf3a35",
-      "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
-      "summary": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipality Coastal motel in the Yumurtalık district of Adana. He was carrying a Beretta handgun that he had brought along to record a realistic-sounding shot for his latest arthouse film Endişe (Anxiety), about the exploitation of Anatolian peasants at the hands of feudal landlords in his home town. Sefa Mutlu, a local district judge who was at the same venue for pre-dinner drinks with his wife, got wind of Güney’s plans to use a live firearm in the restaurant. He warned the film-maker of the legal consequences and then left. Walking away from the motel, the judge heard a gunshot and turned around. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T13:25:17+00:00"
-    },
-    {
-      "id": "492a4577724c4ed1375f",
-      "title": "Marilyn Manson spiller alligevel ikke på Copenhell",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/marilyn-manson-spiller-alligevel-ikke-paa-copenhell",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T13:18:28+00:00"
     }
   ]
 }
