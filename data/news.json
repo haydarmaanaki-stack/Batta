@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:58:44.554147+00:00",
+  "updated_at": "2026-12-21T15:54:43.222047+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,78 @@
   ],
   "articles": [
     {
+      "id": "deb3f086b8464cb3d823",
+      "title": "Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'",
+      "summary": "'Congratulations', I say through my teeth.",
+      "url": "https://www.pcgamer.com/hardware/memory/lucky-gamestop-shopper-gets-16-gb-of-pny-ram-for-just-five-dollars-and-some-change/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T15:51:38+00:00"
+    },
+    {
+      "id": "7897fa763b3e6ea7e0be",
+      "title": "Thousands without power in northwest US as winter storm snarls travel before Christmas",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T15:50:04+00:00"
+    },
+    {
+      "id": "5aee33a0549534d80f2c",
+      "title": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027",
+      "summary": "A planned December price rise is reportedly being postponed in favour of an even bigger bump in the new year.",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T15:35:22+00:00"
+    },
+    {
+      "id": "cd6e26bb79f1689d79ee",
+      "title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
+      "summary": "\"It was very important for us that we could put some part of ourselves into it.\"",
+      "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T15:29:37+00:00"
+    },
+    {
+      "id": "431c96b37230d4858752",
+      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+      "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T15:23:05+00:00"
+    },
+    {
+      "id": "fb3ed392f9ffda6902e4",
+      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+      "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
+      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T15:19:10+00:00"
+    },
+    {
+      "id": "beaf8d95c4131e0069fc",
+      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend upcoming tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets. A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T15:07:24+00:00"
+    },
+    {
+      "id": "b9d3e32b0e415bd93cc0",
+      "title": "How to spot the peak of the Ursid meteor shower this week",
+      "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
+      "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T15:00:51+00:00"
+    },
+    {
       "id": "6907129f9106a04347ad",
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
@@ -84,21 +156,12 @@
     },
     {
       "id": "6055157d4cefa543bd6b",
-      "title": "China threatens measures against US laws to restrict AI chip exports",
+      "title": "China vows measures against US laws to restrict AI chip exports",
       "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-21T14:30:59+00:00"
-    },
-    {
-      "id": "431c96b37230d4858752",
-      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-      "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T14:29:03+00:00"
     },
     {
       "id": "0146ceecd72dcc2e6e5c",
@@ -236,18 +299,9 @@
       "published": "2026-12-21T12:46:52+00:00"
     },
     {
-      "id": "7897fa763b3e6ea7e0be",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T12:46:25+00:00"
-    },
-    {
       "id": "7ce1e35bf986b94a17ba",
       "title": "Why would I deceive you? How the techlash took over screens in 2026",
-      "summary": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise of OpenAI , may not hit US theaters until Christmas, but the general public can already discern that it will not be a flattering portrait. In a recently released teaser , the company’s soon-to-be CEO Sam Altman, eerily played by Andrew Garfield in blue contacts so piercing he could star in Dune, accosts Ilya Sutskever (Anora’s Yura Borisov), the Soviet-born computer scientist whose machine-learning prototype presaged OpenAI’s ChatGPT, after a dull presentation at a tech conference. Altman quickly swerves their technobabble-y meet-cute – AGI, “recursive self-attention” and Elon Musk, check! – into a rejoinder on their fundamental difference: Sutskever, Altman observes, can’t lie. Can Altman? With the subtlety of a hammer, he evades the question. “It depends,” he shrugs, before conceding that Americans, generally, will lie “if we have to … if it, like, serves a greater purpose.” The topic of lying comes up often in Artificial, which I was coincidentally able to catch in previews a day af",
+      "summary": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise of OpenAI , may not hit US theaters until Christmas, but the general public can already discern that it will not be a flattering portrait. In a recently released teaser , the company’s soon-to-be CEO Sam Altman, eerily played by Andrew Garfield in blue contacts so piercing he could star in Dune, accosts Ilya Sutskever (Anora’s Yura Borisov), the Soviet-born computer scientist whose machine-learning prototype presaged OpenAI’s ChatGPT, after a dull presentation at a tech conference. Altman quickly swerves their technobabble-y meet-cute – AGI, “recursive self-attention” and Elon Musk, check! – into a rejoinder on their fundamental difference: Sutskever, Altman observes, can’t lie. Can Altman? With the subtlety of a hammer, he evades the question. “It depends,” he shrugs, before conceding that Americans, generally, will lie “if we have to … if it, like, serves a greater purpose”. The topic of lying comes up often in Artificial, which I was coincidentally able to catch in previews a day af",
       "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4500,60 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-16T22:36:48+00:00"
-    },
-    {
-      "id": "6d721de0fa0856ae97f6",
-      "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
-      "summary": "CJ Cowan worked on several early Halo games, and also held a key narrative role on Destiny and The Taken King.",
-      "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T22:24:36+00:00"
-    },
-    {
-      "id": "7a1478ceb6c5e5bf628a",
-      "title": "Latvian security guard jailed for spying for Russia",
-      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T22:15:30+00:00"
-    },
-    {
-      "id": "ab93c35283bbcf7755a7",
-      "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/spanier-bliver-ny-formand-den-europaeiske-centralbank",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T22:07:56+00:00"
-    },
-    {
-      "id": "20f02d502c48233ece60",
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T21:50:42+00:00"
-    },
-    {
-      "id": "3f0668311abcad69080a",
-      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-      "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T21:30:21+00:00"
-    },
-    {
-      "id": "9bac676cb60209297057",
-      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T21:19:43+00:00"
     }
   ]
 }
