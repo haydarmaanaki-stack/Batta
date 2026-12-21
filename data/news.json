@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:10:27.905628+00:00",
+  "updated_at": "2026-12-21T14:58:44.554147+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 32,
       "status": "ok"
     },
     {
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "6907129f9106a04347ad",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T14:53:39+00:00"
+    },
+    {
+      "id": "5d5b229ad01fe96a3027",
+      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+      "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
+      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T14:41:07+00:00"
+    },
+    {
+      "id": "ae6326a2ffaf8d4f9884",
+      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+      "summary": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of diplomatic and media access. The baby girl, named Eilaf Shallouf, died as a result of severe cold after being admitted to al-Rantisi children’s hospital in Gaza City’s Nassr neighbourhood, the Palestinian health ministry spokesperson Zaher al-Wahidi said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T14:31:15+00:00"
+    },
+    {
+      "id": "6055157d4cefa543bd6b",
+      "title": "China threatens measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T14:30:59+00:00"
+    },
+    {
+      "id": "431c96b37230d4858752",
+      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+      "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T14:29:03+00:00"
+    },
+    {
+      "id": "0146ceecd72dcc2e6e5c",
+      "title": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
+      "summary": "It's a destruction derby out there.",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T14:19:41+00:00"
+    },
+    {
+      "id": "1c860a6b7ca1eefdf145",
+      "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
+      "summary": "\"It's very tricky when you're in AAA to be innovative because the cost structure is so high.\"",
+      "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T14:17:21+00:00"
+    },
+    {
+      "id": "326d8454a35b9fc25163",
+      "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+      "summary": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Millions of people in Victoria, South Australia and Tasmania are facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates catastrophic bushfire conditions. South Australian fire authorities have mobilised 40 firefighting aircraft and the government is warning conditions could be the worst since the 2019-20 black summer bushfires . Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T14:00:39+00:00"
+    },
+    {
+      "id": "67a340e32245e5e4ce91",
+      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+      "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. In the final days before Christmas, her government will do just that, introducing six pieces of legislation to parliament and committing to working through to Christmas Eve to get them passed. Five of the bills are related to crime, and another would change the state’s tax laws. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T14:00:38+00:00"
+    },
+    {
       "id": "ea166f07c1d3f904432c",
       "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
       "summary": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge. Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section. The full scale of the damage was not immediately clear. Continue reading...",
@@ -81,15 +162,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-21T13:23:40+00:00"
-    },
-    {
-      "id": "6055157d4cefa543bd6b",
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T13:12:53+00:00"
     },
     {
       "id": "339251766dec0dc51484",
@@ -333,15 +405,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T10:34:37+00:00"
-    },
-    {
-      "id": "6907129f9106a04347ad",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T10:22:56+00:00"
     },
     {
       "id": "de224a170f7c05aff2df",
@@ -4491,69 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-16T21:19:43+00:00"
-    },
-    {
-      "id": "eb1bb2ceb1f4ed38b2e5",
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T21:15:58+00:00"
-    },
-    {
-      "id": "0c5f46ad43cc11d047bc",
-      "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
-      "summary": "Everyone can now grab their free skill point, courtesy of ResurrectEndlessFlame.",
-      "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T21:05:07+00:00"
-    },
-    {
-      "id": "eb6b36e81acb350bbfcd",
-      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T20:48:09+00:00"
-    },
-    {
-      "id": "f33e8792a6c87d2d2244",
-      "title": "To olietankskibe ramt af droner ved irakisk havneby",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/olietankskibe-ramt-af-droner-ved-irakisk-havneby",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T20:45:04+00:00"
-    },
-    {
-      "id": "7dabcdb95b7c7779f798",
-      "title": "Marathon is getting a free 'Starter Edition' in early 2027",
-      "summary": "The Marathon Starter Edition is slated to go live in March alongside the big Evolved update.",
-      "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T20:25:45+00:00"
-    },
-    {
-      "id": "b3b62c33a921bc797a69",
-      "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
-      "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military said it was carrying out military operations in Israeli-occupied southern Syria on Wednesday when an artillery shell struck a post belonging to the UN disengagement observer force (Undof) – UN peacekeepers stationed in a buffer zone between Syria and Israel since the 1970s to maintain a ceasefire between the two countries. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T20:19:39+00:00"
-    },
-    {
-      "id": "77edf9a2dadc13e7a7b2",
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T19:46:55+00:00"
     }
   ]
 }
