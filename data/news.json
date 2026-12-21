@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:49:13.439207+00:00",
+  "updated_at": "2026-12-21T21:48:10.227240+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "94e30b55b412fe5a14e5",
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T21:31:05+00:00"
+    },
+    {
+      "id": "db33c40f8ca0bde221c3",
+      "title": "FN peger på ny midlertidig generalsekretær",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T21:29:26+00:00"
+    },
+    {
+      "id": "32295bde6758c43119c9",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T21:08:03+00:00"
+    },
+    {
       "id": "c8068779d253e3f5c591",
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
@@ -67,7 +94,7 @@
     {
       "id": "c6167afac89d9ce89a4c",
       "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-      "summary": "Police allege the boy suffered head injury following incident at Seven Hills home A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s north west. Emergency services were called to a home on Bulah Way, in Seven Hills about 9.45am on Wednesday 16 December for a concern for welfare. Continue reading...",
+      "summary": "Police allege the boy suffered head injury following incident at Seven Hills home Get our breaking news email , free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were called to a home on Bulah Way in Seven Hills at about 9.45am on Wednesday 16 December for a welfare check. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T05:18:05+00:00"
-    },
-    {
-      "id": "d436b562e74086b1ac19",
-      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-      "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, hoping to build on a landmark climate litigation precedent. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T05:00:05+00:00"
-    },
-    {
-      "id": "eece90d29fd02ce87734",
-      "title": "Skat skærper identitetstjek efter CPR-læk",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/skat-skaerper-identitetstjek-efter-cpr-laek",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T04:51:03+00:00"
-    },
-    {
-      "id": "26c198d2b25344c027b9",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T04:43:02+00:00"
     }
   ]
 }
