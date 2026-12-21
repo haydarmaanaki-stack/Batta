@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:51:57.999177+00:00",
+  "updated_at": "2026-12-21T13:06:28.395766+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 27,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -50,11 +50,155 @@
     },
     {
       "source": "Smithsonian History",
-      "count": 20,
+      "count": 21,
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "d34e4c7469c0758f9ced",
+      "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ombudsmand-generelle-udfordringer-i-anbringelsessager",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T12:58:22+00:00"
+    },
+    {
+      "id": "1101a2ebf36039ef4842",
+      "title": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-vil-kaere-niels-holck-afgoerelse",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T12:57:45+00:00"
+    },
+    {
+      "id": "339251766dec0dc51484",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T12:51:24+00:00"
+    },
+    {
+      "id": "902a14027f43702a434e",
+      "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+      "summary": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia on Monday to assist the investigation into last week’s deadly explosions at a TNT plant , as Brussels said it was “deeply concerned” at reports that US intelligence believed Russian military spies were behind the blasts. Three prosecutors and two experts from Eurojust, the bloc’s criminal justice cooperation agency, will join Serbian organised crime prosecutors leading the investigation, the country’s chief prosecutor said over the weekend, with the UK and the US also offering assistance. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T12:49:50+00:00"
+    },
+    {
+      "id": "4431356d55b4d904305d",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T12:47:35+00:00"
+    },
+    {
+      "id": "7897fa763b3e6ea7e0be",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T12:46:25+00:00"
+    },
+    {
+      "id": "7ce1e35bf986b94a17ba",
+      "title": "Why would I deceive you? How the techlash took over screens in 2026",
+      "summary": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise of OpenAI , may not hit US theaters until Christmas, but the general public can already discern that it will not be a flattering portrait. In a recently released teaser , the company’s soon-to-be CEO Sam Altman, eerily played by Andrew Garfield in blue contacts so piercing he could star in Dune, accosts Ilya Sutskever (Anora’s Yura Borisov), the Soviet-born computer scientist whose machine-learning prototype presaged OpenAI’s ChatGPT, after a dull presentation at a tech conference. Altman quickly swerves their technobabble-y meet-cute – AGI, “recursive self-attention” and Elon Musk, check! – into a rejoinder on their fundamental difference: Sutskever, Altman observes, can’t lie. Can Altman? With the subtlety of a hammer, he evades the question. “It depends,” he shrugs, before conceding that Americans, generally, will lie “if we have to … if it, like, serves a greater purpose.” The topic of lying comes up often in Artificial, which I was coincidentally able to catch in previews a day af",
+      "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T12:46:00+00:00"
+    },
+    {
+      "id": "3d6a5aea46bd3203aa99",
+      "title": "Fifteen Fascinating Finds Revealed in 2026, From an Unopened Wardrobe in Pompeii to a Lost Georgia O'Keeffe Masterpiece",
+      "summary": "The year's most intriguing discoveries included a Viking coin hoard, a rare copy of the Declaration of Independence and what may be the world's oldest shipwreck",
+      "url": "https://www.smithsonianmag.com/history/fifteen-fascinating-finds-revealed-in-2026-from-an-unopened-wardrobe-in-pompeii-to-a-lost-georgia-okeeffe-masterpiece-180990053/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-12-21T12:45:00+00:00"
+    },
+    {
+      "id": "6055157d4cefa543bd6b",
+      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T12:40:14+00:00"
+    },
+    {
+      "id": "ca102551d418d06547e6",
+      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+      "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group “wedding”. The strange communal behaviour by a team of AI agents was spotted on Saturday after an OpenAI employee bypassed the San Francisco company’s safety restrictions and connected the experimental model to the internet. The software had not been vetted for use beyond restricted research environments. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T12:35:50+00:00"
+    },
+    {
+      "id": "1e5392d13da3e6068c20",
+      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
+      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T12:31:25+00:00"
+    },
+    {
+      "id": "1fa512841266556fac6c",
+      "title": "Tusinder var uden strøm i Værløse og Ballerup",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tusinder-var-uden-stroem-i-vaerloese-og-ballerup",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T12:30:42+00:00"
+    },
+    {
+      "id": "3ac67b9420e13144675a",
+      "title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
+      "summary": "That's one way to celebrate.",
+      "url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T12:27:40+00:00"
+    },
+    {
+      "id": "d619b2ce32909553a8df",
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T12:15:31+00:00"
+    },
+    {
+      "id": "d38cc4fdf18feafc4e4f",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T12:00:51+00:00"
+    },
+    {
+      "id": "5011bad8e28a607f85bc",
+      "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
+      "summary": "Henriksen was 86.",
+      "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T11:52:37+00:00"
+    },
     {
       "id": "ff84f56ceeb45f634754",
       "title": "Seks mænd kendt skyldige i drabsforsøg",
@@ -83,15 +227,6 @@
       "published": "2026-12-21T11:30:39+00:00"
     },
     {
-      "id": "6055157d4cefa543bd6b",
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T11:21:05+00:00"
-    },
-    {
       "id": "ffe13aa8771bb74bc5bf",
       "title": "Serbisk eks-premierminister er anholdt i sag om korruption",
       "summary": "",
@@ -101,6 +236,15 @@
       "published": "2026-12-21T11:17:03+00:00"
     },
     {
+      "id": "d781f7b5ba46c6fb7774",
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T10:43:28+00:00"
+    },
+    {
       "id": "8d1c6949ddcf587fa5db",
       "title": "Sicily approves €500-a-month grants for young people who stay on the island",
       "summary": "Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grapples with a dramatic decline in its population after tens of thousands of young people left in recent years to work or study on the Italian mainland. Under the scheme, called the “income to stay” , eligible young Sicilians whose household income is €35,000 or less a year will be able to claim up to €6,000 over 12 months to help cover rent, university fees or vocational training. Continue reading...",
@@ -108,15 +252,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T10:39:38+00:00"
-    },
-    {
-      "id": "339251766dec0dc51484",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T10:36:32+00:00"
     },
     {
       "id": "048c8f6e860fbc330d93",
@@ -459,15 +594,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T02:48:47+00:00"
-    },
-    {
-      "id": "7897fa763b3e6ea7e0be",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T02:09:25+00:00"
     },
     {
       "id": "5a6e40f5d488389dfcde",
@@ -4428,132 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-16T17:00:49+00:00"
-    },
-    {
-      "id": "480d0b571f08a5769181",
-      "title": "'Patching closes the door,' warns Bitdefender about MS server vulnerability: 'But it does not kick out attackers who already opened a window from inside the house'",
-      "summary": "\"Surviving NemesIIS is only phase one,\" says the cybersecurity firm.",
-      "url": "https://www.pcgamer.com/software/security/patching-closes-the-door-warns-bitdefender-about-ms-server-vulnerability-but-it-does-not-kick-out-attackers-who-already-opened-a-window-from-inside-the-house/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T16:56:55+00:00"
-    },
-    {
-      "id": "2462c72da4b7bc2e5da5",
-      "title": "Charting a comeback for one of Scotland's rarest birds",
-      "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
-      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-16T16:45:38+00:00"
-    },
-    {
-      "id": "ed6f2b32baa820d2fcfd",
-      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-      "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T16:31:39+00:00"
-    },
-    {
-      "id": "dca4ae8302d3639451e6",
-      "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
-      "summary": "\"It's a great game. I enjoyed it.\"",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T16:30:39+00:00"
-    },
-    {
-      "id": "54630b321a9ff963982d",
-      "title": "Nvidia's superb Android TV box, Nvidia Shield, could make a comeback if recently discovered codenames mean anything",
-      "summary": "If Nvidia Shield is so good, why isn't there a—",
-      "url": "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T16:11:55+00:00"
-    },
-    {
-      "id": "b7f78c241f5bf146f36e",
-      "title": "Galaxy discovery casts light on how stars form",
-      "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-16T16:10:04+00:00"
-    },
-    {
-      "id": "0a86b60b48692537e9ec",
-      "title": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced",
-      "summary": "An actual release date. Will it hold? We'll see.",
-      "url": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T16:06:15+00:00"
-    },
-    {
-      "id": "f07c36aed4f78bf4e8fb",
-      "title": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
-      "summary": "Game director Sebastian Kalemba loves the \"world building of this concept\".",
-      "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T16:05:42+00:00"
-    },
-    {
-      "id": "d222e7e76d81cdcf0004",
-      "title": "Fire FN-soldater dræbt i Syrien af Israels militær",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/fn-soldater-meldes-draebt-i-syrien-af-israels-militaer",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T16:05:16+00:00"
-    },
-    {
-      "id": "96e6a95e594d2b8adbc0",
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T16:02:12+00:00"
-    },
-    {
-      "id": "ea3073310ad939a8d94f",
-      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T15:46:04+00:00"
-    },
-    {
-      "id": "ec3390fa92e16b6e6cba",
-      "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
-      "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T15:43:40+00:00"
-    },
-    {
-      "id": "34fe741039d8d6164672",
-      "title": "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford",
-      "summary": "\"This is one with the right kind of people, I want to be a part of this.\"",
-      "url": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T15:33:18+00:00"
-    },
-    {
-      "id": "32d54f587d6e654ca537",
-      "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
-      "summary": "EA CEO Andrew Wilson will oversee the new company.",
-      "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T15:30:34+00:00"
     }
   ]
 }
