@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:47:01.063146+00:00",
+  "updated_at": "2026-12-21T23:42:36.908017+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,22 @@
   ],
   "articles": [
     {
-      "id": "0fed73e8bd238cf379c3",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "id": "f211be909e473666a31e",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T23:06:49+00:00"
+    },
+    {
+      "id": "52c7378456034e47b99b",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-21T22:44:35+00:00"
+      "published": "2026-12-21T23:02:47+00:00"
     },
     {
       "id": "8ae9760aafa5f6005645",
@@ -71,7 +80,25 @@
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-21T22:31:20+00:00"
+      "published": "2026-12-21T22:52:24+00:00"
+    },
+    {
+      "id": "6907129f9106a04347ad",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T22:46:57+00:00"
+    },
+    {
+      "id": "0fed73e8bd238cf379c3",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T22:44:35+00:00"
     },
     {
       "id": "587208d531b66f8aac1f",
@@ -450,15 +477,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-21T15:00:51+00:00"
-    },
-    {
-      "id": "6907129f9106a04347ad",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T14:53:39+00:00"
     },
     {
       "id": "5d5b229ad01fe96a3027",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T06:45:48+00:00"
-    },
-    {
-      "id": "d0ecc2c8f228fc2d54d5",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T06:22:05+00:00"
-    },
-    {
-      "id": "0095acd76c42707c89d7",
-      "title": "Former fighter pilot extradited from Australia to face charges in US",
-      "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T06:05:08+00:00"
     }
   ]
 }
