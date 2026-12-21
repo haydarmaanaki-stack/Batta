@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:05:11.560005+00:00",
+  "updated_at": "2026-12-21T10:58:11.613871+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "8d1c6949ddcf587fa5db",
+      "title": "Sicily approves €500 per month grants for young people who stay on the island",
+      "summary": "Regional government’s bid to stem ongoing exodus means Sicilians aged 18 to 25 can claim up to €6,000 per year to help cover rent or education Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grapples with a dramatic decline in its population after tens of thousands of young people left in recent years to work or study on the Italian mainland. Under the scheme, dubbed the “income to stay” , eligible young Sicilians whose household income is €35,000 or less a year will be able to claim up to €6,000 over 12 months to help cover rent, university fees or vocational training. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T10:39:38+00:00"
+    },
+    {
+      "id": "339251766dec0dc51484",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T10:36:32+00:00"
+    },
+    {
+      "id": "048c8f6e860fbc330d93",
+      "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+      "summary": "Rightwing press accuse Ed Miliband of harming Britain’s global influence by blocking candidacy of Lana Nusseibeh UK politics live – latest updates The UN security council will be forced to appoint a caretaker secretary general for an initial two months on Monday as the British decision to block Lana Nusseibeh, the candidate from the United Arab Emirates, starts to create serious tensions between Abu Dhabi and London. It is expected Catherine Pollard, the undersecretary general for budget, compliance and management, will be appointed on an interim basis after the UN security council (UNSC) reached an impasse between Nusseibeh and Rebeca Grynspan, a Costa Rican candidate with long UN experience. Pollard, 66, is from Guyana and has worked at the UN for 37 years. The condition of her appointment is that she is not handed the job on a permanent basis and that she does not make any major appointments. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T10:34:37+00:00"
+    },
+    {
+      "id": "6907129f9106a04347ad",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T10:22:56+00:00"
+    },
+    {
+      "id": "f76769c78d5a2fda6d59",
+      "title": "Sunrise vigil remembers trees felled by developers",
+      "summary": "A protest has taken place after trees and hedgerows were cut down to make room for a cycle path.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T10:10:25+00:00"
+    },
+    {
       "id": "1414f22906af4aa72733",
       "title": "Ombudsmand: Systemet svigtede op til indsats død",
       "summary": "",
@@ -63,6 +108,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-21T10:03:06+00:00"
+    },
+    {
+      "id": "eb324973ee1de2585e16",
+      "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season modelled on the raid in January to topple Venezuela’s Nicolás Maduro. The US is sending hundreds of troops including marines to Guantánamo Bay for training exercises, defence officials confirmed last week, positioning forces for what critics fear could be a key defensive mission in case of an operation to topple the island’s communist government. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T10:00:31+00:00"
     },
     {
       "id": "e785296d1ab1bdb1e84f",
@@ -102,8 +156,8 @@
     },
     {
       "id": "1f8de3bbd3b6fe2e3acc",
-      "title": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
-      "summary": "Dar es Salaam suffers a deluge and Galicia sees 100mph winds. Plus, temperatures due to plunge in the western United States Much of the western coastline of Spain and Portugal has been in a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday evening, Diane produced waves of a size rarely measured even in the Atlantic off the coast of Galicia, with the highest individual waves measured at 21.19 metres by the Estaca de Bares deep-water buoy. Estaca de Bares, Spain’s northernmost point, also recorded the strongest gust on Saturday of 156km/h (approximately 97mph) with many other sites recording gusts of over 100km/h (62mph) including Puig Sesolles located on the eastern coast on Spain, just north of Barcelona, that recorded a maximum wind gust of 121.7km/h (approximately 76mph) on Saturday evening. Much of the north and western coastline remained under a red level warning for coastal events, the highest issued, into Sunday with eight stretches of Portugal also under red level until Sunday afternoon. Continue reading...",
+      "title": "Storm Diane batters Spain with 20-metre waves",
+      "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday evening, it produced waves of a size rarely measured even in the Atlantic off the coast of Galicia, with the highest individual waves measuring 21.19 metres by the Estaca de Bares deep-water buoy. Estaca de Bares, Spain’s northernmost point, also recorded the strongest gust on Saturday of 156km/h (approximately 97mph) with many other sites recording gusts of over 100km/h (62mph) including Puig Sesolles located on the eastern coast on Spain, just north of Barcelona, that recorded a maximum wind gust of 121.7km/h (approximately 76mph) on Saturday evening. Much of the north and western coastline remained under a red level warning for coastal events, the highest issued, into Sunday with eight stretches of Portugal also in the red until Sunday afternoon. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
       "source": "The Guardian World",
       "category": "International politik",
@@ -306,15 +360,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-21T05:17:58+00:00"
-    },
-    {
-      "id": "339251766dec0dc51484",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T05:14:59+00:00"
     },
     {
       "id": "7f77c5dc4bd0dcb34889",
@@ -4509,51 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-16T15:14:56+00:00"
-    },
-    {
-      "id": "86dfd9646222cf37f5bc",
-      "title": "Borgmester lovede billigere busbilletter i Aarhus - nu er de her",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/borgmester-lovede-billigere-busbilletter-i-aarhus-nu-er-de-her",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T15:13:33+00:00"
-    },
-    {
-      "id": "c567ca7013f32634ea4b",
-      "title": "Strømmen er gået flere steder i hovedstadsområdet",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/stroemmen-er-gaaet-flere-steder-i-hovedstadsomraadet",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T15:12:58+00:00"
-    },
-    {
-      "id": "b49509854d3134c3960b",
-      "title": "Is 2026 the year games awards finally got political?",
-      "summary": "People in the creative industries are increasingly using awards shows to express political convictions. It’s no surprise that game developers also want to be heard At the glitzy Game Awards last week, not long after Lady Gaga stunned the live audience in Los Angeles by unexpectedly turning up to announce her role in The Witcher 4, lightly surreal hiking game Big Walk won the games for impact award. It’s a nebulous category that seems to assemble games with some kind of real-world message or effect, but the criteria are never explicit. Previous winners have included South of Midnight (presumably for its representation of the diverse culture of the American south), Neva (presumably for its environmentalism), and Life Is Strange: True Colours (honestly, no idea about that one). Jake Strasser (pictured top) from the game’s Australian developer, House House, acknowledged this when he accepted the award. “I feel like I need to offer some kind of explanation for why Big Walk is winning this award,” he said. “We didn’t set out to make a big, impactful game with a serious message – we wanted to give people a place to hang out with their friends. But it turns out giving people that kind of s",
-      "url": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T15:00:41+00:00"
-    },
-    {
-      "id": "71e99e7c8d0c9d6615d2",
-      "title": "The best vacuum cleaners in the UK for hard floors, carpet and pet hair – tested",
-      "summary": "From handheld to corded, self-emptying to stick models, these are our resident cleaner’s favourite vacuums for a spotless home • The best cordless vacuum cleaners, tested • How to make your vacuum cleaner last longer Buying a vacuum cleaner isn’t as easy as you might think. With so many brands and models to choose from, it can be bewildering. Sticking with established brands isn’t necessarily a safe bet, with past performance being no guarantee that the latest models will be as good. Meanwhile, prices can be deceptive, with some affordable models now closing the gap on top-of-the-range brands when it comes to cleaning performance. You can’t know all this by browsing through a department store or online. The ideal thing to do would be to take a few models home to try them out – but good luck persuading anyone to let you do that. Thankfully, you won’t have to try because I’ve tested an array of models for you. I’ve measured each one’s ability to perform a range of real-world cleaning jobs, so you can discover the best vacuum cleaner for you. Continue reading...",
-      "url": "https://www.theguardian.com/thefilter/2026/feb/13/best-vacuum-cleaners-uk-tested",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T15:00:20+00:00"
-    },
-    {
-      "id": "399cc3ed5830be6d5c17",
-      "title": "Politiet finder stjålne Nvidia-chips for over 1,4 milliarder kroner",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/politiet-finder-stjaalne-nvidia-chips-over-1-4-milliarder-kroner",
-      "source": "DR",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T15:00:03+00:00"
     }
   ]
 }
