@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:03:34.732770+00:00",
+  "updated_at": "2026-12-21T07:28:50.187273+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,114 @@
     }
   ],
   "articles": [
+    {
+      "id": "77d998b08e2756913117",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T07:25:04+00:00"
+    },
+    {
+      "id": "f65edbb6f7c341f4f95b",
+      "title": "Holdkammerat hylder NHL-dansker efter debut",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/holdkammerat-hylder-nhl-dansker-efter-debut",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T07:17:47+00:00"
+    },
+    {
+      "id": "acf78d64fd9b8600bb25",
+      "title": "Beskæftigelsen faldt en smule i oktober",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/beskaeftigelsen-faldt-en-smule-i-oktober",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T07:10:55+00:00"
+    },
+    {
+      "id": "578b376c989f13807aaf",
+      "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
+      "summary": "Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwide In an old plastic pipe factory on the outskirts of Durham, a robot zips along a rail running around the ceiling of a new clean room. A box on a wire drops down, and feeds a wafer of semiconducting material into a large machine. Inside, ultraviolet light beams down on the wafer through £3m lenses, drawing a pattern of transistors that are the building blocks of computer chips. The factory is making chips, with a literal twist: they can bend without breaking. The manufacturer, Pragmatic Semiconductor, is hoping the chips will at first be used as a stamp of authenticity in luxury handbags, and a seal to make sure that expensive alcohol or medicines have not been tampered with. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T07:00:27+00:00"
+    },
+    {
+      "id": "d365c07d72cd84b645f3",
+      "title": "Skuespiller Lance Henriksen er død",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/skuespiller-lance-henriksen-er-doed",
+      "source": "DR",
+      "category": "Kultur og filosofi",
+      "published": "2026-12-21T06:49:42+00:00"
+    },
+    {
+      "id": "c6dcc552771270a9db49",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T06:32:34+00:00"
+    },
+    {
+      "id": "5c275c6ece1da43f7a5c",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T06:24:40+00:00"
+    },
+    {
+      "id": "e424156b74981cb55b32",
+      "title": "Beavers return to Castle Howard estate",
+      "summary": "The mother and three kits have been transported from Scotland.",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T06:20:50+00:00"
+    },
+    {
+      "id": "d457871117ff125797fd",
+      "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast A third major heatwave of the summer has created catastrophic bushfire conditions in parts of the country’s south with fire authorities in South Australia preparing for potentially the worst conditions seen since Black Summer. Some 40 fire fighting aircraft were placed on standby in South Australia ahead of expected catastrophic conditions on Tuesday, stoked by extreme temperatures and forecast gusty winds. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T06:12:59+00:00"
+    },
+    {
+      "id": "02ce1b6342c383b2d65c",
+      "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+      "summary": "Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in droves Get our breaking news email , free app or daily news podcast Should Australia crack down on so-called “headphone dodgers”? We asked, and readers answered. The UK recently announced a new campaign to address the scourge of public transport passengers who fail to use headphones when listening to music or watching obnoxious videos on their phones. The trains and trams are where I’ve encountered a few passengers treating the carriage like a personal DJ booth. To me, the most annoying is when someone is watching short-form videos … without headphones on PT. They’ll replay a video several times just so they can read the full caption whilst everyone is listening to the same 10 second soundbite on repeat. After a few minutes of hoping he would get bored and move to another app, I asked him if he had headphones he could use. He argued with me that the sound wasn’t that loud and that no one else was disturbed! I was pretty shocked by that attitude, that if no one is saying anything out loud, it’s OK. I reported it to Yarra Trams via social media on an app they mon",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T06:02:24+00:00"
+    },
+    {
+      "id": "3d913550215f9f10608e",
+      "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+      "summary": "Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives Somehow, despite nearly five years of horrific attacks on Kyiv, no one imagined the Russians would bomb the city’s elegant early 20th-century opera house. “[We thought] this holy place would never be attacked, never be destroyed,” says ballerina Elina Kutuzova, the star of a new ballet based on Shchedryk, Ukraine’s most celebrated Christmas carol. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T06:00:26+00:00"
+    },
+    {
+      "id": "a74765b3d6a21d254a2c",
+      "title": "China confirms first Mers virus cases since 2015, including one death",
+      "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T05:58:56+00:00"
+    },
     {
       "id": "4c23fb3f51a78f04841d",
       "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
@@ -137,15 +245,6 @@
       "published": "2026-12-21T02:38:07+00:00"
     },
     {
-      "id": "77d998b08e2756913117",
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T02:10:32+00:00"
-    },
-    {
       "id": "7897fa763b3e6ea7e0be",
       "title": "US braces for storm that could bring Christmas travel disruption",
       "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
@@ -209,15 +308,6 @@
       "published": "2026-12-21T00:12:22+00:00"
     },
     {
-      "id": "d457871117ff125797fd",
-      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New South Wales, Victoria, Tasmania, South Australia and Western Australia. Temperatures in the low 40Cs are expected across Victoria on Tuesday before easing on Wednesday, including in Bendigo, Ballarat, Horsham and Traralgon. Melbourne residents can expect a 41C day before relief comes with the cool change. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T00:09:06+00:00"
-    },
-    {
       "id": "2073fd2874a868085179",
       "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
       "summary": "Despite inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast More than 12 years after three-year-old William Tyrrell disappeared, his family still do not have any answers as to what may have happened to him. William vanished from the house belonging to the mother of his female foster carer in Kendall on the New South Wales mid-north coast on 12 September 2014. Continue reading...",
@@ -234,15 +324,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-20T23:07:02+00:00"
-    },
-    {
-      "id": "c6dcc552771270a9db49",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T22:19:15+00:00"
     },
     {
       "id": "e97b379b932b878e11f9",
@@ -4473,87 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-16T13:18:28+00:00"
-    },
-    {
-      "id": "980fb819d97245d58740",
-      "title": "Finally, the moment we've all been waiting for: Windows 11 gets a fresh new Run dialog box",
-      "summary": "Earth shattering, I know.",
-      "url": "https://www.pcgamer.com/software/windows/finally-the-moment-weve-all-been-waiting-for-windows-11-gets-a-fresh-new-run-dialog-box/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T13:02:01+00:00"
-    },
-    {
-      "id": "e9d82df10cc986c14fb1",
-      "title": "Scientists make healthier bread using an ingredient we usually throw away",
-      "summary": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch digestion, offering a potential pathway to healthier staple foods and reduced food waste.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-16T12:50:50+00:00"
-    },
-    {
-      "id": "39931d28742eaf53d325",
-      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-      "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-16T12:38:32+00:00"
-    },
-    {
-      "id": "4c0036e1229cb19ff5a8",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T12:15:53+00:00"
-    },
-    {
-      "id": "4a5154b8ea5763451878",
-      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-      "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-16T12:15:43+00:00"
-    },
-    {
-      "id": "66f7cac8cee0424d13e5",
-      "title": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
-      "summary": "Family of Ginette Kolinka threaten to boycott state event in her memory if Marine Le Pen’s National Rally takes part A bitter row has erupted in France after Marine Le Pen’s far-right National Rally (RN) insisted it would send representatives to a state tribute for a survivor of the Auschwitz-Birkenau Nazi death camp despite the strong objections of her family. The French president, Emmanuel Macron, is due to preside over a national public ceremony at Les Invalides in central Paris on Thursday in memory of Ginette Kolinka, who was one of France’s last remaining Holocaust survivors and who died last Wednesday aged 101. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T12:14:12+00:00"
-    },
-    {
-      "id": "8124c028a6f5cae4f617",
-      "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
-      "summary": "\"The launch difficulty of the raids missed the mark.\"",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T12:13:09+00:00"
-    },
-    {
-      "id": "bb7bfa1609d9a3337847",
-      "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-      "summary": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could reveal some of the deepest secrets of our galaxy.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-16T12:03:20+00:00"
-    },
-    {
-      "id": "4de42dd81dd3c1cdccb9",
-      "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
-      "summary": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up By the night of 9 February 2011, the war in Afghanistan had reached its height. Members of an SAS squadron descended on a compound in Musa Qala, Helmand province, under the cover of darkness. They were searching for a mid-level Taliban commander – a name on the elite special forces unit’s list of targets for capture. Minutes after engaging the enemy, eight Afghans lay dead, one of them a 15-year-old boy. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T12:00:39+00:00"
     }
   ]
 }
