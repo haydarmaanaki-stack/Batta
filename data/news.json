@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:48:10.227240+00:00",
+  "updated_at": "2026-12-21T22:47:01.063146+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "0fed73e8bd238cf379c3",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T22:44:35+00:00"
+    },
+    {
+      "id": "8ae9760aafa5f6005645",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T22:31:20+00:00"
+    },
+    {
+      "id": "587208d531b66f8aac1f",
+      "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
+      "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
+      "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T22:16:23+00:00"
+    },
+    {
+      "id": "574dff44008e755b7900",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T22:13:31+00:00"
+    },
+    {
+      "id": "cf29934cb3b2b59739ea",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T22:11:56+00:00"
+    },
+    {
+      "id": "048c8f6e860fbc330d93",
+      "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+      "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to block Lana Nusseibeh, the candidate from the United Arab Emirates, starts to create serious tensions between Abu Dhabi and London. Catherine Pollard, the undersecretary general for budget, compliance and management, was appointed on an interim basis after the UN security council (UNSC) reached an impasse between Nusseibeh and Rebeca Grynspan, a Costa Rican candidate with long UN experience. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T21:56:46+00:00"
+    },
+    {
+      "id": "509b1981b9bef610c3c2",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions between Washington and Beijing. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T21:56:24+00:00"
+    },
+    {
+      "id": "3ecd191bae41a4bdba1d",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "summary": "Developers are turning free data export into shareable cards.",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T21:44:38+00:00"
+    },
+    {
+      "id": "25362c1666c1db0c270e",
+      "title": "Sydney Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans stars Isaac Heeney and Chad Warner have foreshadowed defamation action in the latest chapter of the Pullman hotel scandal. The AFL club confirmed on Monday that Heeney and Warner had issued concern notices following an alleged sexual assault at the East Melbourne hotel on 17 August. Continue reading...",
+      "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T21:41:01+00:00"
+    },
+    {
       "id": "94e30b55b412fe5a14e5",
       "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
       "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
@@ -94,7 +175,7 @@
     {
       "id": "c6167afac89d9ce89a4c",
       "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-      "summary": "Police allege the boy suffered head injury following incident at Seven Hills home Get our breaking news email , free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were called to a home on Bulah Way in Seven Hills at about 9.45am on Wednesday 16 December for a welfare check. Continue reading...",
+      "summary": "Police allege the boy suffered head injury following incident at Seven Hills home on Bulah Way Get our breaking news email , free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were called to a home on Bulah Way in Seven Hills at about 9.45am on Wednesday 16 December for a welfare check. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -675,15 +756,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T10:39:38+00:00"
-    },
-    {
-      "id": "048c8f6e860fbc330d93",
-      "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
-      "summary": "Catherine Pollard expected to take up role as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain UK politics live – latest updates The UN security council will be forced to appoint a caretaker secretary general for an initial two months on Monday as the British decision to block Lana Nusseibeh, the candidate from the United Arab Emirates, starts to create serious tensions between Abu Dhabi and London. It is expected Catherine Pollard, the undersecretary general for budget, compliance and management, will be appointed on an interim basis after the UN security council (UNSC) reached an impasse between Nusseibeh and Rebeca Grynspan, a Costa Rican candidate with long UN experience. Pollard, 66, is from Guyana and has worked at the UN for 37 years. A condition of her appointment will be that she is not handed the job on a permanent basis and that she does not make any major appointments. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T10:34:37+00:00"
     },
     {
       "id": "de224a170f7c05aff2df",
@@ -4482,78 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T06:05:08+00:00"
-    },
-    {
-      "id": "4696b22a7b32e2985283",
-      "title": "Blair was advised to tell Sinn Féin he had ‘turned a blind eye’ to IRA activity, documents suggest",
-      "summary": "In newly released 2004 note PM is urged to tell Gerry Adams and Martin McGuinness ‘the game is up’ for paramilitaries Tony Blair was advised to tell Irish republicans he had “turned a blind eye” to IRA activities for the good of the Northern Ireland peace process, newly released documents suggest. A speaking note prepared by the Northern Ireland Office (NIO) and sent to Blair’s private secretary on 15 January 2004 outlined points the prime minister should make to “sharpen the argument” over what the Provisional IRA (PIRA) needed to do six years after the 1998 Good Friday agreement. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T06:01:05+00:00"
-    },
-    {
-      "id": "f13cd29cb1cd63251ce3",
-      "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
-      "summary": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter. The actor Bowen Yang, in the role of Nvidia boss Jensen Huang, said that in his evidence to Congress he would be making two points very clear: “One, I am the only person who can run my company. And two, I have no idea how that company works … like many of the smartest men in the world I am one of the dumbest men in the world.” The careless genius cut a hapless figure on Capitol Hill, where he was questioned on whether he had helped China get hold of precious GPU chips and unwittingly shared goodness knows what other tech secrets with his lover, Alice Huang, alleged to be a Chinese intelligence asset. Just yesterday, he reportedly admitted to having more affairs with foreign nationals . The world’s greatest business leader was also the world’s biggest billion-dollar schmuck. This should be a useful lesson, disabusing more credulous onlookers about the supposedly superhuman powers of certain chief executives. (The publishers of Time magazine are k",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T06:00:05+00:00"
-    },
-    {
-      "id": "a59e488b4575ad498e03",
-      "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-      "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-17T05:57:12+00:00"
-    },
-    {
-      "id": "f60684537abbcc68d182",
-      "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
-      "summary": "This blog is now closed Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important. In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance. But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks. The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and w",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T05:51:47+00:00"
-    },
-    {
-      "id": "597785f35050c22ddfba",
-      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-      "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-17T05:50:58+00:00"
-    },
-    {
-      "id": "6d41dc156fca3ef76470",
-      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-      "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T05:43:29+00:00"
-    },
-    {
-      "id": "3f85a719e84b693bd13b",
-      "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-      "summary": "Woolworths sheds more than $7bn after cyber security breaches as government warns ‘supply lines are stretched’ LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Australians should “only buy what they require” to avoid shortages in the lead-up to Christmas, the cybersecurity minister, Tony Burke, has warned the nation. Addressing reporters in Canberra on Thursday afternoon, Burke said he had been speaking with the Woolworths CEO, Amanda Bardwell, at least once a day about the impacts of the ongoing cybersecurity breach on the supermarket giant. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T05:32:49+00:00"
-    },
-    {
-      "id": "6eea395064ad44451a28",
-      "title": "Australian net migration figures fall to lowest point in four years",
-      "summary": "Net overseas migration could fall ‘even lower’ than Labor’s target of 245,000 this financial year, economists say Get our daily political email , free app or daily news podcast Net migration to Australia has fallen to its lowest level in four years, putting the Albanese government on track to deliver a promised cut of almost 50,000 people. Labor in September pledged to bring Nom down to 245,000 this financial year, and 225,000 in 2027-2028 . Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T05:18:05+00:00"
     }
   ]
 }
