@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:54:04.103935+00:00",
+  "updated_at": "2026-12-21T17:48:22.207206+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "7897fa763b3e6ea7e0be",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T17:47:35+00:00"
+    },
+    {
+      "id": "342cfea2b9dc0d3f72ba",
+      "title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
+      "summary": "Now do it with a 90s Windows computer.",
+      "url": "https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T17:35:59+00:00"
+    },
+    {
+      "id": "2ef7b3d6416642598cef",
+      "title": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown",
+      "summary": "Sapporo City is where Crypton Future Media, the company that created Miku, is headquartered.",
+      "url": "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T17:00:46+00:00"
+    },
+    {
+      "id": "3a291070e24369600646",
+      "title": "We may have spotted a cluster of the Universe's first stars",
+      "summary": "The earliest stars were built with little beyond hydrogen and helium.",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T16:54:31+00:00"
+    },
+    {
+      "id": "5c6f0a11877c0542e741",
+      "title": "Israel increases security minister’s protection after violent rightwing protests",
+      "summary": "Yair Golan says ‘elected officials are under attack’ and warns Benjamin Netanyahu is ‘working to undermine’ government Israel has increased protection for the security minister, Yair Golan, after a week of violent rightwing protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in a bid to return to power. Crowds thousands strong have blocked roads, hunted down Palestinian drivers while shouting “death to Arabs” and destroyed their cars, attacked journalists and police, injuring dozens, and threatened the new government of Gadi Eisenkot. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T16:50:44+00:00"
+    },
+    {
       "id": "1ee7a3ad851236fb1f63",
       "title": "Greenland's PM says plan made in case he was seized by US",
       "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
@@ -63,15 +108,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T16:47:35+00:00"
-    },
-    {
-      "id": "7897fa763b3e6ea7e0be",
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T16:45:04+00:00"
     },
     {
       "id": "cf6380ea1269cc019e1e",
@@ -85,7 +121,7 @@
     {
       "id": "70e8a04e88aba1d9f89c",
       "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers for decades, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading...",
+      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
       "source": "The Guardian World",
       "category": "International politik",
@@ -102,8 +138,8 @@
     },
     {
       "id": "a8e25a7f4e627a0f998e",
-      "title": "Anglo American mine’s toxic spill into Chile river prompts environmental crisis",
-      "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills contaminating waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho river, which flows through the country’s capital, Santiago. Continue reading...",
+      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River, which flows through the country’s capital, Santiago. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
       "source": "The Guardian World",
       "category": "International politik",
@@ -156,7 +192,7 @@
     },
     {
       "id": "431c96b37230d4858752",
-      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
       "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
       "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -607,7 +643,7 @@
     {
       "id": "47524380ffaf694bd300",
       "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-      "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Business live – latest updates Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack of a big European rail operator in recent weeks. The rail company, which runs services connecting the UK, France, Belgium, the Netherlands and Germany, said its systems had detected unauthorised activity. Continue reading...",
+      "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack of a big European rail operator in recent weeks. The rail company, which runs services connecting the UK, France, Belgium, the Netherlands and Germany, said its systems had detected unauthorised activity. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4518,42 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-17T01:19:32+00:00"
-    },
-    {
-      "id": "29fa2eb3d56a13717ac5",
-      "title": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
-      "summary": "Former Bachelor star has been in custody since being charged with two domestic violence offences while the couple were on holiday in Noosa Get our breaking news email , free app or daily news podcast Former Bachelor star Sam Wood has pleaded guilty to strangling and assaulting his wife Snezana on a Queensland holiday in October. Wood has been in custody since 4 October, when he was charged with two domestic violence offences: assault occasioning bodily harm and strangulation in a domestic setting. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T01:11:01+00:00"
-    },
-    {
-      "id": "877d1c9a9524dc668d20",
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T00:59:09+00:00"
-    },
-    {
-      "id": "28b4e425902e12fa90be",
-      "title": "2026 expected to be UK's warmest year on record, Met Office says",
-      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-17T00:51:09+00:00"
-    },
-    {
-      "id": "4d3b1eb9cb4a73b91d60",
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T00:30:57+00:00"
     }
   ]
 }
