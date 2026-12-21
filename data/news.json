@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:55:21.707452+00:00",
+  "updated_at": "2026-12-21T19:50:40.442590+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "7897fa763b3e6ea7e0be",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T19:12:03+00:00"
+    },
+    {
+      "id": "3949b015f5d0fba34502",
+      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T19:11:18+00:00"
+    },
+    {
+      "id": "ca91afae2c586c19c11d",
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-21T19:08:04+00:00"
+    },
+    {
+      "id": "b3e1a325494b432275b2",
+      "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
+      "summary": "Despite a strong start, NetEase is pulling the plug on Destiny: Rising.",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T18:59:40+00:00"
+    },
+    {
       "id": "ff5412c183ce6b5d6428",
       "title": "Winter storm threatens holiday travel in US",
       "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
@@ -72,15 +108,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T17:49:40+00:00"
-    },
-    {
-      "id": "7897fa763b3e6ea7e0be",
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T17:47:35+00:00"
     },
     {
       "id": "0b68397e56dfed69d97d",
@@ -120,8 +147,8 @@
     },
     {
       "id": "5c6f0a11877c0542e741",
-      "title": "Israel increases security minister’s protection after violent rightwing protests",
-      "summary": "Yair Golan says ‘elected officials are under attack’ and warns Benjamin Netanyahu is ‘working to undermine’ government Israel has increased protection for the security minister, Yair Golan, after a week of violent rightwing protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in a bid to return to power. Crowds thousands strong have blocked roads, hunted down Palestinian drivers while shouting “death to Arabs” and destroyed their cars, attacked journalists and police, injuring dozens, and threatened the new government of Gadi Eisenkot. Continue reading...",
+      "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+      "summary": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in an attempt to return to power. Crowds thousands strong have blocked roads, hunted down Palestinian drivers while shouting “death to Arabs” and destroyed their cars, attacked journalists and police, injuring dozens, and threatened the new government of Gadi Eisenkot. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
       "source": "The Guardian World",
       "category": "International politik",
@@ -2407,7 +2434,7 @@
     {
       "id": "e5a6deb84fd91da3f8e4",
       "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine. Years later, after Donald Trump picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators presented concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of an anti-vaccination crisis. January Foia production February Foia production April Foia production May Foia production June Foia production July Foia production August Foia production September Foia production October Foia production November Foia production Complaint filed by Reporters Committee on behalf of the AP and Smith Foia request and co",
+      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine. Years later, after Donald Trump picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators presented concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of a vaccination crisis. January Foia production February Foia production April Foia production May Foia production June Foia production July Foia production August Foia production September Foia production October Foia production November Foia production Complaint filed by Reporters Committee on behalf of the AP and Smith Foia request and communic",
       "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-17T02:04:31+00:00"
-    },
-    {
-      "id": "196d926af7a05a700dfc",
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T02:00:49+00:00"
-    },
-    {
-      "id": "d0aab06d5853633a41e0",
-      "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
-      "summary": "Space drama, Matthew McConaughey, and close encounters of the romantic kind.",
-      "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T01:59:34+00:00"
-    },
-    {
-      "id": "a354d9aa5a80c02abb69",
-      "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
-      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T01:51:07+00:00"
     }
   ]
 }
