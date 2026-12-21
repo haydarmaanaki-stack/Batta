@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:57:32.372802+00:00",
+  "updated_at": "2026-12-21T03:58:47.641134+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,58 @@
   ],
   "articles": [
     {
+      "id": "e7d3ea81a3db082e8d35",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring Street – stretching from Collins Street to La Trobe Street - their voices rising in protest. Inside, the new premier, Jess Wilson, was taking part in the formalities to mark the opening of the 61st parliament. Standing in the entrance hall – where Victoria’s treaty is displayed – she could hardly have missed the roar from outside. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T03:42:43+00:00"
+    },
+    {
+      "id": "399748b67a3cac3af0c2",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T03:20:39+00:00"
+    },
+    {
+      "id": "e7ce2640cd55c537fe9f",
+      "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
+      "summary": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T03:07:43+00:00"
+    },
+    {
+      "id": "4a3bd1a27d734686e829",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T02:48:47+00:00"
+    },
+    {
       "id": "1d1c361dbe11b8af7db2",
       "title": "Mick Gatto charged with fraud and weapons offences",
-      "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email , free app or daily news podcast Underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a police investigation into criminal behaviour in the construction sector. A home in Mount Martha, in Melbourne’s south-east, and a property in the city centre were raided in June over allegations a 70-year-old man and 72-year-old woman dishonestly reduced debts owed to a government agency, police said on Monday. Continue reading...",
+      "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email , free app or daily news podcast The underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a Victoria police investigation into criminal behaviour in the construction sector. A home in Mount Martha, in Melbourne’s south-east, and a property in the city centre were raided in June over allegations a 70-year-old man and 72-year-old woman dishonestly reduced debts owed to a government agency, police said on Monday. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T02:38:07+00:00"
+    },
+    {
+      "id": "77d998b08e2756913117",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T02:10:32+00:00"
     },
     {
       "id": "7897fa763b3e6ea7e0be",
@@ -83,15 +128,6 @@
       "published": "2026-12-21T02:00:16+00:00"
     },
     {
-      "id": "e7d3ea81a3db082e8d35",
-      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In the thousands they came. Battling a sharp Melbourne sun, holding signs and draped in flags, they descended on Victoria’s parliament. Inside, the new premier, Jess Wilson was celebrating the first day of the 61st parliament – but packed outside from Collins Street to La Trobe Street like sardines, tens of thousands had come to roar. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T01:18:53+00:00"
-    },
-    {
       "id": "15c51b4ee6c75adcc6ba",
       "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
       "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
@@ -101,6 +137,24 @@
       "published": "2026-12-21T01:05:14+00:00"
     },
     {
+      "id": "f6331991909ed7b8a9e7",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T00:28:22+00:00"
+    },
+    {
+      "id": "80b1f8fea3242c344cba",
+      "title": "We're optimistic about the new Spanish government",
+      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T00:27:51+00:00"
+    },
+    {
       "id": "fd8075ce181970da7ad9",
       "title": "US Senate passes export-control bill amid Nvidia concerns",
       "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines. Continue reading...",
@@ -108,6 +162,15 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-21T00:19:42+00:00"
+    },
+    {
+      "id": "0607d222a3241f7740f0",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-21T00:12:22+00:00"
     },
     {
       "id": "d457871117ff125797fd",
@@ -121,7 +184,7 @@
     {
       "id": "2073fd2874a868085179",
       "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
-      "summary": "Despite an inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast More than 12 years after three-year-old William Tyrrell disappeared, his family still do not have any answers as to what may have happened to him. William vanished from the house belonging to the mother of his female foster carer in Kendall on the New South Wales mid-north coast on 12 September 2014. Continue reading...",
+      "summary": "Despite inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast More than 12 years after three-year-old William Tyrrell disappeared, his family still do not have any answers as to what may have happened to him. William vanished from the house belonging to the mother of his female foster carer in Kendall on the New South Wales mid-north coast on 12 September 2014. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -173,6 +236,15 @@
       "published": "2026-12-20T21:27:12+00:00"
     },
     {
+      "id": "cda59aa5513af2394f6c",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T21:06:14+00:00"
+    },
+    {
       "id": "b25d7037d81c75d32f33",
       "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
       "summary": "Grand Theft Articuno.",
@@ -180,6 +252,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-20T20:41:10+00:00"
+    },
+    {
+      "id": "60a6b06ae00b2a9f6706",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-20T20:05:13+00:00"
     },
     {
       "id": "70400e5d27a099a1b97c",
@@ -243,15 +324,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-20T18:00:00+00:00"
-    },
-    {
-      "id": "399748b67a3cac3af0c2",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T17:57:08+00:00"
     },
     {
       "id": "231f0c25082d262625e2",
@@ -4482,78 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-16T11:50:18+00:00"
-    },
-    {
-      "id": "d07374fb23de8dc98d8e",
-      "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
-      "summary": "COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use. An analysis of 173 countries estimated that vaccination delivered trillions of dollars in benefits by saving lives, preventing hospitalizations, and preserving productivity.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-16T11:50:03+00:00"
-    },
-    {
-      "id": "12e806f56b3b0e949589",
-      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-      "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
-      "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-16T11:44:47+00:00"
-    },
-    {
-      "id": "c7ae4f07f645fafb93e3",
-      "title": "Kommuner under konstant cyberangreb: Nu skal fælles it-indsats styrke sikkerheden",
-      "summary": "Kommunerne er hver dag mål for cyberangreb. Nu går kommuner sammen om at styrke sikkerheden og beskytte de digitale systemer, som borgerne er afhængige af.",
-      "url": "https://www.dr.dk/nyheder/seneste/kommuner-under-konstant-cyberangreb-nu-skal-faelles-it-indsats-styrke-sikkerheden",
-      "source": "DR",
-      "category": "Teknologi og AI",
-      "published": "2026-12-16T11:44:14+00:00"
-    },
-    {
-      "id": "832aa70fc0e0d8d24e0e",
-      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
-      "summary": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-16T11:41:05+00:00"
-    },
-    {
-      "id": "a33d009d7887592a52f0",
-      "title": "Københavnske fugle skal bekæmpe 'larven fra helvede'",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/koebenhavnske-fugle-skal-bekaempe-larven-fra-helvede",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T11:39:16+00:00"
-    },
-    {
-      "id": "c347f7773b2914b1ee8c",
-      "title": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels",
-      "summary": "What they want is Xbox 360-era third-person shooters with a cool twist.",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T11:38:46+00:00"
-    },
-    {
-      "id": "0c2dd9d2d3787ebf45f5",
-      "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
-      "summary": "Jorge Fernández Díaz’s 12-year sentence for role in illegal police operation will embarrass party that has repeatedly accused outgoing PM of corruption A damning, high-level corruption case has resurfaced to embarrass Spain’s conservative People’s party (PP) as it prepares to return to government after winning last month’s snap general election . The PP – which has repeatedly accused the socialist-led administration of the outgoing prime minister, Pedro Sánchez, of being mired in corruption – was forced on to the back foot on Tuesday after one of its former interior ministers was jailed for 12 years for his role in an illegal police operation. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-16T11:18:18+00:00"
-    },
-    {
-      "id": "22d3775ec5201e15b5e0",
-      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-      "summary": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-16T11:12:40+00:00"
     }
   ]
 }
