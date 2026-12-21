@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:48:22.207206+00:00",
+  "updated_at": "2026-12-21T18:55:21.707452+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "ff5412c183ce6b5d6428",
+      "title": "Winter storm threatens holiday travel in US",
+      "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
+      "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-21T18:03:26+00:00"
+    },
+    {
+      "id": "0f807d63192a65883fc8",
+      "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+      "summary": "Larkspur Interactive will announce its debut title next year.",
+      "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T17:49:40+00:00"
+    },
+    {
       "id": "7897fa763b3e6ea7e0be",
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
       "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
@@ -63,6 +81,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-21T17:47:35+00:00"
+    },
+    {
+      "id": "0b68397e56dfed69d97d",
+      "title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
+      "summary": "\"Recruit companions. Level them up into powerful allies.\" That's all I need to hear.",
+      "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T17:45:38+00:00"
     },
     {
       "id": "342cfea2b9dc0d3f72ba",
@@ -904,7 +931,7 @@
     {
       "id": "f6331991909ed7b8a9e7",
       "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
       "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T01:51:07+00:00"
-    },
-    {
-      "id": "44aafd19c9724eff9e15",
-      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T01:42:43+00:00"
-    },
-    {
-      "id": "e47c3bb9931042181e14",
-      "title": "Young Africans hired to play video games for Chinese players",
-      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
-      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T01:28:36+00:00"
-    },
-    {
-      "id": "8c65bfef756ae0a99fcb",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T01:19:32+00:00"
     }
   ]
 }
