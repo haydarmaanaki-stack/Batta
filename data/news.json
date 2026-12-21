@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:03:29.671303+00:00",
+  "updated_at": "2026-12-21T06:03:34.732770+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "4c23fb3f51a78f04841d",
+      "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/politi-personpaakoersel-paa-banegaard-skyldtes-ulykke",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T05:56:41+00:00"
+    },
+    {
+      "id": "96316d26c7ef943ee5d1",
+      "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+      "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia. More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T05:45:55+00:00"
+    },
+    {
+      "id": "ab4e672c8afe49c9a030",
+      "title": "Region Østdanmark får to akutnumre",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/region-oestdanmark-faar-akutnumre",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-21T05:17:58+00:00"
+    },
+    {
       "id": "e7ce2640cd55c537fe9f",
       "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
       "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
@@ -63,6 +90,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T04:56:57+00:00"
+    },
+    {
+      "id": "a8e25a7f4e627a0f998e",
+      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+      "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response Service, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-21T04:51:16+00:00"
     },
     {
       "id": "e7d3ea81a3db082e8d35",
@@ -2378,15 +2414,6 @@
       "published": "2026-12-18T03:33:59+00:00"
     },
     {
-      "id": "96316d26c7ef943ee5d1",
-      "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
-      "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia. More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T03:04:53+00:00"
-    },
-    {
       "id": "2da1f4c9cce7464eb832",
       "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
       "summary": "Virginia Bell’s report into antisemitism and social cohesion makes series of recommendations, including that all police forces establish armed rapid-response capacity Get our breaking news email , free app or daily news podcast The royal commission into antisemitism says failures by New South Wales police and firearms licensing contributed to the Bondi beach terror attack, but cleared Asio and the federal police of deficiencies in counter-terrorism. The final report from the inquiry led by former high court justice Virginia Bell said there was “no reasonable basis” for finding intelligence gaps failed to prevent the Bondi attack, or that more resources for counter-terrorism would have stopped the deaths of 15 people and wounding of dozens at a Hanukah celebration. Continue reading...",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-16T12:00:39+00:00"
-    },
-    {
-      "id": "ededcc035f13cdd1ed42",
-      "title": "Danish Crown tilbagekalder en række oksekødsprodukter",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/danish-crown-tilbagekalder-en-raekke-oksekoedsprodukter",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T11:52:22+00:00"
-    },
-    {
-      "id": "908dc8bb359ebce808ee",
-      "title": "Downloads from Keychron Launcher 'may not have been genuine' between 5–9 December – now I've unlocked a new fear for keyboard and mouse web apps",
-      "summary": "Keychron Assist and QMK Toolbox downloads might have been compromised.",
-      "url": "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-16T11:52:09+00:00"
-    },
-    {
-      "id": "b04bce0cb40b6a9a42f2",
-      "title": "Laudrup-Dufour frygter for sin sports fremtid",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/seneste-sport/laudrup-dufour-frygter-sin-sports-fremtid",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-16T11:50:18+00:00"
     }
   ]
 }
