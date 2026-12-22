@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:57:38.521370+00:00",
+  "updated_at": "2026-12-22T19:54:47.029405+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -57,12 +57,39 @@
   "articles": [
     {
       "id": "18b09a03e62099090935",
-      "title": "Trump announces deal to sell Red Cross building to his library foundation",
-      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-22T18:41:08+00:00"
+      "published": "2026-12-22T19:51:49+00:00"
+    },
+    {
+      "id": "5e8480f72e4a03358d9c",
+      "title": "Severe storm to cause major holiday disruption in the US",
+      "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
+      "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T19:30:55+00:00"
+    },
+    {
+      "id": "7aa50cd8b2bfff7d5c6e",
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T19:30:18+00:00"
+    },
+    {
+      "id": "e7fd8ba43d6e1deca7e4",
+      "title": "Federal government joins states for first time in lawsuit against Roblox",
+      "summary": "Utah and Pennsylvania sue maker of online game, saying children have been exploited and parents deceived The federal government and two more states have sued the maker of the popular online game Roblox, saying children and teens have been exploited by adult predators while the game’s makers deceived parents about their ability to protect children who use the platform. The Federal Trade Commission, Utah and Pennsylvania filed the lawsuit on Monday in federal court in Utah. Thirteen states have now sued Roblox, with the federal government joining them for the first time in accusing the service of failing to protect children. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T19:24:37+00:00"
     },
     {
       "id": "2dac566d8df7eafd11fa",
@@ -463,7 +490,7 @@
     {
       "id": "44da49031d57be6082d5",
       "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
-      "summary": "Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs Get our daily political email , free app or daily news podcast Every politician in Australia’s parliament will be issued with mobile duress alarms registered with triple zero as security is ramped up following the alleged attack on Victorian MP Helen Haines . Two months after the alleged attack, the government has announced several new security measures for MPs, including mobile duress alarms, after some MPs expressed frustration that changes to security processes have not been updated fast enough, leaving them and their staff feeling vulnerable. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "summary": "Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs Get our daily political email , free app or daily news podcast Every politician in Australia’s parliament will be issued with mobile duress alarms registered with triple zero as security is ramped up following the alleged attack on Victorian MP Helen Haines . Two months after the alleged attack, the government has announced several new security measures for MPs, including mobile duress alarms, after some MPs expressed frustration that changes to security processes have not been updated fast enough, leaving them and their staff feeling vulnerable. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -481,7 +508,7 @@
     {
       "id": "44458a57837402f60405",
       "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
-      "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing forward with electric cars, to the detriment of American drivers and the climate crisis. Last week, the US Congress passed legislation to ban Chinese cars until at least 2042 over national security and job concerns , with Donald Trump set to sign the law into effect. Bernie Moreno, a Republican senator and former car dealer who sponsored the bill, said that the ban will halt “predatory and massively subsidized Chinese state enterprises hellbent on the destruction of our economy” and prevent an attempt to “undermine our industries”. Continue reading...",
+      "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing forward with electric cars, to the detriment of American drivers and the climate crisis. Last week, the US Congress passed legislation to ban Chinese cars until at least 2042 over national security and job concerns , with Donald Trump set to sign the law into effect. Bernie Moreno, a Republican senator and former car dealer who sponsored the bill, said that the ban would halt “predatory and massively subsidized Chinese state enterprises hellbent on the destruction of our economy” and prevent an attempt to “undermine our industries”. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-17T19:15:50+00:00"
-    },
-    {
-      "id": "f22d05d4be80f1e0889a",
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T18:46:25+00:00"
-    },
-    {
-      "id": "eda3a64afbeed330c502",
-      "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
-      "summary": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus travel for 16- and 17-year-olds were among measures intended to “reclaim childhood” in Andy Burnham’s 10-year plan. The prime minister told children and young adults “we are backing you as a country” as he announced his blueprint for government. He also vowed to improve the life satisfaction of young people, who are among the unhappiest in Europe. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T18:44:07+00:00"
-    },
-    {
-      "id": "01f5ace1845ce5e19faa",
-      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-      "summary": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
-      "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T18:36:14+00:00"
     }
   ]
 }
