@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:59:59.810570+00:00",
+  "updated_at": "2026-12-22T09:55:01.687296+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "e06131b84acf54a2ebd4",
+      "title": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/maend-tiltalt-seks-drabsforsoeg-efter-skud-med-panservaernsraket",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-22T09:48:48+00:00"
+    },
+    {
+      "id": "973b7a34c8c957b1fc56",
+      "title": "Mette-Marit er fraværende på den norske kongefamilies julefoto",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mette-marit-er-fravaerende-paa-den-norske-kongefamilies-julefoto",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-22T09:40:42+00:00"
+    },
+    {
+      "id": "4d41d41001e87ce0d1ff",
+      "title": "Danske dopingsager får nyt uafhængigt system fra 2027",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/danske-dopingsager-faar-nyt-uafhaengigt-system-fra-2027",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-22T09:33:43+00:00"
+    },
+    {
+      "id": "6b8cd4d02badc4eb0fdc",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T09:13:47+00:00"
+    },
+    {
+      "id": "bb9af46bc1c3c7b01c52",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T09:11:43+00:00"
+    },
+    {
+      "id": "1a7c4389526e2cfeeaaf",
+      "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
+      "summary": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found. NO 2 pollution can come from a wide range of sources, from wood-burning stoves to the industrial burning of fossil fuels. But the leading source is pollution from petrol and diesel vehicles. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T09:00:02+00:00"
+    },
+    {
       "id": "e07fd2a8ab169c6e9ea0",
       "title": "SpaceX successfully catches booster after Starship rocket launch",
       "summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
@@ -63,6 +117,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-22T08:53:39+00:00"
+    },
+    {
+      "id": "6771c4018ca423182b04",
+      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+      "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? Business live –latest updates The UK’s tax office failed to inform 8.5 million people that their data had been stolen by hackers after they exploited a “high risk” vulnerability in the system. Millions of names and addresses were accessed by a “threat actor” in 2023, when an unpatched vulnerability in a server used by HM Revenue and Customs (HMRC) was exploited. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T08:35:26+00:00"
     },
     {
       "id": "63434afec6d502433512",
@@ -216,6 +279,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T04:02:50+00:00"
+    },
+    {
+      "id": "a4958c49bace5f8caef2",
+      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+      "summary": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American technology. It is unclear if President Donald Trump will sign the bill into law, given last year he appeared to favour the easing of chip export restrictions to China. In addition, the legislation could spark new trade tensions between the US and China. The EU is also affected and the bloc has quickly expressed its displeasure. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T03:55:45+00:00"
     },
     {
       "id": "97c24acb71cf76f653f5",
@@ -4482,78 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-17T11:43:50+00:00"
-    },
-    {
-      "id": "af794cbfc82c1828dfe8",
-      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-      "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-17T11:43:09+00:00"
-    },
-    {
-      "id": "bbe49d28d878d5b0327c",
-      "title": "Københavns Politi jagter fem gerningsmænd efter røveri mod guldsmed",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/koebenhavns-politi-jagter-fem-gerningsmaend-efter-roeveri-mod-guldsmed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T11:42:10+00:00"
-    },
-    {
-      "id": "508f51c6750d5ab8b7c7",
-      "title": "Why it matters that 2026 will become UK's warmest year on record",
-      "summary": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
-      "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-17T11:41:37+00:00"
-    },
-    {
-      "id": "5d84a92810348958baab",
-      "title": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
-      "summary": "We don't yet have a release date or price.",
-      "url": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T11:34:29+00:00"
-    },
-    {
-      "id": "918355a0c28bcee8d16b",
-      "title": "EU vedtager den 22. sanktionspakke mod Rusland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/eu-vedtager-den-22-sanktionspakke-mod-rusland",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-17T11:30:32+00:00"
-    },
-    {
-      "id": "caff6e4ca7cd6ffade27",
-      "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
-      "summary": "Offshore wind farms are quietly reshaping the North Sea, redistributing up to 1.5 million tons of mud and its associated carbon every year. Scientists warn that these changes could have increasingly significant consequences for marine ecosystems, coastal stability, and the ocean’s ability to store carbon as wind energy expands.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-17T11:24:06+00:00"
-    },
-    {
-      "id": "41f263f1f9520db58802",
-      "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
-      "summary": "Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption Europe live – latest updates EU anti-corruption prosecutors are searching the Madrid headquarters of Spain’s far-right Vox party as part of an investigation into possible fraud, forgery and misappropriation of public funds. The search, which was announced by the European Public Prosecutor’s Office (EPPO) on Thursday morning, appears to be part of an investigation into contracts relating to assistants within Vox’s delegation to the parliament. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T11:23:09+00:00"
-    },
-    {
-      "id": "3e0dd0d05e05b3787f3d",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T11:20:14+00:00"
     }
   ]
 }
