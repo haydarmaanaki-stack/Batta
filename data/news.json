@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:50:24.803212+00:00",
+  "updated_at": "2026-12-22T13:01:52.306756+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 27,
       "status": "ok"
     },
     {
@@ -50,11 +50,83 @@
     },
     {
       "source": "Smithsonian History",
-      "count": 21,
+      "count": 20,
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "8ae9760aafa5f6005645",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T12:47:12+00:00"
+    },
+    {
+      "id": "efa63e8ccad9d7475a04",
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T12:44:31+00:00"
+    },
+    {
+      "id": "bec0d7014fcf517d235a",
+      "title": "To unge drenge sigtet for at have produceret syrebomber",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/unge-drenge-sigtet-have-produceret-syrebomber",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-22T12:31:09+00:00"
+    },
+    {
+      "id": "89225ff643ee415b10f0",
+      "title": "Tre mænd tilstår i Danmarks største lattergassag",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-22T12:27:53+00:00"
+    },
+    {
+      "id": "f211be909e473666a31e",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T12:25:25+00:00"
+    },
+    {
+      "id": "673edea9ba5f3ab779bf",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T12:11:00+00:00"
+    },
+    {
+      "id": "415280fbc8c553c7f54d",
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T11:56:42+00:00"
+    },
+    {
+      "id": "bd2c49c83857c634fdc2",
+      "title": "Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'",
+      "summary": "My friends are lucky to get a bow on their presents.",
+      "url": "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T11:47:35+00:00"
+    },
     {
       "id": "e831f99cb84eb116b1a8",
       "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs",
@@ -63,15 +135,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-22T11:43:27+00:00"
-    },
-    {
-      "id": "8ae9760aafa5f6005645",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T11:42:30+00:00"
     },
     {
       "id": "6b8cd4d02badc4eb0fdc",
@@ -90,6 +153,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-22T11:37:00+00:00"
+    },
+    {
+      "id": "b103f213e3bc4aa8828c",
+      "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
+      "summary": "New South Wales civil and administrative tribunal (Ncat) finds it lacks authority to judge Latham’s claim of constitutional breach A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for alleged homosexual vilification and workplace sexual harassment. Greenwich vowed to appeal the “deeply frustrating” decision, after the New South Wales civil and administrative tribunal (Ncat) found it lacked authority to judge Latham’s claim that the original ruling breached the implied freedom of political communication under the constitution. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T11:29:52+00:00"
     },
     {
       "id": "dda80c56c2512b01c530",
@@ -441,15 +513,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T23:55:03+00:00"
-    },
-    {
-      "id": "f211be909e473666a31e",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T23:06:49+00:00"
     },
     {
       "id": "52c7378456034e47b99b",
@@ -4491,69 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T12:55:51+00:00"
-    },
-    {
-      "id": "95cba2051bb819032eb4",
-      "title": "Your pet may not be the stress reliever you think it is",
-      "summary": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-17T12:49:19+00:00"
-    },
-    {
-      "id": "859d22202abc17d748ce",
-      "title": "From a $190 Million Vincent van Gogh Painting to a 535-Pound Fish, These Objects Shattered Auction Records in 2026",
-      "summary": "Iconic artworks, \"Star Wars\" props and more sold for eye-popping sums this year",
-      "url": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-12-17T12:45:00+00:00"
-    },
-    {
-      "id": "0bb18d28f7bb6c6ec53e",
-      "title": "It’s not just you, some Windows updates are getting to 99% and failing this month",
-      "summary": "There is a workaround, though.",
-      "url": "https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T12:43:33+00:00"
-    },
-    {
-      "id": "842805b4023fcce7584c",
-      "title": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death",
-      "summary": "It's a bit chilly outside in Hinterland's survival sequel.",
-      "url": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T12:41:30+00:00"
-    },
-    {
-      "id": "f2bebdd8973d426b9b8b",
-      "title": "Delight at first peat bog beaver release",
-      "summary": "Craddocks Moss is the first lowland raised bog in England where beavers have been released.",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-17T12:38:11+00:00"
-    },
-    {
-      "id": "f120a4cb997d98afde69",
-      "title": "Microsoft says Edge saved 17.5 trillion MB of memory in 2026 thanks to its sleeping tabs feature, which I guess makes it some kind of RAM crisis hero",
-      "summary": "A handy feature if you bought an 8 GB Microsoft Surface laptop, I'd imagine.",
-      "url": "https://www.pcgamer.com/software/browsers/microsoft-says-edge-saved-17-5-trillion-mb-of-memory-in-2026-thanks-to-its-sleeping-tabs-feature-which-i-guess-makes-it-some-kind-of-ram-crisis-hero/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T12:32:02+00:00"
-    },
-    {
-      "id": "b2b821b6a4ab57d41cee",
-      "title": "Matthew Mercer created Julian as his D&D character for Critical Role because he 'quickly realized we needed a sh*t-stirrer'",
-      "summary": "\"I wanted us to break against each other because that's where a really delicious story comes from.\"",
-      "url": "https://www.pcgamer.com/movies-tv/matthew-mercer-created-julian-as-his-d-and-d-character-for-critical-role-because-he-quickly-realized-we-needed-a-sh-t-stirrer/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T12:29:58+00:00"
     }
   ]
 }
