@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-22T14:08:17.728062+00:00",
-  "feeds_ok": 9,
+  "updated_at": "2026-12-22T14:56:48.098635+00:00",
+  "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 0,
-      "status": "empty_or_unavailable"
+      "count": 20,
+      "status": "ok"
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "8ae9760aafa5f6005645",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T14:38:28+00:00"
+    },
+    {
+      "id": "5c008e7e0e152509abcf",
+      "title": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good",
+      "summary": "\"You're all completely out of touch.\"",
+      "url": "https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T14:29:12+00:00"
+    },
+    {
+      "id": "9eb03a2c42118424b0b3",
+      "title": "Sjette mand dømt for overgreb på Joanne Young",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/sjette-mand-doemt-overgreb-paa-joanne-young",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-22T14:27:36+00:00"
+    },
+    {
+      "id": "a7ee7c6fcc36faecb7f4",
+      "title": "Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves'",
+      "summary": "Halo'd has a writer and a star, but no director confirmed yet.",
+      "url": "https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T14:27:19+00:00"
+    },
+    {
+      "id": "a252cb88b3fe6b99b929",
+      "title": "Grønland får adgang til europæisk finansiering",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/groenland-faar-adgang-til-europaeisk-finansiering",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-22T14:23:40+00:00"
+    },
+    {
+      "id": "efa63e8ccad9d7475a04",
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T14:22:21+00:00"
+    },
+    {
+      "id": "e327dcc84138612be25d",
+      "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
+      "summary": "Victor Manuel Rocha’s 2024 conviction revealed one of the longest-running betrayals in US foreign service history A former US ambassador who spent decades working for Cuba as a spy has agreed to be stripped of his citizenship – while also withdrawing a sworn admission that he began working for the Cuban government before he became an American citizen. Victor Manuel Rocha, 76, a former American ambassador to Bolivia, has been serving a 15-year federal prison sentence after admitting in 2024 that he had worked as an agent for Cuba while he was working at the US state department. The Associated Press contributed reporting Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T14:18:33+00:00"
+    },
+    {
+      "id": "47245b4c3d628f47ba29",
+      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T14:12:21+00:00"
+    },
+    {
+      "id": "cefdec11ce2502e3f4cf",
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "summary": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T14:11:48+00:00"
+    },
+    {
       "id": "673edea9ba5f3ab779bf",
       "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
       "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
@@ -65,13 +146,13 @@
       "published": "2026-12-22T14:07:48+00:00"
     },
     {
-      "id": "8ae9760aafa5f6005645",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T14:04:29+00:00"
+      "id": "5ec3e3cc62b349f4cb75",
+      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+      "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in Rabieh near Beirut, Lebanon, Mathias’s family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T14:00:07+00:00"
     },
     {
       "id": "1f7831371cf35e4966e8",
@@ -85,7 +166,7 @@
     {
       "id": "8ae3f8d100b2491b11e8",
       "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-      "summary": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway. Iran also struck Ali Al Salem, a US airbase in Kuwait, on Tuesday using surface-to-surface missiles, but said the attack was in response to a separate US violation of airspace in the Jask region close to the strait of Hormuz. A near daily naval battle is under way to prevent oil tankers not authorised by Iran from passing through the strait. Continue reading...",
+      "summary": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway. Iran also struck Ali Al Salem, a US airbase in Kuwait, on Tuesday using surface-to-surface missiles, but said the attack was in response to a separate US violation of airspace in the Jask region close to the strait of Hormuz. A near-daily naval battle is under way to prevent oil tankers not authorised by Iran from passing through the strait. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
       "source": "The Guardian World",
       "category": "International politik",
@@ -144,15 +225,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-22T12:47:13+00:00"
-    },
-    {
-      "id": "efa63e8ccad9d7475a04",
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T12:44:31+00:00"
     },
     {
       "id": "18b09a03e62099090935",
@@ -4482,78 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T14:42:20+00:00"
-    },
-    {
-      "id": "90e5a068c00275de9186",
-      "title": "21-årig tiltalt for at fremme terror på sociale medier",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/21-aarig-tiltalt-fremme-terror-paa-sociale-medier",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T14:31:18+00:00"
-    },
-    {
-      "id": "05e699c179f24c831e71",
-      "title": "Flere anholdt efter knivstikkeri i Nysted på Lolland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/flere-anholdt-efter-knivstikkeri-i-nysted-paa-lolland",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T14:19:26+00:00"
-    },
-    {
-      "id": "eb0c327905af5daddeb7",
-      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T14:10:45+00:00"
-    },
-    {
-      "id": "1f48d1b778860cc75489",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T14:03:48+00:00"
-    },
-    {
-      "id": "d2ccdccdcda2d62d8a11",
-      "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-      "summary": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily news podcast At a barbecue on Saturday afternoon, I had the sinking feeling of being unprepared. In the broiling summer heat, the usual Canberra mix of public servants, staffers and journalists were discussing the wave of AI-fuelled hacking incidents targeting Australian businesses . Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T14:00:42+00:00"
-    },
-    {
-      "id": "4dd5fee7e31aee35d552",
-      "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
-      "summary": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original Get our weekend culture and lifestyle email Nas Nakarus’s video game is tedious – which is why it’s kind of genius. It’s called Needle in a Haystack Simulator. The goal is right there in the title: to win, you must sort through 5m strands of hay to locate a single needle. When I speak to Nakarus, who leads Studio BitDot in the UK, it’s past midnight in mid-November and he’s hard at work, putting some of the final touches on it before launch. He wanted to poke fun at an emerging genre he dubs “sort-slop”, where players “do mundane things like stack shelves or sort books in a library ”. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T14:00:42+00:00"
-    },
-    {
-      "id": "59d592051dc34cce55c0",
-      "title": "A disabled 13-year-old has been locked in a Brisbane house for 18 months. Queensland authorities have fought to keep him there",
-      "summary": "Child safety department says ‘restrictive practices’ necessary as Office of the Public Guardian argues boy’s treatment amounts to ‘executive detention’ Get our breaking news email , free app or daily news podcast A Queensland tribunal has rejected a bid to end the indefinite confinement of a disabled First Nations boy who has been kept in a locked Brisbane house for more than 18 months by the Queensland child safety department. The 13-year-old, who cannot be identified but is referred to in a tribunal judgment by the pseudonym “Tama”, was taken 1,400km from his home in north Queensland by child safety authorities in June last year and placed in a secure facility at Wacol near Brisbane’s cluster of prisons and detention centres. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/disabled-13-year-old-locked-in-brisbane-house-18-months-queensland-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T14:00:41+00:00"
-    },
-    {
-      "id": "d4902641281918cb8bae",
-      "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
-      "summary": "Exclusive: Transparency experts say Allan Doensen’s payments expose ‘massive loophole’ in state donation laws, which place no cap on candidates’ contributions to their own campaigns Victorian election results: map and seat counts Get our daily political email , free app or daily news podcast A One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat, according to public disclosures. Transparency experts have described the payments as the legal exploitation of a “massive loophole” in Victoria’s donation laws that should be urgently reviewed by the new Wilson government. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T14:00:40+00:00"
     }
   ]
 }
