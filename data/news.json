@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:49:44.622990+00:00",
+  "updated_at": "2026-12-22T18:57:38.521370+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -57,12 +57,21 @@
   "articles": [
     {
       "id": "18b09a03e62099090935",
-      "title": "Trump announces deal to sell Red Cross Building to his library foundation",
+      "title": "Trump announces deal to sell Red Cross building to his library foundation",
       "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-22T17:49:16+00:00"
+      "published": "2026-12-22T18:41:08+00:00"
+    },
+    {
+      "id": "2dac566d8df7eafd11fa",
+      "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
+      "summary": "Indie dev, who also uses AI, says it was \"discouraging\" to watch the streamer attempt to copy their game with AI.",
+      "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T18:40:04+00:00"
     },
     {
       "id": "45dcd58c20fa40fbe9e1",
@@ -71,7 +80,52 @@
       "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "Videnskab",
-      "published": "2026-12-22T17:43:13+00:00"
+      "published": "2026-12-22T18:26:43+00:00"
+    },
+    {
+      "id": "9f39d0d565bf8b1a293e",
+      "title": "Former military officer loses challenge against Afghanistan killings inquiry",
+      "summary": "Soldier fails in high court legal case against decision to refuse him access to restricted evidence A former senior military officer who served in Afghanistan has lost a legal challenge against the inquiry looking into allegations of unlawful killings there by British special forces. The soldier, known only as witness IIA126, had challenged the Afghanistan inquiry at the high court over its decision to refuse him and his lawyers access to restricted evidence. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T18:17:04+00:00"
+    },
+    {
+      "id": "3cb2a57e2577b3251e37",
+      "title": "You're all being too nice in Exodus' demo",
+      "summary": "Where are my rotters at?",
+      "url": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T18:15:51+00:00"
+    },
+    {
+      "id": "b92e44493f5db599c6c5",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T18:05:19+00:00"
+    },
+    {
+      "id": "69b56e7dec2f9170e194",
+      "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+      "summary": "New government had appeared to soften Israel’s stance on supplies but top humanitarian envoy says nothing has changed The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T18:01:51+00:00"
+    },
+    {
+      "id": "7b1def862e29212b8e11",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T17:58:06+00:00"
     },
     {
       "id": "6b8cd4d02badc4eb0fdc",
@@ -90,15 +144,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-22T17:32:35+00:00"
-    },
-    {
-      "id": "b92e44493f5db599c6c5",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T17:24:24+00:00"
     },
     {
       "id": "20f1bf4d5af8a7b37095",
@@ -137,15 +182,6 @@
       "published": "2026-12-22T17:11:51+00:00"
     },
     {
-      "id": "7b1def862e29212b8e11",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T16:48:48+00:00"
-    },
-    {
       "id": "ef1d3e2f4e32db9b26d5",
       "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
       "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
@@ -173,6 +209,15 @@
       "published": "2026-12-22T16:04:34+00:00"
     },
     {
+      "id": "fb383719255ada27b9db",
+      "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+      "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days overseeing artificial intelligence agents, he said. At his college internships, a single task or feature would take him all day . Now, at his first job, he’s constantly working “on multiple features at once”. And if he is stuck on a bug or has a question, “AI’s gotten so good that I can ask it rather than having to spend time finding a senior software engineer,” he said. The shift has made him more efficient, Wood said, and he enjoys “working on much larger problems than I would have imagined before AI”. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T16:00:07+00:00"
+    },
+    {
       "id": "8732a79ea319d9c7b85d",
       "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
       "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead neurosurgeon overseeing Maradona’s treatment at the time, and three of negligent homicide for failing to act to prevent his death. Continue reading...",
@@ -184,7 +229,7 @@
     {
       "id": "bdc2b0623c68e40ddd89",
       "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had appealed against the court ruling in February 2025 in which he was found guilty of sexual assault but acquitted on charges of coercion. That sentence was first upheld in June 2025 when the high court rejected his appeal against the verdict and the prosecution’s appeal for a retrial and was confirmed by the supreme court on Tuesday. Continue reading...",
+      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had appealed against the court ruling in February 2025 in which he was found guilty of sexual assault but acquitted on charges of coercion. That sentence was first upheld in June 2025 when the high court rejected his appeal against the verdict and the prosecution’s appeal for a retrial and was confirmed by the supreme court on Tuesday. In an Instagram post after the supreme court ruling, Hermoso wrote: “After three years I can finally say it and we can all say it, written out in full and in capital letters: IT’S OVER.” Continue reading...",
       "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
       "source": "The Guardian World",
       "category": "International politik",
@@ -400,7 +445,7 @@
     {
       "id": "06014a6840954f1d7f4f",
       "title": "Chinese spies thought to have targeted US news site reporting on national security",
-      "summary": "Investigation by Hewa Network finds link between attack on The Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage threats to journalism. It emerged in July that an account on the encrypted messaging app Signal intended for use by confidential sources to contact The Intercept , a New York outlet, had been hijacked. It meant potentially highly sensitive messages intended for journalists could have been read by unknown recipients. Continue reading...",
+      "summary": "Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage threats to journalism. It emerged in July that an account on the encrypted messaging app Signal intended for use by confidential sources to contact the Intercept , a New York outlet, had been hijacked. It meant potentially highly sensitive messages intended for journalists could have been read by unknown recipients. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
       "source": "The Guardian World",
       "category": "International politik",
@@ -661,7 +706,7 @@
     {
       "id": "6771c4018ca423182b04",
       "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-      "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? Business live –latest updates The UK’s tax office failed to inform 8.5 million people that their data had been stolen by hackers after they exploited a “high risk” vulnerability in the system. Millions of names and addresses were accessed by a “threat actor” in 2023, when an unpatched vulnerability in a server used by HM Revenue and Customs (HMRC) was exploited. Continue reading...",
+      "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? The UK’s tax office failed to inform 8.5 million people that their data had been stolen by hackers after they exploited a “high risk” vulnerability in the system. Millions of names and addresses were accessed by a “threat actor” in 2023, when an unpatched vulnerability in a server used by HM Revenue and Customs (HMRC) was exploited. Continue reading...",
       "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4509,51 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T18:36:14+00:00"
-    },
-    {
-      "id": "738c5c87d066f5fc3dad",
-      "title": "A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
-      "summary": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
-      "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T18:14:30+00:00"
-    },
-    {
-      "id": "2d7bdf5cb0f46c03a7ca",
-      "title": "The Steam Winter Sale returns for 2026",
-      "summary": "Big discounts on thousands of games, plus Steam Award voting and more.",
-      "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T18:01:07+00:00"
-    },
-    {
-      "id": "717392017f6ffd5e62f2",
-      "title": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul",
-      "summary": "The rule of cool.",
-      "url": "https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T18:00:00+00:00"
-    },
-    {
-      "id": "34e1ed75e7e5349f797b",
-      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-      "summary": "Is it worth putting some extra power into a standard commuter bike package?",
-      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T17:57:09+00:00"
-    },
-    {
-      "id": "777da29eddf0c7505cba",
-      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-      "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country. Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T17:52:54+00:00"
     }
   ]
 }
