@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:57:07.769561+00:00",
+  "updated_at": "2026-12-22T03:55:43.397949+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "7897fa763b3e6ea7e0be",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T03:36:05+00:00"
+    },
+    {
+      "id": "3415e5aec073b63ac470",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T03:30:59+00:00"
+    },
+    {
+      "id": "326d8454a35b9fc25163",
+      "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
+      "summary": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters battle catastrophic bushfire conditions. Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer created extreme bushfire conditions. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T03:29:38+00:00"
+    },
+    {
       "id": "23b6d67c74e2bcae57d5",
       "title": "US passes bill to ban prediction market bets on death and war",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
@@ -67,7 +94,7 @@
     {
       "id": "25362c1666c1db0c270e",
       "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
-      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal. The AFL club confirmed on Monday that Heeney and Warner had issued concern notices following an alleged sexual assault of adult entertainers at the East Melbourne hotel on 17 August. Continue reading...",
+      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal. The AFL club confirmed on Monday that Heeney and Warner had issued concern notices after an alleged sexual assault of adult entertainers at the East Melbourne hotel on 17 August. Continue reading...",
       "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -246,8 +273,8 @@
     },
     {
       "id": "c6167afac89d9ce89a4c",
-      "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-      "summary": "Police allege the boy suffered head injury following incident at Seven Hills home on Bulah Way Get our breaking news email , free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were called to a home in Seven Hills at about 9.45am on Wednesday 16 December for a welfare check. Continue reading...",
+      "title": "Sydney mother charged with murder of her one-year-old son allegedly waited 11 hours to take him to hospital",
+      "summary": "The 24-year-old has been charged with the murder of her son at a home in Seven Hills in Sydney’s west. Get our breaking news email , free app or daily news podcast A mother who allegedly waited for 11 hours before her toddler was taken to hospital with a fatal head injury searched on Google if doctors can tell how a child sustained particular injuries, a court has heard. The 24-year-old woman, who cannot be identified for legal reasons, was refused bail in court on Tuesday after she was charged with the murder of her son. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -270,15 +297,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-21T20:29:59+00:00"
-    },
-    {
-      "id": "7897fa763b3e6ea7e0be",
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T19:12:03+00:00"
     },
     {
       "id": "3949b015f5d0fba34502",
@@ -558,15 +576,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T14:17:21+00:00"
-    },
-    {
-      "id": "326d8454a35b9fc25163",
-      "title": "Power cut for 11,000 in SA as state battles catastrophic bushfire conditions while Melbourne forecast to hit 41C",
-      "summary": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters battle catastrophic bushfire conditions. Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates extreme bushfire conditions. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T14:00:39+00:00"
     },
     {
       "id": "ea166f07c1d3f904432c",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T07:58:48+00:00"
-    },
-    {
-      "id": "5fb3ab95932136e59c87",
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T07:52:54+00:00"
     }
   ]
 }
