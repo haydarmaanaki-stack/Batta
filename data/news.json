@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:52:44.871240+00:00",
+  "updated_at": "2026-12-22T11:50:24.803212+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,78 @@
     }
   ],
   "articles": [
+    {
+      "id": "e831f99cb84eb116b1a8",
+      "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs",
+      "summary": "The patches keep comin' and they don't stop comin'.",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T11:43:27+00:00"
+    },
+    {
+      "id": "8ae9760aafa5f6005645",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T11:42:30+00:00"
+    },
+    {
+      "id": "6b8cd4d02badc4eb0fdc",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T11:40:09+00:00"
+    },
+    {
+      "id": "99cde3dd634bc688a299",
+      "title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
+      "summary": "\"We do that kind of stuff all the time.\"",
+      "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T11:37:00+00:00"
+    },
+    {
+      "id": "dda80c56c2512b01c530",
+      "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+      "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era. Uncovered at Mieza near modern-day Naousa, the 150 sq metre floor is made of thousands of tiny natural pebbles and once adorned a fourth century BC banquet hall where Aristotle and the Macedonian elite dined with Alexander. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T11:19:18+00:00"
+    },
+    {
+      "id": "1961be6d196427e7696b",
+      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
+      "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
+      "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T11:04:36+00:00"
+    },
+    {
+      "id": "38be23a82839a1ab7339",
+      "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
+      "summary": "Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed they would be in the dugout for a month – perhaps six weeks at most Two metres long by two metres wide, the crude shelter was too small for them to stand up in. The nearest Russian forces were so close that Kyrylo could hear their generator. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T10:56:13+00:00"
+    },
+    {
+      "id": "7bf38c6ad96c6e66f235",
+      "title": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-22T10:56:04+00:00"
+    },
     {
       "id": "7f133383978f215f99c8",
       "title": "How to watch the Ursid meteor shower",
@@ -117,15 +189,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-22T09:33:43+00:00"
-    },
-    {
-      "id": "6b8cd4d02badc4eb0fdc",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T09:13:47+00:00"
     },
     {
       "id": "bb9af46bc1c3c7b01c52",
@@ -207,15 +270,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T07:00:56+00:00"
-    },
-    {
-      "id": "8ae9760aafa5f6005645",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T06:54:51+00:00"
     },
     {
       "id": "4ee01e7c2a694c57f38f",
@@ -4500,60 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-17T12:29:58+00:00"
-    },
-    {
-      "id": "4431699864578531e16f",
-      "title": "Danish police seize seven reindeer from van and launch search for owner",
-      "summary": "Animals were in small cages and being transported to Germany without paperwork, officers say Danish police are appealing for information after seizing seven reindeer from a van headed for Germany. The animals were discovered during a check at a motorway rest area in southern Denmark. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T12:17:34+00:00"
-    },
-    {
-      "id": "e2a23dd08d83df522a69",
-      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-      "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-17T12:15:25+00:00"
-    },
-    {
-      "id": "9b550e3fb1ddce7f832e",
-      "title": "ESA member states approve 1% of funding required for human spaceflight program",
-      "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T12:15:24+00:00"
-    },
-    {
-      "id": "1d62149ad2ce4da39f24",
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T12:13:04+00:00"
-    },
-    {
-      "id": "0f4a98992da798f75c97",
-      "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
-      "summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers. According to Entertainment Weekly , Gable, who died in 1960 aged 59, will appear in a short-form story The King of Hollywood alongside the licensed image of Bettie Page, the celebrated 1950s model, on the Shortical platform. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T12:02:40+00:00"
-    },
-    {
-      "id": "6950c301013f4a4ace83",
-      "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-      "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service. The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in early 2027 in the Hampden community of Baltimore, though Apple workers are planning on launching workshops throughout the community before a formal opening. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T12:00:38+00:00"
     }
   ]
 }
