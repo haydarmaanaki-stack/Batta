@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:06:28.109341+00:00",
+  "updated_at": "2026-12-22T02:08:10.258513+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "23b6d67c74e2bcae57d5",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T01:59:48+00:00"
+    },
+    {
+      "id": "67a340e32245e5e4ce91",
+      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+      "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. “Victorians are trusting us get straight to work. They voted for safer communities and to tackle crime and reduce costs this side of Christmas,” she told her party room on Monday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T01:52:46+00:00"
+    },
+    {
+      "id": "8ae9760aafa5f6005645",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T01:35:15+00:00"
+    },
+    {
       "id": "f21f03665274be2a7912",
       "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
       "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
@@ -99,15 +126,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T23:02:47+00:00"
-    },
-    {
-      "id": "8ae9760aafa5f6005645",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T22:52:24+00:00"
     },
     {
       "id": "6907129f9106a04347ad",
@@ -543,21 +561,12 @@
     },
     {
       "id": "326d8454a35b9fc25163",
-      "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
-      "summary": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Millions of people in Victoria, South Australia and Tasmania are facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates catastrophic bushfire conditions. South Australian fire authorities have mobilised 40 firefighting aircraft and the government is warning conditions could be the worst since the 2019-20 black summer bushfires . Continue reading...",
+      "title": "Power cut for 11,000 in SA as state battles catastrophic bushfire conditions while Melbourne forecast to hit 41C",
+      "summary": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters battle catastrophic bushfire conditions. Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates extreme bushfire conditions. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T14:00:39+00:00"
-    },
-    {
-      "id": "67a340e32245e5e4ce91",
-      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-      "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. In the final days before Christmas, her government will do just that, introducing six pieces of legislation to parliament and committing to working through to Christmas Eve to get them passed. Five of the bills are related to crime, and another would change the state’s tax laws. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T14:00:38+00:00"
     },
     {
       "id": "ea166f07c1d3f904432c",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T07:52:54+00:00"
-    },
-    {
-      "id": "8884c3b0b4f66bf4e344",
-      "title": "2026 will be UK's hottest year on record",
-      "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
-      "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-17T07:12:25+00:00"
     }
   ]
 }
