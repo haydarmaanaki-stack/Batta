@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:55:43.397949+00:00",
+  "updated_at": "2026-12-22T04:57:03.263549+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "37a3305a753b17959d40",
+      "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+      "summary": "The Minns government’s tough approach isn’t working and age of criminal responsibility should be raised, inquiry finds Get our breaking news email , free app or daily news podcast There is no evidence the Minns government’s tough on youth crime approach has had any effect, an inquiry has found, while politicians “routinely exaggerate” the prevalence of youth crime for “political purposes”. The select committee on youth justice, which included Labor and Liberal MPs, handed down the report on Tuesday, countering New South Wales’ tough on crime approach and recommending the state raises the age of criminal responsibility. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T04:20:53+00:00"
+    },
+    {
+      "id": "4ab8aa51a7c79906b357",
+      "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
+      "summary": "The weapons, which police describe as less harmful than firearms, were used on Mark Jason Smith after he barricaded himself inside his home Get our breaking news email , free app or daily news podcast A man who was Tasered more than a dozen times and shot five times with “less-lethal” rounds before he died was subject to excessive force by police, a Victorian coroner has found. Mark Jason Smith’s death was one of at least three that occurred after people were shot by police with controversial weapons – said to be “less lethal” than traditional firearms – like projectiles and stun guns at their homes, Guardian Australia reported in March , sparking a series of inquests and civil cases. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T04:02:50+00:00"
+    },
     {
       "id": "7897fa763b3e6ea7e0be",
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -112,7 +130,7 @@
     {
       "id": "8ae9760aafa5f6005645",
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-17T08:16:41+00:00"
-    },
-    {
-      "id": "9686f2fb8c209b37f6a3",
-      "title": "TV 2 bliver medejer af Ritzau",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/tv-2-bliver-medejer-af-ritzau",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T08:14:16+00:00"
-    },
-    {
-      "id": "bb5f3031f508037a3874",
-      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-      "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T07:58:48+00:00"
     }
   ]
 }
