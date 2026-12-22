@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-22T13:01:52.306756+00:00",
-  "feeds_ok": 10,
+  "updated_at": "2026-12-22T14:08:17.728062+00:00",
+  "feeds_ok": 9,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 20,
-      "status": "ok"
+      "count": 0,
+      "status": "empty_or_unavailable"
     },
     {
       "source": "BBC World",
-      "count": 27,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,13 +56,94 @@
   ],
   "articles": [
     {
+      "id": "673edea9ba5f3ab779bf",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T14:07:48+00:00"
+    },
+    {
       "id": "8ae9760aafa5f6005645",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-22T12:47:12+00:00"
+      "published": "2026-12-22T14:04:29+00:00"
+    },
+    {
+      "id": "1f7831371cf35e4966e8",
+      "title": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too",
+      "summary": "Just $5 to steal one of the Steam Machine's sweetest features.",
+      "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T13:44:09+00:00"
+    },
+    {
+      "id": "8ae3f8d100b2491b11e8",
+      "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+      "summary": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway. Iran also struck Ali Al Salem, a US airbase in Kuwait, on Tuesday using surface-to-surface missiles, but said the attack was in response to a separate US violation of airspace in the Jask region close to the strait of Hormuz. A near daily naval battle is under way to prevent oil tankers not authorised by Iran from passing through the strait. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T13:27:25+00:00"
+    },
+    {
+      "id": "06014a6840954f1d7f4f",
+      "title": "Chinese spies thought to have targeted US news site reporting on national security",
+      "summary": "Investigation by Hewa Network finds link between attack on The Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage threats to journalism. It emerged in July that an account on the encrypted messaging app Signal intended for use by confidential sources to contact The Intercept , a New York outlet, had been hijacked. It meant potentially highly sensitive messages intended for journalists could have been read by unknown recipients. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T13:13:07+00:00"
+    },
+    {
+      "id": "92d590fe938d8a42d625",
+      "title": "Christmas Eve supermoon to light up UK night sky",
+      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
+      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T13:08:24+00:00"
+    },
+    {
+      "id": "44da49031d57be6082d5",
+      "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
+      "summary": "Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs Get our daily political email , free app or daily news podcast Every politician in Australia’s parliament will be issued with mobile duress alarms registered with triple zero as security is ramped up following the alleged attack on Victorian MP Helen Haines . Two months after the alleged attack, the government has announced several new security measures for MPs, including mobile duress alarms, after some MPs expressed frustration that changes to security processes have not been updated fast enough, leaving them and their staff feeling vulnerable. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T13:01:04+00:00"
+    },
+    {
+      "id": "207c9bfbef89de57efd3",
+      "title": "Nearly one in 10 recently-bought properties selling at a loss as house price downturn hits",
+      "summary": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email , free app or daily news podcast Almost one in 10 recent property buyers who sold in the September quarter recorded a loss, as the nation’s largest housing downturn in 40 years puts the squeeze on new homeowners looking to sell. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T13:01:03+00:00"
+    },
+    {
+      "id": "9c4ed2d272b24054ff1a",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T12:57:35+00:00"
+    },
+    {
+      "id": "9b69f4a36feeff0e3132",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T12:47:13+00:00"
     },
     {
       "id": "efa63e8ccad9d7475a04",
@@ -72,6 +153,15 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-22T12:44:31+00:00"
+    },
+    {
+      "id": "18b09a03e62099090935",
+      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T12:42:34+00:00"
     },
     {
       "id": "bec0d7014fcf517d235a",
@@ -99,15 +189,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-22T12:25:25+00:00"
-    },
-    {
-      "id": "673edea9ba5f3ab779bf",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T12:11:00+00:00"
     },
     {
       "id": "415280fbc8c553c7f54d",
@@ -180,6 +261,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-22T11:04:36+00:00"
+    },
+    {
+      "id": "fe5b08f752c018d44dd3",
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T11:00:03+00:00"
     },
     {
       "id": "38be23a82839a1ab7339",
@@ -315,6 +405,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-22T07:46:08+00:00"
+    },
+    {
+      "id": "6203bef398dd6a11591d",
+      "title": "Inside the fight to stop Ebola spreading in DR Congo",
+      "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T07:35:32+00:00"
     },
     {
       "id": "ca6d3d7c840059bd65ee",
@@ -4455,105 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T14:00:40+00:00"
-    },
-    {
-      "id": "c7e65d5a9493b9edf986",
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T13:52:29+00:00"
-    },
-    {
-      "id": "4d229bb1c48a9d3b1c32",
-      "title": "ECB hæver renten",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T13:38:04+00:00"
-    },
-    {
-      "id": "ce64eaae49d56da3fd02",
-      "title": "Overwatch's ranked 6v6 role queue is proving to be a popular addition, as Aaron Keller reveals that 'around 15% of all play hours in Overwatch are now within this mode'",
-      "summary": "Welcome back 6v6 role queue—you were missed.",
-      "url": "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T13:33:34+00:00"
-    },
-    {
-      "id": "18c01ca0d97ebde701fd",
-      "title": "HSBC prevents AI agents from accessing customer accounts",
-      "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which has 41 million global customers, said banking needed a “safe route” for agents before it fully embraced the technology and let customers connect a third party’s AI tools to their accounts. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T13:33:05+00:00"
-    },
-    {
-      "id": "2e4d7e40a4f249324240",
-      "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-      "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially minors and vulnerable adults, leading to “excessive and compulsive use of the app”. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T13:16:11+00:00"
-    },
-    {
-      "id": "9dc286079f9210ee11e3",
-      "title": "Imran Rashid er ny formand for Børnerådet",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/imran-rashid-er-ny-formand-boerneraadet",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T13:09:01+00:00"
-    },
-    {
-      "id": "9ac4a1f35fb93c8c6262",
-      "title": "Fluctuating blood pressure may be more dangerous than previously thought",
-      "summary": "Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels. People with type 2 diabetes and large blood pressure fluctuations faced nearly three times the risk of death compared with those with normal blood sugar and low variability.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-17T13:07:29+00:00"
-    },
-    {
-      "id": "4ed3184ae4930d40629a",
-      "title": "England's esports team crowned champions of Europe",
-      "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T13:05:17+00:00"
-    },
-    {
-      "id": "01c0ecb41d5f0e6ee712",
-      "title": "Science Corp. is making a \"living\" brain implant",
-      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T13:00:01+00:00"
-    },
-    {
-      "id": "3d79d7c2c40b883c9ca1",
-      "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
-      "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-17T12:58:10+00:00"
-    },
-    {
-      "id": "96ad9a5a5bb7e9366152",
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T12:55:51+00:00"
     }
   ]
 }
