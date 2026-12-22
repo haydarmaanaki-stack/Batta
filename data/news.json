@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:57:03.263549+00:00",
+  "updated_at": "2026-12-22T05:54:57.925251+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,36 @@
   ],
   "articles": [
     {
+      "id": "67a340e32245e5e4ce91",
+      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+      "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. “Victorians are trusting us get straight to work. They voted for safer communities and to tackle crime and reduce costs this side of Christmas,” she told her party room on Monday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T05:35:15+00:00"
+    },
+    {
+      "id": "d7a138b5e9c573d98a74",
+      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+      "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January. At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T05:00:56+00:00"
+    },
+    {
+      "id": "db4e5f9ed827a81af6a1",
+      "title": "One Nation tells members of $16m war chest ahead of next federal election",
+      "summary": "Exclusive: Unaudited accounts shared with members at federal party’s AGM suggest revenues grew from $4m to $21.9m Get our breaking news email , free app or daily news podcast One Nation has claimed to hold a $16m war chest ahead of the federal election, with registered donations increasing from $2m to $11m in just 12 months, according to a leaked report. According to the federal party’s unaudited annual income statement for 2025-26, shared with members at an annual general meeting on Tuesday, the party’s revenues have also increased from $4m to $21.9m. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T04:54:35+00:00"
+    },
+    {
       "id": "37a3305a753b17959d40",
       "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
-      "summary": "The Minns government’s tough approach isn’t working and age of criminal responsibility should be raised, inquiry finds Get our breaking news email , free app or daily news podcast There is no evidence the Minns government’s tough on youth crime approach has had any effect, an inquiry has found, while politicians “routinely exaggerate” the prevalence of youth crime for “political purposes”. The select committee on youth justice, which included Labor and Liberal MPs, handed down the report on Tuesday, countering New South Wales’ tough on crime approach and recommending the state raises the age of criminal responsibility. Continue reading...",
+      "summary": "‘No evidence’ the Minns government’s tough approach is working and age of criminal responsibility should be raised, inquiry finds Get our breaking news email , free app or daily news podcast There is no evidence the Minns government’s tough on youth crime approach has had any effect, an inquiry has found, while politicians “routinely exaggerate” the prevalence of youth crime for “political purposes”. The select committee on youth justice, which included Labor and Liberal MPs, handed down the report on Tuesday, countering New South Wales’ tough on crime approach and recommending the state raises the age of criminal responsibility. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -74,8 +101,17 @@
       "published": "2026-12-22T04:02:50+00:00"
     },
     {
+      "id": "97c24acb71cf76f653f5",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T03:49:39+00:00"
+    },
+    {
       "id": "7897fa763b3e6ea7e0be",
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
       "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
       "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -94,7 +130,7 @@
     {
       "id": "326d8454a35b9fc25163",
       "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
-      "summary": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters battle catastrophic bushfire conditions. Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer created extreme bushfire conditions. Continue reading...",
+      "summary": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters prepare for the impact of catastrophic bushfire conditions. Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer swept across swathes of those states. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
       "source": "The Guardian World",
       "category": "International politik",
@@ -117,15 +153,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T02:35:45+00:00"
-    },
-    {
-      "id": "67a340e32245e5e4ce91",
-      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-      "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. “Victorians are trusting us get straight to work. They voted for safer communities and to tackle crime and reduce costs this side of Christmas,” she told her party room on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T01:52:46+00:00"
     },
     {
       "id": "8ae9760aafa5f6005645",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T09:21:13+00:00"
-    },
-    {
-      "id": "9895fb33177b38e85bc1",
-      "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
-      "summary": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same. At some point in the past six months, every high street and every shop in the country became indistinguishable from one another. Look at your own town or city – how many restaurants, takeaways, corner shops or pizza places have new signs in their windows, new flyers on their counters, new menus on their walls, all with the exact same aesthetic? How about in your schools or workplaces or pubs – have the flyers for Bonfire Nights, pub quizzes and Christmas raffles all started to look identical? That’ll be AI’s doing. And you’ll know it when you see it. Big, bold, brushstroke fonts, always in whites, yellows and reds against black backgrounds, with perfectly lit, hyperreal images of burgers and pizzas and fireworks. The colours are so warm, the messaging so clear, the imagery so perfect – it’s so right, so familiar, that it feels somehow unreal. They’re too perfect, so good they immediately signal to every viewer that no human would have made this. Continue reading...",
-      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T08:36:01+00:00"
-    },
-    {
-      "id": "0be2ea131d9deeeec10a",
-      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-      "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-17T08:16:48+00:00"
-    },
-    {
-      "id": "609425b263c9912a45f1",
-      "title": "Nyt stenrev har på et år skabt liv på havbunden",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/nyt-stenrev-har-paa-et-aar-skabt-liv-paa-havbunden",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T08:16:41+00:00"
     }
   ]
 }
