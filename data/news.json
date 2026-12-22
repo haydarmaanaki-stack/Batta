@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:56:41.216661+00:00",
+  "updated_at": "2026-12-22T17:49:44.622990+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -57,12 +57,84 @@
   "articles": [
     {
       "id": "18b09a03e62099090935",
-      "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+      "title": "Trump announces deal to sell Red Cross Building to his library foundation",
       "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-22T16:50:50+00:00"
+      "published": "2026-12-22T17:49:16+00:00"
+    },
+    {
+      "id": "45dcd58c20fa40fbe9e1",
+      "title": "At least 23 killed in second deadly mudslide in Peru",
+      "summary": "It comes just five days after at least 25 people were killed in another landslide in the country.",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T17:43:13+00:00"
+    },
+    {
+      "id": "6b8cd4d02badc4eb0fdc",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T17:38:10+00:00"
+    },
+    {
+      "id": "851a89661e9bbf5b291a",
+      "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
+      "summary": "It all seems to have worked out for the best.",
+      "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T17:32:35+00:00"
+    },
+    {
+      "id": "b92e44493f5db599c6c5",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T17:24:24+00:00"
+    },
+    {
+      "id": "20f1bf4d5af8a7b37095",
+      "title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
+      "summary": "\"Both arcs are adding to each other in a very important way.\"",
+      "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T17:24:08+00:00"
+    },
+    {
+      "id": "efa63e8ccad9d7475a04",
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T17:21:29+00:00"
+    },
+    {
+      "id": "71c683c4ef2f7c32c37b",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T17:20:26+00:00"
+    },
+    {
+      "id": "dfd84b20bf95e9d3d71f",
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T17:11:51+00:00"
     },
     {
       "id": "7b1def862e29212b8e11",
@@ -72,6 +144,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-22T16:48:48+00:00"
+    },
+    {
+      "id": "ef1d3e2f4e32db9b26d5",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T16:41:08+00:00"
     },
     {
       "id": "f24cacbcf9b8dad316a0",
@@ -94,7 +175,7 @@
     {
       "id": "8732a79ea319d9c7b85d",
       "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina on Tuesday convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that the judges concluded had led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission – including the lead neurosurgeon overseeing the former footballer’s treatment at the time – and three of negligent homicide for failing to act to prevent his death. Continue reading...",
+      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead neurosurgeon overseeing Maradona’s treatment at the time, and three of negligent homicide for failing to act to prevent his death. Continue reading...",
       "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
       "source": "The Guardian World",
       "category": "International politik",
@@ -103,7 +184,7 @@
     {
       "id": "bdc2b0623c68e40ddd89",
       "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’ conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had appealed against the Court ruling in February 2025 in which he was found guilty of sexual assault but acquitted on charges of coercion. That sentence was first upheld in June 2025 when the high court rejected his appeal against the verdict and the prosecution’s appeal for a retrial and was confirmed by the Supreme Court on Tuesday. Continue reading...",
+      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had appealed against the court ruling in February 2025 in which he was found guilty of sexual assault but acquitted on charges of coercion. That sentence was first upheld in June 2025 when the high court rejected his appeal against the verdict and the prosecution’s appeal for a retrial and was confirmed by the supreme court on Tuesday. Continue reading...",
       "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
       "source": "The Guardian World",
       "category": "International politik",
@@ -171,15 +252,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-22T15:02:11+00:00"
-    },
-    {
-      "id": "efa63e8ccad9d7475a04",
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T15:01:38+00:00"
     },
     {
       "id": "bedba2014f4278933bc5",
@@ -441,15 +513,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-22T11:43:27+00:00"
-    },
-    {
-      "id": "6b8cd4d02badc4eb0fdc",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T11:40:09+00:00"
     },
     {
       "id": "99cde3dd634bc688a299",
@@ -4491,69 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T17:52:54+00:00"
-    },
-    {
-      "id": "878232fffff2055968fe",
-      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T17:46:04+00:00"
-    },
-    {
-      "id": "1379a46ff23fa3b5b444",
-      "title": "Mindst 13 omkommet i mudderskred i Peru",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T17:45:15+00:00"
-    },
-    {
-      "id": "bd2fca5aae0c88386e98",
-      "title": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'",
-      "summary": "\"I saw that urge in him to write a little more classic, Tolkien-esque fantasy.\"",
-      "url": "https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T17:08:16+00:00"
-    },
-    {
-      "id": "17c72e9ec794e7ce4548",
-      "title": "Caution: That typeface could be hazardous to your driving",
-      "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
-      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T17:03:13+00:00"
-    },
-    {
-      "id": "c1fde2abb516648485e7",
-      "title": "Repræsentanternes Hus stemmer for forbud mod kinesiske biler",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/repraesentanternes-hus-stemmer-forbud-mod-kinesiske-biler",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T16:52:04+00:00"
-    },
-    {
-      "id": "f9519bed6417cde002b2",
-      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T16:51:38+00:00"
-    },
-    {
-      "id": "201aa8edfdda04700605",
-      "title": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'",
-      "summary": "CD Projekt isn't ready to talk about it just now, but the conjunction of the spheres may play a role.",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T16:40:06+00:00"
     }
   ]
 }
