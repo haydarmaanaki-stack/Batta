@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:54:26.190411+00:00",
+  "updated_at": "2026-12-22T16:56:41.216661+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,58 @@
   ],
   "articles": [
     {
+      "id": "18b09a03e62099090935",
+      "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T16:50:50+00:00"
+    },
+    {
       "id": "7b1def862e29212b8e11",
-      "title": "Maradona's medical team found guilty of contributing to his death",
-      "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
       "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-22T15:51:34+00:00"
+      "published": "2026-12-22T16:48:48+00:00"
+    },
+    {
+      "id": "f24cacbcf9b8dad316a0",
+      "title": "Microsoft has dropped two new Bliss-inspired wallpapers to thank Windows 11 Insiders, but you can download them as themes, too",
+      "summary": "A little end of year gift.",
+      "url": "https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T16:07:00+00:00"
+    },
+    {
+      "id": "dd92f71873111fd7863c",
+      "title": "Long-running MMORPG Aion is shutting down in North America next year",
+      "summary": "The MMO first debuted in the States way back in 2009.",
+      "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T16:04:34+00:00"
+    },
+    {
+      "id": "8732a79ea319d9c7b85d",
+      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina on Tuesday convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that the judges concluded had led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission – including the lead neurosurgeon overseeing the former footballer’s treatment at the time – and three of negligent homicide for failing to act to prevent his death. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T15:57:53+00:00"
+    },
+    {
+      "id": "bdc2b0623c68e40ddd89",
+      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’ conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had appealed against the Court ruling in February 2025 in which he was found guilty of sexual assault but acquitted on charges of coercion. That sentence was first upheld in June 2025 when the high court rejected his appeal against the verdict and the prosecution’s appeal for a retrial and was confirmed by the Supreme Court on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T15:47:35+00:00"
     },
     {
       "id": "2e89f005e6ec84e31cfa",
@@ -144,6 +189,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T15:00:06+00:00"
+    },
+    {
+      "id": "509b1981b9bef610c3c2",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions with Beijing, as well as with the European Union. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T14:55:11+00:00"
     },
     {
       "id": "8ae9760aafa5f6005645",
@@ -333,15 +387,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-22T12:47:13+00:00"
-    },
-    {
-      "id": "18b09a03e62099090935",
-      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T12:42:34+00:00"
     },
     {
       "id": "bec0d7014fcf517d235a",
@@ -846,15 +891,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T21:56:46+00:00"
-    },
-    {
-      "id": "509b1981b9bef610c3c2",
-      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-      "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions between Washington and Beijing. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T21:56:24+00:00"
     },
     {
       "id": "3ecd191bae41a4bdba1d",
@@ -4518,42 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-17T16:40:06+00:00"
-    },
-    {
-      "id": "1ebfb561c4b70e101b58",
-      "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-      "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The opposition leader called the penalty a “slap on the wrist”. On Wednesday, the conflict of interest and ethics commissioner, Konrad von Finckenstein, said his office had levied the penalty against the prime minister over a decades-long relationship with the chief executive of Telesat, Dan Goldberg. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T16:38:44+00:00"
-    },
-    {
-      "id": "469d93b3f8dc51d2a912",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-17T16:38:34+00:00"
-    },
-    {
-      "id": "6d0ba97481eb96a44aa4",
-      "title": "Nationalbanken følger ECB og hæver renten",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T16:10:44+00:00"
-    },
-    {
-      "id": "b493a3413bcd776dfa86",
-      "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
-      "summary": "President references Jean-Marie Le Pen’s remarks about gas chambers, as far-right politicians attend tribute to Ginette Kolinka against her family’s wishes Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last Holocaust survivors that was attended, against her family’s wishes, by two far-right lawmakers. Presiding over the ceremony in Paris on Thursday, the French president praised Ginette Kolinka, who died last week aged 101, as a “voice against oblivion” who “spoke out to ensure nothing would fade from our memories”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T16:09:50+00:00"
     }
   ]
 }
