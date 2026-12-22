@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:51:26.426792+00:00",
+  "updated_at": "2026-12-22T21:44:49.500451+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -56,13 +56,67 @@
   ],
   "articles": [
     {
+      "id": "d716f44dbb2d0c9d81a3",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T21:32:03+00:00"
+    },
+    {
       "id": "65de2e2eca19eade5ed0",
       "title": "Severe weather threatens busy US holiday travel",
       "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
       "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "Videnskab",
-      "published": "2026-12-22T20:45:49+00:00"
+      "published": "2026-12-22T21:24:46+00:00"
+    },
+    {
+      "id": "b655fe2a4fcf2ba6b7ff",
+      "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+      "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia. A bushfire burning north-east of Launceston was downgraded on Wednesday, as were grass fires burning near Ballarat in western Victoria and in South Australia’s Riverland. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T21:17:10+00:00"
+    },
+    {
+      "id": "4aea9bfcd38cb6db9156",
+      "title": "Lost Ark players, it's time to get ready for the big handover in January",
+      "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
+      "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T21:10:20+00:00"
+    },
+    {
+      "id": "18b09a03e62099090935",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T21:08:21+00:00"
+    },
+    {
+      "id": "a13fa100bb54b4081f29",
+      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T20:54:28+00:00"
+    },
+    {
+      "id": "28006994a4c657feaa9b",
+      "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-22T20:48:02+00:00"
     },
     {
       "id": "f05c85e3c5b7cc31a36d",
@@ -101,15 +155,6 @@
       "published": "2026-12-22T20:04:03+00:00"
     },
     {
-      "id": "b655fe2a4fcf2ba6b7ff",
-      "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
-      "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia. A bushfire burning north-east of Launceston was downgraded on Wednesday, as were grass fires burning near Ballarat in western Victoria and in South Australia’s Riverland. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T19:59:35+00:00"
-    },
-    {
       "id": "a4f2c0f7644fdee362b8",
       "title": "FTC sues Roblox over 'empty promises' about child safety",
       "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
@@ -126,15 +171,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-22T19:55:05+00:00"
-    },
-    {
-      "id": "18b09a03e62099090935",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T19:51:49+00:00"
     },
     {
       "id": "5e8480f72e4a03358d9c",
@@ -210,8 +246,8 @@
     },
     {
       "id": "69b56e7dec2f9170e194",
-      "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
-      "summary": "New government had appeared to soften Israel’s stance on supplies but top humanitarian envoy says nothing has changed The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading...",
+      "title": "Fifth child dies of hypothermia in Gaza as UN says new Israeli government still blocking aid",
+      "summary": "Ministers in Eisenkot government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
       "source": "The Guardian World",
       "category": "International politik",
@@ -360,15 +396,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T15:19:34+00:00"
-    },
-    {
-      "id": "d716f44dbb2d0c9d81a3",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T15:18:27+00:00"
     },
     {
       "id": "db5868fcee011a6f2d13",
@@ -670,7 +697,7 @@
     {
       "id": "b103f213e3bc4aa8828c",
       "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
-      "summary": "New South Wales civil and administrative tribunal (Ncat) finds it lacks authority to judge Latham’s claim of constitutional breach A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for alleged homosexual vilification and workplace sexual harassment. Greenwich vowed to appeal the “deeply frustrating” decision, after the New South Wales civil and administrative tribunal (Ncat) found it lacked authority to judge Latham’s claim that the original ruling breached the implied freedom of political communication under the constitution. Continue reading...",
+      "summary": "New South Wales civil and administrative tribunal finds it lacks authority to judge Latham’s claim of constitutional breach A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for alleged homosexual vilification and workplace sexual harassment. Greenwich vowed to appeal the “deeply frustrating” decision, after the New South Wales civil and administrative tribunal (Ncat) found it lacked authority to judge Latham’s claim that the original ruling breached the implied freedom of political communication under the constitution. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T22:13:02+00:00"
-    },
-    {
-      "id": "9addc4355fb1343c4e8d",
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T21:58:47+00:00"
-    },
-    {
-      "id": "7861a2e65be39e795e7f",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T21:45:45+00:00"
-    },
-    {
-      "id": "d7c05171e85a9a57fe45",
-      "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
-      "summary": "Strategy publisher doubles down on AI use following recent controversy, mandating it company-wide.",
-      "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T21:04:26+00:00"
     }
   ]
 }
