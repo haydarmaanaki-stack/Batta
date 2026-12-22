@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:08:10.258513+00:00",
+  "updated_at": "2026-12-22T02:57:07.769561+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -62,7 +62,16 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-22T01:59:48+00:00"
+      "published": "2026-12-22T02:55:57+00:00"
+    },
+    {
+      "id": "25362c1666c1db0c270e",
+      "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal. The AFL club confirmed on Monday that Heeney and Warner had issued concern notices following an alleged sexual assault of adult entertainers at the East Melbourne hotel on 17 August. Continue reading...",
+      "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T02:35:45+00:00"
     },
     {
       "id": "67a340e32245e5e4ce91",
@@ -200,15 +209,6 @@
       "published": "2026-12-21T21:44:38+00:00"
     },
     {
-      "id": "25362c1666c1db0c270e",
-      "title": "Sydney Swans players foreshadow defamation action against lawyers of women accusing them of sexual assault",
-      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans stars Isaac Heeney and Chad Warner have foreshadowed defamation action in the latest chapter of the Pullman hotel scandal. The AFL club confirmed on Monday that Heeney and Warner had issued concern notices following an alleged sexual assault at the East Melbourne hotel on 17 August. Continue reading...",
-      "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T21:41:01+00:00"
-    },
-    {
       "id": "94e30b55b412fe5a14e5",
       "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
       "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
@@ -247,7 +247,7 @@
     {
       "id": "c6167afac89d9ce89a4c",
       "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-      "summary": "Police allege the boy suffered head injury following incident at Seven Hills home on Bulah Way Get our breaking news email , free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were called to a home on Bulah Way in Seven Hills at about 9.45am on Wednesday 16 December for a welfare check. Continue reading...",
+      "summary": "Police allege the boy suffered head injury following incident at Seven Hills home on Bulah Way Get our breaking news email , free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were called to a home in Seven Hills at about 9.45am on Wednesday 16 December for a welfare check. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
