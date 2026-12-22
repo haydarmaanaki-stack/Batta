@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:16:13.095332+00:00",
+  "updated_at": "2026-12-22T08:59:59.810570+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 35,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,6 +56,15 @@
   ],
   "articles": [
     {
+      "id": "e07fd2a8ab169c6e9ea0",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
+      "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T08:53:39+00:00"
+    },
+    {
       "id": "63434afec6d502433512",
       "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
       "summary": "Man proposed by US to become president allegedly linked to destabilisation plot against western Libya this summer A deal to end to 15 years of military and political divisions between east and west Libya has been put in jeopardy by an internal military report claiming the man proposed by the US to become president of a united Libya was linked to a plot in August to destabilise the country’s west and assassinate some of its key leaders. The report, seen by the Guardian, names those involved in the alleged destabilisation plot as answering to Saddam Haftar and being drawn from his military apparatus. Continue reading...",
@@ -63,6 +72,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T08:00:03+00:00"
+    },
+    {
+      "id": "30092d08d065c14aefc8",
+      "title": "India bans foreigners from joining anti-government protests",
+      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T07:46:08+00:00"
     },
     {
       "id": "326d8454a35b9fc25163",
@@ -324,15 +342,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T22:16:23+00:00"
-    },
-    {
-      "id": "574dff44008e755b7900",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T22:13:31+00:00"
     },
     {
       "id": "cf29934cb3b2b59739ea",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-17T11:20:14+00:00"
-    },
-    {
-      "id": "a0c77b07069d9e88d51a",
-      "title": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
-      "summary": "YoYoGames revealed it was shifting to a new licensing model earlier this year.",
-      "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T11:04:09+00:00"
     }
   ]
 }
