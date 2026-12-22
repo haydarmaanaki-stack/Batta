@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:54:57.925251+00:00",
+  "updated_at": "2026-12-22T07:10:34.975533+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,67 @@
   ],
   "articles": [
     {
+      "id": "8ae9760aafa5f6005645",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T06:54:51+00:00"
+    },
+    {
+      "id": "4ee01e7c2a694c57f38f",
+      "title": "NBA-stjerne i chok over afbrudt samarbejde med Nike",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/nba-stjerne-i-chok-over-afbrudt-samarbejde-med-nike",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-22T06:31:58+00:00"
+    },
+    {
       "id": "67a340e32245e5e4ce91",
       "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-      "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. “Victorians are trusting us get straight to work. They voted for safer communities and to tackle crime and reduce costs this side of Christmas,” she told her party room on Monday. Continue reading...",
+      "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. “Victorians are trusting us to get straight to work. They voted for safer communities and to tackle crime and reduce costs this side of Christmas,” she told her party room on Monday. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-22T05:35:15+00:00"
+      "published": "2026-12-22T06:10:55+00:00"
+    },
+    {
+      "id": "326d8454a35b9fc25163",
+      "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
+      "summary": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania on Tuesday as almost 11,000 homes and businesses had their power cut as a precaution as firefighters battled extreme bushfire conditions. Millions of people across the three states faced a day of soaring temperatures as the third major heatwave of the summer swept across swathes of southern Australia. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T06:07:11+00:00"
+    },
+    {
+      "id": "29d098a3a1dae7f06d4a",
+      "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
+      "summary": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
+      "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T06:04:16+00:00"
+    },
+    {
+      "id": "1ca5eede96ba01348021",
+      "title": "TV drama based on Cachou the poisoned bear sparks row in rural Spain",
+      "summary": "Authorities in region where animal died have accused series of peddling rural stereotypes, but makers say it is fictional Authorities in a small region of the Spanish Pyrenees have accused the makers of a new TV drama based on the notorious poisoning of a brown bear of peddling urban-centric “stereotypes and distortions” that are damaging the reputation of the area and its inhabitants. The thriller Matar a un oso (The Killing of a Bear) is inspired by the death of Cachou, a six-year-old 140kg (310lb) bear that was found dead in a forest in the Val d’Aran region of north-east Spain in April 2020. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T06:00:56+00:00"
+    },
+    {
+      "id": "d7948fb4e4e216d53de0",
+      "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
+      "summary": "UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former Guantánamo prisoners to Yemen, saying it would put their lives at “grave risk”. The 11 Yemeni men have been living in Oman for two years after they were transferred there from the Guantánamo Bay prison camp by the US in the last days of the Biden administration in January 2025. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T06:00:55+00:00"
     },
     {
       "id": "d7a138b5e9c573d98a74",
@@ -76,7 +130,7 @@
     {
       "id": "db4e5f9ed827a81af6a1",
       "title": "One Nation tells members of $16m war chest ahead of next federal election",
-      "summary": "Exclusive: Unaudited accounts shared with members at federal party’s AGM suggest revenues grew from $4m to $21.9m Get our breaking news email , free app or daily news podcast One Nation has claimed to hold a $16m war chest ahead of the federal election, with registered donations increasing from $2m to $11m in just 12 months, according to a leaked report. According to the federal party’s unaudited annual income statement for 2025-26, shared with members at an annual general meeting on Tuesday, the party’s revenues have also increased from $4m to $21.9m. Continue reading...",
+      "summary": "Exclusive: Unaudited accounts shared with members at federal party’s AGM suggest revenues grew from $4m to $21.9m Get our breaking news email , free app or daily news podcast One Nation has claimed to hold a $16m war chest ahead of the federal election, with registered donations increasing from $2.1m to $11m in just 12 months, according to a leaked report. According to the federal party’s unaudited annual income statement for 2025-26, shared with members at an annual general meeting on Tuesday, the party’s revenues have also increased from $4m to $21.9m. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -128,15 +182,6 @@
       "published": "2026-12-22T03:30:59+00:00"
     },
     {
-      "id": "326d8454a35b9fc25163",
-      "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
-      "summary": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters prepare for the impact of catastrophic bushfire conditions. Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer swept across swathes of those states. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T03:29:38+00:00"
-    },
-    {
       "id": "23b6d67c74e2bcae57d5",
       "title": "US passes bill to ban prediction market bets on death and war",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
@@ -153,15 +198,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T02:35:45+00:00"
-    },
-    {
-      "id": "8ae9760aafa5f6005645",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T01:35:15+00:00"
     },
     {
       "id": "f21f03665274be2a7912",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T10:00:10+00:00"
-    },
-    {
-      "id": "47fee1cf8483d90c1781",
-      "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
-      "summary": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better • The best mattresses, tested • The best mattresses for side sleepers Two years ago, I put in months of hard sleep to test this bed-in-a-box Simba mattress. I found it so instantly and soporifically comfortable that I told everyone it was the best mattress I’d ever reviewed. It ultimately lost that crown to the Otty Original Hybrid but, goodness me, it gave me some glorious sleep along the way. As with other hybrid mattresses, the Simba Hybrid Pro combines pocket springs with various types of memory foam to offer a balance of support and softness. Its outstanding motion isolation makes it a particularly fine choice for couples who need some peace from each other’s nocturnal fidgeting. Continue reading...",
-      "url": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T10:00:08+00:00"
-    },
-    {
-      "id": "692b0a19e45b7cd261d3",
-      "title": "Filippinernes vicepræsident fundet skyldig ved rigsret",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/filippinernes-vicepraesident-fundet-skyldig-ved-rigsret",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T09:59:41+00:00"
-    },
-    {
-      "id": "0d9ce327a8cee5fb5f8d",
-      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-      "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official X account this week, describing the Anti-Homosexuality Act (AHA) as impractical. Continue reading...",
-      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T09:45:09+00:00"
-    },
-    {
-      "id": "044013feadf49fec00da",
-      "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
-      "summary": "FTSE 100 firm tells investors that bid from Altria and Japan Tobacco ‘significantly undervalues’ company Imperial Brands has rejected a £28.8bn cash takeover offer from its rivals Altria and Japan Tobacco , telling its investors that the bid “significantly undervalues” the cigarette maker. The FTSE 100 company, which owns Davidoff cigarettes and Blu vapes, said it was “willing to consider any further proposal”, as it confirmed it had already rejected two previous offers from its rivals. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T09:21:13+00:00"
     }
   ]
 }
