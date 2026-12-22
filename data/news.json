@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:42:36.908017+00:00",
+  "updated_at": "2026-12-22T01:06:28.109341+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "f21f03665274be2a7912",
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T01:03:42+00:00"
+    },
+    {
+      "id": "fcd54ea8f4c341903c8f",
+      "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-22T00:43:54+00:00"
+    },
+    {
+      "id": "5ee2366e50cc1621e84c",
+      "title": "The Half-Life 3 subreddit has gone feral",
+      "summary": "After The Game Awards once again failed to deliver Half-Life news, r/HalfLife3 is speaking in tongues.",
+      "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-21T23:55:03+00:00"
+    },
     {
       "id": "f211be909e473666a31e",
       "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
@@ -156,7 +183,7 @@
     },
     {
       "id": "25362c1666c1db0c270e",
-      "title": "Sydney Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+      "title": "Sydney Swans players foreshadow defamation action against lawyers of women accusing them of sexual assault",
       "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans stars Isaac Heeney and Chad Warner have foreshadowed defamation action in the latest chapter of the Pullman hotel scandal. The AFL club confirmed on Monday that Heeney and Warner had issued concern notices following an alleged sexual assault at the East Melbourne hotel on 17 August. Continue reading...",
       "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
       "source": "The Guardian World",
@@ -193,7 +220,7 @@
     {
       "id": "c8068779d253e3f5c591",
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
       "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
@@ -391,7 +418,7 @@
     {
       "id": "a8e25a7f4e627a0f998e",
       "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River, which flows through the country’s capital, Santiago. Continue reading...",
+      "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River, which flows through the country’s capital, Santiago. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-17T07:12:25+00:00"
-    },
-    {
-      "id": "1aa2e8bc8f31824be693",
-      "title": "Beredskaber får også ny kommunikationskanal",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/beredskaber-faar-ogsaa-ny-kommunikationskanal",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-17T07:04:00+00:00"
-    },
-    {
-      "id": "e9d9f2373ce4750a721b",
-      "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
-      "summary": "Vessels used in centuries-long wars between Russian and Ottoman empires ‘burned to ashes’ during airstrike Three unique 18th-century ships, the jewels of the collection of the Chaika maritime museum in south-eastern Ukraine, have been destroyed by a Russian drone attack. The priceless vessels were “burned to ashes” in the strike, according to the historian and heritage expert Leonid Marushchak, who investigated the scene on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T07:00:07+00:00"
-    },
-    {
-      "id": "a7196ac01eebb18abdd1",
-      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-      "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals under threat. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T06:45:48+00:00"
     }
   ]
 }
