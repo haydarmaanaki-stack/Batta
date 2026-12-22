@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:54:47.029405+00:00",
+  "updated_at": "2026-12-22T20:51:26.426792+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -55,6 +55,78 @@
     }
   ],
   "articles": [
+    {
+      "id": "65de2e2eca19eade5ed0",
+      "title": "Severe weather threatens busy US holiday travel",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T20:45:49+00:00"
+    },
+    {
+      "id": "f05c85e3c5b7cc31a36d",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "summary": "The privilege escalation flaw dates back to December 2018.",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T20:30:45+00:00"
+    },
+    {
+      "id": "e6d41fa48584164d1a1b",
+      "title": "I gave my 10-year-old a CD player. It made her see music in a different light",
+      "summary": "No touchscreen, podcasts or playlists: the Retradisc trades modern amenities for the musical focus of a bygone era Sign up for the Filter US newsletter, your weekly guide to buying fewer, better things As a kid in the 90s, a portable CD player wasn’t just audio equipment: it was a portal to other worlds, capable of setting the world around me to music in real time. I remember walking around my neighborhood as a teenager, listening to REM’s Reckoning (stolen from my older brother) over and over again; and the first time I visited New York City as a 20-year-old, setting out for my first full day in the city armed with a copy of Wasps’ Nests (the best Stephin Merritt album). The albums are impossible to separate from the experience. Now that I’m a dad, making physical media available for my own kid to consume – or steal – feels like a rite of passage. Anything to keep her away from screens for as long as possible, and to armor her adolescence with the protective shield of great music. Continue reading...",
+      "url": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T20:15:12+00:00"
+    },
+    {
+      "id": "51bbf9b791202b9469ba",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-22T20:13:34+00:00"
+    },
+    {
+      "id": "dbc9daa894462d63be31",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T20:04:03+00:00"
+    },
+    {
+      "id": "b655fe2a4fcf2ba6b7ff",
+      "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+      "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia. A bushfire burning north-east of Launceston was downgraded on Wednesday, as were grass fires burning near Ballarat in western Victoria and in South Australia’s Riverland. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T19:59:35+00:00"
+    },
+    {
+      "id": "a4f2c0f7644fdee362b8",
+      "title": "FTC sues Roblox over 'empty promises' about child safety",
+      "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
+      "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-22T19:57:44+00:00"
+    },
+    {
+      "id": "fb38a45e5bf937bfb54d",
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T19:55:05+00:00"
+    },
     {
       "id": "18b09a03e62099090935",
       "title": "Trump confirms deal to sell historic building near White House to his library foundation",
@@ -498,8 +570,8 @@
     },
     {
       "id": "207c9bfbef89de57efd3",
-      "title": "Nearly one in 10 recently-bought properties selling at a loss as house price downturn hits",
-      "summary": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email , free app or daily news podcast Almost one in 10 recent property buyers who sold in the September quarter recorded a loss, as the nation’s largest housing downturn in 40 years puts the squeeze on new homeowners looking to sell. Continue reading...",
+      "title": "Nearly one in 10 recently bought properties selling at a loss as Australia’s house price downturn hits",
+      "summary": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email , free app or daily news podcast Almost one in 10 recent property buyers who sold in the September quarter recorded a loss, as Australia’s largest housing downturn in 40 years puts the squeeze on new homeowners looking to sell. Of the properties bought within the past two years and sold during that quarter, 9.9% ended up in the red, nearly double the rate of the previous three-month period, data released by Cotality showed. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4482,78 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-17T21:04:26+00:00"
-    },
-    {
-      "id": "7ac033a56bb2e91d3798",
-      "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
-      "summary": "The hardcore ruleset is available for testing right now before it launches next year.",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T21:02:52+00:00"
-    },
-    {
-      "id": "97507544ee099f833903",
-      "title": "BBC Inside Science",
-      "summary": "Backstage at the Ig Nobel Prizes where science first makes you laugh, then makes you think",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-17T21:00:00+00:00"
-    },
-    {
-      "id": "d8c95f32a4ac17913c64",
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T20:51:14+00:00"
-    },
-    {
-      "id": "daecdb2cff8034d35b19",
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T19:51:27+00:00"
-    },
-    {
-      "id": "171559de3d3a80ac2a28",
-      "title": "The first 10 GTA 6 mods we want when it comes to PC",
-      "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-17T19:28:13+00:00"
-    },
-    {
-      "id": "4deb7071c24537144ae3",
-      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator Nicolás Maduro . Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused of committing the crimes of imprisonment, torture, persecution, rape and other forms of sexual violence between March 2017 and May 2020. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-17T19:21:42+00:00"
-    },
-    {
-      "id": "ea46a6670cc52a498bb1",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T19:18:22+00:00"
-    },
-    {
-      "id": "4aabe6b5cf891da8fff3",
-      "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-      "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Senators from both parties pressed Lutnick on why the Singaporean cloud computing company Megaspeed, which is accused of diverting chips to China, was not put on a government trade blacklist sooner. Lutnick spent the majority of the hearing deferring the responsibility for that decision to US trade representatives. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-17T19:15:50+00:00"
     }
   ]
 }
