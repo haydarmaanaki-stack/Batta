@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:44:49.500451+00:00",
+  "updated_at": "2026-12-22T22:45:09.332515+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "aac9ac2416e8adc2832f",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-22T22:30:19+00:00"
+    },
+    {
+      "id": "673edea9ba5f3ab779bf",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T22:17:03+00:00"
+    },
+    {
+      "id": "b655fe2a4fcf2ba6b7ff",
+      "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+      "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia. A bushfire burning north-east of Launceston was downgraded on Wednesday, as were grass fires burning near Ballarat in western Victoria and in South Australia’s Riverland. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T21:41:13+00:00"
+    },
+    {
+      "id": "c511a092aed534bdb0b9",
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "summary": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack. A child was among the injured in the south-eastern city of Zaporizhzhia, which has come under intensified attacks from Moscow this month. It had a prewar population of 700,000 and lies on the Dnipro River close to the frontline. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-22T21:33:45+00:00"
+    },
+    {
       "id": "d716f44dbb2d0c9d81a3",
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
       "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
@@ -72,15 +108,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-22T21:24:46+00:00"
-    },
-    {
-      "id": "b655fe2a4fcf2ba6b7ff",
-      "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
-      "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia. A bushfire burning north-east of Launceston was downgraded on Wednesday, as were grass fires burning near Ballarat in western Victoria and in South Australia’s Riverland. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T21:17:10+00:00"
     },
     {
       "id": "4aea9bfcd38cb6db9156",
@@ -246,8 +273,8 @@
     },
     {
       "id": "69b56e7dec2f9170e194",
-      "title": "Fifth child dies of hypothermia in Gaza as UN says new Israeli government still blocking aid",
-      "summary": "Ministers in Eisenkot government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading...",
+      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "summary": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
       "source": "The Guardian World",
       "category": "International politik",
@@ -355,7 +382,7 @@
     {
       "id": "8732a79ea319d9c7b85d",
       "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead neurosurgeon overseeing Maradona’s treatment at the time, and three of negligent homicide for failing to act to prevent his death. Continue reading...",
+      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s ­medical team of homicide over ­failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead ­neurosurgeon overseeing ­Maradona’s treatment at the time, and three of negligent homicide for failing to act to prevent his death. Continue reading...",
       "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
       "source": "The Guardian World",
       "category": "International politik",
@@ -522,15 +549,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T14:11:48+00:00"
-    },
-    {
-      "id": "673edea9ba5f3ab779bf",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T14:07:48+00:00"
     },
     {
       "id": "5ec3e3cc62b349f4cb75",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-17T22:51:33+00:00"
-    },
-    {
-      "id": "4c217354bc319de9513b",
-      "title": "Watch: Why is the US population growing at its lowest rate in history?",
-      "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
-      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T22:41:04+00:00"
-    },
-    {
-      "id": "00829b1abdf4ece199e0",
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-17T22:13:02+00:00"
     }
   ]
 }
