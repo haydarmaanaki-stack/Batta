@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:56:45.601168+00:00",
+  "updated_at": "2026-12-23T04:57:51.776993+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,15 @@
   ],
   "articles": [
     {
+      "id": "071286c8449d375c33e7",
+      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+      "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December. It follows the first known incident this year in which people’s bank details were accessed in a government agency hack, at State Trustees Victoria . Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T04:42:33+00:00"
+    },
+    {
       "id": "6a7e7d04290c02dda247",
       "title": "My favorite game this year is a timely reminder about the importance of human connection",
       "summary": "Art is an attempt to connect, and I'm thankful I answered Schrödinger's Call.",
@@ -81,15 +90,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T02:50:06+00:00"
-    },
-    {
-      "id": "071286c8449d375c33e7",
-      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-      "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December. It follows the first known incident this year in which people’s bank details were accessed in a government agency hack, at State Trustees Victoria . Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T02:12:44+00:00"
     },
     {
       "id": "25bc8c6ca45985ef2874",
