@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:51:46.807043+00:00",
+  "updated_at": "2026-12-23T20:49:21.811529+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,15 @@
   ],
   "articles": [
     {
+      "id": "b7686d51a1fd0fc3f78f",
+      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
+      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T19:48:39+00:00"
+    },
+    {
       "id": "74eb272a4751495be7cf",
       "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
       "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
@@ -67,7 +76,7 @@
     {
       "id": "3bbccb90d12761bc87cf",
       "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said on Wednesday it imposed speed ⁠limits on its Starlink ⁠satellite internet service in Ukraine ​in October over suspected unauthorized drone use, a move Ukrainian officials have said disrupted military operations against Russia. Elon Musk’s space company said it took action after learning that satellite connections supplied under ⁠a US Air Force contract for Ukraine were being used for drone warfare, an activity it said was not authorized under the agreement. Continue reading...",
+      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said on Wednesday it imposed speed ⁠limits on its Starlink ⁠satellite internet service in Ukraine ​in October over suspected unauthorized drone use, a move Ukrainian officials have said disrupted military operations against Russia. Elon Musk’s space company said it took action after learning that satellite connections supplied under ⁠a US air force contract for Ukraine were being used for drone warfare, an activity it said was not authorized under the agreement. Continue reading...",
       "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
       "source": "The Guardian World",
       "category": "International politik",
@@ -471,7 +480,7 @@
     },
     {
       "id": "409ea6e23f96d0dfdec0",
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
       "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
       "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4545,15 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-18T18:08:57+00:00"
-    },
-    {
-      "id": "9ec05198730dfd61df46",
-      "title": "The spirit of '90s FMV games is alive and well in China",
-      "summary": "The road to empress is long and winding.",
-      "url": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T18:00:00+00:00"
     }
   ]
 }
