@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:06:55.829807+00:00",
+  "updated_at": "2026-12-23T02:55:28.394686+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "071286c8449d375c33e7",
+      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+      "summary": "Corporate regulator Asic apologises for disruption to business activities while federal treasury closes foreign investment portal Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December. It follows the first known incident this year where people’s bank details were accessed in government agency hack, at State Trustees Victoria. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T02:12:44+00:00"
+    },
     {
       "id": "25bc8c6ca45985ef2874",
       "title": "SpaceX completes first full recovery of Starship rocket",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T03:02:25+00:00"
-    },
-    {
-      "id": "b279562453baf2660cfe",
-      "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
-      "summary": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-18T02:54:17+00:00"
     }
   ]
 }
