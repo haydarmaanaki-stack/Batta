@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:57:51.776993+00:00",
+  "updated_at": "2026-12-23T05:54:42.941968+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 35,
       "status": "ok"
     },
     {
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "b655fe2a4fcf2ba6b7ff",
+      "title": "After the heatwave come the storms: Sydney braces for damaging winds and heavy rainfall",
+      "summary": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C Get our breaking news email , free app or daily news podcast Severe thunderstorms with damaging winds and heavy rainfall have been forecast for Sydney less than a day after heatwave temperatures were recorded across south-eastern Australia. In Melbourne, temperatures on Wednesday afternoon were about 20c cooler than the 37C recorded at 3pm on Tuesday. Between 10 and 15mm of rainfall had been recorded across the city’s suburbs. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T05:14:09+00:00"
+    },
+    {
+      "id": "283682ccc5f6d6390e6d",
+      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+      "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry spokesperson said that Japan’s revisions “have provided a guarantee for turning Japan into a war state” and were “diversifying its capability for making a preemptive strike at neighboring countries”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T05:12:59+00:00"
+    },
+    {
       "id": "071286c8449d375c33e7",
       "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
       "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December. It follows the first known incident this year in which people’s bank details were accessed in a government agency hack, at State Trustees Victoria . Continue reading...",
@@ -63,6 +81,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T04:42:33+00:00"
+    },
+    {
+      "id": "5600293d04d4c9aae151",
+      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T03:54:52+00:00"
     },
     {
       "id": "6a7e7d04290c02dda247",
@@ -83,6 +110,15 @@
       "published": "2026-12-23T03:45:09+00:00"
     },
     {
+      "id": "2be8b14d47b92e167e72",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T03:03:02+00:00"
+    },
+    {
       "id": "f986b35e19cc0516dcf3",
       "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
       "summary": "Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas falters Get our breaking news email , free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day rally on 26 January has been derailed, after the Greens, Labor and One Nation joined forces to delay debate on the bill until February. The summary offences amendment (move-on powers and exclusion orders) bill was one of six pieces of legislation the new government introduced to parliament this week, with plans to sit through Christmas Eve to pass them. Continue reading...",
@@ -92,6 +128,15 @@
       "published": "2026-12-23T02:50:06+00:00"
     },
     {
+      "id": "40feb4f72b6a9813709e",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T02:16:02+00:00"
+    },
+    {
       "id": "25bc8c6ca45985ef2874",
       "title": "SpaceX completes first full recovery of Starship rocket",
       "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
@@ -99,6 +144,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-23T01:19:18+00:00"
+    },
+    {
+      "id": "ff5eba56c99a149714e3",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T01:18:57+00:00"
     },
     {
       "id": "18b09a03e62099090935",
@@ -146,6 +200,15 @@
       "published": "2026-12-23T00:44:34+00:00"
     },
     {
+      "id": "f3274dff81c8affe07e8",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T00:36:26+00:00"
+    },
+    {
       "id": "f6f369623f81ddbc17db",
       "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
       "summary": "The sort of casual FPS that's become far too rare.",
@@ -153,6 +216,24 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-23T00:27:32+00:00"
+    },
+    {
+      "id": "e54b0d3481dfe9a63f39",
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T00:24:28+00:00"
+    },
+    {
+      "id": "546623d2ce7b0b5715f0",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T00:23:56+00:00"
     },
     {
       "id": "4f97a64e31e93b3dc7df",
@@ -182,6 +263,15 @@
       "published": "2026-12-23T00:01:37+00:00"
     },
     {
+      "id": "7cc90ea7a0d81ce48c84",
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-22T23:17:10+00:00"
+    },
+    {
       "id": "ddbbdc7122db77e09dcb",
       "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
       "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
@@ -207,15 +297,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-22T22:54:07+00:00"
-    },
-    {
-      "id": "b655fe2a4fcf2ba6b7ff",
-      "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
-      "summary": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on Get our breaking news email , free app or daily news podcast Substantial rain and a cool change overnight has helped firefighters battling grassfires in regional Victoria after heatwave temperatures and dangerous conditions sparked blazes across the south-east of Australia on Tuesday. Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for South Australia, Victoria and Tasmania, with capitals hitting close to 40C. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T22:52:59+00:00"
     },
     {
       "id": "aac9ac2416e8adc2832f",
@@ -4473,87 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T05:31:04+00:00"
-    },
-    {
-      "id": "f4bb866747ac9c520281",
-      "title": "Varsel om tæt tåge på hele Sjælland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/varsel-om-taet-taage-paa-hele-sjaelland",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T05:30:13+00:00"
-    },
-    {
-      "id": "d97146b9181c8569bd07",
-      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
-      "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead. Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T05:00:03+00:00"
-    },
-    {
-      "id": "ac88cdf95f3c729d2366",
-      "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-      "summary": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and Russian prisoners . Witkoff, appointed as Donald Trump’s special envoy, had, after all, recently praised Vladimir Putin as a great humanitarian, and the Christmas prisoner exchange helped confirm Witkoff in this Pollyanna-like worldview of the Russian leader. Earlier in the week, at the G20 in Florida , Witkoff found himself in a less comfortable position when he was asked about Putin’s claim by video to world leaders that there was no invasion of Russian troops into Ukraine. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T05:00:03+00:00"
-    },
-    {
-      "id": "3e9906fe4f0b4bc36853",
-      "title": "A few days of high-fat eating could fuel inflammation for weeks",
-      "summary": "Just a few days of eating a high-fat diet can dramatically amplify inflammation in mice and leave the immune system primed to overreact weeks later. The discovery suggests that recent dietary choices may influence inflammation independently of body weight.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-18T04:48:39+00:00"
-    },
-    {
-      "id": "1aff2ccb3e08555cdef3",
-      "title": "Mudderskred dræber mindst 19 ved bjerge i Peru",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mudderskred-draeber-mindst-19-ved-bjerge-i-peru",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T04:28:09+00:00"
-    },
-    {
-      "id": "5f605c0264f8daed3b48",
-      "title": "This australian frog has a hidden color-shifting superpower",
-      "summary": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-18T04:27:59+00:00"
-    },
-    {
-      "id": "bae9ed1ca5bf535bc18d",
-      "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
-      "summary": "Tourist bitten by juvenile saltwater crocodile at Welcome Bay on Thursday, leaving tourism industry uneasy Get our breaking news email , free app or daily news podcast A woman is recovering in hospital after being bitten by a crocodile at Fitzroy Island, in what the tourism industry says is the first recorded incident at the popular destination. The woman was bitten by a juvenile saltwater crocodile while swimming at Welcome Bay, about 20km east of Cairns, at around 1pm on Thursday, according to the Fitzroy Island Resort. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T04:22:24+00:00"
-    },
-    {
-      "id": "6cf63f30032d16e1d219",
-      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
-      "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Coles has urged customers to get their Christmas grocery shopping done this weekend, as supply lines are stretched even further while Woolworths struggles to recover from cyber-attacks . About 30% more milk, bread and fresh produce was being pushed into Coles stores ahead of the pre-Christmas weekend, which the company said was traditionally one of the busiest shopping weekends of the year. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T04:02:24+00:00"
-    },
-    {
-      "id": "3b1f51cefdf13ed70129",
-      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-      "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as saying: “The United States does not support the views and actions of the leader of the Taiwan region.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T03:33:59+00:00"
     }
   ]
 }
