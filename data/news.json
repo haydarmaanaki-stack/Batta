@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:54:41.898802+00:00",
+  "updated_at": "2026-12-23T16:55:40.551605+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,60 @@
     }
   ],
   "articles": [
+    {
+      "id": "394b4244cd361b4e744a",
+      "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
+      "summary": "Grigoris Dimitriadis, who lost his job over the scandal in 2022, refused to testify on grounds of national security A Greek court ordered the detention of a former aide to the prime minister on Wednesday for refusing to answer questions as a witness during a trial over a wiretapping scandal that has roiled the country’s government. The detention order for Grigoris Dimitriadis, who lost his job as general secretary of the office of Kyriakos Mitsotakis over the spyware scandal in 2022, is the latest twist in a long-running court case that has riveted Greeks and turned up the heat on Mitsotakis’s conservative government as it heads toward a general election next year. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T16:32:16+00:00"
+    },
+    {
+      "id": "a077209aa29e442760ff",
+      "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+      "summary": "James ‘Fergie’ Chambers, a donor to Palestinian causes who is fighting extradition, petitions high court Lawyers for James “Fergie” Chambers have petitioned the Irish high court to rule that last month’s raid of the US citizen’s Dublin house at the request of the Trump administration was illegal, having violated the Irish constitution and the European convention on human rights. The petition also asks that any items seized be returned to the leftwing US donor and activist. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T16:23:09+00:00"
+    },
+    {
+      "id": "a8b2c423d0cfcf3fa18b",
+      "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+      "summary": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping import restrictions that he says are making a desperate life there even harder. Andrés spoke to the Guardian after a visit last week, his third to Gaza since Israel’s war began. It also came as a new Israeli government under Gadi Eisenkot takes office, one that aid officials said had yet to ease the restrictions. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T16:12:28+00:00"
+    },
+    {
+      "id": "cf0c95b50ee39154d602",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T16:02:19+00:00"
+    },
+    {
+      "id": "427fda9871f4f408903b",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T16:01:07+00:00"
+    },
+    {
+      "id": "efc48b66e8efc2207e59",
+      "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
+      "summary": "\"It's here, it's happening. There's gonna be a ton of sh*t.\"",
+      "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T15:57:53+00:00"
+    },
     {
       "id": "f7bcbda7918ef9d015f6",
       "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
@@ -351,15 +405,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-23T12:36:17+00:00"
-    },
-    {
-      "id": "cf0c95b50ee39154d602",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T12:30:29+00:00"
     },
     {
       "id": "a72538340bfc1c649570",
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-18T15:34:33+00:00"
-    },
-    {
-      "id": "08639beefc81235c2a8d",
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T15:20:54+00:00"
-    },
-    {
-      "id": "0230b8da7f45135961e3",
-      "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/tre-varetaegtsfaengslet-knivstikkeri-i-nysted",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T14:57:49+00:00"
-    },
-    {
-      "id": "bc36e9e554bbbfe01d90",
-      "title": "Anthropic paid UK staff £1.2m on average last year",
-      "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T14:57:29+00:00"
-    },
-    {
-      "id": "34be2c13933b0c9f45d7",
-      "title": "Te tilbagekaldes",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/te-tilbagekaldes",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T14:55:13+00:00"
-    },
-    {
-      "id": "754860a9ef5076b4d5e7",
-      "title": "US man who faced nine execution dates told by judge he can walk free from court",
-      "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T14:43:54+00:00"
     }
   ]
 }
