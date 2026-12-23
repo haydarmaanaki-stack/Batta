@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:52:10.865859+00:00",
+  "updated_at": "2026-12-23T18:57:17.495742+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,69 @@
     }
   ],
   "articles": [
+    {
+      "id": "70e0d368e931e55e6be2",
+      "title": "Flere end 50 døde efter mudderskred i Peru",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T18:43:20+00:00"
+    },
+    {
+      "id": "5600293d04d4c9aae151",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T18:43:15+00:00"
+    },
+    {
+      "id": "25346193387614b44dbc",
+      "title": "Six people arrested in Panama over deaths of two American women",
+      "summary": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the women’s residence. Lyn Bishop and her friend, Desiree Wells, were found dead on 14 November at Bishop’s cacao farm. Both women had been shot in the head, authorities said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T18:40:47+00:00"
+    },
+    {
+      "id": "0c03e5f7c0aca42bceb1",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T18:30:32+00:00"
+    },
+    {
+      "id": "8317cb0e48ef73f087c9",
+      "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+      "summary": "Steelslayer, like Sea of Sorrow before it, will be free for all players.",
+      "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T18:29:09+00:00"
+    },
+    {
+      "id": "a592139f22047a61df94",
+      "title": "Røde Kors uddeler julehjælp til rekordmange",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/roede-kors-uddeler-julehjaelp-til-rekordmange",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T18:19:26+00:00"
+    },
+    {
+      "id": "a7021bb8f8f2d65bc569",
+      "title": "Hundreds of papers include randomly generated data",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T17:50:51+00:00"
+    },
     {
       "id": "b7d106dde6796d18d9f1",
       "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
@@ -301,7 +364,7 @@
     {
       "id": "510de7b768af02803520",
       "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of a an unusually powerful El Niño. In Bolivia, thirty-six workers are believed to have been trapped, and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the capital La Paz. Continue reading...",
+      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of a an unusually powerful El Niño. In Bolivia, thirty-six workers are believed to have been trapped, and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital La Paz. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
       "source": "The Guardian World",
       "category": "International politik",
@@ -346,7 +409,7 @@
     {
       "id": "61f564cd0a186d6c41d5",
       "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "summary": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of Brent crude slipped by 3.6% during Wednesday morning trading to $90.51 a barrel, ending a five-day run of rising prices that had lifted it from $83.10 a week ago. Continue reading...",
+      "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of Brent crude slipped by about 3% on Wednesday to $91.01 a barrel, ending a five-day run of rising prices that had lifted it from $83.10 a week ago. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
       "source": "The Guardian World",
       "category": "International politik",
@@ -396,15 +459,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T14:00:37+00:00"
-    },
-    {
-      "id": "5600293d04d4c9aae151",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T13:37:26+00:00"
     },
     {
       "id": "09586c5da636667d0e19",
@@ -4500,60 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-18T17:45:32+00:00"
-    },
-    {
-      "id": "1afaa5f070ef643bd410",
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T17:23:52+00:00"
-    },
-    {
-      "id": "e523391aa1ccacaa0690",
-      "title": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
-      "summary": "CD Projekt wants you to be fully immersed in \"being a professional monster hunter.\"",
-      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T17:20:22+00:00"
-    },
-    {
-      "id": "3f4636f97b13a4025a50",
-      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-      "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provided no criteria to guide their decisions about whom to stop. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T17:18:16+00:00"
-    },
-    {
-      "id": "c0c75ce481783ce1ab73",
-      "title": "Miliband warns US against renewing hostilities against Iran",
-      "summary": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin on Friday, Miliband underlined the continuing impact of the war on the cost of living in the UK, but also said Iran must not acquire a nuclear bomb and that freedom of navigation must be restored in the strait of Hormuz. In remarks that contrast with Donald Trump’s claim that the economic impact of the war is in effect over, Miliband said: “People in Britain and across the world are paying higher energy bills as a result of the continuing Iran conflict.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T17:17:44+00:00"
-    },
-    {
-      "id": "1ca92453e84336ae5cad",
-      "title": "At least 21 killed by mudslide in Peruvian Andes",
-      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-18T17:01:26+00:00"
-    },
-    {
-      "id": "871e1fd4c74dc5a7a6ba",
-      "title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
-      "summary": "I hope The Groom makes an appearance.",
-      "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T17:01:25+00:00"
     }
   ]
 }
