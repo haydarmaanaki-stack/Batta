@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:57:17.495742+00:00",
+  "updated_at": "2026-12-23T19:51:46.807043+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "74eb272a4751495be7cf",
+      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T19:33:50+00:00"
+    },
+    {
+      "id": "3bbccb90d12761bc87cf",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said on Wednesday it imposed speed ⁠limits on its Starlink ⁠satellite internet service in Ukraine ​in October over suspected unauthorized drone use, a move Ukrainian officials have said disrupted military operations against Russia. Elon Musk’s space company said it took action after learning that satellite connections supplied under ⁠a US Air Force contract for Ukraine were being used for drone warfare, an activity it said was not authorized under the agreement. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T19:28:27+00:00"
+    },
+    {
+      "id": "3737efefb877c98f3a37",
+      "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-23T19:24:28+00:00"
+    },
+    {
+      "id": "b08ab36c6ff4b9203634",
+      "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T19:15:37+00:00"
+    },
+    {
+      "id": "00c25e07155cb8e23e8d",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T19:00:10+00:00"
+    },
     {
       "id": "70e0d368e931e55e6be2",
       "title": "Flere end 50 døde efter mudderskred i Peru",
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-18T18:00:00+00:00"
-    },
-    {
-      "id": "7006916e2d14286c238a",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T17:59:32+00:00"
-    },
-    {
-      "id": "e5a6deb84fd91da3f8e4",
-      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine. Years later, after Donald Trump picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators presented concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of a vaccination crisis. January Foia production February Foia production April Foia production May Foia production June Foia production July Foia production August Foia production September Foia production October Foia production November Foia production Complaint filed by Reporters Committee on behalf of the AP and Smith Foia request and communic",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T17:58:54+00:00"
-    },
-    {
-      "id": "7050fff25b086265eb5e",
-      "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
-      "summary": "Why must we aim down sights?",
-      "url": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T17:51:53+00:00"
-    },
-    {
-      "id": "3e9d7462b68b4f6ea373",
-      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying headphones, which Israel bans from entering the territory. Amal Rifi, a mother of 12, was evacuated in early October for urgent care in Egypt, where doctors told her that her cancer was terminal. She decided to return to Gaza to spend the time she had left with her family and continue chemotherapy to slow the progression of the disease. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T17:51:44+00:00"
-    },
-    {
-      "id": "0b36b43c7ba8af461b73",
-      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T17:45:32+00:00"
     }
   ]
 }
