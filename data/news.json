@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:49:21.811529+00:00",
+  "updated_at": "2026-12-23T21:45:18.093383+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "48aa3a61bb19605f0800",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T21:00:50+00:00"
+    },
+    {
+      "id": "74eb272a4751495be7cf",
+      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T20:55:41+00:00"
+    },
+    {
+      "id": "8850b68e664077a5472f",
+      "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T20:50:16+00:00"
+    },
+    {
       "id": "b7686d51a1fd0fc3f78f",
       "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
       "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
@@ -65,18 +92,9 @@
       "published": "2026-12-23T19:48:39+00:00"
     },
     {
-      "id": "74eb272a4751495be7cf",
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T19:33:50+00:00"
-    },
-    {
       "id": "3bbccb90d12761bc87cf",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said on Wednesday it imposed speed ⁠limits on its Starlink ⁠satellite internet service in Ukraine ​in October over suspected unauthorized drone use, a move Ukrainian officials have said disrupted military operations against Russia. Elon Musk’s space company said it took action after learning that satellite connections supplied under ⁠a US air force contract for Ukraine were being used for drone warfare, an activity it said was not authorized under the agreement. Continue reading...",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use. The restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over who ordered the slowdown . Continue reading...",
       "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
       "source": "The Guardian World",
       "category": "International politik",
@@ -508,7 +526,7 @@
     {
       "id": "b75db2ba9e8b92832b1b",
       "title": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
-      "summary": "The first supermoon since 1787 will be an early Christmas treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical occurrence that occurs when a full moon is near its closest point to Earth, a suprermoon sees the moon appear brighter and larger than normal. Continue reading...",
+      "summary": "The first supermoon since 1787 will be an early Christmas treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical occurrence that occurs when a full moon is near its closest point to Earth, a supermoon sees the moon appear brighter and larger than normal. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-18T18:41:54+00:00"
-    },
-    {
-      "id": "e542089ac2515f097a8e",
-      "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
-      "summary": "Epic hasn't said what kind of issue, whether technical or administrative, has created the problem.",
-      "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T18:10:17+00:00"
-    },
-    {
-      "id": "ace164b97ed47beb2438",
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T18:08:57+00:00"
     }
   ]
 }
