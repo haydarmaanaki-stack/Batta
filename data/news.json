@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:45:18.093383+00:00",
+  "updated_at": "2026-12-23T22:46:17.115416+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 27,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "abc6ce23d96df4b81fd3",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-23T22:16:20+00:00"
+    },
+    {
+      "id": "ead34a839cced4f74e24",
+      "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
+      "summary": "Bureau of Meteorology forecasts top of 21C for Sydney on Friday, as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast After sweltering through three major heatwaves in a matter of weeks, several Australian capital cities are on track for a cooler than average Christmas Day as a cool change brings rain and thunderstorms to the country’s east coast. The Bureau of Meteorology forecasts Sydney will reach a maximum of 21C on Friday, its coolest Christmas Day in 14 years at 4.3C below the December average. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T22:12:05+00:00"
+    },
+    {
+      "id": "d4103f1083f655b70151",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-23T21:48:33+00:00"
+    },
     {
       "id": "48aa3a61bb19605f0800",
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
@@ -436,7 +463,7 @@
     {
       "id": "510de7b768af02803520",
       "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of a an unusually powerful El Niño. In Bolivia, thirty-six workers are believed to have been trapped, and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital La Paz. Continue reading...",
+      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño. In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T19:13:43+00:00"
-    },
-    {
-      "id": "4faab88f81e4b72e1411",
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T19:09:26+00:00"
-    },
-    {
-      "id": "f4b1b8eb968196288d47",
-      "title": "USA betegner NVE-netværk som terrororganisation",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/usa-betegner-nve-netvaerk-som-terrororganisation",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-18T19:03:11+00:00"
-    },
-    {
-      "id": "8938ba185c47231cdbdd",
-      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T18:41:54+00:00"
     }
   ]
 }
