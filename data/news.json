@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:10:56.060373+00:00",
+  "updated_at": "2026-12-23T08:16:48.598140+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "3c05674500476bcf5dcd",
+      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T08:04:26+00:00"
+    },
+    {
+      "id": "1b513ef7bb7b763bf606",
+      "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T08:03:46+00:00"
+    },
+    {
+      "id": "c511a092aed534bdb0b9",
+      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+      "summary": "Ballistic missile attacks launched the night before Moscow and Kyiv were due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect. In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T07:49:01+00:00"
+    },
+    {
+      "id": "e489d3c4c9c170c90d3e",
+      "title": "Kenya er erklæret fri for ebola",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T07:25:04+00:00"
+    },
+    {
+      "id": "5600293d04d4c9aae151",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T07:21:26+00:00"
+    },
     {
       "id": "b655fe2a4fcf2ba6b7ff",
       "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
@@ -117,15 +162,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T04:42:33+00:00"
-    },
-    {
-      "id": "5600293d04d4c9aae151",
-      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T03:54:52+00:00"
     },
     {
       "id": "6a7e7d04290c02dda247",
@@ -342,15 +378,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-22T22:17:03+00:00"
-    },
-    {
-      "id": "c511a092aed534bdb0b9",
-      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-      "summary": "Attacks came the night before Moscow and Kyiv were due to begin the first of three holiday ceasefires Russian strikes on two Ukrainian cities have killed at least seven people, authorities said Tuesday, the night before ​the first of a series of ‌holiday ceasefires was due ‌to go into effect. A three-hour Russian bombardment on the south-eastern city of Zaporizhzhia – under increasingly ferocious attack in recent weeks – killed at least six people and injured nine, including a child, Kyiv said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T21:33:45+00:00"
     },
     {
       "id": "d716f44dbb2d0c9d81a3",
@@ -4527,33 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-18T06:15:31+00:00"
-    },
-    {
-      "id": "9b356c6119b47195635c",
-      "title": "Volunteers claim secrecy is slowing nurdle clean up",
-      "summary": "Nurdle clean-up volunteers say they are not being told how decisions are made or how they can help.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-18T06:10:03+00:00"
-    },
-    {
-      "id": "60bde0f1e118b25c5503",
-      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-18T06:03:26+00:00"
-    },
-    {
-      "id": "c8bbc600a2cdf3eb924c",
-      "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/foerste-gang-i-72-aar-flere-mennesker-fraflytter-usa-end-indvandrer",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-18T05:53:31+00:00"
     }
   ]
 }
