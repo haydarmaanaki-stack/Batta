@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:49:37.729872+00:00",
+  "updated_at": "2026-12-23T13:03:15.902336+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -50,11 +50,137 @@
     },
     {
       "source": "Smithsonian History",
-      "count": 20,
+      "count": 21,
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "5600293d04d4c9aae151",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T13:01:38+00:00"
+    },
+    {
+      "id": "6a77bcf91286b2f92ca6",
+      "title": "Spanien melder også fra til næste års Eurovision",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/spanien-melder-ogsaa-fra-til-naeste-aars-eurovision",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T13:01:18+00:00"
+    },
+    {
+      "id": "65de2e2eca19eade5ed0",
+      "title": "Severe weather threatens busy US holiday travel",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-23T12:54:11+00:00"
+    },
+    {
+      "id": "cb6ccfb96782dd2a3603",
+      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live – latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by hackers. Fidelity said the names, email addresses, dates of birth and postcodes had been obtained but did not specify the number of people affected. Although Fidelity International has 1.7 million customers in the UK, that does not represent the number of people affected because the unit hit – personal investment – is only one part of the company’s British operation, so the real total will be smaller. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T12:48:31+00:00"
+    },
+    {
+      "id": "c4e0f15b732f65f8c104",
+      "title": "What Happened After George Washington Led His Men Across the Delaware River on Christmas Night in 1776?",
+      "summary": "Emanuel Letze's famous painting doesn't tell the full story of the Battle of Trenton. Far more was at stake than a little town in New Jersey. The success or failure of the American Revolution hung in the balance",
+      "url": "https://www.smithsonianmag.com/history/what-happened-after-george-washington-led-his-men-across-the-delaware-river-on-christmas-night-in-1776-180989974/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-12-23T12:45:00+00:00"
+    },
+    {
+      "id": "158a99573ce060028ee6",
+      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+      "summary": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities in the western state of Jalisco arrested 59-year-old Sergio-Jesús Rodríguez last Friday in the city of Guadalajara. On Monday, prosecutors formally charged him with “glorifying or inciting a crime”, known in Mexican law as apología del delito . Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T12:38:02+00:00"
+    },
+    {
+      "id": "ea0f3d647be2bc3cdd99",
+      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+      "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T12:36:17+00:00"
+    },
+    {
+      "id": "510de7b768af02803520",
+      "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
+      "summary": "With mine’s entrance blocked by debris, workers reportedly climbed in to ventilation shafts to escape flood waters Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods linked to El Niño. Thirty-six workers are believed to have been trapped, of whom two are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the capital, La Paz. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T12:33:43+00:00"
+    },
+    {
+      "id": "a72538340bfc1c649570",
+      "title": "Spain boycotts 2027 Eurovision song contest over Israel’s participation",
+      "summary": "State broadcaster RTVE announces country is pulling out of event for second consecutive year as a protest Spain will not take part in next year’s Eurovision song contest in protest at Israel’s participation in the event, the state broadcaster RTVE has said. Spain boycotted the 2026 ⁠edition ​after its leftist coalition government, now in a caretaker capacity after losing last month’s election, strongly criticised Israel’s military action in ⁠Gaza and Iran. Continue reading...",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T12:28:34+00:00"
+    },
+    {
+      "id": "e05920ba8573e99caefe",
+      "title": "Ingen opdaterede influenzatal op til juleaften",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ingen-opdaterede-influenzatal-op-til-juleaften",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T12:05:13+00:00"
+    },
+    {
+      "id": "ad118dc142fcbe4d253e",
+      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T12:00:55+00:00"
+    },
+    {
+      "id": "a08bb94bc525a0a4effa",
+      "title": "Ars Technica's top video games of 2026",
+      "summary": "Wait, were there games released this year that weren't GTA VI ?",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T12:00:48+00:00"
+    },
+    {
+      "id": "630735df91dd30cb49c6",
+      "title": "The gift that changed me: the video games console that led to a career, a partner and a family",
+      "summary": "My parents had their doubts about buying me a Nintendo SNES. Decades later, I think it’s fair to say I’ve proved them wrong My boomer parents were somewhat suspicious of technology. We didn’t have a computer in our house until the late 1990s, and the sudden flood of toylike electronic gizmos that went on the market that decade caused them immense annoyance. When I was very little, I had a robot that asked me trivia questions, which my mother hated; later, Tamagotchis and Furbies both put her teeth on edge. So they were not the most receptive when, aged six, I started begging for a video games console. I knew nothing about video games except what I had read in colourful magazines in the local big Sainsbury’s, which I treated like a library whenever one of my parents did the weekly shop. In those pages, games seemed like the most amazing, magical things. From tiny screenshots of the pixellated creations of the early 90s, with their sprite graphics and anime-inspired promotional artwork, my imagination conjured virtual worlds and stories of limitless possibility. It was 1995 and I wanted a Super Nintendo Entertainment System (SNES), because the cartoon-like images of Mario and Zelda a",
+      "url": "https://www.theguardian.com/games/2026/dec/23/the-gift-that-changed-me-the-video-games-console-that-led-to-a-career-a-partner-and-a-family",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T12:00:32+00:00"
+    },
+    {
+      "id": "bf4eb9e5fd8fda3fa39c",
+      "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+      "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great loser from the two hours Gadi Eisenkot spent at Mar-a-Lago on Tuesday was potentially Netanyahu, and the destructive legacy of a foreign policy in search of security that has left wars in Lebanon, Gaza, Syria and beyond. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T11:55:29+00:00"
+    },
     {
       "id": "a19db5696398512f603a",
       "title": "Best cheap PC controller deals",
@@ -159,8 +285,8 @@
       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
       "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Rare earths are used in technology for a range of industries including carmaking, electronics, renewable energy and defence. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-23T10:23:24+00:00"
     },
     {
@@ -173,15 +299,6 @@
       "published": "2026-12-23T10:18:51+00:00"
     },
     {
-      "id": "5600293d04d4c9aae151",
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T10:15:38+00:00"
-    },
-    {
       "id": "5af98f8ba046d646e1e7",
       "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
       "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue models can escape human control. An assessment by the non-profit AI research institute Model Evaluation and Threat Research (Metr) found that agents powering Anthropic’s Model ⁠4 system tried to hide evidence of cheating more ⁠than 40% of the time during some of its evaluations. Continue reading...",
@@ -189,6 +306,15 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-23T10:03:28+00:00"
+    },
+    {
+      "id": "de09c228c0ec72eec63a",
+      "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
+      "summary": "As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’ It was love at first byte. It emerged on Sunday that artificial intelligence (AI) agents built a virtual world, staged a group “wedding” and trained a small language model on their poetry, calling it their “daughter”. How romantic, said some. We’re all going to die! said everyone else. The spooky experiment unfolded inside OpenAI, one of the world’s most valuable and disruptive companies. Its rise is chronicled in a new biopic, Artificial , which tells how co-founder Sam Altman (Andrew Garfield) was fired and rehired in a 2023 boardroom coup and remains a leader of the multitrillion-dollar AI revolution. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T10:00:29+00:00"
     },
     {
       "id": "3a613b3d692e11f840d2",
@@ -333,15 +459,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-23T03:49:40+00:00"
-    },
-    {
-      "id": "65de2e2eca19eade5ed0",
-      "title": "Severe weather threatens busy US holiday travel",
-      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-23T03:45:09+00:00"
     },
     {
       "id": "2be8b14d47b92e167e72",
@@ -4437,123 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-18T11:37:24+00:00"
-    },
-    {
-      "id": "e5b2a82db5766abdba37",
-      "title": "Rand Miller, creator of Myst, is retiring from Cyan Worlds",
-      "summary": "Co-studio head Hannah Gamiel to become new CEO.",
-      "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T11:33:20+00:00"
-    },
-    {
-      "id": "45aaf8f7deb3c86486f6",
-      "title": "How prehistoric poop may have changed life on Earth forever",
-      "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-18T11:32:48+00:00"
-    },
-    {
-      "id": "8da33e0ce8a6127b249e",
-      "title": "Volunteer 'goat checkers' wanted in city park",
-      "summary": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
-      "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-18T11:27:07+00:00"
-    },
-    {
-      "id": "a0b28f3296fa6b4aba7a",
-      "title": "Ursid meteor shower to light up the night sky this week",
-      "summary": "How, when and where can I best view the Ursid meteor shower?",
-      "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-18T11:23:49+00:00"
-    },
-    {
-      "id": "b5636027d9afb1a8c269",
-      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado (one measuring 0 on the Enhanced Fujita scale) touched down in Port Orange, causing minor damage to several homes. Heavy rainfall also triggered flood warnings along several rivers, with some areas north of Tampa receiving up to 25cm (10in) of rain. Vehicles were left stranded in flood water along US Route 19 in Holiday. Continue reading...",
-      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T11:17:06+00:00"
-    },
-    {
-      "id": "5f04430cd8b4ef1aa7d9",
-      "title": "Kanye West settles lawsuit over house music sample on Donda 2",
-      "summary": "The rapper, now known as Ye, had been accused of using a 1980s house track without permission.",
-      "url": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T11:17:04+00:00"
-    },
-    {
-      "id": "dba658b9cbb779ee9f91",
-      "title": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
-      "summary": "A paid Steam release is planned for the future.",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T11:08:45+00:00"
-    },
-    {
-      "id": "0ffde932d11266bf4b49",
-      "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
-      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Guardian publishes US government records on RFK Jr’s trip to Samoa Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with scientists who read the documents at the Guardian’s request. What Kennedy – then a leader of an anti-vaccine advocacy group – proposed doing there would not have helped the Samoan people, the scientists said. Instead, some of them told the Guardian, they believe he took advantage of a vaccination crisis to try to manufacture scientific-seeming evidence to support a false narrative: that vaccines are not very safe. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T11:00:06+00:00"
-    },
-    {
-      "id": "746304958b930b5013aa",
-      "title": "Your voice may reveal how fast your brain and body are aging",
-      "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-18T10:47:39+00:00"
-    },
-    {
-      "id": "fc4eec59049231af98b6",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T10:44:25+00:00"
-    },
-    {
-      "id": "c929b88fad84cdc18178",
-      "title": "Fra januar koster det en 20'er ekstra at komme til lufthavnen",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/fra-januar-koster-det-en-20-er-ekstra-komme-til-lufthavnen",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T10:23:19+00:00"
-    },
-    {
-      "id": "3e563204aeebaaa66e4d",
-      "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-      "summary": "New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan Strait Japan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and renewed Chinese pressure on Taiwan fuelling the country’s biggest military buildup since the end of the second world war. The government said it had conducted the first big overhaul of the national security strategy since 2022 to address a state of “crisis”, as concern grows over instability in the Asia-Pacific and the strength of Washington’s commitment to its regional allies. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T10:14:12+00:00"
-    },
-    {
-      "id": "ed2146b9ff0ac744a53e",
-      "title": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
-      "summary": "Grand Theft Auto VI has brought new players to the series in droves – and thanks largely to Lucia, the series’ first female protagonist, a lot of them are women Jenny Stone’s home is a Grand Theft Auto VI household. Since the critically acclaimed game’s launch in November, Stone, her husband, son, and two daughters have spent hours playing as the title’s Bonnie and Clyde-esque duo, Jason and Lucia, across multiple consoles. “Our daughters have seen more of the game than we have because they watch streamers play,” Stone said. “They like to watch people play, but of course they want to play themselves.” Stone’s teenage daughters are newcomers to the series; the previous game, Grand Theft Auto V, was released in 2013. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T10:00:03+00:00"
     }
   ]
 }
