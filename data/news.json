@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:55:28.394686+00:00",
+  "updated_at": "2026-12-23T03:56:45.601168+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,36 @@
   ],
   "articles": [
     {
+      "id": "6a7e7d04290c02dda247",
+      "title": "My favorite game this year is a timely reminder about the importance of human connection",
+      "summary": "Art is an attempt to connect, and I'm thankful I answered Schrödinger's Call.",
+      "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T03:49:40+00:00"
+    },
+    {
+      "id": "65de2e2eca19eade5ed0",
+      "title": "Severe weather threatens busy US holiday travel",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-23T03:45:09+00:00"
+    },
+    {
+      "id": "f986b35e19cc0516dcf3",
+      "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+      "summary": "Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas falters Get our breaking news email , free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day rally on 26 January has been derailed, after the Greens, Labor and One Nation joined forces to delay debate on the bill until February. The summary offences amendment (move-on powers and exclusion orders) bill was one of six pieces of legislation the new government introduced to parliament this week, with plans to sit through Christmas Eve to pass them. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T02:50:06+00:00"
+    },
+    {
       "id": "071286c8449d375c33e7",
       "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-      "summary": "Corporate regulator Asic apologises for disruption to business activities while federal treasury closes foreign investment portal Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December. It follows the first known incident this year where people’s bank details were accessed in government agency hack, at State Trustees Victoria. Continue reading...",
+      "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December. It follows the first known incident this year in which people’s bank details were accessed in a government agency hack, at State Trustees Victoria . Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
       "source": "The Guardian World",
       "category": "International politik",
@@ -146,15 +173,6 @@
       "published": "2026-12-23T00:10:34+00:00"
     },
     {
-      "id": "65de2e2eca19eade5ed0",
-      "title": "Severe weather threatens busy US holiday travel",
-      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-23T00:07:08+00:00"
-    },
-    {
       "id": "024544b0386d51d902db",
       "title": "Why TV prices are beating inflation",
       "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
@@ -220,7 +238,7 @@
     {
       "id": "c511a092aed534bdb0b9",
       "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-      "summary": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack. A child was among the injured in the south-eastern city of Zaporizhzhia, which has come under intensified attacks from Moscow this month. It had a prewar population of 700,000 and lies on the Dnipro River close to the frontline. Continue reading...",
+      "summary": "Attacks came the night before Moscow and Kyiv were due to begin the first of three holiday ceasefires Russian strikes on two Ukrainian cities have killed at least seven people, authorities said Tuesday, the night before ​the first of a series of ‌holiday ceasefires was due ‌to go into effect. A three-hour Russian bombardment on the south-eastern city of Zaporizhzhia – under increasingly ferocious attack in recent weeks – killed at least six people and injured nine, including a child, Kyiv said. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T03:33:59+00:00"
-    },
-    {
-      "id": "2da1f4c9cce7464eb832",
-      "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
-      "summary": "Virginia Bell’s report into antisemitism and social cohesion makes series of recommendations, including that all police forces establish armed rapid-response capacity Get our breaking news email , free app or daily news podcast The royal commission into antisemitism says failures by New South Wales police and firearms licensing contributed to the Bondi beach terror attack, but cleared Asio and the federal police of deficiencies in counter-terrorism. The final report from the inquiry led by former high court justice Virginia Bell said there was “no reasonable basis” for finding intelligence gaps failed to prevent the Bondi attack, or that more resources for counter-terrorism would have stopped the deaths of 15 people and wounding of dozens at a Hanukah celebration. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T03:03:05+00:00"
-    },
-    {
-      "id": "0963e88e40d409d914a0",
-      "title": "Gabrielle Williams elected new Victorian Labor leader after crushing state election loss",
-      "summary": "Natalie Suleyman named deputy leader as party of just nine MPs seeks to rebuild Get our breaking news email , free app or daily news podcast The former Victorian deputy premier, Gabrielle Williams , has been elected to lead the Labor party following its crushing state election loss. The diminished Labor caucus met on Friday morning to elevate Williams to leader and St Albans MP, Natalie Suleyman, to deputy, while upper house MPs Ryan Batchelor and Sheena Watt were elected leader and deputy leaders in their chamber. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T03:02:25+00:00"
     }
   ]
 }
