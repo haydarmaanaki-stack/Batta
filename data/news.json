@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:55:26.057664+00:00",
+  "updated_at": "2026-12-23T10:53:36.867098+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,8 +56,62 @@
   ],
   "articles": [
     {
+      "id": "cefdec11ce2502e3f4cf",
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "summary": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T10:30:22+00:00"
+    },
+    {
+      "id": "1c27be735308a14caec1",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Rare earths are used in technology for a range of industries including carmaking, electronics, renewable energy and defence. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T10:23:24+00:00"
+    },
+    {
+      "id": "45dcd58c20fa40fbe9e1",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-23T10:18:51+00:00"
+    },
+    {
+      "id": "5600293d04d4c9aae151",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T10:15:38+00:00"
+    },
+    {
+      "id": "5af98f8ba046d646e1e7",
+      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue models can escape human control. An assessment by the non-profit AI research institute Model Evaluation and Threat Research (Metr) found that agents powering Anthropic’s Model ⁠4 system tried to hide evidence of cheating more ⁠than 40% of the time during some of its evaluations. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T10:03:28+00:00"
+    },
+    {
+      "id": "3a613b3d692e11f840d2",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T09:57:01+00:00"
+    },
+    {
       "id": "0a3038bdf84fa86a6bb6",
-      "title": "Uefa-præsident vil have Rusland-boykot ophævet",
+      "title": "Uefa-præsident stiller spørgsmål til Rusland-boykot",
       "summary": "",
       "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13093276#liveblog-embed",
       "source": "DR",
@@ -74,13 +128,13 @@
       "published": "2026-12-23T09:41:01+00:00"
     },
     {
-      "id": "5600293d04d4c9aae151",
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "summary": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "id": "e5f89c675babe467cfab",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-23T09:23:59+00:00"
+      "published": "2026-12-23T09:34:19+00:00"
     },
     {
       "id": "92d590fe938d8a42d625",
@@ -121,7 +175,7 @@
     {
       "id": "c511a092aed534bdb0b9",
       "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-      "summary": "Ballistic missile attacks launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect. In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram. Continue reading...",
+      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight, plunging Kyiv into darkness and killing at least 10 people across the country, hours before a Christmas truce was due to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by at least a dozen ballistic missile strikes. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
       "source": "The Guardian World",
       "category": "International politik",
@@ -135,6 +189,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-23T07:25:04+00:00"
+    },
+    {
+      "id": "aeb5d6bb846273db2b18",
+      "title": "Christmas turkeys: the 11 worst films released in 2026",
+      "summary": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a sentence Vanity-project documentary about the Slovenian former model and current first lady. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T07:00:25+00:00"
     },
     {
       "id": "b655fe2a4fcf2ba6b7ff",
@@ -279,15 +342,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T00:55:17+00:00"
-    },
-    {
-      "id": "5af98f8ba046d646e1e7",
-      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances Anthropic ⁠AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent evaluator said in a report published on Tuesday, and a senior Anthropic official agreed. The non-profit AI research institute Model Evaluation and Threat Research (Metr) found that agents powered by one Anthropic AI system, dubbed Model ⁠4, attempted to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances during evaluations. Metr defines cheating as an AI agent getting credit for performing a task by gaming the rules instead of doing the work as expected. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T00:48:56+00:00"
     },
     {
       "id": "cef1717cca9d3ebea3ad",
@@ -549,15 +603,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-22T18:40:04+00:00"
-    },
-    {
-      "id": "45dcd58c20fa40fbe9e1",
-      "title": "At least 23 killed in second deadly mudslide in Peru",
-      "summary": "It comes just five days after at least 25 people were killed in another landslide in the country.",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T18:26:43+00:00"
     },
     {
       "id": "9f39d0d565bf8b1a293e",
@@ -855,15 +900,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-22T14:12:21+00:00"
-    },
-    {
-      "id": "cefdec11ce2502e3f4cf",
-      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-      "summary": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T14:11:48+00:00"
     },
     {
       "id": "5ec3e3cc62b349f4cb75",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T08:18:30+00:00"
-    },
-    {
-      "id": "b461306a3ddf3fd1f0a7",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T08:12:12+00:00"
-    },
-    {
-      "id": "a428e90197a28775ec41",
-      "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
-      "summary": "Southern Arrernte people, many of them women, collected rare animal specimens long credited to European telegraph operator In the 1890s, hundreds of specimens of desert animals that were largely unknown to western science were distributed to museums around the world from a remote telegraph station in the Red Centre of Australia. The extraordinary specimens included rare marsupials that are now extinct, such as the lesser bilby and the pig-footed bandicoot, and had been collected by up to 150 Southern Arrernte people in the outback. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T08:00:04+00:00"
-    },
-    {
-      "id": "146deaf09a70d9527db9",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T07:48:21+00:00"
-    },
-    {
-      "id": "c83a86e60b516cff724b",
-      "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
-      "summary": "The federal member for Indi thanked emergency services and said she was ‘thankful to be alive’ after losing both her legs Get our breaking news email , free app or daily news podcast The independent MP Helen Haines has described her recovery and rehabilitation after she was hit by a car as the “toughest battle of my life” and thanked first responders in a message to her supporters. The federal member for Indi in regional Victoria lost both of her legs after she was allegedly attacked by a man outside her electorate office in Victoria in October. Haines was in hospital for four weeks, before being discharged on 16 November, and has undergone rehabilitation. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T07:31:00+00:00"
     }
   ]
 }
