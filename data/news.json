@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:58:57.642549+00:00",
+  "updated_at": "2026-12-23T15:54:41.898802+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -56,8 +56,107 @@
   ],
   "articles": [
     {
+      "id": "f7bcbda7918ef9d015f6",
+      "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+      "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of what he calls “the worst water contamination disaster in the history of the capital”. Claudio Orrego said the people of his city felt “sadness and anger” towards the London-listed mining company after repeated, massive spills of toxic chemicals from the Los Bronces copper mine into the Mapocho River, which flows through the Chilean capital of 8 million people. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T15:37:13+00:00"
+    },
+    {
+      "id": "de5f740acac3ef3d7257",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T15:34:47+00:00"
+    },
+    {
+      "id": "c7b994af807178ba0fff",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T15:30:14+00:00"
+    },
+    {
+      "id": "b2162dc6af7e965e18f3",
+      "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/unge-maend-stoppet-med-73-kilo-nytaarskrudt-i-bilen",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T15:28:27+00:00"
+    },
+    {
+      "id": "40feb4f72b6a9813709e",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T15:26:37+00:00"
+    },
+    {
+      "id": "e9bd5497676aa064c7b4",
+      "title": "Offentligt toilet sprængt i småstykker",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T15:21:09+00:00"
+    },
+    {
+      "id": "41596bce166ee22fa9a9",
+      "title": "‘Felt like a benevolent sun’: the best Sad therapy lamps in the UK to beat the winter blues – tested",
+      "summary": "Looking to ease seasonal affective disorder, sleep better or lift your mood? We spent months putting daylight lamps – and even a pair of glasses – to the test • The best sunrise alarm clocks A friend of mine was once told something illuminating by a visitor from Venezuela: Britons act like entirely different people in summer and in winter – effervescing in the light, then turning inward in the gloom. If such a difference exists, it might have something to do with our distance from the equator. Research has linked spending more time in outdoor daylight to fewer depressive symptoms, better sleep and reduced tiredness. The British Isles receive radically different durations of daylight through the year. Even in southerly Cornwall, there are about eight hours of daylight on the winter solstice, while parts of the Shetland Islands see less than six hours of the sun as it traces a low arc across the sky. Continue reading...",
+      "url": "https://www.theguardian.com/thefilter/2026/dec/23/best-sad-light-lamp-therapy-lamp-tested-uk",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T15:00:36+00:00"
+    },
+    {
+      "id": "0eb36e1572bbe5712175",
+      "title": "Hidden gems and unexpected favourites: ​the best games of 2026 according to you",
+      "summary": "This wonderfully eclectic collection from our readers proves that not every great gaming experience shows up on the best-of lists • Don’t get Pushing Buttons delivered to your inbox? Sign up here Over the past few weeks, you have been sending in your favourite games of 2026 – and as ever it’s an eclectic selection, including plenty that didn’t make it on to our own top 20 . Some of these recommendations came out before this year, but I’m always more interested in hearing about what you’ve played over the last 12 months, rather than policing the criteria. I hope you’ll find something below to entertain you over the Christmas break. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/22/hidden-gems-and-unexpected-favourites-the-best-games-of-2026-according-to-you",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T15:00:35+00:00"
+    },
+    {
+      "id": "e3a6409598bbd2d67c07",
+      "title": "Steam is a strip mall now",
+      "summary": "It's bad out there.",
+      "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T15:00:00+00:00"
+    },
+    {
+      "id": "510de7b768af02803520",
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of a an unusually powerful El Niño. In Bolivia, thirty-six workers are believed to have been trapped, and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the capital La Paz. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T14:57:51+00:00"
+    },
+    {
+      "id": "5d9973871c17ca2d5b70",
+      "title": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
+      "summary": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in what prosecutors claim was a “gigantic hoax” to advance his academic career is to go on trial for alleged forgery and fraud. Florent Montaclair, 56, is accused of creating the seemingly prestigious but fake award likened to a Nobel prize, and inventing a doctorate from an American university that did not exist. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T14:53:08+00:00"
+    },
+    {
       "id": "a207e584566699e83c3c",
-      "title": "Slate's sub-$25k electric truck goes into production",
+      "title": "Slate starts truck production, says deliveries will start in 2026",
       "summary": "Now it’s time to see how many of those preorders turn into real orders.",
       "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
       "source": "Ars Technica",
@@ -147,7 +246,7 @@
     },
     {
       "id": "5600293d04d4c9aae151",
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -180,6 +279,15 @@
       "source": "Smithsonian History",
       "category": "Historie og arkæologi",
       "published": "2026-12-23T13:30:00+00:00"
+    },
+    {
+      "id": "2506ea03c00fa9f29c0c",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T13:25:05+00:00"
     },
     {
       "id": "6a77bcf91286b2f92ca6",
@@ -245,13 +353,13 @@
       "published": "2026-12-23T12:36:17+00:00"
     },
     {
-      "id": "510de7b768af02803520",
-      "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
-      "summary": "With mine’s entrance blocked by debris, workers reportedly climbed in to ventilation shafts to escape flood waters Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods linked to El Niño. Thirty-six workers are believed to have been trapped, of whom two are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the capital, La Paz. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "source": "The Guardian World",
+      "id": "cf0c95b50ee39154d602",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-23T12:33:43+00:00"
+      "published": "2026-12-23T12:30:29+00:00"
     },
     {
       "id": "a72538340bfc1c649570",
@@ -351,15 +459,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-23T11:00:00+00:00"
-    },
-    {
-      "id": "40feb4f72b6a9813709e",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T10:59:03+00:00"
     },
     {
       "id": "7db99995bc4b53e0f34d",
@@ -630,15 +729,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-23T00:48:35+00:00"
-    },
-    {
-      "id": "f7bcbda7918ef9d015f6",
-      "title": "Chile charges Anglo American executives over copper mine river spill",
-      "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a copper mine spill that has threatened the capital’s drinking water, authorities said. The State Defense Council (CDE) “launched a comprehensive legal offensive against Anglo American Sur” and its executives for alleged “environmental crimes” and “malicious submission of incomplete information,” the agency said in a statement. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T00:44:34+00:00"
     },
     {
       "id": "f3274dff81c8affe07e8",
@@ -4464,96 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-18T14:43:54+00:00"
-    },
-    {
-      "id": "83b6f2c766231f46f17e",
-      "title": "German states appoint working group to examine possible AfD ban",
-      "summary": "Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move could bolster support for the party, which won its first state leadership earlier this month. Twelve of the 16 federal states voted “yes” on Friday to the motion in which the Bundesrat – Germany’s upper house – said it noted “with great concern the ongoing radicalisation and anti-constitutional tendencies within Alternative für Deutschland”. Two states abstained, while Saxony-Anhalt – home to the new AfD-led government – along with Bavaria rejected the motion. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T14:39:08+00:00"
-    },
-    {
-      "id": "63b195ec733b9c8ce813",
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T14:21:37+00:00"
-    },
-    {
-      "id": "87d8b8469b3f7c2deb16",
-      "title": "Carlsberg sælger sin canadiske forretning",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/carlsberg-saelger-sin-canadiske-forretning",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T14:13:16+00:00"
-    },
-    {
-      "id": "ed3d530e0a02fb172441",
-      "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-      "summary": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup Hakan Abrak looks delighted, and he has every reason to: his game studio, IO Interactive, released a huge hit game this year in the form of 007 First Light . Lauded as the best Bond game since GoldenEye 007 in the 1990s, First Light has sold five million copies so far. At LA’s Game Awards in December, it was announced that Doja Cat is starring in an upcoming new mission, alongside Patrick Gibson as the game’s younger, rougher-around-the-edges Bond. Today, it’s also been announced that a sequel is in the works, and Abrak tells me that the development team couldn’t be happier about it. “A thousand wild horses couldn’t drag them away from this project,” he says. There’s no release window yet, but Gibson returns as the star, and the game will take him further down the road as an MI6 agent. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T14:00:10+00:00"
-    },
-    {
-      "id": "bfd45dfdc9477fb12759",
-      "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
-      "summary": "Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’ Get our breaking news email , free app or daily news podcast Australians using expensive weight-loss drugs to manage obesity will have to continue doing so at private cost, after the nation’s pharmaceutical expert body rejected an amended push to subsidise the medications. The Pharmaceutical Benefits Advisory Committee (PBAC) published on Friday the outcomes from its November meeting, where it decided not to recommend Novo Nordisk’s revised proposal to list Wegovy for established cardiovascular disease with obesity. Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T14:00:08+00:00"
-    },
-    {
-      "id": "0b966022eff40036553b",
-      "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
-      "summary": "\"The best time to adjust as a game developer was a year or two ago, and the second best time is now.\"",
-      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T13:27:54+00:00"
-    },
-    {
-      "id": "f1691b64f938d15b75f4",
-      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-      "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the parallel roadway. The attacks led to a suspension of rail traffic but initial reports suggest the damage was not severe. Russia’s transport ministry said train traffic had been restarted after a halt of what appears to have been a few hours. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T13:22:23+00:00"
-    },
-    {
-      "id": "307c7707cf85f86d5917",
-      "title": "Eksperter vil se på muligt forbud mod AfD",
-      "summary": "Tyske politikere har besluttet, at eksperter skal undersøge mulighederne for at forbyde det tyske højreparti.",
-      "url": "https://www.dr.dk/nyheder/udland/eksperter-vil-se-paa-muligt-forbud-mod-afd",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T13:17:00+00:00"
-    },
-    {
-      "id": "650f343a00565d100c12",
-      "title": "Scientists reveal the hidden cost of losing weight too quickly",
-      "summary": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet. This loss could affect skeletal muscle and vital organs, potentially compromising strength and physical function.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-18T13:09:37+00:00"
-    },
-    {
-      "id": "d144613ccacb802de056",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T13:07:59+00:00"
     }
   ]
 }
