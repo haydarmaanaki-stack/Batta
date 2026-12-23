@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:43:06.077851+00:00",
+  "updated_at": "2026-12-23T01:09:21.065057+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -57,12 +57,93 @@
   "articles": [
     {
       "id": "18b09a03e62099090935",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-22T23:41:27+00:00"
+      "published": "2026-12-23T01:08:35+00:00"
+    },
+    {
+      "id": "578268a8d14aa9a37de0",
+      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank. In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, indicating they had not seriously discussed an escalation of combat operations against Tehran. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T00:57:38+00:00"
+    },
+    {
+      "id": "d2872f76a03bdd0c3721",
+      "title": "US homeland security orders Somali refugees to leave country or be deported",
+      "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.” Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T00:55:17+00:00"
+    },
+    {
+      "id": "cef1717cca9d3ebea3ad",
+      "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T00:48:35+00:00"
+    },
+    {
+      "id": "f7bcbda7918ef9d015f6",
+      "title": "Chile charges Anglo American executives over copper mine river spill",
+      "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a copper mine spill that has threatened the capital’s drinking water, authorities said. The State Defense Council (CDE) “launched a comprehensive legal offensive against Anglo American Sur” and its executives for alleged “environmental crimes” and “malicious submission of incomplete information,” the agency said in a statement. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T00:44:34+00:00"
+    },
+    {
+      "id": "f6f369623f81ddbc17db",
+      "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
+      "summary": "The sort of casual FPS that's become far too rare.",
+      "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T00:27:32+00:00"
+    },
+    {
+      "id": "4f97a64e31e93b3dc7df",
+      "title": "The 6 things we want most from GTA 6 Online",
+      "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T00:18:56+00:00"
+    },
+    {
+      "id": "151326d51d33ba2832b2",
+      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+      "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+      "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-23T00:10:34+00:00"
+    },
+    {
+      "id": "65de2e2eca19eade5ed0",
+      "title": "Severe weather threatens busy US holiday travel",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-23T00:07:08+00:00"
+    },
+    {
+      "id": "024544b0386d51d902db",
+      "title": "Why TV prices are beating inflation",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T00:01:37+00:00"
     },
     {
       "id": "ddbbdc7122db77e09dcb",
@@ -83,15 +164,6 @@
       "published": "2026-12-22T23:00:15+00:00"
     },
     {
-      "id": "578268a8d14aa9a37de0",
-      "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
-      "summary": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank. The US president has spoken positively about Eisenkot and indicated he is not ready to back Netanyahu’s protest campaign meant to weaken the new government, while looking to maintain pressure on Iran and reduce regional tensions. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T22:55:51+00:00"
-    },
-    {
       "id": "944a8a55f993221baa0f",
       "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
       "summary": "",
@@ -102,8 +174,8 @@
     },
     {
       "id": "b655fe2a4fcf2ba6b7ff",
-      "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
-      "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Substantial rain and a cool change overnight has helped firefighters battling grassfires in regional Victoria after heatwave temperatures and dangerous conditions sparked blazes across the south-east of Australia on Tuesday. Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for South Australia, Victoria and Tasmania, with capitals hitting close to 40C. Continue reading...",
+      "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
+      "summary": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on Get our breaking news email , free app or daily news podcast Substantial rain and a cool change overnight has helped firefighters battling grassfires in regional Victoria after heatwave temperatures and dangerous conditions sparked blazes across the south-east of Australia on Tuesday. Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for South Australia, Victoria and Tasmania, with capitals hitting close to 40C. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
       "source": "The Guardian World",
       "category": "International politik",
@@ -144,15 +216,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-22T21:32:03+00:00"
-    },
-    {
-      "id": "65de2e2eca19eade5ed0",
-      "title": "Severe weather threatens busy US holiday travel",
-      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T21:24:46+00:00"
     },
     {
       "id": "4aea9bfcd38cb6db9156",
@@ -589,7 +652,7 @@
     {
       "id": "5ec3e3cc62b349f4cb75",
       "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-      "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in Rabieh near Beirut, Lebanon, Mathias’s family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...",
+      "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4491,69 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-18T02:38:57+00:00"
-    },
-    {
-      "id": "868651828eac864b4f75",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T02:13:28+00:00"
-    },
-    {
-      "id": "c3b3de301092ad17d3c0",
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T02:02:10+00:00"
-    },
-    {
-      "id": "c8f74c7e16a490f34a0a",
-      "title": "Two Iranian men jailed for spying on UK-based journalists",
-      "summary": "Mostafa Sepahvand and Farhad Javadi Manesh were sentenced to nine years and four years, respectively Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards. Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were convicted last month of carrying out surveillance on journalists who worked for London-based Iran International, a Persian-language television station critical of Tehran, between August 2024 ⁠and March last year. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T01:34:24+00:00"
-    },
-    {
-      "id": "fafb8b482d1a387cfe0a",
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T01:30:09+00:00"
-    },
-    {
-      "id": "857d678da4ebf5b86c75",
-      "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
-      "summary": "Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24. Scientists suspect that persistent changes to the gut microbiome may help explain this connection, with certain antibiotics showing particularly strong associations.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-18T00:41:36+00:00"
-    },
-    {
-      "id": "48e66eda3dd5bcb7b36e",
-      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T00:34:48+00:00"
-    },
-    {
-      "id": "f236740877dd2372b516",
-      "title": "6 underappreciated games to buy in the Steam Winter Sale",
-      "summary": "It's that time of year again! Here are some of our less obvious suggestions for your Steam Sale shopping cart.",
-      "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T00:27:20+00:00"
     }
   ]
 }
