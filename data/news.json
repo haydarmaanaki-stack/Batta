@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:03:15.902336+00:00",
+  "updated_at": "2026-12-23T14:06:10.949689+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -50,19 +50,46 @@
     },
     {
       "source": "Smithsonian History",
-      "count": 21,
+      "count": 22,
       "status": "ok"
     }
   ],
   "articles": [
     {
       "id": "5600293d04d4c9aae151",
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-23T13:01:38+00:00"
+      "published": "2026-12-23T13:37:26+00:00"
+    },
+    {
+      "id": "09586c5da636667d0e19",
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "summary": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025 The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America. The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T13:35:13+00:00"
+    },
+    {
+      "id": "2d09396def7b956960be",
+      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+      "summary": "Ex-central bank governor Dejan Šoškić wins nomination as country grapples with aftermath of explosions Nearly two months after its historic election win, the Serbian student movement has nominated a former governor of the country’s central bank, Dejan Šoškić, to become prime minister. The vote, which took place in the early hours of Wednesday, was the latest development in the seismic political shift unfolding in Serbia after the student-led movement won a landslide victory in October’s parliamentary elections. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T13:32:58+00:00"
+    },
+    {
+      "id": "1dc923f17b80d7eba485",
+      "title": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You See It, Catch Up on the Cultural History of Werewolves",
+      "summary": "From Greek mythology to real-life werewolf trials, stories about the legendary creature are rife with violence, madness and fascination",
+      "url": "https://www.smithsonianmag.com/history/robert-eggers-werwulf-is-the-filmmakers-darkest-horror-movie-yet-before-you-see-it-catch-up-on-the-cultural-history-of-werewolves-180990077/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-12-23T13:30:00+00:00"
     },
     {
       "id": "6a77bcf91286b2f92ca6",
@@ -72,6 +99,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-23T13:01:18+00:00"
+    },
+    {
+      "id": "a017ff51d221aba8505b",
+      "title": "Rude awakening: Austrian man fined €150 for loud alarm clock",
+      "summary": "Truck driver says he thought fine was a joke but officials cite complaint and reports by neighbours A man in rural Austria has been fined €150 after his loud alarm clock repeatedly disturbed neighbours. Christoph Bacher, who lives in a flat in the mountain town of Saalfelden near Salzburg, often had to wake up as early as 5am owing to his job driving a cement mixer truck, he told the newspaper Kronen Zeitung. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/austria-man-fined-waking-neighbours-loud-alarm-clock",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T13:01:11+00:00"
     },
     {
       "id": "65de2e2eca19eade5ed0",
@@ -265,7 +301,7 @@
     {
       "id": "a340e68ef01d11bac082",
       "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-      "summary": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’ UK politics live – latest updates Nigel Farage has become embroiled in a row with the prime minister of Albania, who accused him of trying to revive his political fortunes by “demonising” Albanians. The two began trading barbs on X on Tuesday after the Reform UK leader said any government led by his party would create a “red list” banning nationals from countries that he said had the highest crime crimes, including Albania, Somalia, Iraq, Iran and Afghanistan. Continue reading...",
+      "summary": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’ UK politics live – latest updates Nigel Farage has become embroiled in a row with the prime minister of Albania, who accused him of trying to revive his political fortunes by “demonising” Albanians. The two began trading barbs on X on Tuesday after the Reform UK leader said any government led by his party would create a “red list” banning people from countries whose nationals commit crimes at “disproportionately high levels”, including Albania, Somalia, Iraq, Iran and Afghanistan. Continue reading...",
       "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
       "source": "The Guardian World",
       "category": "International politik",
@@ -333,15 +369,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-23T09:47:49+00:00"
-    },
-    {
-      "id": "2d09396def7b956960be",
-      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
-      "summary": "Ex-central bank governor Dejan Šoškić wins nomination after election that followed nearly two years of protests The Serbian student movement that won a historic election in October has nominated the former central bank governor Dejan Šoškić for prime ⁠minister. Candidates ​backed by student protesters secured a landslide victory in the election, capping nearly two years of anti-corruption rallies and overhauling a political system dominated for more than a decade by the former president Aleksandar Vučić. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T09:41:01+00:00"
     },
     {
       "id": "92d590fe938d8a42d625",
@@ -4527,33 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-18T12:00:01+00:00"
-    },
-    {
-      "id": "9a00a9dda7f8386f7517",
-      "title": "Engineers create revolutionary new sound technology that could transform music",
-      "summary": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-18T11:53:27+00:00"
-    },
-    {
-      "id": "5ce86b425a413df5e5ca",
-      "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
-      "summary": "Chip render 'die shot' shows a Nova Lake-S BFC chip with an absolutely monstrous amount of L3 cache in the compute tile.",
-      "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T11:45:34+00:00"
-    },
-    {
-      "id": "6da6336db90d134a2334",
-      "title": "Millionbøde til Realkredit Danmark",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T11:37:24+00:00"
     }
   ]
 }
