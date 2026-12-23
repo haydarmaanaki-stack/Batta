@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:09:21.065057+00:00",
+  "updated_at": "2026-12-23T02:06:55.829807+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "25bc8c6ca45985ef2874",
+      "title": "SpaceX completes first full recovery of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-23T01:19:18+00:00"
+    },
     {
       "id": "18b09a03e62099090935",
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -4545,15 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-18T02:54:17+00:00"
-    },
-    {
-      "id": "10e7ff2737fac42d5a05",
-      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T02:38:57+00:00"
     }
   ]
 }
