@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:55:40.551605+00:00",
+  "updated_at": "2026-12-23T17:52:10.865859+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 27,
       "status": "ok"
     },
     {
@@ -55,6 +55,114 @@
     }
   ],
   "articles": [
+    {
+      "id": "b7d106dde6796d18d9f1",
+      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
+      "summary": "There's been a lot of talk about the potential of AI this year, but talk is cheap.",
+      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T17:42:30+00:00"
+    },
+    {
+      "id": "90e114f9c1d155a5b191",
+      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+      "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-23T17:27:40+00:00"
+    },
+    {
+      "id": "fbf7199e4e05253462a1",
+      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+      "summary": "The first update since Project GG was announced nearly seven years ago may also be its last.",
+      "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T17:23:59+00:00"
+    },
+    {
+      "id": "f3dfeb78785951eb6d0c",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T17:22:03+00:00"
+    },
+    {
+      "id": "c511a092aed534bdb0b9",
+      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by several barrages of ballistic missiles. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T17:21:09+00:00"
+    },
+    {
+      "id": "6cb7df4943869e6cd080",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "summary": "Users can opt out of recommendations.",
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T17:20:38+00:00"
+    },
+    {
+      "id": "e9bdda35c7f5a960e0f8",
+      "title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
+      "summary": "The creature known as \".\" now has an official T-shirt.",
+      "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T17:14:57+00:00"
+    },
+    {
+      "id": "1c27be735308a14caec1",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T17:14:53+00:00"
+    },
+    {
+      "id": "0fff755a35aea9e0f503",
+      "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+      "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-23T17:09:57+00:00"
+    },
+    {
+      "id": "2506ea03c00fa9f29c0c",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T16:56:28+00:00"
+    },
+    {
+      "id": "9498ada475d6057c0e83",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T16:54:36+00:00"
+    },
+    {
+      "id": "bbe06dc150bf19ef00fe",
+      "title": "Frankrig rykker præsidentvalg for at undgå 1. maj-uro",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/frankrig-rykker-praesidentvalg-undgaa-1-maj-uro",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T16:53:30+00:00"
+    },
     {
       "id": "394b4244cd361b4e744a",
       "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
@@ -263,15 +371,6 @@
       "published": "2026-12-23T14:08:12+00:00"
     },
     {
-      "id": "c511a092aed534bdb0b9",
-      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by several barrages of ballistic missiles. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T14:07:25+00:00"
-    },
-    {
       "id": "7409336403b549a57444",
       "title": "Nordmand idømt fire års fængsel i Rusland",
       "summary": "",
@@ -310,7 +409,7 @@
     {
       "id": "09586c5da636667d0e19",
       "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "summary": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025 The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America. The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025. Continue reading...",
+      "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America. The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
       "source": "The Guardian World",
       "category": "International politik",
@@ -333,15 +432,6 @@
       "source": "Smithsonian History",
       "category": "Historie og arkæologi",
       "published": "2026-12-23T13:30:00+00:00"
-    },
-    {
-      "id": "2506ea03c00fa9f29c0c",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T13:25:05+00:00"
     },
     {
       "id": "6a77bcf91286b2f92ca6",
@@ -461,6 +551,15 @@
       "published": "2026-12-23T11:55:29+00:00"
     },
     {
+      "id": "9a1bef3ef6e6b073123b",
+      "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+      "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-23T11:51:31+00:00"
+    },
+    {
       "id": "a19db5696398512f603a",
       "title": "Best cheap PC controller deals",
       "summary": "Kick back and ditch the mouse and keyboard with these gamepad deals.",
@@ -540,15 +639,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T10:30:22+00:00"
-    },
-    {
-      "id": "1c27be735308a14caec1",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Rare earths are used in technology for a range of industries including carmaking, electronics, renewable energy and defence. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T10:23:24+00:00"
     },
     {
       "id": "45dcd58c20fa40fbe9e1",
@@ -1008,6 +1098,33 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-22T19:24:37+00:00"
+    },
+    {
+      "id": "13b4e53f40a2d38522cf",
+      "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+      "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-22T19:08:51+00:00"
+    },
+    {
+      "id": "78d70d91caa39a644f28",
+      "title": "Eating less sugar early in life may protect your mental health for decades",
+      "summary": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restrictions throughout their first 1,000 days had substantially lower risks of both conditions and received their first recorded diagnoses years later.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-22T18:58:35+00:00"
+    },
+    {
+      "id": "026c5adf432dbd80c036",
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-22T18:40:30+00:00"
     },
     {
       "id": "2dac566d8df7eafd11fa",
@@ -4437,123 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-18T17:01:25+00:00"
-    },
-    {
-      "id": "0da433588fc01a3c0ee3",
-      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-      "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and municipal landscape gardeners. In the week since Eisenkot took power, anti-government protests have escalated repeatedly into mob assaults by crowds chanting “Death to Arabs”, “May their villages burn” and other far-right slogans. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T17:00:44+00:00"
-    },
-    {
-      "id": "fac4abea06e12d06f2c6",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T17:00:22+00:00"
-    },
-    {
-      "id": "6ccbd78e87bbc27d93b7",
-      "title": "Edible \"battery noodles\" used to power implants",
-      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T17:00:17+00:00"
-    },
-    {
-      "id": "5e749fd25465e5836ae1",
-      "title": "Fire varetægtsfængslet for millionkup mod guldsmed",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/fire-varetaegtsfaengslet-millionkup-mod-guldsmed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T16:53:04+00:00"
-    },
-    {
-      "id": "079f19b76519cc9c95f1",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T16:33:45+00:00"
-    },
-    {
-      "id": "e53cf84bf1adf7cdec04",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T16:25:48+00:00"
-    },
-    {
-      "id": "3367a3b49017c3f605a8",
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T16:24:32+00:00"
-    },
-    {
-      "id": "1b67c5bc9e8b3de0081e",
-      "title": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
-      "summary": "\"Thank you so much for all the support!\"",
-      "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T16:11:57+00:00"
-    },
-    {
-      "id": "d6c9f7c9ce842bdf0016",
-      "title": "Teenagere dømt for voldtægt af mindreårige",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/teenagere-doemt-voldtaegt-af-mindreaarige",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T15:59:08+00:00"
-    },
-    {
-      "id": "98b3216cadce4f2657ee",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T15:51:58+00:00"
-    },
-    {
-      "id": "a06b89879a69ae479e68",
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-      "summary": "Is one-handed use obsolete?",
-      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T15:47:52+00:00"
-    },
-    {
-      "id": "52ba0b0cf9137c23920a",
-      "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
-      "summary": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
-      "url": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T15:46:31+00:00"
-    },
-    {
-      "id": "9cd452b58db6d03354d9",
-      "title": "A First Light sequel is in the works, and IO Interactive is making it",
-      "summary": "Announcement arrives after speculation that Amazon might take over the series.",
-      "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T15:34:33+00:00"
     }
   ]
 }
