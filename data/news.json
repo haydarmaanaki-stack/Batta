@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:01:46.430668+00:00",
+  "updated_at": "2026-12-23T09:55:26.057664+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "0a3038bdf84fa86a6bb6",
+      "title": "Uefa-præsident vil have Rusland-boykot ophævet",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13093276#liveblog-embed",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-23T09:47:49+00:00"
+    },
+    {
+      "id": "2d09396def7b956960be",
+      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+      "summary": "Ex-central bank governor Dejan Šoškić wins nomination after election that followed nearly two years of protests The Serbian student movement that won a historic election in October has nominated the former central bank governor Dejan Šoškić for prime ⁠minister. Candidates ​backed by student protesters secured a landslide victory in the election, capping nearly two years of anti-corruption rallies and overhauling a political system dominated for more than a decade by the former president Aleksandar Vučić. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T09:41:01+00:00"
+    },
+    {
+      "id": "5600293d04d4c9aae151",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "summary": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T09:23:59+00:00"
+    },
+    {
+      "id": "92d590fe938d8a42d625",
+      "title": "Final supermoon of 2026 to brighten UK skies tonight",
+      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
+      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-23T09:18:38+00:00"
+    },
+    {
       "id": "c768df7e8b5076f99d82",
       "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
       "summary": "Auckland’s Wayne Brown apologises to Anna Fifield and says he will attend anger management counselling The mercurial mayor of New Zealand’s largest city has promised to stop drinking at public functions and attend anger management counselling after threatening to kill a journalist who asked about his ties to China. Auckland’s mayor, Wayne Brown, sparked condemnation after unleashing a string of expletives against Anna Fifield at a Christmas event last week. Continue reading...",
@@ -99,15 +135,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-23T07:25:04+00:00"
-    },
-    {
-      "id": "5600293d04d4c9aae151",
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T07:21:26+00:00"
     },
     {
       "id": "b655fe2a4fcf2ba6b7ff",
@@ -252,6 +279,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T00:55:17+00:00"
+    },
+    {
+      "id": "5af98f8ba046d646e1e7",
+      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances Anthropic ⁠AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent evaluator said in a report published on Tuesday, and a senior Anthropic official agreed. The non-profit AI research institute Model Evaluation and Threat Research (Metr) found that agents powered by one Anthropic AI system, dubbed Model ⁠4, attempted to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances during evaluations. Metr defines cheating as an AI agent getting credit for performing a task by gaming the rules instead of doing the work as expected. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T00:48:56+00:00"
     },
     {
       "id": "cef1717cca9d3ebea3ad",
@@ -553,7 +589,7 @@
     {
       "id": "69b56e7dec2f9170e194",
       "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-      "summary": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading...",
+      "summary": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied Cold weather inflicts more misery on Gaza - in pictures The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
       "source": "The Guardian World",
       "category": "International politik",
@@ -873,15 +909,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T13:13:07+00:00"
-    },
-    {
-      "id": "92d590fe938d8a42d625",
-      "title": "Christmas Eve supermoon to light up UK night sky",
-      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
-      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T13:08:24+00:00"
     },
     {
       "id": "44da49031d57be6082d5",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T07:31:00+00:00"
-    },
-    {
-      "id": "7a8779ea8c0c15ab8806",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T07:06:04+00:00"
-    },
-    {
-      "id": "fc55831806b10546185c",
-      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T07:05:36+00:00"
-    },
-    {
-      "id": "a56cc5364847ca90aa9b",
-      "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
-      "summary": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court Get our breaking news email , free app or daily news podcast Adelaide University is investigating more than 300 files concerning the anti-abortion activist Joanna Howe, with the seven misconduct letters sent to her by the university called a “form of harassment” by her lawyer. Howe launched legal action in the federal court against her employer in October, alleging the university breached the Fair Work Act multiple times and threatened her academic freedom, which the university denies. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T06:58:38+00:00"
     }
   ]
 }
