@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:53:36.867098+00:00",
+  "updated_at": "2026-12-23T11:49:37.729872+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 35,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -56,9 +56,99 @@
   ],
   "articles": [
     {
+      "id": "a19db5696398512f603a",
+      "title": "Best cheap PC controller deals",
+      "summary": "Kick back and ditch the mouse and keyboard with these gamepad deals.",
+      "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T11:23:38+00:00"
+    },
+    {
+      "id": "2949164339e3bc14b964",
+      "title": "Gaming keyboard deals",
+      "summary": "We test a lot of gaming keyboards, so let's find you a good deal on one.",
+      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T11:22:47+00:00"
+    },
+    {
+      "id": "e5f89c675babe467cfab",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T11:09:01+00:00"
+    },
+    {
+      "id": "8e86ac915f9119576b66",
+      "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
+      "summary": "Don't underestimate how much more immersive a good headset can make your games.",
+      "url": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T11:00:59+00:00"
+    },
+    {
+      "id": "8df9413bad0edef76c3e",
+      "title": "After Ace Combat 8, all I want is more time in the cockpit",
+      "summary": "It's better up there.",
+      "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T11:00:00+00:00"
+    },
+    {
+      "id": "40feb4f72b6a9813709e",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T10:59:03+00:00"
+    },
+    {
+      "id": "7db99995bc4b53e0f34d",
+      "title": "Gaming mouse deals 2026",
+      "summary": "A new squeaker makes a big difference to your gaming setup.",
+      "url": "https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T10:56:07+00:00"
+    },
+    {
+      "id": "18b09a03e62099090935",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T10:54:54+00:00"
+    },
+    {
+      "id": "c511a092aed534bdb0b9",
+      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight, plunging Kyiv into darkness and killing at least 10 people across the country, hours before a Christmas truce was due to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by at least a dozen ballistic missile strikes. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T10:50:06+00:00"
+    },
+    {
+      "id": "a340e68ef01d11bac082",
+      "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
+      "summary": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’ UK politics live – latest updates Nigel Farage has become embroiled in a row with the prime minister of Albania, who accused him of trying to revive his political fortunes by “demonising” Albanians. The two began trading barbs on X on Tuesday after the Reform UK leader said any government led by his party would create a “red list” banning nationals from countries that he said had the highest crime crimes, including Albania, Somalia, Iraq, Iran and Afghanistan. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T10:47:26+00:00"
+    },
+    {
       "id": "cefdec11ce2502e3f4cf",
       "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-      "summary": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
+      "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
       "source": "The Guardian World",
       "category": "International politik",
@@ -128,15 +218,6 @@
       "published": "2026-12-23T09:41:01+00:00"
     },
     {
-      "id": "e5f89c675babe467cfab",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T09:34:19+00:00"
-    },
-    {
       "id": "92d590fe938d8a42d625",
       "title": "Final supermoon of 2026 to brighten UK skies tonight",
       "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
@@ -156,7 +237,7 @@
     },
     {
       "id": "3c05674500476bcf5dcd",
-      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
       "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
       "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -171,15 +252,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-23T08:03:46+00:00"
-    },
-    {
-      "id": "c511a092aed534bdb0b9",
-      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight, plunging Kyiv into darkness and killing at least 10 people across the country, hours before a Christmas truce was due to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by at least a dozen ballistic missile strikes. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T07:49:01+00:00"
     },
     {
       "id": "e489d3c4c9c170c90d3e",
@@ -207,15 +279,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T06:42:29+00:00"
-    },
-    {
-      "id": "40feb4f72b6a9813709e",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T06:15:28+00:00"
     },
     {
       "id": "d6c6a9bd2ca6dcac0b5d",
@@ -292,7 +355,7 @@
     {
       "id": "f986b35e19cc0516dcf3",
       "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-      "summary": "Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas falters Get our breaking news email , free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day rally on 26 January has been derailed, after the Greens, Labor and One Nation joined forces to delay debate on the bill until February. The summary offences amendment (move-on powers and exclusion orders) bill was one of six pieces of legislation the new government introduced to parliament this week, with plans to sit through Christmas Eve to pass them. Continue reading...",
+      "summary": "Debate on move-on laws delayed as Coalition plan to ram through six pieces of legislation before Christmas falters Get our breaking news email , free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day rally on 26 January has been derailed after the Greens, Labor and One Nation joined forces to delay debate on the bill until February. The summary offences amendment (move-on powers and exclusion orders) bill was one of six pieces of legislation the new government introduced to parliament this week, with plans to sit through Christmas Eve to pass them. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -315,15 +378,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-23T01:18:57+00:00"
-    },
-    {
-      "id": "18b09a03e62099090935",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T01:08:35+00:00"
     },
     {
       "id": "578268a8d14aa9a37de0",
@@ -4500,60 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-18T10:00:03+00:00"
-    },
-    {
-      "id": "9a83adf2e6c918b591b8",
-      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-      "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in its “flawed” system. The Home Office said 2.5m images from its internal immigration IT systems were taken “from across different demographics” for the tests. Continue reading...",
-      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T09:00:02+00:00"
-    },
-    {
-      "id": "0e7fdcc344fa7f0a9df6",
-      "title": "Udenlandske ænder ompakket og solgt som danske",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/udenlandske-aender-ompakket-og-solgt-som-danske",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T08:47:57+00:00"
-    },
-    {
-      "id": "bb818bde29da6b465a2c",
-      "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
-      "summary": "Broadcaster’s barrister concluded week-long closing statement on Friday, with judge to deliver decision on 31 March Get our breaking news email , free app or daily news podcast Former broadcaster Alan Jones is free to travel around the country during a months-long wait for a verdict in his marathon sexual abuse trial. Sydney’s longtime top-rating breakfast host has maintained his silence for the past 20 weeks after pleading not guilty to 21 charges of indecent assault and sexual touching without consent. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T08:30:13+00:00"
-    },
-    {
-      "id": "6249acce71ee4211bedc",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T08:22:27+00:00"
-    },
-    {
-      "id": "fe11bd47df5c7eb0e85e",
-      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-      "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record. After the supermarket Sainsbury’s , the fashion retailer New Look and the investment platform AJ Bell became the latest household names struck by hackers, the Information Commissioner’s Office (ICO) said the number of reported hacks of personal information has reached 3,270 for the first nine months of this year, almost surpassing the total for 2025 with three months still to be counted. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T08:22:11+00:00"
-    },
-    {
-      "id": "dace14ed05854e9e608d",
-      "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
-      "summary": "David Kitchen takes leave after Bayswater MP identifies himself as subject of police investigation, rejecting ‘defamatory’ allegations Get our breaking news email , free app or daily news podcast The Victorian premier, Jess Wilson, has ordered one of her party’s newly elected MPs to take leave after police launched an investigation into allegations he groomed a teenager. The allegations against the member for Bayswater, David Kitchen, first reported by the Herald Sun, which did not name him, relate to a complainant who was a teenager at the time and date back almost two decades. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T08:18:30+00:00"
     }
   ]
 }
