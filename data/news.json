@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:06:10.949689+00:00",
+  "updated_at": "2026-12-23T14:58:57.642549+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -55,6 +55,96 @@
     }
   ],
   "articles": [
+    {
+      "id": "a207e584566699e83c3c",
+      "title": "Slate's sub-$25k electric truck goes into production",
+      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
+      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T14:41:35+00:00"
+    },
+    {
+      "id": "a0b0538801174e927323",
+      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy. The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US’s Bureau of Industry and Security putting new export controls in force , designed to stop Chinese companies from accessing or buying the latest Nvidia chips. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T14:38:20+00:00"
+    },
+    {
+      "id": "3101232ead7b642a6e55",
+      "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
+      "summary": "Felix Cassel’s reported role is latest in series of controversial hires by far-right state government in Germany The justice minister in Saxony-Anhalt has hired a convicted criminal as his head of office, according to German media. It is the latest controversial appointment to the first German state government to be led by a far-right party since the second world war. Felix Cassel, 30, was convicted of causing grievous bodily harm and carrying out a hit and run after ramming his car into a protester at a leftwing rally in 2019. He was given a suspended prison sentence in 2024 of seven months and ordered to pay a fine. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T14:33:16+00:00"
+    },
+    {
+      "id": "61f564cd0a186d6c41d5",
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "summary": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of Brent crude slipped by 3.6% during Wednesday morning trading to $90.51 a barrel, ending a five-day run of rising prices that had lifted it from $83.10 a week ago. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T14:22:17+00:00"
+    },
+    {
+      "id": "57e9f0b202c4d709f420",
+      "title": "Region Sjælland får ventetiden ned på flere områder",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/region-sjaelland-faar-ventetiden-ned-paa-flere-omraader",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-23T14:15:17+00:00"
+    },
+    {
+      "id": "409ea6e23f96d0dfdec0",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T14:08:12+00:00"
+    },
+    {
+      "id": "c511a092aed534bdb0b9",
+      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by several barrages of ballistic missiles. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T14:07:25+00:00"
+    },
+    {
+      "id": "7409336403b549a57444",
+      "title": "Nordmand idømt fire års fængsel i Rusland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/nordmand-idoemt-fire-aars-faengsel-i-rusland",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-23T14:07:05+00:00"
+    },
+    {
+      "id": "afc9c391c0525e9abb11",
+      "title": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
+      "summary": "Exclusive: Almost 73,000 people on jobseeker payments for a decade or more as access to age and disability pensions restricted, Anglicare finds Get our breaking news email , free app or daily news podcast Almost 73,000 people have been receiving jobseeker payments, or its predecessor newstart, for a decade or longer – the highest level in a decade – according to new data. The rise in the number of long-term jobseeker recipients coincides with tightened access to the disability support pension (DSP) and raising eligibility for the age pension to 67, the Anglicare report shows. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T14:00:38+00:00"
+    },
+    {
+      "id": "b75db2ba9e8b92832b1b",
+      "title": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
+      "summary": "The first supermoon since 1787 will be an early Christmas treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical occurrence that occurs when a full moon is near its closest point to Earth, a suprermoon sees the moon appear brighter and larger than normal. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T14:00:37+00:00"
+    },
     {
       "id": "5600293d04d4c9aae151",
       "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
@@ -147,8 +237,8 @@
     },
     {
       "id": "ea0f3d647be2bc3cdd99",
-      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-      "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
@@ -288,15 +378,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-23T10:54:54+00:00"
-    },
-    {
-      "id": "c511a092aed534bdb0b9",
-      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight, plunging Kyiv into darkness and killing at least 10 people across the country, hours before a Christmas truce was due to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by at least a dozen ballistic missile strikes. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T10:50:06+00:00"
     },
     {
       "id": "a340e68ef01d11bac082",
@@ -4473,87 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-18T13:07:59+00:00"
-    },
-    {
-      "id": "3e6967fbb22b9b5c3e2f",
-      "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
-      "summary": "Fed up with state of highway in Extremadura, man sends tongue-in-cheek message to Italian PM asking her to fix it What have the Romans ever done for the south-western Spanish region of Extremadura? Apart from bequeathing it a magnificent theatre and aqueduct in Mérida, a rare four-sided arch in Cáparra , and an imposing stone bridge in Alcántara , they also built a road known as the “ calzada romana ”, which is now a ragged, potholed and dangerous shadow of its former imperial glory. Fed up with bureaucratic impasses in Spain, one local man from the nearby town of Valdelacalzada has written a tongue-in-cheek letter to Italy’s prime minister, Giorgia Meloni, asking her to oversee the repair of the thoroughfare her ancestors constructed. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T12:57:51+00:00"
-    },
-    {
-      "id": "49931463c4a3cbe8df91",
-      "title": "Tortillabrød tilbagekaldes efter fund af dyrelort",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/tortillabroed-tilbagekaldes-efter-fund-af-dyrelort",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-18T12:54:37+00:00"
-    },
-    {
-      "id": "a693be942688524055c2",
-      "title": "AI could spot early signs of Alzheimer’s in under a minute",
-      "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-18T12:53:19+00:00"
-    },
-    {
-      "id": "62653ffbd287b23bfc59",
-      "title": "Doctors fear AI could hurt patients, but they’re still training it",
-      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has its draw. “I can at least try my best to ensure the safety of these models and ideally improve patient care,” he said. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T12:51:48+00:00"
-    },
-    {
-      "id": "234294418701ea6b53f2",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T12:49:23+00:00"
-    },
-    {
-      "id": "657e882212e830b6e2db",
-      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
-      "summary": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-18T12:40:54+00:00"
-    },
-    {
-      "id": "627b4c9aa33f874dca3d",
-      "title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
-      "summary": "\"This is actually the best possible outcome.\"",
-      "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T12:39:00+00:00"
-    },
-    {
-      "id": "dfee04f9c211a56cff69",
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-18T12:34:50+00:00"
-    },
-    {
-      "id": "e297fc9192f6624ce790",
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T12:00:01+00:00"
     }
   ]
 }
