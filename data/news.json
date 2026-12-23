@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:46:17.115416+00:00",
+  "updated_at": "2026-12-23T23:44:23.215883+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -62,12 +62,57 @@
       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "Videnskab",
-      "published": "2026-12-23T22:16:20+00:00"
+      "published": "2026-12-23T23:35:36+00:00"
+    },
+    {
+      "id": "75f7637f734c04543247",
+      "title": "In Memoriam: Clint Eastwood",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-23T23:10:59+00:00"
+    },
+    {
+      "id": "4f15e726888d972e0725",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T23:00:52+00:00"
+    },
+    {
+      "id": "f02dad2aeddceb129f76",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T23:00:48+00:00"
+    },
+    {
+      "id": "3ead73366c77e38386ed",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T22:54:43+00:00"
+    },
+    {
+      "id": "510de7b768af02803520",
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño. In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T22:46:32+00:00"
     },
     {
       "id": "ead34a839cced4f74e24",
       "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
-      "summary": "Bureau of Meteorology forecasts top of 21C for Sydney on Friday, as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast After sweltering through three major heatwaves in a matter of weeks, several Australian capital cities are on track for a cooler than average Christmas Day as a cool change brings rain and thunderstorms to the country’s east coast. The Bureau of Meteorology forecasts Sydney will reach a maximum of 21C on Friday, its coolest Christmas Day in 14 years at 4.3C below the December average. Continue reading...",
+      "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast After sweltering through three major heatwaves in a matter of weeks, several Australian capital cities are on track for a cooler than average Christmas Day as a cool change brings rain and thunderstorms to the country’s east coast. The Bureau of Meteorology forecasts Sydney will reach a maximum of 21C on Friday, its coolest Christmas Day in 14 years at 4.3C below the December average. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
       "source": "The Guardian World",
       "category": "International politik",
@@ -461,15 +506,6 @@
       "published": "2026-12-23T15:00:00+00:00"
     },
     {
-      "id": "510de7b768af02803520",
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño. In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T14:57:51+00:00"
-    },
-    {
       "id": "5d9973871c17ca2d5b70",
       "title": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
       "summary": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in what prosecutors claim was a “gigantic hoax” to advance his academic career is to go on trial for alleged forgery and fraud. Florent Montaclair, 56, is accused of creating the seemingly prestigious but fake award likened to a Nobel prize, and inventing a doctorate from an American university that did not exist. Continue reading...",
@@ -553,7 +589,7 @@
     {
       "id": "b75db2ba9e8b92832b1b",
       "title": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
-      "summary": "The first supermoon since 1787 will be an early Christmas treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical occurrence that occurs when a full moon is near its closest point to Earth, a supermoon sees the moon appear brighter and larger than normal. Continue reading...",
+      "summary": "The first supermoon to fall on Christmas eve since 1787 will be an early treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical occurrence that occurs when a full moon is near its closest point to Earth, a supermoon sees the moon appear brighter and larger than normal. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4518,42 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-18T19:55:02+00:00"
-    },
-    {
-      "id": "a61e93944664ea591fad",
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T19:40:03+00:00"
-    },
-    {
-      "id": "ffd356a741eaf93bb4ef",
-      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-      "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T19:37:05+00:00"
-    },
-    {
-      "id": "1b7917a4d81d2aef2c68",
-      "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
-      "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks to a London rare book dealer nearly 30 years after it was stolen from a Polish reading room. The copy of Copernicus’s De Revolutionibus Orbium Coelestium (On the Revolutions of the Heavenly Spheres) – one of only a few hundred known to survive – vanished in 1998 when a man posing as a scientist under a false identity is believed to have smuggled it out of a reading room in Kraków. Continue reading...",
-      "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T19:16:22+00:00"
-    },
-    {
-      "id": "19d02f67c5ff2e20e2e6",
-      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-      "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiration. China’s Film Bureau, the regulatory body overseeing its film industry, notified local cinemas on Friday to call off the first screenings of Denis Villeneuve’s latest film, which were scheduled to take place over the weekend, several sources in Beijing told the Hollywood Reporter. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-18T19:13:43+00:00"
     }
   ]
 }
