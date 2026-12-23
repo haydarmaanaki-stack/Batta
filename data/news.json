@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:16:48.598140+00:00",
+  "updated_at": "2026-12-23T09:01:46.430668+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,15 @@
   ],
   "articles": [
     {
+      "id": "c768df7e8b5076f99d82",
+      "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
+      "summary": "Auckland’s Wayne Brown apologises to Anna Fifield and says he will attend anger management counselling The mercurial mayor of New Zealand’s largest city has promised to stop drinking at public functions and attend anger management counselling after threatening to kill a journalist who asked about his ties to China. Auckland’s mayor, Wayne Brown, sparked condemnation after unleashing a string of expletives against Anna Fifield at a Christmas event last week. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-23T08:28:44+00:00"
+    },
+    {
       "id": "3c05674500476bcf5dcd",
       "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
       "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
@@ -66,7 +75,7 @@
     },
     {
       "id": "1b513ef7bb7b763bf606",
-      "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -76,7 +85,7 @@
     {
       "id": "c511a092aed534bdb0b9",
       "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-      "summary": "Ballistic missile attacks launched the night before Moscow and Kyiv were due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect. In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram. Continue reading...",
+      "summary": "Ballistic missile attacks launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect. In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T06:58:38+00:00"
-    },
-    {
-      "id": "6d0738193baebb1b6fc9",
-      "title": "Heath's restoration to 'cut fire and flood risk'",
-      "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-18T06:15:31+00:00"
     }
   ]
 }
