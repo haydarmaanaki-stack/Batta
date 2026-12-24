@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:05:02.362747+00:00",
+  "updated_at": "2026-12-24T14:56:23.314851+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -56,6 +56,78 @@
   ],
   "articles": [
     {
+      "id": "abc6ce23d96df4b81fd3",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-24T14:53:43+00:00"
+    },
+    {
+      "id": "8b29a8cb9400fba08d12",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T14:25:11+00:00"
+    },
+    {
+      "id": "c3485574c9b7bab6e8ba",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-24T14:22:48+00:00"
+    },
+    {
+      "id": "d4244829f29363e7a835",
+      "title": "Lynnedslag dræber seks under fodboldkamp i Sydafrika",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/lynnedslag-draeber-seks-under-fodboldkamp-i-sydafrika",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-24T14:17:22+00:00"
+    },
+    {
+      "id": "50765c4a973766445ceb",
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+      "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war . Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T14:06:53+00:00"
+    },
+    {
+      "id": "ac09e840ac40826f9c3b",
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year. Meta also makes smart glasses in partnership with Oakley. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-24T14:01:14+00:00"
+    },
+    {
+      "id": "57541b2a3759ee0c2a51",
+      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+      "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a glimpse of what Rockstar could do, should the company ever decide to set a game in Australia. The latest edition of the long-running Grand Theft Auto series sets the open-world game in the fictional state of Leonida, which is modelled on Florida, and its capital city, Vice City as the fictional Miami. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-24T14:00:27+00:00"
+    },
+    {
+      "id": "79dfe8d5121e52e5843b",
+      "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+      "summary": "As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email , free app or daily news podcast Australia’s biggest property price drop in decades is set to deepen in 2027, according to forecasts, giving first home buyers hope of entering the market but providing little relief for owners and renters. Prices are expected to keep falling in most capital cities, before an anticipated mid-year interest rate cut from the Reserve Bank halts the downturn. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T14:00:26+00:00"
+    },
+    {
       "id": "44d8ac44de8128a311e9",
       "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
       "summary": "With the software and hardware sewn up it looked like a done deal, but the only pieces of Valve tech you can buy today are the ones you really shouldn't.",
@@ -75,21 +147,12 @@
     },
     {
       "id": "5fc518ea4262e746ad3f",
-      "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-      "summary": "President proposes extension of 48-hour truces as each side accuses the other of breaking the first one with drone and artillery attacks Ukraine-Russia ceasefire – latest updates The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading...",
+      "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
+      "summary": "President proposes extension of 48-hour truces as each side says the other has carried out drone and artillery attacks The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-24T13:39:31+00:00"
-    },
-    {
-      "id": "50765c4a973766445ceb",
-      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
-      "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war . Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T13:34:11+00:00"
+      "published": "2026-12-24T13:52:43+00:00"
     },
     {
       "id": "5a5f096f126efeaa9f20",
@@ -146,6 +209,15 @@
       "published": "2026-12-24T12:46:02+00:00"
     },
     {
+      "id": "ff72cc7bca685daa4710",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T12:35:23+00:00"
+    },
+    {
       "id": "e27dca1367a77838f7d1",
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
@@ -174,7 +246,7 @@
     },
     {
       "id": "4714650b6637619ef5f1",
-      "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+      "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
       "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them. Datacenters on US soil are largely powered by methane gas and guzzle huge amounts of fresh water for cooling. Floating datacenters, on the other hand, are powered by the ocean’s energy and cooled by sea water. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
       "source": "The Guardian Technology",
@@ -252,15 +324,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-24T11:17:16+00:00"
-    },
-    {
-      "id": "abc6ce23d96df4b81fd3",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-24T11:15:33+00:00"
     },
     {
       "id": "2ffe64046e042d941c85",
@@ -405,15 +468,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-24T04:56:33+00:00"
-    },
-    {
-      "id": "8b29a8cb9400fba08d12",
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T04:50:47+00:00"
     },
     {
       "id": "0e709a4c2fe5cacd28a7",
@@ -4500,60 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-19T15:00:40+00:00"
-    },
-    {
-      "id": "362d5a5d1c53f92da17c",
-      "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
-      "summary": "Researchers have developed an AI system that can make everyday meals healthier and more affordable by swapping just one to three ingredients. Computational tests showed that these simple changes could improve nutritional quality by 10% while reducing meal costs by up to 34%.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-19T14:54:13+00:00"
-    },
-    {
-      "id": "8f39cf18c0cbda4369e5",
-      "title": "AI can predict your risk of death from just one photo of your face",
-      "summary": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill patients who might otherwise go unnoticed while opening new possibilities for studying biological aging.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-19T14:42:02+00:00"
-    },
-    {
-      "id": "72d3a8f29bc8e4fb3227",
-      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-      "summary": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden curls flowing out from under a striped handkerchief. Next to him a sign read: “Hunger strike: day 25.” His spot is directly in front of Anthropic’s headquarters – a glittery skyscraper a stone’s throw from offices for Google, Meta, Salesforce and a dozen AI startups. Across the street is a Chipotle; next door is a nightclub. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-19T14:00:39+00:00"
-    },
-    {
-      "id": "9335ff311ec513f8029f",
-      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
-      "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese government causing many personal and career turmoil. Nearly 90,000 UK backpackers came to Australia last year, among the beneficiaries of a generous working holidaymaker visa deal that exempts British travellers from a requirement to work for 88 days in regional areas to be granted a second and third year in the country. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T14:00:38+00:00"
-    },
-    {
-      "id": "d34290754206a1801ff5",
-      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-      "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real people. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-19T14:00:38+00:00"
-    },
-    {
-      "id": "1e5f0d01e67813e2af29",
-      "title": "Mars may still be capable of supporting life today, scientists say",
-      "summary": "Mars repeatedly experienced conditions capable of supporting life over billions of years, alternating between warm, wet environments and cold, dry landscapes. Scientists are now exploring whether hidden pockets of habitability could persist today, raising intriguing possibilities for the discovery of Martian life.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-19T13:56:59+00:00"
     }
   ]
 }
