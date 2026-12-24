@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:58:49.499786+00:00",
+  "updated_at": "2026-12-24T05:56:20.115200+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "b306d6ed089367bdf022",
+      "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
+      "summary": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say Get our breaking news email , free app or daily news podcast Thousands of Australians have contracted Covid-19 in the lead-up to Christmas, with a new variant of the virus believed to be fuelling a spike in some states. The number of coronavirus cases across the country surged by 51% in November, a December report released by the Australian Centre for Disease Control has found. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T05:32:10+00:00"
+    },
+    {
+      "id": "3bbccb90d12761bc87cf",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use. The restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over who ordered the slowdown . Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T05:02:56+00:00"
+    },
+    {
+      "id": "ead34a839cced4f74e24",
+      "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
+      "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast Christmas Eve started with an unseasonal dusting of snow on Australia’s alpine peaks but brought warnings of a “cold, wet and windy” Christmas Day and potential flooding on parts of the east coast. A low pressure system was building off the New South Wales coast on Thursday and the Bureau of Meteorology said many parts of coastal NSW and eastern Victoria could see between 50mm and 150mm or more of rain from Thursday until Saturday night. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T04:56:33+00:00"
+    },
+    {
       "id": "8b29a8cb9400fba08d12",
       "title": "US and China agree to extend trade truce by six months",
       "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
@@ -75,8 +102,8 @@
     },
     {
       "id": "0d68f4bdc1f4c2903e12",
-      "title": "Cyber breach of employment services provider includes jobseekers’ medical data",
-      "summary": "Hackers also claim to have obtained information including disability, homelessness, refugee status and criminal history from government-contracted provider Matchworks Federal employment services provider Matchworks is the latest in the onslaught of Australian organisations to report a data breach, with hackers obtaining the personal information of jobseekers including their medical information. Matchworks, which provides outsourced job agency employment services as part of both the Workforce Australia and Inclusive Employment programs, reported on Thursday it had been the “target of a data breach” where “a number of files” had been accessed. Continue reading...",
+      "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
+      "summary": "Hackers also claim to have obtained information on disability, homelessness, refugee status and criminal history from government-contracted provider Matchworks Federal employment services provider Matchworks is the latest in the deluge of Australian organisations to report a data breach, with hackers obtaining the personal data of jobseekers including their medical information. Matchworks, which provides outsourced job agency employment services as part of both the Workforce Australia and Inclusive Employment programs, reported on Thursday it had been the “target of a data breach” where “a number of files” had been accessed. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
       "source": "The Guardian World",
       "category": "International politik",
@@ -236,15 +263,6 @@
       "published": "2026-12-23T22:46:32+00:00"
     },
     {
-      "id": "ead34a839cced4f74e24",
-      "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
-      "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast After sweltering through three major heatwaves in a matter of weeks, several Australian capital cities are on track for a cooler than average Christmas Day as a cool change brings rain and thunderstorms to the country’s east coast. The Bureau of Meteorology forecasts Sydney will reach a maximum of 21C on Friday, its coolest Christmas Day in 14 years at 4.3C below the December average. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T22:12:05+00:00"
-    },
-    {
       "id": "48aa3a61bb19605f0800",
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
       "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
@@ -288,15 +306,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-23T19:48:39+00:00"
-    },
-    {
-      "id": "3bbccb90d12761bc87cf",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use. The restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over who ordered the slowdown . Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T19:28:27+00:00"
     },
     {
       "id": "3737efefb877c98f3a37",
@@ -4545,15 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-18T23:23:02+00:00"
-    },
-    {
-      "id": "ef7369546fc05a52ddf4",
-      "title": "Trump truer med at trække soldater ud af Sydkorea",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/trump-truer-med-traekke-soldater-ud-af-sydkorea",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-18T23:08:15+00:00"
     }
   ]
 }
