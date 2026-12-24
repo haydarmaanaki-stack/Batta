@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:47:44.063930+00:00",
+  "updated_at": "2026-12-24T18:54:24.230440+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,60 @@
     }
   ],
   "articles": [
+    {
+      "id": "de8b1ed54f509748d661",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-24T18:44:38+00:00"
+    },
+    {
+      "id": "854b1b48a24207018155",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-24T18:33:42+00:00"
+    },
+    {
+      "id": "dda00d0cfad5eb95984e",
+      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T18:08:52+00:00"
+    },
+    {
+      "id": "3a0d488cf511a403fe3c",
+      "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+      "summary": "A staggering achievement in the loot-driven genre that feels years ahead of its contemporaries.",
+      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-24T18:03:33+00:00"
+    },
+    {
+      "id": "488254c2bba5332e6fa4",
+      "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
+      "summary": "Scrib that one doon.",
+      "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-24T18:00:00+00:00"
+    },
+    {
+      "id": "fefb07e0042f2496445e",
+      "title": "Politiet efterlyser 83-årig kvinde i Sorø",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-24T17:50:46+00:00"
+    },
     {
       "id": "4efd073787a10b56c172",
       "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
@@ -4500,60 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-19T21:46:30+00:00"
-    },
-    {
-      "id": "f0818f5586994fa0a73d",
-      "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
-      "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
-      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-19T20:09:16+00:00"
-    },
-    {
-      "id": "64a8b4cce722925fb644",
-      "title": "Police and courts crack down on France’s pre-Christmas protests",
-      "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before Christmas. Police, who stepped up checks of people and bags notably at large train stations, apprehended 370 people nationwide, the interior ministry said. It also published figures that showed turnout at 73,000 nationwide was down on previous weekends of protest. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T19:19:10+00:00"
-    },
-    {
-      "id": "e6bf2665b2c4a5ce1513",
-      "title": "Wales' longest drought in 20 years comes to an end",
-      "summary": "Parts of the country were under drought status for a total of 148 days.",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-19T19:17:14+00:00"
-    },
-    {
-      "id": "863b5ae581e82e8f7a41",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T19:12:38+00:00"
-    },
-    {
-      "id": "2e74b245d747babd5174",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T19:07:20+00:00"
-    },
-    {
-      "id": "401a5b648ed8d0a9c4f8",
-      "title": "Nye sammenstød i Bangladesh koster mindst fem livet",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/nye-sammenstoed-i-bangladesh-koster-mindst-fem-livet",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-19T18:59:40+00:00"
     }
   ]
 }
