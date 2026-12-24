@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:56:19.389435+00:00",
+  "updated_at": "2026-12-24T04:58:49.499786+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "8b29a8cb9400fba08d12",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T04:50:47+00:00"
+    },
+    {
+      "id": "0e709a4c2fe5cacd28a7",
+      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+      "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities say. The 40-year-old Indian national, who police said had a history of mental illness, died in hospital from gunshot wounds after the incident late on Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T04:17:18+00:00"
+    },
+    {
+      "id": "0d68f4bdc1f4c2903e12",
+      "title": "Cyber breach of employment services provider includes jobseekers’ medical data",
+      "summary": "Hackers also claim to have obtained information including disability, homelessness, refugee status and criminal history from government-contracted provider Matchworks Federal employment services provider Matchworks is the latest in the onslaught of Australian organisations to report a data breach, with hackers obtaining the personal information of jobseekers including their medical information. Matchworks, which provides outsourced job agency employment services as part of both the Workforce Australia and Inclusive Employment programs, reported on Thursday it had been the “target of a data breach” where “a number of files” had been accessed. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T04:10:09+00:00"
+    },
+    {
+      "id": "c5979e2aa2e1914a1532",
+      "title": "Two Indigenous people die in custody on the same day in Western Australia",
+      "summary": "The deaths of a woman in a Perth prison and a man in police custody come as Australia recorded its highest number of Indigenous deaths in custody since 1979 • Warning: this article contains references to Indigenous Australians who have died Get our breaking news email , free app or daily news podcast Two Indigenous people have died in custody on the same day in Western Australia, as advocates warn the state government that the grim statistics will only worsen unless they change the trajectory of their legal reforms. An Indigenous man died after a confrontation while being arrested by police in the state’s north on Tuesday, just hours after a 29-year-old Aboriginal woman was found unresponsive in her cell at Melaleuca women’s prison in Perth. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T03:43:01+00:00"
+    },
     {
       "id": "32b34391a61465e3f879",
       "title": "Peru landslide death toll jumps as rescue efforts continue",
@@ -112,7 +148,7 @@
     {
       "id": "fb18b1c4141357f15928",
       "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-      "summary": "The Wilson government says it will allow more gas exploration but experts say it won’t address the shortage and household bills will be higher Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The newly elected Victorian government has wasted little time in following through on its promise to cancel bans on installing gas-fired appliances in homes. The Wilson Coalition government this week confirmed it would instead require that every new home has the ability to be gas-connected. It said this was “backing gas and delivering energy choice” as part of a plan to lower costs. The state’s new planning minister, Richard Riordan, said it was “great news for households”. Continue reading...",
+      "summary": "The Wilson government says it will allow more gas exploration but experts say that won’t address the shortage and household bills will be higher Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The newly elected Victorian government has wasted little time in following through on its promise to cancel bans on installing gas-fired appliances in homes. The Wilson Coalition government this week confirmed it would instead require that every new home has the ability to be gas-connected. It said this was “backing gas and delivering energy choice” as part of a plan to lower costs. The state’s new planning minister, Richard Riordan, said it was “great news for households”. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
       "source": "The Guardian World",
       "category": "International politik",
@@ -126,15 +162,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-24T00:40:01+00:00"
-    },
-    {
-      "id": "8b29a8cb9400fba08d12",
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T00:39:29+00:00"
     },
     {
       "id": "5b7856b3f6f8eb084c2c",
@@ -4527,33 +4554,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-18T23:08:15+00:00"
-    },
-    {
-      "id": "c2124e05d806c046bde8",
-      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T23:01:59+00:00"
-    },
-    {
-      "id": "a24cd2b82a0086e6cd40",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T22:55:08+00:00"
-    },
-    {
-      "id": "0d77e1e7bbb07b5787c0",
-      "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
-      "summary": "Rules for third-party events on Steam are being changed to make things better for organizers, and to avoid the problem that brought down the Next Fest planned for February.",
-      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T22:18:01+00:00"
     }
   ]
 }
