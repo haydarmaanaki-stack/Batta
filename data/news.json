@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:54:24.230440+00:00",
+  "updated_at": "2026-12-24T19:49:37.452863+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "d3d1e24e695f2745d928",
+      "title": "Fortnite players get another $48 million in refunds from the US government",
+      "summary": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
+      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-24T19:33:04+00:00"
+    },
+    {
+      "id": "9032cdad9c8c5d24574c",
+      "title": "Why talk of US military action against Cuba is growing",
+      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T19:30:36+00:00"
+    },
+    {
+      "id": "58c1e28a8f75012a8e61",
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-24T18:55:21+00:00"
+    },
     {
       "id": "de8b1ed54f509748d661",
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
@@ -198,15 +225,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-24T16:00:00+00:00"
-    },
-    {
-      "id": "9032cdad9c8c5d24574c",
-      "title": "Why talk of US military action against Cuba is growing",
-      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T15:55:15+00:00"
     },
     {
       "id": "b87f615ace2a4207b1d3",
@@ -4536,24 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-19T22:41:42+00:00"
-    },
-    {
-      "id": "4bfbc25febad2d768466",
-      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
-      "summary": "CD Projekt and BioWare have a lot of shared history.",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-19T22:41:17+00:00"
-    },
-    {
-      "id": "0c3f8b3731467d2c4d15",
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-19T21:46:30+00:00"
     }
   ]
 }
