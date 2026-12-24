@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:50:53.034245+00:00",
+  "updated_at": "2026-12-24T13:01:59.208105+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,6 +56,123 @@
   ],
   "articles": [
     {
+      "id": "d4103f1083f655b70151",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-24T12:52:12+00:00"
+    },
+    {
+      "id": "f02dad2aeddceb129f76",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T12:46:02+00:00"
+    },
+    {
+      "id": "50765c4a973766445ceb",
+      "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+      "summary": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war . Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T12:42:38+00:00"
+    },
+    {
+      "id": "e27dca1367a77838f7d1",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-24T12:32:00+00:00"
+    },
+    {
+      "id": "a5dc5d2d68a920ca1df4",
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T12:22:55+00:00"
+    },
+    {
+      "id": "5a5f096f126efeaa9f20",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T12:14:10+00:00"
+    },
+    {
+      "id": "9ababe55a91bc533575c",
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T12:13:31+00:00"
+    },
+    {
+      "id": "4714650b6637619ef5f1",
+      "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+      "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them. Datacenters on US soil are largely powered by methane gas and guzzle huge amounts of fresh water for cooling. Floating datacenters, on the other hand, are powered by the ocean’s energy and cooled by sea water. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-24T12:00:22+00:00"
+    },
+    {
+      "id": "771bc689e3390b821d3b",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-24T12:00:10+00:00"
+    },
+    {
+      "id": "5bfb8f642227c337f348",
+      "title": "Domstol forbyder salg af Metas 'smarte' briller",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-24T11:59:59+00:00"
+    },
+    {
+      "id": "9a1972496484ce33f59d",
+      "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-24T11:51:54+00:00"
+    },
+    {
+      "id": "b1cd8cf2b6183afbb36b",
+      "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/saunaer-ved-havnebad-i-aarhus-i-brand-torsdag-morgen",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-24T11:49:47+00:00"
+    },
+    {
+      "id": "ea4d60b4417eecc6c794",
+      "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+      "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling behaviour: large numbers of lemmings suddenly emerging from their sheltered tunnels in the Arctic snow, exposing themselves to freezing temperatures, hungry predators and possible starvation. Prof Rolf Anker Ims at the Arctic University of Norway in Tromsø said: “Nobody has been able to estimate the actual number of lemmings, or the proportion of the population that are involved in this behaviour.” But its association with population crashes suggests that a substantial proportion may be involved. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T11:45:47+00:00"
+    },
+    {
       "id": "0a1dd59e745f1c67d355",
       "title": "Christmas supermoon shines in festive skies",
       "summary": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018.",
@@ -72,15 +189,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-24T11:29:05+00:00"
-    },
-    {
-      "id": "50765c4a973766445ceb",
-      "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-      "summary": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire UK prime minister Andy Burnham has joined the leaders of four other European nations and the EU in calling for the Christmas ceasefire between Russian and Ukraine to lead to lasting peace. The letter was signed by the UK, France, Germany, Italy and Poland, as well as the European Council and European Commission. We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and from January 6th to January 8th. We hope that they will bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine. We reiterate our solidarity and support to the Ukrainian people. The situation in Kyiv and the surrounding region remains difficult. Further damage to the power grid has worsened the electricity supply situation on the left bank of the capital. Repair work is continuing on the right bank following the rocket attack. As of today, Kyiv is subject to sch",
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T11:22:13+00:00"
     },
     {
       "id": "54fc44b96009b3d89f4c",
@@ -108,15 +216,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-24T11:02:29+00:00"
-    },
-    {
-      "id": "5a5f096f126efeaa9f20",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T10:53:36+00:00"
     },
     {
       "id": "f3f8093f2467a7883cd4",
@@ -380,15 +479,6 @@
       "published": "2026-12-23T23:59:30+00:00"
     },
     {
-      "id": "d4103f1083f655b70151",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-23T23:54:02+00:00"
-    },
-    {
       "id": "270f131a59078133a113",
       "title": "USA og Kina forlænger handelsvåbenhvile",
       "summary": "",
@@ -414,15 +504,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-23T23:00:52+00:00"
-    },
-    {
-      "id": "f02dad2aeddceb129f76",
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T23:00:48+00:00"
     },
     {
       "id": "0c3d5fe2c556a6b58e65",
@@ -4473,87 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-19T12:15:32+00:00"
-    },
-    {
-      "id": "eaaea642f3a4bf026378",
-      "title": "‘It’s me but not me’: can AI give good beauty advice?",
-      "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I&nbsp;open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I&nbsp;look younger and healthier without surgery, please!” I don’t say that I have been awake since 6am, nor do I provide my age. And, while I want to know if the drab light is the reason I looked so peaky, I also want the unvarnished truth. I add “please” to my prompt because I&nbsp;hope it will be nicer. I’ve arrived at this point after noticing a number of women giving similar prompts to AI, before charting their progress on social media. On my phone, I watched one stranger seemingly turn into a supermodel simply by darkening her hair. Another with poreless skin was&nbsp;utterly convincing about what could be achieved with protein and sleep. The results, they claimed, came from following AI-suggested tweaks to their diets, skincare and lifestyle – and, crucially, no fillers or surgery. If I began sceptical, I was soon mesmerised. It all seemed so … doable. Continue reading...",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-19T12:00:38+00:00"
-    },
-    {
-      "id": "d62fab58e86f9161b94b",
-      "title": "Designs sought for new public art trail",
-      "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
-      "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-19T11:22:34+00:00"
-    },
-    {
-      "id": "d4961e4ea9eb63da54ce",
-      "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-      "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in Rio de Janeiro. “They’re filthy people, people whose faces you look at and want to run away,” she said. “And I’m horrified to look at these people and realise they’re from the same country as me, that they’re Brazilian. Horrified! They’re not Brazilian, man! [It’s] a sub-race!” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T11:00:36+00:00"
-    },
-    {
-      "id": "60736fd67cf2bbb38e48",
-      "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-      "summary": "Toss your friends in Vampire Party.",
-      "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-19T11:00:27+00:00"
-    },
-    {
-      "id": "b6d5238d36caf1d101be",
-      "title": "Cyklist i kritisk tilstand efter påkørsel: Formodet flugtbilist anholdt",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-formodet-flugtbilist-anholdt",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-19T09:33:57+00:00"
-    },
-    {
-      "id": "cb97c1e13fbaf770e9b9",
-      "title": "US says thousands of Somali refugees could be deported",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T07:27:23+00:00"
-    },
-    {
-      "id": "fa9f1db169fa9958e6ce",
-      "title": "The growing appeal of a handmade Christmas",
-      "summary": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-19T07:15:33+00:00"
-    },
-    {
-      "id": "041a8a88be46b8ec3bfb",
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T06:49:56+00:00"
-    },
-    {
-      "id": "f2b9530fa7cc72686ddf",
-      "title": "British man deported from Sweden ended up sleeping rough in UK",
-      "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children himself, does not have family in the UK and had no home to go to when he was expelled from Sweden, where he had lived for almost 10 years. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T06:00:29+00:00"
     }
   ]
 }
