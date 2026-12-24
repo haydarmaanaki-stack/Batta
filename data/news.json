@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:44:23.215883+00:00",
+  "updated_at": "2026-12-24T01:07:02.092512+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "182934857bec5a600f3c",
+      "title": "Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death",
+      "summary": "Marat Ganiev, 55, pleaded guilty to attempting to pervert course of justice after initially telling police 19-year-old had run off from his car in 2024 Get our breaking news email , free app or daily news podcast A man previously charged with murdering teenager Isla Bell has admitted to concealing her remains and lying to police about her death. Marat Ganiev, 55, faced the Victorian supreme court on Thursday and pleaded guilty to attempting to pervert the course of justice. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T00:40:01+00:00"
+    },
+    {
+      "id": "5b7856b3f6f8eb084c2c",
+      "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+      "summary": "It had 87% positive user reviews, so it was probably one of the good ones.",
+      "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T23:59:30+00:00"
+    },
+    {
+      "id": "d4103f1083f655b70151",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-23T23:54:02+00:00"
+    },
+    {
+      "id": "270f131a59078133a113",
+      "title": "USA og Kina forlænger handelsvåbenhvile",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-og-kina-forlaenger-handelsvaabenhvile",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-23T23:45:30+00:00"
+    },
     {
       "id": "abc6ce23d96df4b81fd3",
       "title": "Severe weather sweeps across US on busiest travel day before Christmas",
@@ -117,15 +153,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T22:12:05+00:00"
-    },
-    {
-      "id": "d4103f1083f655b70151",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-23T21:48:33+00:00"
     },
     {
       "id": "48aa3a61bb19605f0800",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-18T20:06:26+00:00"
-    },
-    {
-      "id": "d807ac94cbb9f5848984",
-      "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-      "summary": "Fly before you buy.",
-      "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-18T20:04:21+00:00"
-    },
-    {
-      "id": "112950f810608be66474",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T19:57:35+00:00"
-    },
-    {
-      "id": "2c631a0759f50e9a1a8f",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T19:55:02+00:00"
     }
   ]
 }
