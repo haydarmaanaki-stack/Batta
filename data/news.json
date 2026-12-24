@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:10:50.721661+00:00",
+  "updated_at": "2026-12-24T08:16:36.255707+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,31 @@
   ],
   "articles": [
     {
+      "id": "92efc213943d4d3abd58",
+      "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+      "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Business live – latest updates Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco, in a deal that values the cigarette maker at £30.2bn. The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, had already rebuffed four earlier offers as part of an escalating takeover campaign from the two companies. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T07:55:50+00:00"
+    },
+    {
       "id": "95b1e193f1cfa7f62a1d",
       "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
       "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-24T07:09:37+00:00"
+      "published": "2026-12-24T07:48:00+00:00"
+    },
+    {
+      "id": "769478dc8c533c7e96a5",
+      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+      "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different. The huge amount of traffic appeared not to be the work of a bad actor deliberately attempting to crash the site. Instead, it seemed more like an accident: a side-effect of an AI bot hungrily scraping the archive for data. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-24T07:00:54+00:00"
     },
     {
       "id": "01fa3e3a7b19f800ed59",
@@ -102,7 +120,7 @@
     },
     {
       "id": "b306d6ed089367bdf022",
-      "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
+      "title": "Covid cases surge in lead up to Christmas as new variant spreads in Australia",
       "summary": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say Get our breaking news email , free app or daily news podcast Thousands of Australians have contracted Covid-19 in the lead-up to Christmas, with a new variant of the virus believed to be fuelling a spike in some states. The number of coronavirus cases across the country surged by 51% in November, a December report released by the Australian Centre for Disease Control has found. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
       "source": "The Guardian World",
@@ -175,7 +193,7 @@
     {
       "id": "32b34391a61465e3f879",
       "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
+      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
       "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-19T00:33:50+00:00"
-    },
-    {
-      "id": "50b3a0211ab55a1d5753",
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T00:28:59+00:00"
-    },
-    {
-      "id": "46caf4f167d91de22bfc",
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T00:16:22+00:00"
     }
   ]
 }
