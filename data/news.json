@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:56:20.115200+00:00",
+  "updated_at": "2026-12-24T07:10:50.721661+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "95b1e193f1cfa7f62a1d",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T07:09:37+00:00"
+    },
+    {
+      "id": "01fa3e3a7b19f800ed59",
+      "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+      "summary": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli In one Woolworths store, crates of milk are crammed into the cool rooms. In another, trolleys full of watermelons threaten to roll across the shop floor and dozens of bottles of vanilla custard have been marked down to $2 on handwritten signs. These are the scenes at a number of the major supermarket’s stores this week, after a cyber-attack earlier this month affected many of its computer systems – including those that underpin its stock distribution systems. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T06:59:34+00:00"
+    },
+    {
+      "id": "07be282725adda61fd13",
+      "title": "Beavers return to valley after 500-year absence",
+      "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
+      "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-24T06:17:34+00:00"
+    },
+    {
+      "id": "bfde0fd998bb4acaf055",
+      "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
+      "summary": "Prime minister also thanks emergency services, military, healthcare and charity workers Get our breaking news email , free app or daily news podcast Anthony Albanese has acknowledged people will be doing it tough this festive season, as the federal government finishes a difficult year. In his Christmas message to the nation, the prime minister urged people to keep safe and look out for one another. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T06:17:25+00:00"
+    },
+    {
+      "id": "fac5817ae40335aec92f",
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions , said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T06:00:54+00:00"
+    },
     {
       "id": "b306d6ed089367bdf022",
       "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
@@ -108,6 +153,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-24T04:10:09+00:00"
+    },
+    {
+      "id": "5d88da0edeedf95f3375",
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T04:06:39+00:00"
     },
     {
       "id": "c5979e2aa2e1914a1532",
@@ -4500,60 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-19T00:16:22+00:00"
-    },
-    {
-      "id": "39305413e142e258c8fd",
-      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T00:16:00+00:00"
-    },
-    {
-      "id": "da1a2bfb0891841bf69b",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T00:12:39+00:00"
-    },
-    {
-      "id": "f8e43d2b78eb0a8390f5",
-      "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
-      "summary": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
-      "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-19T00:11:02+00:00"
-    },
-    {
-      "id": "57d123a7e115ce434bfe",
-      "title": "A little boy's thank you letter takes this Indian film to Oscars",
-      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T00:01:55+00:00"
-    },
-    {
-      "id": "aec9b3356666164c21e0",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-18T23:54:54+00:00"
-    },
-    {
-      "id": "5a4aabd9d1c060c314d8",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-18T23:23:02+00:00"
     }
   ]
 }
