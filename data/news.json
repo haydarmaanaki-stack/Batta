@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:53:47.770580+00:00",
+  "updated_at": "2026-12-24T17:47:44.063930+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -55,6 +55,78 @@
     }
   ],
   "articles": [
+    {
+      "id": "4efd073787a10b56c172",
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-24T17:40:53+00:00"
+    },
+    {
+      "id": "3528c7bdb62a5dc64275",
+      "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+      "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
+      "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-24T17:36:37+00:00"
+    },
+    {
+      "id": "9e4e83d83bf1dce1e7ac",
+      "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-24T17:36:08+00:00"
+    },
+    {
+      "id": "1e16c98ee57fbfa101b9",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T17:33:06+00:00"
+    },
+    {
+      "id": "5a5f096f126efeaa9f20",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T17:14:35+00:00"
+    },
+    {
+      "id": "02121c2cbe8f3e292408",
+      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+      "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest ways to use them. Dr Sarah Hughes, the chief executive of the mental health charity Mind, said vulnerable people were increasingly turning to chatbots, often because professional help was scarce, while others put themselves at risk by building relationships with the programs instead of people. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-24T17:00:28+00:00"
+    },
+    {
+      "id": "926254fc58b9e31fb90b",
+      "title": "2026 was the year I got into MOBAs, but only one managed to stick",
+      "summary": "Deadlock is overcomplicated and confusing. It's also the only MOBA I've ever enjoyed.",
+      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-24T17:00:00+00:00"
+    },
+    {
+      "id": "68601bb01536e7c5f3fd",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T16:58:08+00:00"
+    },
     {
       "id": "e27dca1367a77838f7d1",
       "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -137,6 +209,15 @@
       "published": "2026-12-24T14:25:11+00:00"
     },
     {
+      "id": "6608b62d487de61958b7",
+      "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+      "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-24T14:22:59+00:00"
+    },
+    {
       "id": "c3485574c9b7bab6e8ba",
       "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
       "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
@@ -210,21 +291,12 @@
     },
     {
       "id": "5fc518ea4262e746ad3f",
-      "title": "Zelenskyy and European leaders call for ceasefire extension as Ukraine and Russia accuse each other of violations",
-      "summary": "Proposal for extension of 48-hour Christmas truces comes as each side says the other has carried out military attacks The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading...",
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-24T13:52:43+00:00"
-    },
-    {
-      "id": "5a5f096f126efeaa9f20",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T13:27:00+00:00"
     },
     {
       "id": "f316c6655d03c28490f0",
@@ -371,6 +443,15 @@
       "published": "2026-12-24T11:17:16+00:00"
     },
     {
+      "id": "caa09bacf175078e5d71",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-24T11:11:57+00:00"
+    },
+    {
       "id": "2ffe64046e042d941c85",
       "title": "Final supermoon of 2026 lights up sky across Scotland",
       "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
@@ -387,6 +468,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-24T10:39:11+00:00"
+    },
+    {
+      "id": "14ec0f00bc1e80783f3b",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-24T10:24:55+00:00"
     },
     {
       "id": "5bf7b375d5a2b8d704be",
@@ -436,7 +526,7 @@
     {
       "id": "92efc213943d4d3abd58",
       "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
-      "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Business live – latest updates Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco, in a deal that values the cigarette maker at £30.2bn. The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, had already rebuffed four earlier offers as part of an escalating takeover campaign from the two companies. Continue reading...",
+      "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco, in a deal that values the cigarette maker at £30.2bn. The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, had already rebuffed four earlier offers as part of an escalating takeover campaign from the two companies. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
       "source": "The Guardian World",
       "category": "International politik",
@@ -486,6 +576,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-24T06:00:54+00:00"
+    },
+    {
+      "id": "089d575270cd66dcfce4",
+      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-24T05:33:48+00:00"
     },
     {
       "id": "b306d6ed089367bdf022",
@@ -4455,105 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-19T18:59:40+00:00"
-    },
-    {
-      "id": "168bb7775f8b00bcaf28",
-      "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
-      "summary": "Like a Thanksgiving meal, the sides are the best part.",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-19T18:43:29+00:00"
-    },
-    {
-      "id": "d296f123f311f69856ea",
-      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials have said. The Security Service of Ukraine, known as the SBU, said in a statement on Saturday that the suspect had planted the car bomb on the orders of Russian intelligence services before fleeing to Belarus. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T18:33:48+00:00"
-    },
-    {
-      "id": "812b19e6255fe14e8cf8",
-      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. Three also died in the nearby port city of Manta, also in Manabí. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T18:33:08+00:00"
-    },
-    {
-      "id": "f13bb580eb79ffba5ba7",
-      "title": "Ikea vil åbne op mod 300 små butikker de kommende år",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/ikea-vil-aabne-op-mod-300-smaa-butikker-de-kommende-aar",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-19T18:17:37+00:00"
-    },
-    {
-      "id": "2ab10ddfad844b3b4ba3",
-      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-      "summary": "A tale of two Dwangos.",
-      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-19T18:00:00+00:00"
-    },
-    {
-      "id": "261abdeb1273eaed9d74",
-      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "summary": "Get clapped, Clocky.",
-      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-19T18:00:00+00:00"
-    },
-    {
-      "id": "cff5faccb12978836a30",
-      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-      "summary": "60 Famas Per Second.",
-      "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-19T18:00:00+00:00"
-    },
-    {
-      "id": "d4d299a5fe2315f5085f",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T17:22:40+00:00"
-    },
-    {
-      "id": "86881e31d79885fe153f",
-      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-      "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-19T17:00:41+00:00"
-    },
-    {
-      "id": "28df1c94ed232f68671c",
-      "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
-      "summary": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed.",
-      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-19T17:00:00+00:00"
-    },
-    {
-      "id": "1e70a1480f35fc563609",
-      "title": "My Christmas list of dream MMOs that'll probably never happen",
-      "summary": "On the first day of Christmas, my true love game to me.",
-      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-19T16:00:00+00:00"
     }
   ]
 }
