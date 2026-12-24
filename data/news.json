@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:56:23.314851+00:00",
+  "updated_at": "2026-12-24T15:54:10.632495+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "b87f615ace2a4207b1d3",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T15:31:12+00:00"
+    },
+    {
+      "id": "9ababe55a91bc533575c",
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T15:23:55+00:00"
+    },
+    {
+      "id": "62cd0ef20a4f04e9df07",
+      "title": "Macron giver Irans præsident røffel over køle- og frysediske",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-24T15:07:10+00:00"
+    },
+    {
+      "id": "57b6119322c91891dd57",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-24T15:00:23+00:00"
+    },
     {
       "id": "abc6ce23d96df4b81fd3",
       "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
@@ -234,15 +270,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-24T12:22:55+00:00"
-    },
-    {
-      "id": "9ababe55a91bc533575c",
-      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-      "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T12:13:31+00:00"
     },
     {
       "id": "4714650b6637619ef5f1",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-19T15:55:16+00:00"
-    },
-    {
-      "id": "ce9cc35dd3b06213128a",
-      "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-      "summary": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic role in 2024 after he was dismissed from his post as Ukraine’s top military commander by the president, Volodymyr Zelenskyy. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T15:44:06+00:00"
-    },
-    {
-      "id": "19e69579c98629b3bb9f",
-      "title": "Milliarddyrt dansk James Bond-spil får en efterfølger",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/milliarddyrt-dansk-james-bond-spil-faar-en-efterfoelger",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-19T15:38:20+00:00"
-    },
-    {
-      "id": "75834125c0193bc47cb6",
-      "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-      "summary": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addiction in an NHS trial where they will be remotely monitored at home instead of spending weeks in rehabilitation. The £2m study, which is about to launch, will examine if that approach helps people who drink dangerously large amounts of alcohol to dramatically reduce their consumption or quit altogether. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T15:00:40+00:00"
     }
   ]
 }
