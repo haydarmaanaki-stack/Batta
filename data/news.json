@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:54:10.632495+00:00",
+  "updated_at": "2026-12-24T16:53:47.770580+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "e27dca1367a77838f7d1",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-24T16:40:54+00:00"
+    },
+    {
+      "id": "994689b55b7f7126e5cc",
+      "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
+      "summary": "Consider this our apology for 2025.",
+      "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "id": "9032cdad9c8c5d24574c",
+      "title": "Why talk of US military action against Cuba is growing",
+      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T15:55:15+00:00"
+    },
     {
       "id": "b87f615ace2a4207b1d3",
       "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -183,8 +210,8 @@
     },
     {
       "id": "5fc518ea4262e746ad3f",
-      "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
-      "summary": "President proposes extension of 48-hour truces as each side says the other has carried out drone and artillery attacks The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading...",
+      "title": "Zelenskyy and European leaders call for ceasefire extension as Ukraine and Russia accuse each other of violations",
+      "summary": "Proposal for extension of 48-hour Christmas truces comes as each side says the other has carried out military attacks The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
       "source": "The Guardian World",
       "category": "International politik",
@@ -252,15 +279,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-24T12:35:23+00:00"
-    },
-    {
-      "id": "e27dca1367a77838f7d1",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T12:32:00+00:00"
     },
     {
       "id": "a5dc5d2d68a920ca1df4",
@@ -4536,24 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-19T16:00:00+00:00"
-    },
-    {
-      "id": "64173852d5ae617c93c8",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T15:59:59+00:00"
-    },
-    {
-      "id": "7b229934b7741b95fb17",
-      "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-      "summary": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Friday, citing ⁠state department documents. A ​state department spokesperson told Reuters the administration had moved ahead with notifying Congress of 13 arms sales cases, totaling $7.775bn, ⁠to four countries. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-19T15:55:16+00:00"
     }
   ]
 }
