@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:16:36.255707+00:00",
+  "updated_at": "2026-12-24T09:03:01.898037+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,15 @@
   ],
   "articles": [
     {
+      "id": "95b1e193f1cfa7f62a1d",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T08:44:03+00:00"
+    },
+    {
       "id": "92efc213943d4d3abd58",
       "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
       "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Business live – latest updates Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco, in a deal that values the cigarette maker at £30.2bn. The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, had already rebuffed four earlier offers as part of an escalating takeover campaign from the two companies. Continue reading...",
@@ -63,15 +72,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-24T07:55:50+00:00"
-    },
-    {
-      "id": "95b1e193f1cfa7f62a1d",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T07:48:00+00:00"
     },
     {
       "id": "769478dc8c533c7e96a5",
@@ -117,6 +117,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-24T06:00:54+00:00"
+    },
+    {
+      "id": "81e22ca4d0bc62249f3a",
+      "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
+      "summary": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcast The bodies of three children have been found during a major search operation for a group of five people after a boat failed to return from checking cray pots off Tasmania’s east coast. Two men, along with three children aged 11, 12 and 14, were on board when the boat left Bicheno at about 6.45am on Wednesday, Tasmania police commander Jason Elmer said. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-24T05:48:38+00:00"
     },
     {
       "id": "b306d6ed089367bdf022",
@@ -315,6 +324,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-23T23:00:48+00:00"
+    },
+    {
+      "id": "0c3d5fe2c556a6b58e65",
+      "title": "The complicated politics of Clint Eastwood",
+      "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+      "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-23T22:56:45+00:00"
     },
     {
       "id": "3ead73366c77e38386ed",
@@ -4536,24 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-19T01:13:58+00:00"
-    },
-    {
-      "id": "bae3f6c690142d015c36",
-      "title": "Tech Now",
-      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-19T01:00:00+00:00"
-    },
-    {
-      "id": "ce4f5c93d251e836ddd1",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-19T00:33:50+00:00"
     }
   ]
 }
