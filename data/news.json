@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:56:26.037971+00:00",
+  "updated_at": "2026-12-25T03:57:29.917036+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -62,7 +62,16 @@
       "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-25T02:43:10+00:00"
+      "published": "2026-12-25T03:28:29+00:00"
+    },
+    {
+      "id": "5fc518ea4262e746ad3f",
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-25T02:59:32+00:00"
     },
     {
       "id": "d9561ec468b3c19c6615",
@@ -495,15 +504,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-24T13:55:47+00:00"
-    },
-    {
-      "id": "5fc518ea4262e746ad3f",
-      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-      "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T13:52:43+00:00"
     },
     {
       "id": "f316c6655d03c28490f0",
