@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:45:38.543188+00:00",
+  "updated_at": "2026-12-25T12:56:55.095761+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "6e48c1f1e40fa63475ff",
+      "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-25T12:50:42+00:00"
+    },
+    {
+      "id": "db89917ae89b42d140a9",
+      "title": "Sveriges konge opfordrer svenskerne til \"mere spontanitet\"",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/sveriges-konge-opfordrer-svenskerne-til-mere-spontanitet",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T12:40:26+00:00"
+    },
+    {
+      "id": "523362927da6fdee61e8",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T12:09:52+00:00"
+    },
+    {
+      "id": "3896c42d880a3e0fdd6c",
+      "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/dronning-camilla-misser-julegudstjeneste-paa-grund-af-sygdom",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T12:04:39+00:00"
+    },
+    {
+      "id": "1dce243a58a6011ec85c",
+      "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+      "summary": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohio. Kendall Byrd and his colleagues at startup Caddis Technologies, have developed an autonomous drone that uses Ultra Violet (UV) light to destroy algal blooms, widespread slicks which kill aquatic life and present a significant danger to people and pets. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-25T12:00:53+00:00"
+    },
+    {
+      "id": "33ff8d5125cfbd28e58b",
+      "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
+      "summary": "For the second year running, Razer's bagged the best gaming laptop crown.",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "id": "c8248402922eebc8b6bc",
+      "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+      "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour ceasefire agreements planned for the Christmas and new year period. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the same time on Christmas Day. Two more 48-hour pauses are scheduled for the holidays in a tentative sign of progress in the latest US-led negotiations between the two sides. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-25T11:58:39+00:00"
+    },
+    {
       "id": "b842e107057110e36090",
       "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
       "summary": "",
@@ -90,15 +153,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-25T10:00:49+00:00"
-    },
-    {
-      "id": "523362927da6fdee61e8",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T09:57:25+00:00"
     },
     {
       "id": "0b003219b2cfd651c6b1",
@@ -4500,60 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-20T14:00:08+00:00"
-    },
-    {
-      "id": "c531a92e2f3325a6f787",
-      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-      "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense. In cybersecurity, maintainers play an important role reviewing an application’s code and fixing bugs reported by researchers. Companies offer “bug bounty” programs to independent security researchers, who are rewarded for finding vulnerabilities in programs with cash. As AI models make carrying out cyber-attacks easier than ever, they have also made reporting bugs easier than ever, though they often do so erroneously. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-20T14:00:07+00:00"
-    },
-    {
-      "id": "f031d56b713e22f826e5",
-      "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
-      "summary": "Scientists have identified a protein released by the brain’s immune cells that helps Parkinson’s disease spread from neuron to neuron. Blocking this protein with antibodies prevented the spread of damage in laboratory experiments, opening a promising path toward slowing disease progression.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-20T13:44:02+00:00"
-    },
-    {
-      "id": "7313421eb5567358498b",
-      "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
-      "summary": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-20T13:24:00+00:00"
-    },
-    {
-      "id": "c688ef8cffa743b3c72e",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T13:11:23+00:00"
-    },
-    {
-      "id": "2dc92387a63d8cbacb8d",
-      "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
-      "summary": "DaniDev is vedinad.",
-      "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T12:41:58+00:00"
-    },
-    {
-      "id": "ed4ffc6b7ac02ebfdcc0",
-      "title": "Påkørt cyklist uden for livsfare",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-20T12:34:35+00:00"
     }
   ]
 }
