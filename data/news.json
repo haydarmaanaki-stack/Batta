@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:47:31.113072+00:00",
+  "updated_at": "2026-12-25T20:44:17.922827+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "d35854b4f43c8f52ea07",
+      "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T20:31:53+00:00"
+    },
+    {
+      "id": "3029356618f00f442e29",
+      "title": "Boxing Day PC gaming deals 2026",
+      "summary": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
+      "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-25T20:00:00+00:00"
+    },
+    {
+      "id": "86480ea59d3cd727e216",
+      "title": "Ny regering på Cypern går ind for genforening",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ny-regering-paa-cypern-gaar-ind-genforening",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-25T19:52:59+00:00"
+    },
     {
       "id": "75e52bf72b46c7325e56",
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
@@ -256,7 +283,7 @@
     {
       "id": "523362927da6fdee61e8",
       "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -558,6 +585,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-25T00:09:13+00:00"
+    },
+    {
+      "id": "3fcff874eb77be044cfd",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T00:02:53+00:00"
     },
     {
       "id": "efb3091fe550a148802c",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-20T23:31:20+00:00"
-    },
-    {
-      "id": "91e565871f88497588ba",
-      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-      "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”. In the Oval Office that day, the US president signed the order at his desk, beside a map propped up on an easel that bore the slogan: “Making the Great Lakes Even Greater”. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T23:07:02+00:00"
-    },
-    {
-      "id": "e97b379b932b878e11f9",
-      "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
-      "summary": "The Path's a little more crowded than it was before.",
-      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T22:13:44+00:00"
-    },
-    {
-      "id": "57f23171afb913589db2",
-      "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
-      "summary": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast. This sounds like a joke and it is, but only because if I don’t make one I will have a panic attack. This is very, very serious. In the old days (2025), hackers were mostly interested in stealing data. With only a few key details, digital criminals could withdraw your money, take out loans in your name and steal your identity. Sign up for a weekly email featuring our best reads Anna Spargo-Ryan is the author of A Kind of Magic, The Gulf and The Paper House, and a winner of the Horne prize Continue reading...",
-      "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-20T22:03:31+00:00"
-    },
-    {
-      "id": "10177249e1a31a9a68b4",
-      "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
-      "summary": "\"It's a great example of the saying, 'a rising tide lifts all boats.'\"",
-      "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T21:27:12+00:00"
     }
   ]
 }
