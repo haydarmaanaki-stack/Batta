@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:48:56.902624+00:00",
+  "updated_at": "2026-12-25T16:48:58.042756+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 27,
       "status": "ok"
     },
     {
@@ -50,11 +50,56 @@
     },
     {
       "source": "Smithsonian History",
-      "count": 21,
+      "count": 20,
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "1c664f2b5312d48287ef",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-25T16:19:14+00:00"
+    },
+    {
+      "id": "39140c06f8a928d34f76",
+      "title": "Teleselskab: Vi ringer mindre til jul, men bruger meget mere data",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T16:17:17+00:00"
+    },
+    {
+      "id": "133392b9d0b4e85bbfe2",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T16:09:00+00:00"
+    },
+    {
+      "id": "aeb7bfa219ae66b9f788",
+      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+      "summary": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
+      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-25T16:00:00+00:00"
+    },
+    {
+      "id": "95640399f850239e30ed",
+      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+      "summary": "Trying to avoid it has become almost impossible, but I ain't giving up.",
+      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-25T16:00:00+00:00"
+    },
     {
       "id": "2cccb19413cbbf6222f9",
       "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
@@ -144,15 +189,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "id": "1c664f2b5312d48287ef",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-25T13:26:26+00:00"
     },
     {
       "id": "523362927da6fdee61e8",
@@ -4518,42 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-20T18:00:00+00:00"
-    },
-    {
-      "id": "50f4f841bb86c3a572c3",
-      "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
-      "summary": "The artist and games designer talks us through the games on her PC.",
-      "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T18:00:00+00:00"
-    },
-    {
-      "id": "d660e0c81e4a6d29e7bd",
-      "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
-      "summary": "Ocean House Hotel, is that you?",
-      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T18:00:00+00:00"
-    },
-    {
-      "id": "231f0c25082d262625e2",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T17:12:28+00:00"
-    },
-    {
-      "id": "89a53e119fa4c38ce9d2",
-      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T16:23:27+00:00"
     }
   ]
 }
