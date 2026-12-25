@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:00:23.569614+00:00",
+  "updated_at": "2026-12-25T05:58:14.040043+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "523362927da6fdee61e8",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T05:56:40+00:00"
+    },
+    {
+      "id": "7cce7f5606612de89938",
+      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+      "summary": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are stuck in police station cells, waiting on judges in cyberspace to decide their fates. The New South Wales bail division courts are some of the only institutions in Australia that continue operating on Christmas day. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-25T05:24:13+00:00"
+    },
+    {
+      "id": "1ed5138446e48263a622",
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur. It was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-25T05:00:46+00:00"
+    },
+    {
+      "id": "49903a62ef179a749601",
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said. Gus O’Donnell, now a crossbench peer, told the Guardian that there must be a “sustained focus” on using AI to deal with outdated IT systems “in the light of growing cyber threats”. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-25T05:00:45+00:00"
+    },
+    {
+      "id": "ccd187cca5587375c9fd",
+      "title": "Experience: I turned myself into a human chatbot",
+      "summary": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for the city – nowadays, it’s a sort of a playground for tech bros and their backers. It declared: “ChatTJB.org: The leading chat interface powered by AI”. But if you looked a bit closer, you’d notice an asterisk, which explained in fine print that the AI here stood not for “artificial intelligence” but for “average intelligence” – as in my&nbsp; very average intelligence. ChatTJB – my “AI” service, named after my initials – started as a joke between me, my partner and some friends. We wondered whether, instead of a robot, a random guy could answer people’s questions. Continue reading...",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-25T05:00:44+00:00"
+    },
+    {
+      "id": "bca24db14b7e565d32a9",
+      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "summary": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at the government mounts over the slow pace of reconstruction. The floods that struck Nepal in late August were one of the deadliest natural disasters ever to hit the small Himalayan country, and it has struggled to deal with the unprecedented scale and cost of the destruction. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-25T05:00:43+00:00"
+    },
+    {
       "id": "45580a9cf3c23b7ca267",
       "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
       "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast shivered through a wet – if not white – Christmas morning, in Western Australia the day was likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state. Continue reading...",
@@ -63,15 +117,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-25T04:15:30+00:00"
-    },
-    {
-      "id": "523362927da6fdee61e8",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T03:16:22+00:00"
     },
     {
       "id": "5fc518ea4262e746ad3f",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-20T07:00:03+00:00"
-    },
-    {
-      "id": "c7111e515f5f20441328",
-      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-      "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, predominantly with people who identify as Ogiek”. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T06:00:59+00:00"
-    },
-    {
-      "id": "f742a573fc623154daab",
-      "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
-      "summary": "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spike over what a rightwing government could mean for the nearly 1.2 million people who have applied to regularise their status. “Our phones haven’t stopped ringing,” said Victoria Columba, a spokesperson for the Regularisation Now movement in Catalonia. “People are anxious, they’re calling us crying. People put everything they had into applying for this regularisation.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T06:00:59+00:00"
-    },
-    {
-      "id": "6a364afba1f6dc46383f",
-      "title": "Jordan henretter flere terrordømte",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-20T05:49:20+00:00"
-    },
-    {
-      "id": "778e40f0153db4d9ed7d",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T05:26:43+00:00"
-    },
-    {
-      "id": "76ac614972dc607cc062",
-      "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
-      "summary": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in aging mice, offering a promising new avenue for combating age-related physical decline.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-20T03:56:33+00:00"
     }
   ]
 }
