@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:12:19.566211+00:00",
+  "updated_at": "2026-12-25T08:16:15.427857+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "a1f03d2eb57742c4beb2",
+      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+      "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services. Even Italy, which for years has courted the wealthy with a generous flat tax regime on overseas income, has debated an “exit tax” on high-net-worth individuals leaving the country this year. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-25T08:00:47+00:00"
+    },
+    {
+      "id": "e6af169f394ae5113dc8",
+      "title": "Sydkorea undersøger muligt datalæk",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T07:13:02+00:00"
+    },
+    {
       "id": "d1972b06f4c3c040c55f",
       "title": "Sådan kan dit juletræ blive til fjernvarme",
       "summary": "",
@@ -94,7 +112,7 @@
     {
       "id": "7cce7f5606612de89938",
       "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-      "summary": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are stuck in police station cells, waiting on judges in cyberspace to decide their fates. The New South Wales bail division courts are some of the only institutions in Australia that continue operating on Christmas day. Continue reading...",
+      "summary": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are stuck in police station cells, waiting on judges in cyberspace to decide their fates. The New South Wales bail division courts are some of the only institutions in Australia that continue operating on Christmas Day. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-20T11:14:22+00:00"
-    },
-    {
-      "id": "5792d1422d1ecb46210e",
-      "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-      "summary": "Stratagem bouncing and hellpod steering will be fixed in February next year.",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T11:09:28+00:00"
-    },
-    {
-      "id": "abe1efc0d9f714b4ca3b",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T09:37:08+00:00"
     }
   ]
 }
