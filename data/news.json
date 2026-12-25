@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:52:35.518312+00:00",
+  "updated_at": "2026-12-25T10:51:06.096622+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -50,11 +50,38 @@
     },
     {
       "source": "Smithsonian History",
-      "count": 22,
+      "count": 21,
       "status": "ok"
     }
   ],
   "articles": [
+    {
+      "id": "3baef26652ac70ed5b24",
+      "title": "Færre skyderier i Sverige",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T10:17:57+00:00"
+    },
+    {
+      "id": "17a417d04bf253c44a9d",
+      "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+      "summary": "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s Diamond Family Review of the Year. For much of 2026 I have felt like we’re teetering on the edge of a gaming abyss, with AI poised to ruin everything that EA, shouty YouTubers and microtransactions hadn’t ruined already. I can foresee the emergence of two-tier gaming, split between those dedicated to supporting human creativity in the world’s most popular art and entertainment medium, and witless sheep bleating at online posts along the lines of: “I CrEaTed tHis CoPy oF the GTA6 pIg ScEne in 3 sEconDzz using GPt-WangME7 x OpenAITrouser x CaMeO 10.8.” These people are tracing the Mona Lisa and calling themselves Leonardo. People are already using generative AI to flood online game stores with derivative rubbish that nobody asked for and nobody will ever truly love. Perhaps games will become like food, where some people buy free-range chicken and others a watery processed breast that’s been pissed and shit on, and kept in a tiny cage. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-25T10:00:49+00:00"
+    },
+    {
+      "id": "523362927da6fdee61e8",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T09:57:25+00:00"
+    },
     {
       "id": "0b003219b2cfd651c6b1",
       "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
@@ -72,15 +99,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-25T09:03:01+00:00"
-    },
-    {
-      "id": "523362927da6fdee61e8",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T09:02:53+00:00"
     },
     {
       "id": "0c3097b62fdc95fbf6e4",
@@ -4536,24 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-20T12:06:44+00:00"
-    },
-    {
-      "id": "c50df3ec948c9e90edf9",
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-20T12:05:36+00:00"
-    },
-    {
-      "id": "060a7d18b484284fd022",
-      "title": "How long can organisations keep your data, and should you be concerned?",
-      "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their information had been stolen. You may have moved on – either by not buying from a retailer for years, or by closing or transferring an account – but there’s a chance your data is still lurking on a system somewhere. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-20T12:00:05+00:00"
     }
   ]
 }
