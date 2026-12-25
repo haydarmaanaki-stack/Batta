@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:44:31.358635+00:00",
+  "updated_at": "2026-12-25T01:08:10.495084+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "45580a9cf3c23b7ca267",
+      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast have shivered through a wet – if not white – Christmas morning, in Western Australia the day is likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-25T00:36:33+00:00"
+    },
+    {
+      "id": "b7f51a0ae53a44132149",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-25T00:33:24+00:00"
+    },
+    {
+      "id": "efb3091fe550a148802c",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-24T23:45:25+00:00"
+    },
     {
       "id": "63d119cc4b0c11c8ae71",
       "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
@@ -117,15 +144,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-24T21:55:31+00:00"
-    },
-    {
-      "id": "b7f51a0ae53a44132149",
-      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-      "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T21:41:34+00:00"
     },
     {
       "id": "1e7fd736e8537c9006c5",
@@ -603,15 +621,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-24T11:39:33+00:00"
-    },
-    {
-      "id": "efb3091fe550a148802c",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T11:29:05+00:00"
     },
     {
       "id": "54fc44b96009b3d89f4c",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-20T02:27:23+00:00"
-    },
-    {
-      "id": "7a999d1910d1afa212dd",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T02:00:53+00:00"
     }
   ]
 }
