@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:59:09.986224+00:00",
+  "updated_at": "2026-12-25T09:52:35.518312+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "0b003219b2cfd651c6b1",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-25T09:14:22+00:00"
+    },
+    {
+      "id": "432e81406684b25ee317",
+      "title": "Ild i juletræ: Beboere i Hobro evakueres",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T09:03:01+00:00"
+    },
+    {
+      "id": "523362927da6fdee61e8",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T09:02:53+00:00"
+    },
+    {
+      "id": "0c3097b62fdc95fbf6e4",
+      "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T08:58:42+00:00"
+    },
+    {
+      "id": "24b246529fbaf9b2e544",
+      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent earlier this week, sweeping away heatwave conditions. Over two days, maximum temperatures across much of low-lying south-eastern Australia fell from the high 30sC -low 40sC on Tuesday to about 20-25C on Christmas Eve, 5-15C below average. Sydney is forecast to reach just 21C on Friday, which would be its coolest Christmas Day for 14 years. Over the higher ground of New South Wales, temperatures fell below zero on the morning of Christmas Eve, turning rain to snow above about 1,700m, which settled on peaks and villages. While further rain and cool conditions are expected on Christmas Day, strengthening and increasingly easterly winds are likely to bring less cold maritime air to the highest ground, reducing the chances of snow. Mainland Australia last had significant Christmas Day snow in 2006. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-25T08:50:57+00:00"
+    },
+    {
       "id": "0339a7afb41ad3a3238b",
       "title": "How the West's new animal arrivals are settling in",
       "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
@@ -108,15 +153,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-25T06:00:44+00:00"
-    },
-    {
-      "id": "523362927da6fdee61e8",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T05:56:40+00:00"
     },
     {
       "id": "7cce7f5606612de89938",
@@ -252,15 +288,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-24T22:17:16+00:00"
-    },
-    {
-      "id": "178fd44739dc7088e0f7",
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
-      "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-24T22:02:12+00:00"
     },
     {
       "id": "cbaaa4285bd3ef944668",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-20T12:00:05+00:00"
-    },
-    {
-      "id": "59607649b962756f6303",
-      "title": "Dansk rekord slået med 0,01 sekund",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-20T11:59:44+00:00"
-    },
-    {
-      "id": "f301033b92724c771dea",
-      "title": "Jordan executes three men over deadly church shooting",
-      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T11:32:25+00:00"
-    },
-    {
-      "id": "a130e07d7e6bbb527db7",
-      "title": "Iran forbyder GTA 6",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-20T11:26:46+00:00"
     }
   ]
 }
