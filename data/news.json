@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:44:27.350216+00:00",
+  "updated_at": "2026-12-25T18:52:07.990923+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,8 +56,44 @@
   ],
   "articles": [
     {
+      "id": "df542359ec519c542553",
+      "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/soloulykke-paa-sydfyn-bil-vaeltet-om-paa-taget",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T18:42:58+00:00"
+    },
+    {
+      "id": "e39d40aac5c2c7a8283c",
+      "title": "Genuine question: does anyone really care about DLSS 5 now?",
+      "summary": "From an AI pariah to a graphics feature most will never think about again.",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-25T18:00:00+00:00"
+    },
+    {
+      "id": "09ec0c3f118190f52249",
+      "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
+      "summary": "I was totally captivated by this game's warmth and charm this year.",
+      "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-25T18:00:00+00:00"
+    },
+    {
+      "id": "10a7b5a4541b953a1bbf",
+      "title": "19 mast ihjel under uddeling af mad til jul i Nigeria",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/19-mast-ihjel-under-uddeling-af-mad-til-jul",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T17:47:08+00:00"
+    },
+    {
       "id": "c40e8214bde6135e52e6",
-      "title": "Fejl i landbrugsstøtten for 61 millioner kroner",
+      "title": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
       "summary": "",
       "url": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
       "source": "DR",
@@ -4518,42 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-20T21:27:12+00:00"
-    },
-    {
-      "id": "b25d7037d81c75d32f33",
-      "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
-      "summary": "Grand Theft Articuno.",
-      "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T20:41:10+00:00"
-    },
-    {
-      "id": "60a6b06ae00b2a9f6706",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T20:05:13+00:00"
-    },
-    {
-      "id": "70400e5d27a099a1b97c",
-      "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
-      "summary": "What could it mean?",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T19:59:36+00:00"
-    },
-    {
-      "id": "7982955d9ae659f5100c",
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T19:07:28+00:00"
     }
   ]
 }
