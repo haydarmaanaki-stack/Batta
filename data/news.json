@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:58:14.040043+00:00",
+  "updated_at": "2026-12-25T07:12:19.566211+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "d1972b06f4c3c040c55f",
+      "title": "Sådan kan dit juletræ blive til fjernvarme",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/saadan-kan-dit-juletrae-blive-til-fjernvarme",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T07:11:05+00:00"
+    },
+    {
+      "id": "377307680777c8b86451",
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-25T06:00:45+00:00"
+    },
+    {
+      "id": "dedb4e2ab477afc897db",
+      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+      "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration of the US’s endorsement of that policy than Washington now building its embassy in East Jerusalem on land that was taken from some of the city’s most prominent Palestinian families. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-25T06:00:44+00:00"
+    },
     {
       "id": "523362927da6fdee61e8",
       "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-20T09:37:08+00:00"
-    },
-    {
-      "id": "d783b4025447af13eee3",
-      "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
-      "summary": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-20T09:23:15+00:00"
-    },
-    {
-      "id": "d3285a3a285733eb3746",
-      "title": "Ancient woodland purchase expands nature reserve",
-      "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-20T07:05:49+00:00"
-    },
-    {
-      "id": "a70a507dbaa90b8ba85e",
-      "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
-      "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family’s safe word. At that point the phone line goes dead. Continue reading...",
-      "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-20T07:00:03+00:00"
     }
   ]
 }
