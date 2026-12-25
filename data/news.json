@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:44:17.922827+00:00",
+  "updated_at": "2026-12-25T21:42:50.200027+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 24,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "1c664f2b5312d48287ef",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-25T21:15:05+00:00"
+    },
+    {
+      "id": "1a50a51f4c0107d9313b",
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T21:14:34+00:00"
+    },
     {
       "id": "d35854b4f43c8f52ea07",
       "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
@@ -135,15 +153,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-25T17:33:37+00:00"
-    },
-    {
-      "id": "1c664f2b5312d48287ef",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-25T17:30:13+00:00"
     },
     {
       "id": "65f7b853e8cf2c490f9b",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T00:12:22+00:00"
-    },
-    {
-      "id": "2073fd2874a868085179",
-      "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
-      "summary": "Despite inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast More than 12 years after three-year-old William Tyrrell disappeared, his family still do not have any answers as to what may have happened to him. William vanished from the house belonging to the mother of his female foster carer in Kendall on the New South Wales mid-north coast on 12 September 2014. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T23:31:20+00:00"
     }
   ]
 }
