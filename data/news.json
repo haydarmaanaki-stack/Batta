@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:57:29.917036+00:00",
+  "updated_at": "2026-12-25T05:00:23.569614+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 25,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -58,11 +58,20 @@
     {
       "id": "45580a9cf3c23b7ca267",
       "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast have shivered through a wet – if not white – Christmas morning, in Western Australia the day is likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state. Continue reading...",
+      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast shivered through a wet – if not white – Christmas morning, in Western Australia the day was likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-25T03:28:29+00:00"
+      "published": "2026-12-25T04:15:30+00:00"
+    },
+    {
+      "id": "523362927da6fdee61e8",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T03:16:22+00:00"
     },
     {
       "id": "5fc518ea4262e746ad3f",
@@ -84,7 +93,7 @@
     },
     {
       "id": "63d119cc4b0c11c8ae71",
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -99,6 +108,15 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-25T00:33:24+00:00"
+    },
+    {
+      "id": "4a003715848de2c56789",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T00:22:28+00:00"
     },
     {
       "id": "efb3091fe550a148802c",
@@ -4536,24 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-20T03:56:33+00:00"
-    },
-    {
-      "id": "0018ab300eade4c0b22f",
-      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-      "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T03:19:54+00:00"
-    },
-    {
-      "id": "7f215e8425b62f213ec4",
-      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize , an award founded by the prince that gives winners grants to continue their environmental work. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T03:07:36+00:00"
     }
   ]
 }
