@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:16:15.427857+00:00",
+  "updated_at": "2026-12-25T08:59:09.986224+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "0339a7afb41ad3a3238b",
+      "title": "How the West's new animal arrivals are settling in",
+      "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-25T08:32:25+00:00"
+    },
     {
       "id": "a1f03d2eb57742c4beb2",
       "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
@@ -4545,15 +4554,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-20T11:26:46+00:00"
-    },
-    {
-      "id": "b0897459b50d50a26590",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T11:14:22+00:00"
     }
   ]
 }
