@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:48:58.042756+00:00",
+  "updated_at": "2026-12-25T17:44:27.350216+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 27,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,13 +56,40 @@
   ],
   "articles": [
     {
+      "id": "c40e8214bde6135e52e6",
+      "title": "Fejl i landbrugsstøtten for 61 millioner kroner",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T17:33:37+00:00"
+    },
+    {
       "id": "1c664f2b5312d48287ef",
       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
+      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "Videnskab",
-      "published": "2026-12-25T16:19:14+00:00"
+      "published": "2026-12-25T17:30:13+00:00"
+    },
+    {
+      "id": "75e52bf72b46c7325e56",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T17:00:53+00:00"
+    },
+    {
+      "id": "65f7b853e8cf2c490f9b",
+      "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
+      "summary": "Big Walk would not have hit the same if it went all-in on replay value.",
+      "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-25T17:00:00+00:00"
     },
     {
       "id": "39140c06f8a928d34f76",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-20T19:07:28+00:00"
-    },
-    {
-      "id": "299b219c6c0fd9486f06",
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-20T18:20:30+00:00"
-    },
-    {
-      "id": "10d42dd2b0bd7e3318f2",
-      "title": "The Witcher review (2007)",
-      "summary": "Something slightly tedious this way comes",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T18:00:00+00:00"
-    },
-    {
-      "id": "f2c7b1dc7847d4ece28d",
-      "title": "What's your top videogame track of 2026?",
-      "summary": "Looking back on the year.",
-      "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T18:00:00+00:00"
     }
   ]
 }
