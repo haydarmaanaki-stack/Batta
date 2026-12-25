@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:50:43.272171+00:00",
+  "updated_at": "2026-12-25T15:48:56.902624+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "2cccb19413cbbf6222f9",
+      "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T15:26:57+00:00"
+    },
+    {
+      "id": "e8798151830f2f1b1be8",
+      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional Christmas Day service at Sandringham as she recovered from the flu . Charles warned against allowing the “white heat of technology” to eclipse the “light of humanity”. He also said that in his travels he had encountered those reaching out to help others in need – the very essence of being human – and something that cannot be “written in computer code or embedded in a microchip”. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-25T15:10:36+00:00"
+    },
+    {
+      "id": "72b1849724bed6732457",
+      "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
+      "summary": "Disk Cleanup is getting festive.",
+      "url": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-25T15:00:00+00:00"
+    },
+    {
+      "id": "dd88f4d6545e2b68c698",
+      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "summary": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine , where he said the civilian victims of Russia’s war on the country were becoming “ever more numerous”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-25T14:57:53+00:00"
+    },
+    {
+      "id": "898bbb4544b9be5be75e",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T14:55:53+00:00"
+    },
     {
       "id": "f78c0cd60d3e28d426b4",
       "title": "Anklagemyndigheden anker dom mod to chauffører",
@@ -126,6 +171,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-25T12:40:26+00:00"
+    },
+    {
+      "id": "82a663dd99aa7098de7a",
+      "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+      "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also experienced improved cardiovascular fitness, fewer hospital admissions, and a reduced need for heart rhythm procedures.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-25T12:33:38+00:00"
     },
     {
       "id": "3896c42d880a3e0fdd6c",
@@ -225,6 +279,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-25T08:58:42+00:00"
+    },
+    {
+      "id": "4ec8539c8a4a6e3cb527",
+      "title": "Ozempic may become less effective every time you stop and restart it",
+      "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the drug intermittently remained 20% heavier than those treated continuously.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-25T08:56:25+00:00"
     },
     {
       "id": "24b246529fbaf9b2e544",
@@ -4491,69 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-20T16:23:27+00:00"
-    },
-    {
-      "id": "348e1d434e0e4497cba4",
-      "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
-      "summary": "Set sail on Pharloom's underseas.",
-      "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T16:00:00+00:00"
-    },
-    {
-      "id": "e0459914fad7c13c4fab",
-      "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
-      "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters. Ibrahim Amash: The resident of Jisr az-Zarqa said his armed attackers beat him, shouted racist slogans and extensively damaged his car, and despite his calls for help, police only arrived after considerable delay. They also refused to register his complaint after he was discharged from hospital. Nouran Farra was with her husband and two children in their car when they were surrounded by attacker who identified her by her hijab. “The attackers surrounded their car, attempted to open its doors and shouted racist slogans. When a bystander urged them to stop because young children were inside, they responded: ‘They’re Arabs’ children, let them die too’, the NGO says. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T15:52:00+00:00"
-    },
-    {
-      "id": "f4efc6327d3401e27086",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-20T15:29:13+00:00"
-    },
-    {
-      "id": "6ce64278ddd02f005d48",
-      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-      "summary": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv. The attack, reportedly involving about 200 drones and rockets, brought train traffic on the bridge to a halt, according to Sergey Aksyonov, the region’s Moscow-installed leader. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T15:28:15+00:00"
-    },
-    {
-      "id": "09f9970277e7acf651bf",
-      "title": "Dang, League of Legends players sure do love ARAM Mayhem",
-      "summary": "Sometimes I forget just how many people play this game.",
-      "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-20T15:00:00+00:00"
-    },
-    {
-      "id": "12439cd08f0e4c973a72",
-      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
-      "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-20T14:31:02+00:00"
-    },
-    {
-      "id": "194733b50d604ade6a2b",
-      "title": "USA's militær dræber fire i bådangreb",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/usa-s-militaer-draeber-fire-i-baadangreb",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-20T14:27:09+00:00"
     }
   ]
 }
