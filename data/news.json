@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:52:07.990923+00:00",
+  "updated_at": "2026-12-25T19:47:31.113072+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,15 @@
   ],
   "articles": [
     {
+      "id": "75e52bf72b46c7325e56",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T19:26:38+00:00"
+    },
+    {
       "id": "df542359ec519c542553",
       "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
       "summary": "",
@@ -108,15 +117,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-25T17:30:13+00:00"
-    },
-    {
-      "id": "75e52bf72b46c7325e56",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T17:00:53+00:00"
     },
     {
       "id": "65f7b853e8cf2c490f9b",
