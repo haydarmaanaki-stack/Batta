@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:51:06.096622+00:00",
+  "updated_at": "2026-12-25T11:45:38.543188+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "b842e107057110e36090",
+      "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-25T11:11:00+00:00"
+    },
+    {
+      "id": "5342842e274e1eb22fe9",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "summary": "This holiday season, give the gift of repairability.",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-25T11:00:28+00:00"
+    },
     {
       "id": "3baef26652ac70ed5b24",
       "title": "Færre skyderier i Sverige",
@@ -4536,24 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-20T12:34:35+00:00"
-    },
-    {
-      "id": "45200b9b0575fc2c945f",
-      "title": "Scientists discover a hidden weakness in “forever chemicals”",
-      "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-20T12:30:54+00:00"
-    },
-    {
-      "id": "643d22224585059776ba",
-      "title": "Two natural molecules could rival Ozempic with fewer side effects",
-      "summary": "Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs of nausea. The findings could pave the way for more targeted weight-loss drugs with fewer unwanted side effects.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-20T12:06:44+00:00"
     }
   ]
 }
