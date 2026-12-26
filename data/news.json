@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:43:56.946668+00:00",
+  "updated_at": "2026-12-26T10:40:28.997494+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 25,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "cc2d5732fbbe0d6a3af3",
+      "title": "China hopes boosting childcare will address looming demographic crisis",
+      "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals. It is a showcase of the type of support China’s government hopes will persuade would-be parents to boost a plummeting birthrate, though such institutions are still fairly rare. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T10:00:18+00:00"
+    },
     {
       "id": "1a50a51f4c0107d9313b",
       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
@@ -175,7 +184,7 @@
     {
       "id": "fa66d17af348224ba195",
       "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-      "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season. A cyclone watch is in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bureau of Meteorology says. The developing tropical low is expected to make landfall on Sunday or Monday. Continue reading...",
+      "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season. A cyclone watch was in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bureau of Meteorology said. The developing tropical low was expected to make landfall on Sunday or Monday. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
       "source": "The Guardian World",
       "category": "International politik",
@@ -201,8 +210,8 @@
     },
     {
       "id": "0ffde5abb8a7c6d6aeec",
-      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-      "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”. Continue reading...",
+      "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
+      "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism Get our breaking news email , free app or daily news podcast The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -243,6 +252,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-25T21:15:05+00:00"
+    },
+    {
+      "id": "274d21c865fa8953e5ab",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T21:01:04+00:00"
     },
     {
       "id": "d35854b4f43c8f52ea07",
@@ -4536,24 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-21T06:20:50+00:00"
-    },
-    {
-      "id": "d457871117ff125797fd",
-      "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
-      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast A third major heatwave of the summer has created catastrophic bushfire conditions in parts of the country’s south with fire authorities in South Australia preparing for potentially the worst conditions seen since Black Summer. Some 40 fire fighting aircraft were placed on standby in South Australia ahead of expected catastrophic conditions on Tuesday, stoked by extreme temperatures and forecast gusty winds. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T06:12:59+00:00"
-    },
-    {
-      "id": "6e5d39d474bd6b09e149",
-      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-      "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
-      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T06:10:07+00:00"
     }
   ]
 }
