@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T22:40:30.353617+00:00",
+  "updated_at": "2026-12-26T23:38:34.157586+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "33f1da88f9ea04de62bc",
+      "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
+      "summary": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands Get our breaking news email , free app or daily news podcast Five Australian retail websites of appliance giant Electrolux are back online and “operating normally” after the company discovered malicious code may have infected its systems for months. The company had been made aware on Christmas Day that a “potential breach was located” on five of its online portals, including the main e-commerce portals of its most high-profile brands. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T23:24:00+00:00"
+    },
+    {
+      "id": "e986c20bd5d1efc5df58",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T23:19:31+00:00"
+    },
+    {
+      "id": "0893733163d2873a7605",
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T23:06:43+00:00"
+    },
+    {
+      "id": "8201378f02f68fa476fa",
+      "title": "Korean food is having a global moment - but is struggling at home",
+      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T23:05:52+00:00"
+    },
+    {
+      "id": "71a67b355a98c127cda9",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T23:03:13+00:00"
+    },
     {
       "id": "0d9dce91c7657755c5b6",
       "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
@@ -144,15 +189,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-26T18:29:55+00:00"
-    },
-    {
-      "id": "71a67b355a98c127cda9",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T18:27:47+00:00"
     },
     {
       "id": "ddada1803b38728e84e3",
@@ -4518,42 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T13:08:30+00:00"
-    },
-    {
-      "id": "3dab71cd59219e475be7",
-      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
-      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T13:01:36+00:00"
-    },
-    {
-      "id": "e5d4304ca01d9b55bb43",
-      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-      "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-21T13:00:53+00:00"
-    },
-    {
-      "id": "d34e4c7469c0758f9ced",
-      "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/ombudsmand-generelle-udfordringer-i-anbringelsessager",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T12:58:22+00:00"
-    },
-    {
-      "id": "1101a2ebf36039ef4842",
-      "title": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-vil-kaere-niels-holck-afgoerelse",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T12:57:45+00:00"
     }
   ]
 }
