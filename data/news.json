@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:49:36.629263+00:00",
+  "updated_at": "2026-12-26T19:41:57.029167+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "ca00577a794f4e339845",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T19:03:59+00:00"
+    },
+    {
+      "id": "242d97f2b0b25f35a9ce",
+      "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-26T18:59:56+00:00"
+    },
     {
       "id": "9b68cabdbcb964c626a0",
       "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-21T12:35:50+00:00"
-    },
-    {
-      "id": "87b43054205d0c060fca",
-      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-21T12:31:27+00:00"
-    },
-    {
-      "id": "1e5392d13da3e6068c20",
-      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-      "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
-      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T12:31:25+00:00"
     }
   ]
 }
