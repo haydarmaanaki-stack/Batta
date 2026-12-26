@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:43:10.749269+00:00",
+  "updated_at": "2026-12-26T17:38:49.914366+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,45 @@
   ],
   "articles": [
     {
+      "id": "898bbb4544b9be5be75e",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T17:10:46+00:00"
+    },
+    {
+      "id": "bb715f36427ef4ba8781",
+      "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+      "summary": "Featuring not as many shooters as you might assume.",
+      "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T17:00:00+00:00"
+    },
+    {
+      "id": "b9d3c1a7bf0f99011272",
+      "title": "Opfordring efter husbrand: Opbevar fyrværkeri forsvarligt",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/opfordring-efter-husbrand-opbevar-fyrvaerkeri-forsvarligt",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-26T16:58:37+00:00"
+    },
+    {
+      "id": "41a07f670976962d3c52",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T16:48:08+00:00"
+    },
+    {
       "id": "b548e10f6f860923cda3",
       "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said that the Houthis were carrying out “crimes against civilians in Taiz,” and that they had shelled residential areas on Saturday. Continue reading...",
+      "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said the Houthis were carrying out “crimes against civilians in Taiz,” and that they had shelled residential areas on Saturday. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
       "source": "The Guardian World",
       "category": "International politik",
@@ -189,15 +225,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-26T14:00:00+00:00"
-    },
-    {
-      "id": "41a07f670976962d3c52",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T13:50:26+00:00"
     },
     {
       "id": "96d888f2413f3977f8a5",
@@ -657,15 +684,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-25T14:57:53+00:00"
-    },
-    {
-      "id": "898bbb4544b9be5be75e",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T14:55:53+00:00"
     },
     {
       "id": "f78c0cd60d3e28d426b4",
@@ -4536,24 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T11:30:39+00:00"
-    },
-    {
-      "id": "ffe13aa8771bb74bc5bf",
-      "title": "Serbisk eks-premierminister er anholdt i sag om korruption",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/serbisk-eks-premierminister-er-anholdt-i-sag-om-korruption",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T11:17:03+00:00"
-    },
-    {
-      "id": "e1b115a0cf3deb5be44e",
-      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
-      "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe’s oldest stars.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-21T11:10:21+00:00"
     }
   ]
 }
