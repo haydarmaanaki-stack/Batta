@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:40:01.526974+00:00",
+  "updated_at": "2026-12-26T16:43:10.749269+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 27,
       "status": "ok"
     },
     {
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "b548e10f6f860923cda3",
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said that the Houthis were carrying out “crimes against civilians in Taiz,” and that they had shelled residential areas on Saturday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T16:23:08+00:00"
+    },
+    {
+      "id": "458577b4eab5d0f276e0",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T16:14:23+00:00"
+    },
+    {
+      "id": "cfc83055cb3237569d07",
+      "title": "The year the big tech backlash got real",
+      "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its laissez-faire view on regulation. Plans to carpet the US with trillions of dollars of datacenters were in full swing. “This is the single largest infrastructure buildout in human history. Get involved,” Jensen Huang, Nvidia’s CEO, told the World Economic Forum in January. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-26T16:00:26+00:00"
+    },
+    {
+      "id": "2323172c684a712dcb7e",
+      "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
+      "summary": "My old V3 Pro is nervous, put it that way.",
+      "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T16:00:00+00:00"
+    },
+    {
+      "id": "141235bbb7802a140685",
+      "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+      "summary": "\"But actually Stardew Valley was based on Harves—\" shhhhhhh.",
+      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T16:00:00+00:00"
+    },
     {
       "id": "fa9a80dae9c5fcbde55b",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -4509,51 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-21T11:10:21+00:00"
-    },
-    {
-      "id": "d781f7b5ba46c6fb7774",
-      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-      "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T10:43:28+00:00"
-    },
-    {
-      "id": "8d1c6949ddcf587fa5db",
-      "title": "Sicily approves €500-a-month grants for young people who stay on the island",
-      "summary": "Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grapples with a dramatic decline in its population after tens of thousands of young people left in recent years to work or study on the Italian mainland. Under the scheme, called the “income to stay” , eligible young Sicilians whose household income is €35,000 or less a year will be able to claim up to €6,000 over 12 months to help cover rent, university fees or vocational training. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T10:39:38+00:00"
-    },
-    {
-      "id": "de224a170f7c05aff2df",
-      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-      "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-21T10:18:40+00:00"
-    },
-    {
-      "id": "f76769c78d5a2fda6d59",
-      "title": "Sunrise vigil remembers trees felled by developers",
-      "summary": "A protest has taken place after trees and hedgerows were cut down to make room for a cycle path.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T10:10:25+00:00"
-    },
-    {
-      "id": "1414f22906af4aa72733",
-      "title": "Ombudsmand: Systemet svigtede op til indsats død",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/ombudsmand-systemet-svigtede-op-til-indsats-doed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T10:03:06+00:00"
     }
   ]
 }
