@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:40:02.505394+00:00",
+  "updated_at": "2026-12-26T12:53:51.606022+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,63 @@
   ],
   "articles": [
     {
+      "id": "8f087fef580a8d13a44f",
+      "title": "Boko Haram har dræbt 56 soldater i Tchad",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-26T12:43:30+00:00"
+    },
+    {
+      "id": "256bfe1a03988be75c7c",
+      "title": "Best deals on gaming laptops",
+      "summary": "Our regularly curated list of all the best gaming laptop deals you'll find today.",
+      "url": "https://www.pcgamer.com/gaming-laptop-deals/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T12:15:06+00:00"
+    },
+    {
+      "id": "c37c2843792dd81c5143",
+      "title": "Over 7.000 er døde af ebola i DR Congo",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-26T12:12:17+00:00"
+    },
+    {
+      "id": "46fd93d8e7105cd8c395",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T12:10:29+00:00"
+    },
+    {
+      "id": "807f7fa46b8df364b9ad",
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T12:00:22+00:00"
+    },
+    {
+      "id": "ceea365937a921de0d16",
+      "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
+      "summary": "Yes, the new Intel handheld chips are really that good right now.",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T12:00:00+00:00"
+    },
+    {
       "id": "f9b623171fa8e37a164a",
       "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-      "summary": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and wounded at least a dozen more just an hour after a a 48-hour Christmas ceasefire endedwith Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time (21.01GMT) on Friday, just over an hour ⁠before the mayor of Kyiv reported the strikes. Continue reading...",
+      "summary": "One killed and at least 12 people reported injured after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in fighting between Russia and Ukraine ended at 11.01pm local time on Friday, just over an hour ⁠before the mayor of Kyiv reported the strikes. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
       "source": "The Guardian World",
       "category": "International politik",
@@ -180,15 +234,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-26T05:27:33+00:00"
-    },
-    {
-      "id": "46fd93d8e7105cd8c395",
-      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-      "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T05:23:39+00:00"
     },
     {
       "id": "cfb81bea2bb9a5d50327",
@@ -4509,51 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T07:25:04+00:00"
-    },
-    {
-      "id": "f65edbb6f7c341f4f95b",
-      "title": "Holdkammerat hylder NHL-dansker efter debut",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/holdkammerat-hylder-nhl-dansker-efter-debut",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T07:17:47+00:00"
-    },
-    {
-      "id": "acf78d64fd9b8600bb25",
-      "title": "Beskæftigelsen faldt en smule i oktober",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/beskaeftigelsen-faldt-en-smule-i-oktober",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T07:10:55+00:00"
-    },
-    {
-      "id": "95608c9319f2376ca41c",
-      "title": "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
-      "summary": "Donald Trump’s wrecking ball has destroyed the old world order – and opened up the freedoms and possibilities of an internet that works for all of us When the Guardian asked me to pick my best ever year, there was no contest: it was this year, 2026, the year we created the policy space to build something truly different – and better. The year started with a bang. Canadian prime minister (and recovering central banker) Mark Carney travelled to Davos to blow the minds of a hall full of finance ghouls and politicians, announcing that the world order had ruptured . That much was self-evident to anyone who’d kept even a cursory eye on the headlines since Donald Trump retook office the year before. But plenty of the people in that room were doubtless wishcasting that after Trump left office (or keeled over from a Big Mac-induced blockage) things would go back to normal. Cory Doctorow is a science fiction author, activist and journalist. He is the author of dozens of books, most recently The Reverse Centaur’s Guide to Life After AI Continue reading...",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T07:00:30+00:00"
-    },
-    {
-      "id": "578b376c989f13807aaf",
-      "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
-      "summary": "Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwide In an old plastic pipe factory on the outskirts of Durham, a robot zips along a rail running around the ceiling of a new clean room. A box on a wire drops down, and feeds a wafer of semiconducting material into a large machine. Inside, ultraviolet light beams down on the wafer through £3m lenses, drawing a pattern of transistors that are the building blocks of computer chips. The factory is making chips, with a literal twist: they can bend without breaking. The manufacturer, Pragmatic Semiconductor, is hoping the chips will at first be used as a stamp of authenticity in luxury handbags, and a seal to make sure that expensive alcohol or medicines have not been tampered with. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T07:00:27+00:00"
-    },
-    {
-      "id": "d365c07d72cd84b645f3",
-      "title": "Skuespiller Lance Henriksen er død",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/skuespiller-lance-henriksen-er-doed",
-      "source": "DR",
-      "category": "Kultur og filosofi",
-      "published": "2026-12-21T06:49:42+00:00"
     }
   ]
 }
