@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:58:29.841790+00:00",
+  "updated_at": "2026-12-26T08:49:41.465815+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 24,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "fa9a80dae9c5fcbde55b",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T08:34:20+00:00"
+    },
+    {
+      "id": "d4cc3af3bb6147a17c07",
+      "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+      "summary": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of oak barrels, their contents slowly ageing. The setting is serene, much like an art gallery. But Renzo Cotarella, the chief executive of Marchesi Antinori, a family-owned business founded in the late 1300s and best known for its prestigious Tignanello and Solaia reds, is feeling anything but. More than two months have passed since Antinori was targeted in the biggest wine heist in Italy’s recent history . The theft followed two smaller ones at high-end Italian wineries this summer and underscored that thieves were becoming more daring in their quest to get their hands on a product whose growing value has made it as appealing to criminals as artworks. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T08:08:26+00:00"
+    },
+    {
+      "id": "4d4023a51b58a7a9c9f2",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consensus, with public views of AI largely defined by pessimism and alarm rather than enthusiasm, despite the sharply differing regulatory approaches of Washington and European capitals. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-26T08:08:11+00:00"
+    },
+    {
+      "id": "d2cf81e061b086dbb135",
+      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swamp, leaving him “messed up” and alone in pitch darkness at the mercy of the howling storm. Shane, a 37-year-old fisher, was left badly injured. His hip bone was knocked out of place and he now struggles to walk. He is one of many victims of Melissa , which demolished parts of Jamaica in October 2025. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T08:00:17+00:00"
+    },
     {
       "id": "1a50a51f4c0107d9313b",
       "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
@@ -111,8 +147,8 @@
     },
     {
       "id": "f9b623171fa8e37a164a",
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
-      "summary": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay in shelters. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time on Friday, just over an hour ⁠before Vitali Klitschko reported the attack. Continue reading...",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "summary": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russia struck the Ukrainian capital with ballistic missiles after a 48-hour Christmas ceasefire ended, authorities said on Saturday, with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time (21.01GMT) on Friday, just over an hour ⁠before the mayor of Kyiv reported the strikes. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T06:00:26+00:00"
-    },
-    {
-      "id": "a74765b3d6a21d254a2c",
-      "title": "China confirms first Mers virus cases since 2015, including one death",
-      "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T05:58:56+00:00"
-    },
-    {
-      "id": "4c23fb3f51a78f04841d",
-      "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/politi-personpaakoersel-paa-banegaard-skyldtes-ulykke",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T05:56:41+00:00"
-    },
-    {
-      "id": "96316d26c7ef943ee5d1",
-      "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
-      "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia. More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T05:45:55+00:00"
-    },
-    {
-      "id": "0c8ee9d7fbe6ec2b8544",
-      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-      "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T05:29:11+00:00"
     }
   ]
 }
