@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:51:45.679455+00:00",
+  "updated_at": "2026-12-26T04:52:59.024795+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "1a50a51f4c0107d9313b",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T04:14:53+00:00"
+    },
+    {
+      "id": "fa66d17af348224ba195",
+      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+      "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season. A cyclone watch is in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bureau of Meteorology says. The developing tropical low is expected to make landfall on Sunday or Monday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T04:12:09+00:00"
+    },
+    {
       "id": "f87ae7335213cf90d98e",
       "title": "Rescuers search for survivors after deadly Ecuador landslides",
       "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
@@ -81,15 +99,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-26T02:14:08+00:00"
-    },
-    {
-      "id": "1a50a51f4c0107d9313b",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T02:03:46+00:00"
     },
     {
       "id": "8848a0120791f8a25608",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T02:00:16+00:00"
-    },
-    {
-      "id": "8f2b6343fc0e328aba8a",
-      "title": "These 3 common sleep habits may be quietly aging your brain",
-      "summary": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs for long-term brain health.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-21T01:24:24+00:00"
     }
   ]
 }
