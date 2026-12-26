@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:48:30.268011+00:00",
+  "updated_at": "2026-12-26T14:40:44.546011+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,18 +56,54 @@
   ],
   "articles": [
     {
+      "id": "5a17afffd471fa899162",
+      "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/20-meldes-draebt-i-ny-kaotisk-maduddeling-i-nigeria",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-26T14:35:46+00:00"
+    },
+    {
+      "id": "c80af41e0ac1ee049bdf",
+      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
+      "summary": "Yes, really, an Intel chip.",
+      "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "id": "e1a99a5197effe6026f5",
+      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+      "summary": "Rise of the Machine.",
+      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "id": "41a07f670976962d3c52",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T13:50:26+00:00"
+    },
+    {
       "id": "96d888f2413f3977f8a5",
-      "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
-      "summary": "Ban comes after government anger over broadcaster’s reporting of attack on Reko Diq mining project Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist attack. The government announced the ban on Friday, and Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown. Continue reading...",
+      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "summary": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist attack. The government announced the ban on Friday, and Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-26T13:18:05+00:00"
+      "published": "2026-12-26T13:45:26+00:00"
     },
     {
       "id": "1a50a51f4c0107d9313b",
       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -315,6 +351,15 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-26T00:15:05+00:00"
+    },
+    {
+      "id": "7ae4a142137a561380d9",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T00:02:20+00:00"
     },
     {
       "id": "ec23cea6c004c10bd7c2",
@@ -4509,51 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-21T09:34:13+00:00"
-    },
-    {
-      "id": "cda59aa5513af2394f6c",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T09:28:34+00:00"
-    },
-    {
-      "id": "1f8de3bbd3b6fe2e3acc",
-      "title": "Storm Diane batters Spain with 20-metre waves",
-      "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday evening, it produced waves of a size rarely measured even in the Atlantic off the coast of Galicia, with the highest individual waves measuring 21.19 metres by the Estaca de Bares deep-water buoy. Estaca de Bares, Spain’s northernmost point, also recorded the strongest gust on Saturday of 156km/h (approximately 97mph) with many other sites recording gusts of over 100km/h (62mph) including Puig Sesolles located on the eastern coast on Spain, just north of Barcelona, that recorded a maximum wind gust of 121.7km/h (approximately 76mph) on Saturday evening. Much of the north and western coastline remained under a red level warning for coastal events, the highest issued, into Sunday with eight stretches of Portugal also in the red until Sunday afternoon. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T09:28:17+00:00"
-    },
-    {
-      "id": "e6b09a79cac3462a6d4f",
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-      "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-21T08:45:11+00:00"
-    },
-    {
-      "id": "1d1c361dbe11b8af7db2",
-      "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
-      "summary": "Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry Get our breaking news email , free app or daily news podcast Well-known Melbourne identity Mick Gatto has denied any wrongdoing after he and his wife were charged with fraud offences, and claimed the allegations relate to demerit points. Gatto, 70, and his wife, Cheryl, 72, were charged as part of a broader police investigation into alleged criminal activity in Victoria’s construction industry. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T08:42:47+00:00"
-    },
-    {
-      "id": "47524380ffaf694bd300",
-      "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-      "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack of a big European rail operator in recent weeks. The rail company, which runs services connecting the UK, France, Belgium, the Netherlands and Germany, said its systems had detected unauthorised activity. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T08:31:35+00:00"
     }
   ]
 }
