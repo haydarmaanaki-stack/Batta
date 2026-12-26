@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:49:41.465815+00:00",
+  "updated_at": "2026-12-26T09:43:56.946668+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,15 @@
   ],
   "articles": [
     {
+      "id": "1a50a51f4c0107d9313b",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T09:35:19+00:00"
+    },
+    {
       "id": "fa9a80dae9c5fcbde55b",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
@@ -92,13 +101,13 @@
       "published": "2026-12-26T08:00:17+00:00"
     },
     {
-      "id": "1a50a51f4c0107d9313b",
-      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-      "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T07:32:20+00:00"
+      "id": "bbca304173468f5f31e2",
+      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-26T08:00:16+00:00"
     },
     {
       "id": "ee52321c5865f01db37a",
@@ -156,7 +165,7 @@
     },
     {
       "id": "cfb81bea2bb9a5d50327",
-      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "title": "Japan's defence minister admits communication failures over soldier's death",
       "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -324,6 +333,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-25T17:33:37+00:00"
+    },
+    {
+      "id": "2e90022e7fe4e8d3564d",
+      "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+      "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026, editors noted the rising use of compounds such as human-written and human-made. Once, such attribution would have been unnecessary; how else would a particular novel have been written, or a piece of music composed? But when Anthropic’s CEO, Dario Amodei, is named Time magazine’s person of the year, it underlines that the pace of AI development is demolishing old&nbsp;assumptions. Amid rising alarm at the potential for superintelligent AI to slip loose from human control, the debate over the industry’s future is belatedly generating a political response. The prime minister, Andy Burnham, has spoken of the need for countries to come together and “draw a line in the sand”, establishing guardrails on frontier research. The Dumfries House principles , agreed with some AI companies in the presence of Mr&nbsp;Burnham and King Charles this month, enshrine that aspiration. Agree",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-25T17:30:01+00:00"
     },
     {
       "id": "65f7b853e8cf2c490f9b",
@@ -4536,24 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T06:10:07+00:00"
-    },
-    {
-      "id": "02ce1b6342c383b2d65c",
-      "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
-      "summary": "Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in droves Get our breaking news email , free app or daily news podcast Should Australia crack down on so-called “headphone dodgers”? We asked, and readers answered. The UK recently announced a new campaign to address the scourge of public transport passengers who fail to use headphones when listening to music or watching obnoxious videos on their phones. The trains and trams are where I’ve encountered a few passengers treating the carriage like a personal DJ booth. To me, the most annoying is when someone is watching short-form videos … without headphones on PT. They’ll replay a video several times just so they can read the full caption whilst everyone is listening to the same 10 second soundbite on repeat. After a few minutes of hoping he would get bored and move to another app, I asked him if he had headphones he could use. He argued with me that the sound wasn’t that loud and that no one else was disturbed! I was pretty shocked by that attitude, that if no one is saying anything out loud, it’s OK. I reported it to Yarra Trams via social media on an app they mon",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T06:02:24+00:00"
-    },
-    {
-      "id": "3d913550215f9f10608e",
-      "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
-      "summary": "Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives Somehow, despite nearly five years of horrific attacks on Kyiv, no one imagined the Russians would bomb the city’s elegant early 20th-century opera house. “[We thought] this holy place would never be attacked, never be destroyed,” says ballerina Elina Kutuzova, the star of a new ballet based on Shchedryk, Ukraine’s most celebrated Christmas carol. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T06:00:26+00:00"
     }
   ]
 }
