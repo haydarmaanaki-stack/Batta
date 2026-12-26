@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:52:22.546588+00:00",
+  "updated_at": "2026-12-26T03:51:45.679455+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "f87ae7335213cf90d98e",
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T03:50:18+00:00"
+    },
     {
       "id": "b4b7d56e693152fe1227",
       "title": "Cockroaches, memes and cricket: What got India talking in 2026",
@@ -4545,15 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-21T01:24:24+00:00"
-    },
-    {
-      "id": "15c51b4ee6c75adcc6ba",
-      "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
-      "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
-      "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T01:05:14+00:00"
     }
   ]
 }
