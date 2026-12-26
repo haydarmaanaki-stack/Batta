@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:53:51.606022+00:00",
+  "updated_at": "2026-12-26T13:48:30.268011+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "96d888f2413f3977f8a5",
+      "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+      "summary": "Ban comes after government anger over broadcaster’s reporting of attack on Reko Diq mining project Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist attack. The government announced the ban on Friday, and Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T13:18:05+00:00"
+    },
+    {
+      "id": "1a50a51f4c0107d9313b",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T13:05:14+00:00"
+    },
+    {
+      "id": "5248b9c0a44a36e07c87",
+      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code. AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be performed faster and often better by large language models. Almost 60% of computer and mathematical occupations are exposed. Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter Being There on Substack Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-26T13:00:23+00:00"
+    },
+    {
+      "id": "4ac29e6a150094bc2c5d",
+      "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-i-kritisk-tilstand-efter-skyderi-i-tysk-kurbad",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-26T12:54:50+00:00"
+    },
     {
       "id": "8f087fef580a8d13a44f",
       "title": "Boko Haram har dræbt 56 soldater i Tchad",
@@ -144,15 +180,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-26T10:00:18+00:00"
-    },
-    {
-      "id": "1a50a51f4c0107d9313b",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T09:35:19+00:00"
     },
     {
       "id": "fa9a80dae9c5fcbde55b",
@@ -1932,8 +1959,8 @@
       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
       "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
+      "source": "The Guardian World",
+      "category": "International politik",
       "published": "2026-12-23T17:14:53+00:00"
     },
     {
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T08:31:35+00:00"
-    },
-    {
-      "id": "46f2e6ba0e296b3503d3",
-      "title": "Forbrugertilliden er i fremgang, men stadig i minus",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/forbrugertilliden-er-i-fremgang-men-stadig-i-minus",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T07:51:47+00:00"
-    },
-    {
-      "id": "058dd784d7239f052cb6",
-      "title": "Teenageres varetægtsfængsling i Hadsten-sag forlænges",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/teenageres-varetaegtsfaengsling-i-hadsten-sag-forlaenges",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T07:45:01+00:00"
-    },
-    {
-      "id": "77d998b08e2756913117",
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T07:25:04+00:00"
     }
   ]
 }
