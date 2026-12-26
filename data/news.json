@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:41:57.029167+00:00",
+  "updated_at": "2026-12-26T20:42:43.288695+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "aecd87fc250c872cb5c5",
+      "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+      "summary": "Be still, my speeding kart: Jak X: Combat Racing is free from its console prison.",
+      "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T19:44:26+00:00"
+    },
     {
       "id": "ca00577a794f4e339845",
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -4545,15 +4554,6 @@
       "source": "Smithsonian History",
       "category": "Historie og arkæologi",
       "published": "2026-12-21T12:45:00+00:00"
-    },
-    {
-      "id": "ca102551d418d06547e6",
-      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
-      "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group “wedding”. The strange communal behaviour by a team of AI agents was spotted on Saturday after an OpenAI employee bypassed the San Francisco company’s safety restrictions and connected the experimental model to the internet. The software had not been vetted for use beyond restricted research environments. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T12:35:50+00:00"
     }
   ]
 }
