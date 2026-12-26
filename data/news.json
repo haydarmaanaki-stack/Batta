@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:39:51.709505+00:00",
+  "updated_at": "2026-12-26T01:05:23.233854+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "8848a0120791f8a25608",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-26T00:15:05+00:00"
+    },
     {
       "id": "1a50a51f4c0107d9313b",
       "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T00:27:51+00:00"
-    },
-    {
-      "id": "fd8075ce181970da7ad9",
-      "title": "US Senate passes export-control bill amid Nvidia concerns",
-      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T00:19:42+00:00"
     }
   ]
 }
