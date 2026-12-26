@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:40:28.997494+00:00",
+  "updated_at": "2026-12-26T11:40:02.505394+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "f9b623171fa8e37a164a",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "summary": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and wounded at least a dozen more just an hour after a a 48-hour Christmas ceasefire endedwith Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time (21.01GMT) on Friday, just over an hour ⁠before the mayor of Kyiv reported the strikes. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T11:31:04+00:00"
+    },
+    {
+      "id": "c9ab3a397220e284a67e",
+      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The imminent arrival in cinemas of Artificial , Luca Guadagnino’s film about Sam Altman’s 2023 firing and rehiring at OpenAI, kicks off a year in which Silicon Valley style will be in the spotlight. Costume design is by Jonathan Anderson , who, as creative director of Dior, is a powerful arbiter of taste. Fashion’s sharpest eye has been hired to dress its least promising subject. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-26T11:00:22+00:00"
+    },
+    {
+      "id": "e39e7ca92adf2dbcff8f",
+      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T11:00:21+00:00"
+    },
     {
       "id": "cc2d5732fbbe0d6a3af3",
       "title": "China hopes boosting childcare will address looming demographic crisis",
@@ -164,17 +191,8 @@
       "published": "2026-12-26T05:23:39+00:00"
     },
     {
-      "id": "f9b623171fa8e37a164a",
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-      "summary": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russia struck the Ukrainian capital with ballistic missiles after a 48-hour Christmas ceasefire ended, authorities said on Saturday, with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time (21.01GMT) on Friday, just over an hour ⁠before the mayor of Kyiv reported the strikes. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T05:10:34+00:00"
-    },
-    {
       "id": "cfb81bea2bb9a5d50327",
-      "title": "Japan's defence minister admits communication failures over soldier's death",
+      "title": "Japan's defence minister admits failures over soldier's death",
       "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4536,24 +4554,6 @@
       "source": "DR",
       "category": "Kultur og filosofi",
       "published": "2026-12-21T06:49:42+00:00"
-    },
-    {
-      "id": "5c275c6ece1da43f7a5c",
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T06:24:40+00:00"
-    },
-    {
-      "id": "e424156b74981cb55b32",
-      "title": "Beavers return to Castle Howard estate",
-      "summary": "The mother and three kits have been transported from Scotland.",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T06:20:50+00:00"
     }
   ]
 }
