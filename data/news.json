@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:38:49.914366+00:00",
+  "updated_at": "2026-12-26T18:49:36.629263+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 27,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -55,6 +55,69 @@
     }
   ],
   "articles": [
+    {
+      "id": "9b68cabdbcb964c626a0",
+      "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+      "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
+      "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T18:29:55+00:00"
+    },
+    {
+      "id": "71a67b355a98c127cda9",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T18:27:47+00:00"
+    },
+    {
+      "id": "a0c3d31fea72fdaaeff8",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T18:18:43+00:00"
+    },
+    {
+      "id": "ddada1803b38728e84e3",
+      "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+      "summary": "We've got ours, let us know what your favourites were.",
+      "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T18:00:00+00:00"
+    },
+    {
+      "id": "7e83074bf7c2d73bae7c",
+      "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+      "summary": "Total fan mission victory.",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T18:00:00+00:00"
+    },
+    {
+      "id": "5b5c43363a9debaa5c88",
+      "title": "Mand er kommet alvorligt til skade på skib i Esbjerg Havn",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-er-kommet-alvorligt-til-skade-paa-skib-i-esbjerg-havn",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-26T17:59:53+00:00"
+    },
+    {
+      "id": "e5804e63ca0202c8a374",
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-26T17:47:54+00:00"
+    },
     {
       "id": "898bbb4544b9be5be75e",
       "title": "Why are tensions high between the US and Cuba right now?",
@@ -227,6 +290,15 @@
       "published": "2026-12-26T14:00:00+00:00"
     },
     {
+      "id": "7daf4610eadb4a1442d6",
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-26T13:54:53+00:00"
+    },
+    {
       "id": "96d888f2413f3977f8a5",
       "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
       "summary": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist attack. The government announced the ban on Friday, and Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown. Continue reading...",
@@ -237,8 +309,8 @@
     },
     {
       "id": "1a50a51f4c0107d9313b",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4482,78 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T12:31:25+00:00"
-    },
-    {
-      "id": "1fa512841266556fac6c",
-      "title": "Tusinder var uden strøm i Værløse og Ballerup",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/tusinder-var-uden-stroem-i-vaerloese-og-ballerup",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T12:30:42+00:00"
-    },
-    {
-      "id": "3ac67b9420e13144675a",
-      "title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
-      "summary": "That's one way to celebrate.",
-      "url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T12:27:40+00:00"
-    },
-    {
-      "id": "579b2fd93b5821002335",
-      "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
-      "summary": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-21T12:23:15+00:00"
-    },
-    {
-      "id": "d619b2ce32909553a8df",
-      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-      "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T12:15:31+00:00"
-    },
-    {
-      "id": "d38cc4fdf18feafc4e4f",
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T12:00:51+00:00"
-    },
-    {
-      "id": "5011bad8e28a607f85bc",
-      "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
-      "summary": "Henriksen was 86.",
-      "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T11:52:37+00:00"
-    },
-    {
-      "id": "ff84f56ceeb45f634754",
-      "title": "Seks mænd kendt skyldige i drabsforsøg",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/seks-maend-kendt-skyldige-i-drabsforsoeg",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T11:47:01+00:00"
-    },
-    {
-      "id": "81f479dfcb07910b1037",
-      "title": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
-      "summary": "You'd better watch out, you'd better not cry...",
-      "url": "https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T11:30:39+00:00"
     }
   ]
 }
