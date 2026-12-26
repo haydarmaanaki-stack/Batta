@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:00:32.563443+00:00",
+  "updated_at": "2026-12-26T07:58:29.841790+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 23,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "1a50a51f4c0107d9313b",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T07:32:20+00:00"
+    },
+    {
+      "id": "ee52321c5865f01db37a",
+      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the eastern Pacific warms every few years – occurs naturally, but this year El Niño is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T07:27:33+00:00"
+    },
+    {
+      "id": "438534655dc356b25178",
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T07:15:27+00:00"
+    },
+    {
+      "id": "59b51fad02ca6d227a74",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T07:05:51+00:00"
+    },
+    {
       "id": "43d93bc783d6e7b0d787",
       "title": "At least 14 die in retirement home fire in Brazil",
       "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading...",
@@ -90,15 +126,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-26T05:10:00+00:00"
-    },
-    {
-      "id": "1a50a51f4c0107d9313b",
-      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T04:59:12+00:00"
     },
     {
       "id": "fa66d17af348224ba195",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T05:29:11+00:00"
-    },
-    {
-      "id": "ab4e672c8afe49c9a030",
-      "title": "Region Østdanmark får to akutnumre",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/region-oestdanmark-faar-akutnumre",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T05:17:58+00:00"
-    },
-    {
-      "id": "7f77c5dc4bd0dcb34889",
-      "title": "China detains 60 people in diseased pork scandal",
-      "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T05:06:46+00:00"
-    },
-    {
-      "id": "e7ce2640cd55c537fe9f",
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T04:56:57+00:00"
     }
   ]
 }
