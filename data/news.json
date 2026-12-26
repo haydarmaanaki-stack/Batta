@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:39:45.336932+00:00",
+  "updated_at": "2026-12-26T22:40:30.353617+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "0d9dce91c7657755c5b6",
+      "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-26T22:33:14+00:00"
+    },
+    {
+      "id": "fff2369aba00b7bf0674",
+      "title": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105360#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-26T22:02:45+00:00"
+    },
+    {
+      "id": "e31d59641e03b1ba53b1",
+      "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+      "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital Israel has carried out an airstrike just south of Beirut, targeting what it said was the head of Hezbollah’s military wing, in its first airstrike near Lebanon’s capital since a ceasefire was signed in June. People heard warplanes coming from south Lebanon moments before an explosion and a plume of smoke in the town of Dohat al-Hoss, six miles [10km] south of Beirut airport, on Saturday evening. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T21:51:28+00:00"
+    },
+    {
+      "id": "c6caf96f59b1a3418f4a",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T21:38:10+00:00"
+    },
     {
       "id": "a0c3d31fea72fdaaeff8",
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
@@ -4518,42 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-21T12:57:45+00:00"
-    },
-    {
-      "id": "902a14027f43702a434e",
-      "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-      "summary": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the investigation into last week’s deadly explosions at a TNT plant , as Brussels says it is “deeply concerned” at reports that US intelligence believed Russian military spies were behind the blasts. Three prosecutors and two experts from Eurojust, the bloc’s criminal justice cooperation agency, would join Serbian organised crime prosecutors leading the investigation on Monday, the country’s chief prosecutor said over the weekend, with the UK and the US also offering assistance. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T12:49:50+00:00"
-    },
-    {
-      "id": "4431356d55b4d904305d",
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
-      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T12:47:35+00:00"
-    },
-    {
-      "id": "63135e3b91c726b69204",
-      "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
-      "summary": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 other genes, many connected to the immune system. The breakthrough could reveal previously unknown mechanisms behind type 1 diabetes and open the door to new treatment strategies.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-21T12:46:52+00:00"
-    },
-    {
-      "id": "7ce1e35bf986b94a17ba",
-      "title": "Why would I deceive you? How the techlash took over screens in 2026",
-      "summary": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise of OpenAI , may not hit US theaters until Christmas, but the general public can already discern that it will not be a flattering portrait. In a recently released teaser , the company’s soon-to-be CEO Sam Altman, eerily played by Andrew Garfield in blue contacts so piercing he could star in Dune, accosts Ilya Sutskever (Anora’s Yura Borisov), the Soviet-born computer scientist whose machine-learning prototype presaged OpenAI’s ChatGPT, after a dull presentation at a tech conference. Altman quickly swerves their technobabble-y meet-cute – AGI, “recursive self-attention” and Elon Musk, check! – into a rejoinder on their fundamental difference: Sutskever, Altman observes, can’t lie. Can Altman? With the subtlety of a hammer, he evades the question. “It depends,” he shrugs, before conceding that Americans, generally, will lie “if we have to … if it, like, serves a greater purpose”. The topic of lying comes up often in Artificial, which I was coincidentally able to catch in previews a day af",
-      "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T12:46:00+00:00"
     }
   ]
 }
