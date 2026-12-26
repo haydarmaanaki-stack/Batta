@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:40:44.546011+00:00",
+  "updated_at": "2026-12-26T15:40:01.526974+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,69 @@
     }
   ],
   "articles": [
+    {
+      "id": "fa9a80dae9c5fcbde55b",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T15:19:58+00:00"
+    },
+    {
+      "id": "1c664f2b5312d48287ef",
+      "title": "US storm continues to disrupt holiday travel",
+      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-26T15:12:08+00:00"
+    },
+    {
+      "id": "495c1108cfb790616dc5",
+      "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+      "summary": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream A humanitarian charity run by the former foreign secretary David Miliband has claimed that the changes to the government’s immigration policy will leave Britain outside the political mainstream in Europe. Reforms led by the home secretary, Shabana Mahmood, including a review every 30 months of the right for a refugee to stay in the UK, are said to make the UK an outlier in immigration policy. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T15:00:25+00:00"
+    },
+    {
+      "id": "7238c56bf860b8ca46d9",
+      "title": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+      "summary": "From 2026’s future classics such as GTA VI and 007: First Light to family fun with Mario and Rayman – plus some epic quests – here’s all the gaming guaranteed to keep you going till reality bites ● The best film and TV to slob out with 007 First Light PS5, Xbox Series X/S , PC, Nintendo Switch 2 The first genuinely good Bond game in a long while (and the best since GoldenEye 007 on the N64, for my money), First Light introduces us to a young, rough-around-the-edges Bond, who is plucked from the military to serve in MI6. This thrill-packed action story goes down very easily and really looks the part. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-26T15:00:25+00:00"
+    },
+    {
+      "id": "b982bb9c2e747514f9a4",
+      "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+      "summary": "Brands are turning to older digital creators as they realise the spending power of the women they reach Online influencing is not only a young person’s game as fashion and beauty brands increasingly turn to older women to promote their products thanks to their huge numbers of followers on social media. Julie Hawkins, 66, who posts to her 10,000 followers as julie.myskin.mylife , said: “In the decade I’ve been in the business, it’s gone from like pushing water uphill to get brands to give me anything other than products for really old skin, to something that feels almost age blind.” She now works with brands including L’Oréal, Laneige and Living Proof. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-26T15:00:24+00:00"
+    },
+    {
+      "id": "e67b748cd793b4b70b2c",
+      "title": "Remember when copy protection was fun?",
+      "summary": "30 ago, anti-piracy measures did more than slow your games down.",
+      "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "id": "f9b623171fa8e37a164a",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in fighting between Russia and Ukraine ended at 11.01pm local time on Friday, just over an hour ⁠before the mayor of Kyiv reported the strikes. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T14:39:23+00:00"
+    },
     {
       "id": "5a17afffd471fa899162",
       "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
@@ -182,15 +245,6 @@
       "published": "2026-12-26T12:00:00+00:00"
     },
     {
-      "id": "f9b623171fa8e37a164a",
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-      "summary": "One killed and at least 12 people reported injured after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in fighting between Russia and Ukraine ended at 11.01pm local time on Friday, just over an hour ⁠before the mayor of Kyiv reported the strikes. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T11:31:04+00:00"
-    },
-    {
       "id": "c9ab3a397220e284a67e",
       "title": "Cash for cachet: tech bros are buying their way into fashion and film",
       "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The imminent arrival in cinemas of Artificial , Luca Guadagnino’s film about Sam Altman’s 2023 firing and rehiring at OpenAI, kicks off a year in which Silicon Valley style will be in the spotlight. Costume design is by Jonathan Anderson , who, as creative director of Dior, is a powerful arbiter of taste. Fashion’s sharpest eye has been hired to dress its least promising subject. Continue reading...",
@@ -216,15 +270,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-26T10:00:18+00:00"
-    },
-    {
-      "id": "fa9a80dae9c5fcbde55b",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T08:34:20+00:00"
     },
     {
       "id": "d4cc3af3bb6147a17c07",
@@ -378,15 +423,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-25T21:54:32+00:00"
-    },
-    {
-      "id": "1c664f2b5312d48287ef",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-25T21:15:05+00:00"
     },
     {
       "id": "274d21c865fa8953e5ab",
@@ -4518,42 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-21T10:03:06+00:00"
-    },
-    {
-      "id": "eb324973ee1de2585e16",
-      "title": "Escalating US threats against Cuba raise fears of surprise attack",
-      "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season modelled on the raid in January to topple Venezuela’s Nicolás Maduro. The US is sending hundreds of troops including marines to Guantánamo Bay for training exercises, defence officials confirmed last week, positioning forces for what critics fear could be a key defensive mission in case of an operation to topple the island’s communist government. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T10:00:31+00:00"
-    },
-    {
-      "id": "e785296d1ab1bdb1e84f",
-      "title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
-      "summary": "Crushing hordes of enemies with damaging diction like CUDDLES (11 pts) and REPUBLICANIZING (32 pts).",
-      "url": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T10:00:00+00:00"
-    },
-    {
-      "id": "c6dcc552771270a9db49",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T09:41:29+00:00"
-    },
-    {
-      "id": "0ca4d268aee1a2db6fa6",
-      "title": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/efter-skandaler-pave-leo-kommer-med-opfordring-til-kardinaler",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T09:34:13+00:00"
     }
   ]
 }
