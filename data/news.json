@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:52:59.024795+00:00",
+  "updated_at": "2026-12-26T05:47:16.920138+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,49 @@
   ],
   "articles": [
     {
+      "id": "43d93bc783d6e7b0d787",
+      "title": "At least 14 die in retirement home fire in Brazil",
+      "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T05:27:33+00:00"
+    },
+    {
+      "id": "46fd93d8e7105cd8c395",
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T05:23:39+00:00"
+    },
+    {
+      "id": "f9b623171fa8e37a164a",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+      "summary": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay in shelters. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time on Friday, just over an hour ⁠before Vitali Klitschko reported the attack. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-26T05:10:34+00:00"
+    },
+    {
+      "id": "cfb81bea2bb9a5d50327",
+      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-26T05:10:00+00:00"
+    },
+    {
       "id": "1a50a51f4c0107d9313b",
       "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
       "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-26T04:14:53+00:00"
+      "published": "2026-12-26T04:59:12+00:00"
     },
     {
       "id": "fa66d17af348224ba195",
@@ -207,6 +243,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-25T17:47:08+00:00"
+    },
+    {
+      "id": "0fdfdd748c105bf03996",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-25T17:42:42+00:00"
     },
     {
       "id": "c40e8214bde6135e52e6",
@@ -4509,51 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T04:56:57+00:00"
-    },
-    {
-      "id": "e7d3ea81a3db082e8d35",
-      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring Street – stretching from Collins Street to La Trobe Street – their voices rising in protest. Inside, the new premier, Jess Wilson, was taking part in the formalities to mark the opening of the 61st parliament. Standing in the entrance hall – where Victoria’s treaty is displayed – she could hardly have missed the roar from outside. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T04:07:50+00:00"
-    },
-    {
-      "id": "7732771a7324a39d610d",
-      "title": "Scientists discover a better way to make materials glow in the dark",
-      "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-21T04:01:18+00:00"
-    },
-    {
-      "id": "399748b67a3cac3af0c2",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T03:20:39+00:00"
-    },
-    {
-      "id": "4a3bd1a27d734686e829",
-      "title": "Many at Stanford want to know why a student charged with rape returned to class",
-      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T02:48:47+00:00"
-    },
-    {
-      "id": "5a6e40f5d488389dfcde",
-      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-      "summary": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday. The army later said shots fired at the protesters killed one person. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T02:00:16+00:00"
     }
   ]
 }
