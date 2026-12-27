@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:46:29.482702+00:00",
+  "updated_at": "2026-12-27T10:41:50.445944+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "09f42b99b90e88f9237d",
+      "title": "14.000 er blevet smittet med ebola i DR Congo - halvdelen er døde",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/14-000-er-blevet-smittet-med-ebola-i-dr-congo-halvdelen-er-doede",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T10:20:58+00:00"
+    },
+    {
+      "id": "3389f4b1f16adbeb4562",
+      "title": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
+      "summary": "An affordable, compact and capable model that’s the perfect first step towards manual espresso obsession • The best espresso machines for your home, tested Stilosa is Italian for stylish or elegant – so it’s strange that looks are the De’Longhi Stilosa’s weakest aspect. Instead, this unassuming coffee machine is more focused on brewing a delightful espresso, flat white or cappuccino. Costing about £100 at the time of writing – and frequently available at sale prices – it’s by far the best budget espresso machine I’ve reviewed. A note for those shopping around: there are different versions of the Stilosa which look practically identical, but my recommendation (and the one reviewed here) is the EC230 , so long as it’s partnered with a good grinder and, ideally, the best freshly roasted beans your budget will allow. The key difference is that the EC230 has non-pressurised baskets, meaning it delivers a more authentic flavour than the coffee you’ll brew in the EC260 . A pressurised coffee basket is more forgiving. Coffee snobs think of them as training wheels for espresso machines, as they simulate authentic crema to give you that “proper coffee” experience. Continue reading...",
+      "url": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-27T10:00:49+00:00"
+    },
+    {
+      "id": "834e0721c92180515a67",
+      "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+      "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date In some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not. There have been heaps of masterful, under-seen examples of the genre in the 2020s alone: I’ve loved Paul B Preciado’s bewitching documentary-essay Orlando, A Political Biography , the cruisey and poetic A Prince and the Québécois drag romance Solo . Occasionally a bigger distributor will pick up an arthouse gem and help it to find the audience it deserves, like when Neon steered the Afghan-set animation Flee to three Oscar nominations or Mubi made a virtue of Passages getting slapped with an NC-17 rating and opted to release Ira Sachs’s film unrated in the US. In general, though, you’ve had to go looking for the best of recent queer cinema on niche streaming services or other nefarious corners of the internet, unless you live in one of the handful of cities in which they see a limited theatrical release. But this year started to feel different somewhere around April, when the Cannes film festival unveiled a lineup that included Jordan Firstma",
+      "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-27T10:00:48+00:00"
+    },
+    {
+      "id": "11c883f5cc49f3ee7497",
+      "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+      "summary": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent protests in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new government. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T09:45:53+00:00"
+    },
     {
       "id": "8914d9820a3108245eae",
       "title": "The sky's the limit - what can you do with a school that cost £1?",
@@ -261,15 +297,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-27T04:00:40+00:00"
-    },
-    {
-      "id": "11c883f5cc49f3ee7497",
-      "title": "Large protest against new government in Israel erupts into ‘severe violence’",
-      "summary": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled on to Tel Aviv’s main highway. Police said 31 officers were wounded and about 100 people arrested before order was restored. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T01:52:53+00:00"
     },
     {
       "id": "6df4c9ea2c04903b7bf0",
@@ -4527,33 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-21T16:54:31+00:00"
-    },
-    {
-      "id": "5c6f0a11877c0542e741",
-      "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-      "summary": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in an attempt to return to power. Crowds thousands strong have blocked roads, hunted down Palestinian drivers while shouting “death to Arabs” and destroyed their cars, attacked journalists and police, injuring dozens, and threatened the new government of Gadi Eisenkot. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T16:50:44+00:00"
-    },
-    {
-      "id": "1ee7a3ad851236fb1f63",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T16:47:35+00:00"
-    },
-    {
-      "id": "cf6380ea1269cc019e1e",
-      "title": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'",
-      "summary": "The prototype biotic \"was designed as a versatile secondary ability\".",
-      "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T16:40:47+00:00"
     }
   ]
 }
