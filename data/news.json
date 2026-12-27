@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:59:02.443408+00:00",
+  "updated_at": "2026-12-27T07:57:34.493124+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 32,
       "status": "ok"
     },
     {
@@ -55,6 +55,105 @@
     }
   ],
   "articles": [
+    {
+      "id": "e986c20bd5d1efc5df58",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T07:45:52+00:00"
+    },
+    {
+      "id": "f434fcf7e120fb8f72f4",
+      "title": "Dansker åbner NHL-mestrenes målfest",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/dansker-aabner-nhl-mestrenes-maalfest",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T07:32:46+00:00"
+    },
+    {
+      "id": "362adb974f3d279aa6e7",
+      "title": "To dræbt i skyderi i Stockholm",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/draebt-i-skyderi-i-stockholm",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T07:26:31+00:00"
+    },
+    {
+      "id": "393d1392e4441ab81960",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T07:26:19+00:00"
+    },
+    {
+      "id": "774cc7d0a85a2f3d6c35",
+      "title": "New Manx scheme could pay landowners to help nature",
+      "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-27T07:17:44+00:00"
+    },
+    {
+      "id": "762ab81402f159238083",
+      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+      "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, her Awami League party said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T07:15:17+00:00"
+    },
+    {
+      "id": "69ae052cc3a0fc58fe71",
+      "title": "Beavers and their baby create new wetland habitat",
+      "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+      "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-27T07:14:48+00:00"
+    },
+    {
+      "id": "7a3e06257f5a023ea52c",
+      "title": "Rise in rare bird sightings part of climate change",
+      "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-27T07:08:19+00:00"
+    },
+    {
+      "id": "e6951cec9b172fe30bcf",
+      "title": "Israelsk militær varsler evakueringer i Libanon",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/israelsk-militaer-varsler-evakueringer-i-libanon",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T07:06:07+00:00"
+    },
+    {
+      "id": "2399d0c318ba03b80c5b",
+      "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+      "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out under a forthcoming EU law, in response to a public outcry over animals in cages. The European commissioner responsible for animal welfare, Olivér Várhelyi, confirmed in early December he would table long-awaited draft legislation on pig welfare in the second quarter of 2027. This law would bring “a transition from crate to pen systems”, a European Commission spokesperson said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T07:00:46+00:00"
+    },
+    {
+      "id": "8070f852a8449d41cd13",
+      "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+      "summary": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on ministers’ desks next month. Martin Rolfe, the chief executive of National Air Traffic Services (Nats) and self-described “most disliked man” in Britain, said there was no guarantee against repeats of the events that had disrupted the flights of hundreds of thousands of passengers in September, saying: “Something else will happen at some point.”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T07:00:44+00:00"
+    },
     {
       "id": "c6caf96f59b1a3418f4a",
       "title": "Hezbollah's top military commander killed in Israeli air strike",
@@ -101,15 +200,6 @@
       "published": "2026-12-27T05:40:00+00:00"
     },
     {
-      "id": "393d1392e4441ab81960",
-      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T05:20:03+00:00"
-    },
-    {
       "id": "f038cab3a00bbf608e0e",
       "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
       "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the threat of permanent closure, just as Royal Life Saving Australia launched a national plan to save the nation’s swimming infrastructure. The regional council of Loddon Shire, north of Bendigo, voted this month to accept the recommendations of an external review giving a bleak outlook on the viability of public pools in the small goldfield communities of Boort, Inglewood, Mitiamo, Pyramid Hill and Wedderburn. Continue reading...",
@@ -137,6 +227,15 @@
       "published": "2026-12-27T04:00:40+00:00"
     },
     {
+      "id": "bb28e622952efd44ad8f",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T02:07:06+00:00"
+    },
+    {
       "id": "11c883f5cc49f3ee7497",
       "title": "Large protest against new government in Israel erupts into ‘severe violence’",
       "summary": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled on to Tel Aviv’s main highway. Police said 31 officers were wounded and about 100 people arrested before order was restored. Continue reading...",
@@ -144,15 +243,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-27T01:52:53+00:00"
-    },
-    {
-      "id": "e986c20bd5d1efc5df58",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T00:40:13+00:00"
     },
     {
       "id": "6df4c9ea2c04903b7bf0",
@@ -4464,96 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T16:37:30+00:00"
-    },
-    {
-      "id": "a8e25a7f4e627a0f998e",
-      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River, which flows through the country’s capital, Santiago. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T16:32:03+00:00"
-    },
-    {
-      "id": "103d175ecc33b4d177b9",
-      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-      "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
-      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T16:00:33+00:00"
-    },
-    {
-      "id": "6055157d4cefa543bd6b",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T15:54:41+00:00"
-    },
-    {
-      "id": "deb3f086b8464cb3d823",
-      "title": "Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'",
-      "summary": "'Congratulations', I say through my teeth.",
-      "url": "https://www.pcgamer.com/hardware/memory/lucky-gamestop-shopper-gets-16-gb-of-pny-ram-for-just-five-dollars-and-some-change/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T15:51:38+00:00"
-    },
-    {
-      "id": "5aee33a0549534d80f2c",
-      "title": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027",
-      "summary": "A planned December price rise is reportedly being postponed in favour of an even bigger bump in the new year.",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T15:35:22+00:00"
-    },
-    {
-      "id": "cd6e26bb79f1689d79ee",
-      "title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
-      "summary": "\"It was very important for us that we could put some part of ourselves into it.\"",
-      "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T15:29:37+00:00"
-    },
-    {
-      "id": "431c96b37230d4858752",
-      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T15:23:05+00:00"
-    },
-    {
-      "id": "fb3ed392f9ffda6902e4",
-      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-      "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
-      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T15:19:10+00:00"
-    },
-    {
-      "id": "beaf8d95c4131e0069fc",
-      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
-      "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets. A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T15:07:24+00:00"
-    },
-    {
-      "id": "b9d3e32b0e415bd93cc0",
-      "title": "How to spot the peak of the Ursid meteor shower this week",
-      "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
-      "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T15:00:51+00:00"
     }
   ]
 }
