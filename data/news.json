@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:55:12.010800+00:00",
+  "updated_at": "2026-12-27T04:55:19.085384+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -57,12 +57,30 @@
   "articles": [
     {
       "id": "33f1da88f9ea04de62bc",
-      "title": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
-      "summary": "Appliance giant says ‘malicious script’ discovered on Christmas Day had been embedded on its websites since 1 September Get our breaking news email , free app or daily news podcast Credit card details of approximately 18,000 customers of appliance giant Electrolux may have been compromised by malicious code the company says was infecting its retail websites for months. Five Australian retail websites of appliance giant Electrolux were back online and “operating normally” on Sunday after the company discovered a “potential breach” and shut down its e-commerce operations on Christmas Day. Continue reading...",
+      "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+      "summary": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about 18,000 customers could have been compromised. Electrolux discovered a “potential breach” and shut down its e-commerce operations on Christmas Day, telling customers malicious code had been on its retail websites for months. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-27T01:57:17+00:00"
+      "published": "2026-12-27T04:26:39+00:00"
+    },
+    {
+      "id": "393d1392e4441ab81960",
+      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T04:12:33+00:00"
+    },
+    {
+      "id": "89f5771e7db4a1131cdd",
+      "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
+      "summary": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham dresses for sale. For Sister Ranit and her fellow nuns, this small clothing enterprise is not simply a hobby; it signifies survival and resistance. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T04:00:40+00:00"
     },
     {
       "id": "11c883f5cc49f3ee7497",
@@ -4536,24 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T14:19:41+00:00"
-    },
-    {
-      "id": "1c860a6b7ca1eefdf145",
-      "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
-      "summary": "\"It's very tricky when you're in AAA to be innovative because the cost structure is so high.\"",
-      "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T14:17:21+00:00"
-    },
-    {
-      "id": "ea166f07c1d3f904432c",
-      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-      "summary": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge. Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section. The full scale of the damage was not immediately clear. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T13:49:18+00:00"
     }
   ]
 }
