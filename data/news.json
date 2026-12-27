@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:50:19.965180+00:00",
+  "updated_at": "2026-12-27T19:43:22.074066+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,18 @@
   ],
   "articles": [
     {
+      "id": "9fe92311189ab962d853",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-27T19:07:14+00:00"
+    },
+    {
       "id": "a9d160bfcb3088cddf4d",
       "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-      "summary": "Officials said arms store was among targets in Bekaa region, and strikes followed earlier ones against militant group Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation in Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facilities. Continue reading...",
+      "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facilities. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4545,15 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-22T03:47:23+00:00"
-    },
-    {
-      "id": "3415e5aec073b63ac470",
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T03:30:59+00:00"
     }
   ]
 }
