@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:57:34.493124+00:00",
+  "updated_at": "2026-12-27T08:49:51.075191+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "bb28e622952efd44ad8f",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T08:33:11+00:00"
+    },
+    {
+      "id": "ec39457ddc85fd823d88",
+      "title": "Mindst ni dræbt i kaos ved koncert i Cameroun",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-ni-draebt-i-kaos-ved-koncert-i-cameroun",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T08:08:22+00:00"
+    },
     {
       "id": "e986c20bd5d1efc5df58",
       "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
@@ -227,15 +245,6 @@
       "published": "2026-12-27T04:00:40+00:00"
     },
     {
-      "id": "bb28e622952efd44ad8f",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T02:07:06+00:00"
-    },
-    {
       "id": "11c883f5cc49f3ee7497",
       "title": "Large protest against new government in Israel erupts into ‘severe violence’",
       "summary": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled on to Tel Aviv’s main highway. Police said 31 officers were wounded and about 100 people arrested before order was restored. Continue reading...",
@@ -273,7 +282,7 @@
     },
     {
       "id": "71a67b355a98c127cda9",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Beirut suspends all flights as protests block roads after Christmas pause",
       "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T16:37:32+00:00"
-    },
-    {
-      "id": "7c7d83e37f003af8b199",
-      "title": "Logitech G Pro X3 Superstrike review",
-      "summary": "More speedy clicks, for more money.",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T16:37:30+00:00"
     }
   ]
 }
