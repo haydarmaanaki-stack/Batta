@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:42:28.311345+00:00",
+  "updated_at": "2026-12-27T21:39:12.361941+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "3f73da3aab01ebd2a4c3",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T21:08:48+00:00"
+    },
+    {
+      "id": "34cd9df3b20d34997b2b",
+      "title": "Thomas Franks Crystal Palace tager point mod Arsenal",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T21:03:23+00:00"
+    },
+    {
+      "id": "b33b5d6d167b9ad1d916",
+      "title": "Serbia’s Saičić set to win presidential election, exit polls suggest",
+      "summary": "Student-backed professor takes 83.7% of vote, according to preliminary data, in race boycotted by main ⁠opposition Serbia’s Radomir Saičić is expected to win a presidential race boycotted by the main ⁠opposition party and overshadowed by ⁠ a deadly ​early December munitions plant explosion , the pollster CRTA said on Sunday. Saičić, a 65-year-old chemistry professor backed by the student-led Student List movement that won ⁠an overwhelming majority in the 25 October parliamentary election , has won 83.7% of the vote according to preliminary data, CRTA said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T21:02:56+00:00"
+    },
+    {
+      "id": "a94b6147e910078d1442",
+      "title": "Anmeldelser om ulovlig affyring af fyrværkeri tikker ind",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/anmeldelser-om-ulovlig-affyring-af-fyrvaerkeri-tikker-ind",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T20:58:09+00:00"
+    },
+    {
+      "id": "59c43f2b3543dd0b724d",
+      "title": "Brand i elbil udvikler farlig røg",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/brand-i-elbil-udvikler-farlig-roeg",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T20:57:34+00:00"
+    },
+    {
       "id": "5f299bec02c5ded36360",
       "title": "Russiske fly krænkede norsk luftrum to gange i år",
       "summary": "",
@@ -63,15 +108,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-27T20:02:08+00:00"
-    },
-    {
-      "id": "3f73da3aab01ebd2a4c3",
-      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-      "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T20:01:39+00:00"
     },
     {
       "id": "594c9c136cbbc684f7a3",
@@ -4518,42 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-22T06:00:17+00:00"
-    },
-    {
-      "id": "d7a138b5e9c573d98a74",
-      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-      "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January. At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T05:00:56+00:00"
-    },
-    {
-      "id": "db4e5f9ed827a81af6a1",
-      "title": "One Nation tells members of $16m war chest ahead of next federal election",
-      "summary": "Exclusive: Unaudited accounts shared with members at federal party’s AGM suggest revenues grew from $4m to $21.9m Get our breaking news email , free app or daily news podcast One Nation has claimed to hold a $16m war chest ahead of the federal election, with registered donations increasing from $2.1m to $11m in just 12 months, according to a leaked report. According to the federal party’s unaudited annual income statement for 2025-26, shared with members at an annual general meeting on Tuesday, the party’s revenues have also increased from $4m to $21.9m. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T04:54:35+00:00"
-    },
-    {
-      "id": "37a3305a753b17959d40",
-      "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
-      "summary": "‘No evidence’ the Minns government’s tough approach is working and age of criminal responsibility should be raised, inquiry finds Get our breaking news email , free app or daily news podcast There is no evidence the Minns government’s tough on youth crime approach has had any effect, an inquiry has found, while politicians “routinely exaggerate” the prevalence of youth crime for “political purposes”. The select committee on youth justice, which included Labor and Liberal MPs, handed down the report on Tuesday, countering New South Wales’ tough on crime approach and recommending the state raises the age of criminal responsibility. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T04:20:53+00:00"
-    },
-    {
-      "id": "4ab8aa51a7c79906b357",
-      "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
-      "summary": "The weapons, which police describe as less harmful than firearms, were used on Mark Jason Smith after he barricaded himself inside his home Get our breaking news email , free app or daily news podcast A man who was Tasered more than a dozen times and shot five times with “less-lethal” rounds before he died was subject to excessive force by police, a Victorian coroner has found. Mark Jason Smith’s death was one of at least three that occurred after people were shot by police with controversial weapons – said to be “less lethal” than traditional firearms – like projectiles and stun guns at their homes, Guardian Australia reported in March , sparking a series of inquests and civil cases. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T04:02:50+00:00"
     }
   ]
 }
