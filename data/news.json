@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:39:12.361941+00:00",
+  "updated_at": "2026-12-27T22:42:24.248711+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "f47567dab1f9744c4ebe",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T22:37:54+00:00"
+    },
+    {
+      "id": "b33b5d6d167b9ad1d916",
+      "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+      "summary": "Preliminary results give student-backed chemistry professor 86.6% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The student movement said preliminary results on Sunday showed Saičić won 86.6% of the vote, avoiding the need for a run-off. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T22:33:48+00:00"
+    },
+    {
+      "id": "a6dba3b430e94e2fbf7c",
+      "title": "US northeast braces for another powerful winter storm",
+      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-27T22:04:40+00:00"
+    },
+    {
+      "id": "393d1392e4441ab81960",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T21:55:31+00:00"
+    },
+    {
+      "id": "594c9c136cbbc684f7a3",
+      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.” Reporting from Tel Aviv, Trey Yingst, the Fox correspondent, said that the US president alleged, during a 20-minute conversation, that Cuba is building more drones and missiles and said that he is not happy about it. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T21:47:29+00:00"
+    },
+    {
+      "id": "6e603dc5017cc701cd8c",
+      "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T21:43:43+00:00"
+    },
+    {
       "id": "3f73da3aab01ebd2a4c3",
       "title": "Serbia's student-led movement declares victory in presidential election",
       "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
@@ -72,15 +126,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-27T21:03:23+00:00"
-    },
-    {
-      "id": "b33b5d6d167b9ad1d916",
-      "title": "Serbia’s Saičić set to win presidential election, exit polls suggest",
-      "summary": "Student-backed professor takes 83.7% of vote, according to preliminary data, in race boycotted by main ⁠opposition Serbia’s Radomir Saičić is expected to win a presidential race boycotted by the main ⁠opposition party and overshadowed by ⁠ a deadly ​early December munitions plant explosion , the pollster CRTA said on Sunday. Saičić, a 65-year-old chemistry professor backed by the student-led Student List movement that won ⁠an overwhelming majority in the 25 October parliamentary election , has won 83.7% of the vote according to preliminary data, CRTA said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T21:02:56+00:00"
     },
     {
       "id": "a94b6147e910078d1442",
@@ -110,15 +155,6 @@
       "published": "2026-12-27T20:02:08+00:00"
     },
     {
-      "id": "594c9c136cbbc684f7a3",
-      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
-      "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions The Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation grows that the Trump administration could use military force to oust Cuba’s communist government, which has ruled the island since the first days of 1959 . The regional bloc, which brings together 23 developing states and territories in the region, but not the US or Cuba, said it “stands ready to engage” with both governments as an interlocutor to head off a confrontation between the two nations. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T19:52:14+00:00"
-    },
-    {
       "id": "9fe92311189ab962d853",
       "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
       "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
@@ -135,15 +171,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-27T18:18:58+00:00"
-    },
-    {
-      "id": "f47567dab1f9744c4ebe",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T18:18:37+00:00"
     },
     {
       "id": "cdc990571f2fbc018d07",
@@ -198,15 +225,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-27T17:51:10+00:00"
-    },
-    {
-      "id": "a6dba3b430e94e2fbf7c",
-      "title": "US northeast braces for another powerful winter storm",
-      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-27T17:48:06+00:00"
     },
     {
       "id": "11c883f5cc49f3ee7497",
@@ -288,15 +306,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-27T16:00:00+00:00"
-    },
-    {
-      "id": "393d1392e4441ab81960",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T15:37:15+00:00"
     },
     {
       "id": "444f620e3d24146de766",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T06:00:55+00:00"
-    },
-    {
-      "id": "584ed3669dfae413ed25",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T06:00:17+00:00"
     }
   ]
 }
