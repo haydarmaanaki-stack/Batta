@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:50:54.362923+00:00",
+  "updated_at": "2026-12-27T14:42:42.346695+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "b1fb97f3e2b63d4e13f6",
+      "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+      "summary": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email , free app or daily news podcast One year of angst about the economy ends, and another begins. It’s been tough in 2026, and the outlook is for an uncertain and potentially equally tough 2027. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T14:00:56+00:00"
+    },
+    {
+      "id": "5e07d0f88956196e6caf",
+      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it. The forward march of technology is unstoppable, we have long understood, as though the cotton gin and silicon chips and Pokémon Go were formed spontaneously according to the laws of nature. Continue reading...",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-27T14:00:53+00:00"
+    },
+    {
+      "id": "8f4cc2ae3a3c6f55c8bb",
+      "title": "There were some positives about PC hardware in 2026",
+      "summary": "It's not all doom and gloom.",
+      "url": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-27T14:00:00+00:00"
+    },
+    {
+      "id": "90bc3841f38e8ec99428",
+      "title": "PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500",
+      "summary": "Affordable gear with the right idea.",
+      "url": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-27T14:00:00+00:00"
+    },
     {
       "id": "003845e95fe127b960c1",
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -207,6 +243,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-27T08:08:22+00:00"
+    },
+    {
+      "id": "1a2405c304544cb4c6ea",
+      "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+      "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T07:58:57+00:00"
     },
     {
       "id": "f434fcf7e120fb8f72f4",
@@ -4509,51 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-21T19:08:04+00:00"
-    },
-    {
-      "id": "b3e1a325494b432275b2",
-      "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
-      "summary": "Despite a strong start, NetEase is pulling the plug on Destiny: Rising.",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T18:59:40+00:00"
-    },
-    {
-      "id": "5308a1c2b685022e0a4d",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T18:58:37+00:00"
-    },
-    {
-      "id": "5271806b2e7dbc25573b",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T18:35:49+00:00"
-    },
-    {
-      "id": "ff5412c183ce6b5d6428",
-      "title": "Winter storm threatens holiday travel in US",
-      "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
-      "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-21T18:03:26+00:00"
-    },
-    {
-      "id": "372f7bf9a7e8abaf7b47",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T17:59:27+00:00"
     }
   ]
 }
