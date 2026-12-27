@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:43:28.386755+00:00",
+  "updated_at": "2026-12-27T17:38:10.149293+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 26,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "11c883f5cc49f3ee7497",
+      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+      "summary": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new government. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T17:13:32+00:00"
+    },
+    {
+      "id": "226f10d7a5f193e13bed",
+      "title": "Kendt stormagasin i Paris lukker efter 170 år",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/kendt-stormagasin-i-paris-lukker-efter-170-aar",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T17:02:23+00:00"
+    },
+    {
+      "id": "842a5e81158f4c49606b",
+      "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
+      "summary": "Significantly less crafting than expected, but there's a theme here if you squint.",
+      "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "id": "9d7e42ebb09694f91207",
+      "title": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
+      "summary": "Thousands tried to pass through small entrances at venue for Tiakola concert At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T16:48:23+00:00"
+    },
+    {
+      "id": "536f4fa411ffa1fdb403",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T16:40:24+00:00"
+    },
     {
       "id": "c6caf96f59b1a3418f4a",
       "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
@@ -288,15 +333,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-27T10:00:48+00:00"
-    },
-    {
-      "id": "11c883f5cc49f3ee7497",
-      "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
-      "summary": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent protests in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new government. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T09:45:53+00:00"
     },
     {
       "id": "8914d9820a3108245eae",
@@ -606,7 +642,7 @@
     },
     {
       "id": "9b68cabdbcb964c626a0",
-      "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+      "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganronpa 2x2 footage and 'pursue further legal action' in the most serious cases",
       "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
       "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
       "source": "PC Gamer",
@@ -4518,42 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T23:55:03+00:00"
-    },
-    {
-      "id": "52c7378456034e47b99b",
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T23:02:47+00:00"
-    },
-    {
-      "id": "6907129f9106a04347ad",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T22:46:57+00:00"
-    },
-    {
-      "id": "0fed73e8bd238cf379c3",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T22:44:35+00:00"
-    },
-    {
-      "id": "587208d531b66f8aac1f",
-      "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-      "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
-      "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T22:16:23+00:00"
     }
   ]
 }
