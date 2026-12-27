@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:55:40.558992+00:00",
+  "updated_at": "2026-12-27T13:50:54.362923+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 33,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -56,8 +56,17 @@
   ],
   "articles": [
     {
+      "id": "003845e95fe127b960c1",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-27T13:34:38+00:00"
+    },
+    {
       "id": "c6caf96f59b1a3418f4a",
-      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-21T17:59:27+00:00"
-    },
-    {
-      "id": "0f807d63192a65883fc8",
-      "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
-      "summary": "Larkspur Interactive will announce its debut title next year.",
-      "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T17:49:40+00:00"
     }
   ]
 }
