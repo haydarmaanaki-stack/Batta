@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:40:12.729592+00:00",
+  "updated_at": "2026-12-27T16:43:28.386755+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "c6caf96f59b1a3418f4a",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T16:28:24+00:00"
+    },
+    {
+      "id": "d57ee52324591aeddc37",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T16:09:39+00:00"
+    },
+    {
+      "id": "ad4b2a0c6d4d811748c7",
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-27T16:03:59+00:00"
+    },
+    {
+      "id": "f47567dab1f9744c4ebe",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T16:00:48+00:00"
+    },
+    {
+      "id": "521252eaa8c2294abde5",
+      "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+      "summary": "A majestic but incredibly boujee beast.",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "id": "839021cd1075b183b769",
+      "title": "Games are better when they don't worry whether you'll see everything",
+      "summary": "My three favorites of 2026 prove it.",
+      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-27T16:00:00+00:00"
+    },
+    {
       "id": "393d1392e4441ab81960",
       "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
       "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
@@ -65,6 +119,15 @@
       "published": "2026-12-27T15:37:15+00:00"
     },
     {
+      "id": "444f620e3d24146de766",
+      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "summary": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’ The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland’s incoming taoiseach said he would step up planning for reunification. Simon Harris, the tánaiste (deputy leader) who is to take over as taoiseach in late 2027 under the terms of the coalition deal, has said there is momentum towards unification. He said the Irish cabinet would be presented with new proposals for the “next natural step” towards constitutional change early next year. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T15:25:24+00:00"
+    },
+    {
       "id": "907feaa92c76b645e686",
       "title": "To kvinder dræbt af missilrester i Riyadh",
       "summary": "",
@@ -72,15 +135,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-27T15:06:51+00:00"
-    },
-    {
-      "id": "f47567dab1f9744c4ebe",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T15:04:29+00:00"
     },
     {
       "id": "1387593b217f615dd270",
@@ -146,15 +200,6 @@
       "published": "2026-12-27T13:34:38+00:00"
     },
     {
-      "id": "c6caf96f59b1a3418f4a",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T12:53:59+00:00"
-    },
-    {
       "id": "3a769b41a85dc35c5661",
       "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
       "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended, killing at least one person on Boxing Day. Continue reading...",
@@ -207,6 +252,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-27T11:27:19+00:00"
+    },
+    {
+      "id": "3464be18b86a17ece3d5",
+      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-27T11:04:16+00:00"
     },
     {
       "id": "09f42b99b90e88f9237d",
@@ -441,6 +495,24 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-27T04:00:40+00:00"
+    },
+    {
+      "id": "9882a4ec23955eb25eca",
+      "title": "Blocking just one protein supercharges the immune system against cancer",
+      "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-27T01:41:20+00:00"
+    },
+    {
+      "id": "731a121603ceb4e0b551",
+      "title": "Autism’s many genetic causes may share a surprising biological connection",
+      "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-27T00:46:06+00:00"
     },
     {
       "id": "6df4c9ea2c04903b7bf0",
@@ -4482,78 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T22:16:23+00:00"
-    },
-    {
-      "id": "cf29934cb3b2b59739ea",
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T22:11:56+00:00"
-    },
-    {
-      "id": "048c8f6e860fbc330d93",
-      "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-      "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to block Lana Nusseibeh, the candidate from the United Arab Emirates, starts to create serious tensions between Abu Dhabi and London. Catherine Pollard, the undersecretary general for budget, compliance and management, was appointed on an interim basis after the UN security council (UNSC) reached an impasse between Nusseibeh and Rebeca Grynspan, a Costa Rican candidate with long UN experience. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T21:56:46+00:00"
-    },
-    {
-      "id": "3ecd191bae41a4bdba1d",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "summary": "Developers are turning free data export into shareable cards.",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T21:44:38+00:00"
-    },
-    {
-      "id": "94e30b55b412fe5a14e5",
-      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T21:31:05+00:00"
-    },
-    {
-      "id": "db33c40f8ca0bde221c3",
-      "title": "FN peger på ny midlertidig generalsekretær",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T21:29:26+00:00"
-    },
-    {
-      "id": "32295bde6758c43119c9",
-      "title": "When AI can outthink us, what still makes humans special?",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T21:08:03+00:00"
-    },
-    {
-      "id": "c8068779d253e3f5c591",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T20:46:23+00:00"
-    },
-    {
-      "id": "c6167afac89d9ce89a4c",
-      "title": "Sydney mother charged with murder of her one-year-old son allegedly waited 11 hours to take him to hospital",
-      "summary": "The 24-year-old has been charged with the murder of her son at a home in Seven Hills in Sydney’s west. Get our breaking news email , free app or daily news podcast A mother who allegedly waited for 11 hours before her toddler was taken to hospital with a fatal head injury searched on Google if doctors can tell how a child sustained particular injuries, a court has heard. The 24-year-old woman, who cannot be identified for legal reasons, was refused bail in court on Tuesday after she was charged with the murder of her son. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T20:43:50+00:00"
     }
   ]
 }
