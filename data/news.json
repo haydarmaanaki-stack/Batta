@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:38:10.149293+00:00",
+  "updated_at": "2026-12-27T18:50:19.965180+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "a9d160bfcb3088cddf4d",
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "summary": "Officials said arms store was among targets in Bekaa region, and strikes followed earlier ones against militant group Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation in Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facilities. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T18:18:58+00:00"
+    },
+    {
+      "id": "f47567dab1f9744c4ebe",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T18:18:37+00:00"
+    },
+    {
+      "id": "cdc990571f2fbc018d07",
+      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+      "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T18:09:21+00:00"
+    },
+    {
+      "id": "2152465739c2c9fbfdcc",
+      "title": "12 døde i laviner og jordskred i Himalaya",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/12-doede-i-laviner-og-jordskred-i-himalaya",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T18:07:12+00:00"
+    },
+    {
+      "id": "9d1e7f041f9ce6e1f449",
+      "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
+      "summary": "It's not the first time she's expressed her gaming frustrations on social media.",
+      "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-27T18:03:36+00:00"
+    },
+    {
+      "id": "d4681413f0ec9b62aad1",
+      "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+      "summary": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
+      "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-27T18:01:35+00:00"
+    },
+    {
+      "id": "d0fac0ad2355fd9a6f4a",
+      "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
+      "summary": "They aren't real, but my heart rate says otherwise.",
+      "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-27T18:00:00+00:00"
+    },
+    {
+      "id": "c6caf96f59b1a3418f4a",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T17:51:10+00:00"
+    },
+    {
+      "id": "a6dba3b430e94e2fbf7c",
+      "title": "US northeast braces for another powerful winter storm",
+      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-27T17:48:06+00:00"
+    },
+    {
       "id": "11c883f5cc49f3ee7497",
       "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
       "summary": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new government. Continue reading...",
@@ -84,8 +165,8 @@
     },
     {
       "id": "9d7e42ebb09694f91207",
-      "title": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
-      "summary": "Thousands tried to pass through small entrances at venue for Tiakola concert At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night. Continue reading...",
+      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
       "source": "The Guardian World",
       "category": "International politik",
@@ -99,15 +180,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-27T16:40:24+00:00"
-    },
-    {
-      "id": "c6caf96f59b1a3418f4a",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T16:28:24+00:00"
     },
     {
       "id": "d57ee52324591aeddc37",
@@ -126,15 +198,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-27T16:03:59+00:00"
-    },
-    {
-      "id": "f47567dab1f9744c4ebe",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T16:00:48+00:00"
     },
     {
       "id": "521252eaa8c2294abde5",
@@ -189,15 +252,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-27T15:00:00+00:00"
-    },
-    {
-      "id": "cdc990571f2fbc018d07",
-      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-      "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T14:46:18+00:00"
     },
     {
       "id": "b1fb97f3e2b63d4e13f6",
@@ -4500,60 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-22T03:30:59+00:00"
-    },
-    {
-      "id": "23b6d67c74e2bcae57d5",
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T02:55:57+00:00"
-    },
-    {
-      "id": "25362c1666c1db0c270e",
-      "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
-      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal. The AFL club confirmed on Monday that Heeney and Warner had issued concern notices after an alleged sexual assault of adult entertainers at the East Melbourne hotel on 17 August. Continue reading...",
-      "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T02:35:45+00:00"
-    },
-    {
-      "id": "f21f03665274be2a7912",
-      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T01:03:42+00:00"
-    },
-    {
-      "id": "fcd54ea8f4c341903c8f",
-      "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-22T00:43:54+00:00"
-    },
-    {
-      "id": "6176c08f925f37151745",
-      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-      "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
-      "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T00:34:03+00:00"
-    },
-    {
-      "id": "5ee2366e50cc1621e84c",
-      "title": "The Half-Life 3 subreddit has gone feral",
-      "summary": "After The Game Awards once again failed to deliver Half-Life news, r/HalfLife3 is speaking in tongues.",
-      "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T23:55:03+00:00"
     }
   ]
 }
