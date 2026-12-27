@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:49:51.075191+00:00",
+  "updated_at": "2026-12-27T09:46:29.482702+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "8914d9820a3108245eae",
+      "title": "The sky's the limit - what can you do with a school that cost £1?",
+      "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-27T09:22:35+00:00"
+    },
+    {
+      "id": "71a67b355a98c127cda9",
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T09:18:03+00:00"
+    },
+    {
+      "id": "e986c20bd5d1efc5df58",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T09:13:58+00:00"
+    },
+    {
       "id": "bb28e622952efd44ad8f",
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
@@ -72,15 +99,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-27T08:08:22+00:00"
-    },
-    {
-      "id": "e986c20bd5d1efc5df58",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T07:45:52+00:00"
     },
     {
       "id": "f434fcf7e120fb8f72f4",
@@ -279,15 +297,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-26T23:05:52+00:00"
-    },
-    {
-      "id": "71a67b355a98c127cda9",
-      "title": "Beirut suspends all flights as protests block roads after Christmas pause",
-      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T23:03:13+00:00"
     },
     {
       "id": "0d9dce91c7657755c5b6",
@@ -4545,15 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T16:40:47+00:00"
-    },
-    {
-      "id": "70e8a04e88aba1d9f89c",
-      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-21T16:37:32+00:00"
     }
   ]
 }
