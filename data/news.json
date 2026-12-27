@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:45:34.793333+00:00",
+  "updated_at": "2026-12-27T12:55:40.558992+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 32,
+      "count": 33,
       "status": "ok"
     },
     {
@@ -56,9 +56,63 @@
   ],
   "articles": [
     {
+      "id": "c6caf96f59b1a3418f4a",
+      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T12:53:59+00:00"
+    },
+    {
+      "id": "3a769b41a85dc35c5661",
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended, killing at least one person on Boxing Day. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T12:44:01+00:00"
+    },
+    {
+      "id": "cb07da44eeeaa4154260",
+      "title": "Bauhaus advarer kunder efter datalæk",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/bauhaus-advarer-kunder-efter-datalaek",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T12:40:58+00:00"
+    },
+    {
+      "id": "637399c352e9e3b00b7d",
+      "title": "Nyt motionsfradrag kræver ekstra ressourcer i Skattestyrelsen",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/nyt-motionsfradrag-kraever-ekstra-ressourcer-i-skattestyrelsen",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T12:10:15+00:00"
+    },
+    {
+      "id": "4a0095544ef7f4063eea",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T12:01:12+00:00"
+    },
+    {
+      "id": "f3708899864c12103c62",
+      "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
+      "summary": "Wooting pushed its gaming keyboard dominance to the next level this year.",
+      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-27T12:00:00+00:00"
+    },
+    {
       "id": "807f7fa46b8df364b9ad",
       "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...",
+      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third-largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
       "source": "The Guardian World",
       "category": "International politik",
@@ -234,15 +288,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-27T07:00:44+00:00"
-    },
-    {
-      "id": "c6caf96f59b1a3418f4a",
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T06:48:17+00:00"
     },
     {
       "id": "91f90098d1e3f2decab9",
@@ -1851,8 +1896,8 @@
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-24T12:52:12+00:00"
     },
     {
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-21T17:49:40+00:00"
-    },
-    {
-      "id": "0b68397e56dfed69d97d",
-      "title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
-      "summary": "\"Recruit companions. Level them up into powerful allies.\" That's all I need to hear.",
-      "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T17:45:38+00:00"
-    },
-    {
-      "id": "099b41f740ac40da11c3",
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T17:38:19+00:00"
-    },
-    {
-      "id": "342cfea2b9dc0d3f72ba",
-      "title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
-      "summary": "Now do it with a 90s Windows computer.",
-      "url": "https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T17:35:59+00:00"
-    },
-    {
-      "id": "2ef7b3d6416642598cef",
-      "title": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown",
-      "summary": "Sapporo City is where Crypton Future Media, the company that created Miku, is headquartered.",
-      "url": "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T17:00:46+00:00"
-    },
-    {
-      "id": "3a291070e24369600646",
-      "title": "We may have spotted a cluster of the Universe's first stars",
-      "summary": "The earliest stars were built with little beyond hydrogen and helium.",
-      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T16:54:31+00:00"
     }
   ]
 }
