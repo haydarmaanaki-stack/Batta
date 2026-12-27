@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:41:50.445944+00:00",
+  "updated_at": "2026-12-27T11:45:34.793333+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,15 @@
     }
   ],
   "articles": [
+    {
+      "id": "807f7fa46b8df364b9ad",
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T11:27:19+00:00"
+    },
     {
       "id": "09f42b99b90e88f9237d",
       "title": "14.000 er blevet smittet med ebola i DR Congo - halvdelen er døde",
@@ -684,15 +693,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-26T12:10:29+00:00"
-    },
-    {
-      "id": "807f7fa46b8df364b9ad",
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T12:00:22+00:00"
     },
     {
       "id": "ceea365937a921de0d16",
