@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:55:19.085384+00:00",
+  "updated_at": "2026-12-27T05:49:29.292607+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "393d1392e4441ab81960",
+      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T05:20:03+00:00"
+    },
+    {
+      "id": "c6caf96f59b1a3418f4a",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T05:17:18+00:00"
+    },
+    {
+      "id": "f038cab3a00bbf608e0e",
+      "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the threat of permanent closure, just as Royal Life Saving Australia launched a national plan to save the nation’s swimming infrastructure. The regional council of Loddon Shire, north of Bendigo, voted this month to accept the recommendations of an external review giving a bleak outlook on the viability of public pools in the small goldfield communities of Boort, Inglewood, Mitiamo, Pyramid Hill and Wedderburn. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T05:12:28+00:00"
+    },
+    {
       "id": "33f1da88f9ea04de62bc",
       "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
       "summary": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about 18,000 customers could have been compromised. Electrolux discovered a “potential breach” and shut down its e-commerce operations on Christmas Day, telling customers malicious code had been on its retail websites for months. Continue reading...",
@@ -63,15 +90,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-27T04:26:39+00:00"
-    },
-    {
-      "id": "393d1392e4441ab81960",
-      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T04:12:33+00:00"
     },
     {
       "id": "89f5771e7db4a1131cdd",
@@ -108,15 +126,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-27T00:40:13+00:00"
-    },
-    {
-      "id": "c6caf96f59b1a3418f4a",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T00:38:41+00:00"
     },
     {
       "id": "6df4c9ea2c04903b7bf0",
@@ -175,7 +184,7 @@
     {
       "id": "e31d59641e03b1ba53b1",
       "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-      "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months. People heard warplanes coming from south Lebanon moments before an explosion and a plume of smoke in the town of Dohat al-Hoss, six miles [10km] south of Beirut airport, on Saturday evening. Continue reading...",
+      "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since Israel and Lebanon agreed to a US-brokered ceasefire in June. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T14:31:15+00:00"
-    },
-    {
-      "id": "0146ceecd72dcc2e6e5c",
-      "title": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
-      "summary": "It's a destruction derby out there.",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T14:19:41+00:00"
     }
   ]
 }
