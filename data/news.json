@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:43:22.074066+00:00",
+  "updated_at": "2026-12-27T20:42:28.311345+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "5f299bec02c5ded36360",
+      "title": "Russiske fly krænkede norsk luftrum to gange i år",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/russiske-fly-kraenkede-norsk-luftrum-gange-i-aar",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T20:02:08+00:00"
+    },
+    {
+      "id": "3f73da3aab01ebd2a4c3",
+      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+      "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T20:01:39+00:00"
+    },
+    {
+      "id": "594c9c136cbbc684f7a3",
+      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+      "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions The Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation grows that the Trump administration could use military force to oust Cuba’s communist government, which has ruled the island since the first days of 1959 . The regional bloc, which brings together 23 developing states and territories in the region, but not the US or Cuba, said it “stands ready to engage” with both governments as an interlocutor to head off a confrontation between the two nations. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T19:52:14+00:00"
+    },
     {
       "id": "9fe92311189ab962d853",
       "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T04:02:50+00:00"
-    },
-    {
-      "id": "a4958c49bace5f8caef2",
-      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
-      "summary": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American technology. It is unclear if President Donald Trump will sign the bill into law, given last year he appeared to favour the easing of chip export restrictions to China. In addition, the legislation could spark new trade tensions between the US and China. The EU is also affected and the bloc has quickly expressed its displeasure. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T03:55:45+00:00"
-    },
-    {
-      "id": "97c24acb71cf76f653f5",
-      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
-      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T03:49:39+00:00"
-    },
-    {
-      "id": "9da8c8f892de118e45f9",
-      "title": "This bacteria-powered computer gets more powerful as it grows",
-      "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-22T03:47:23+00:00"
     }
   ]
 }
