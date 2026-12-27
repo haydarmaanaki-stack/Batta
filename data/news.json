@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:00:20.490636+00:00",
+  "updated_at": "2026-12-27T02:54:06.208557+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "33f1da88f9ea04de62bc",
+      "title": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
+      "summary": "Appliance giant says ‘malicious script’ discovered on Christmas Day had been embedded on its websites since 1 September Get our breaking news email , free app or daily news podcast Credit card details of approximately 18,000 customers of appliance giant Electrolux may have been compromised by malicious code the company says was infecting its retail websites for months. Five Australian retail websites of appliance giant Electrolux were back online and “operating normally” on Sunday after the company discovered a “potential breach” and shut down its e-commerce operations on Christmas Day. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T01:57:17+00:00"
+    },
+    {
+      "id": "11c883f5cc49f3ee7497",
+      "title": "Large protest against new government in Israel erupts into ‘severe violence’",
+      "summary": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled on to Tel Aviv’s main highway. Police said 31 officers were wounded and about 100 people arrested before order was restored. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T01:52:53+00:00"
+    },
+    {
+      "id": "aa4c2e1fe144b7beeb83",
+      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+      "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for next week. Christie Johnson from the Bureau of Meteorology said a tropical low developing off the Cape York peninsula was expected to form a tropical cyclone later on Sunday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T01:28:23+00:00"
+    },
+    {
       "id": "e986c20bd5d1efc5df58",
       "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
@@ -81,15 +108,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-27T00:03:03+00:00"
-    },
-    {
-      "id": "33f1da88f9ea04de62bc",
-      "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
-      "summary": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands Get our breaking news email , free app or daily news podcast Five Australian retail websites of appliance giant Electrolux are back online and “operating normally” after the company discovered malicious code may have infected its systems for months. The company had been made aware on Christmas Day that a “potential breach was located” on five of its online portals, including the main e-commerce portals of its most high-profile brands. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T23:24:00+00:00"
     },
     {
       "id": "0893733163d2873a7605",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T13:49:18+00:00"
-    },
-    {
-      "id": "8ad5f5688b48b59e1966",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-21T13:26:08+00:00"
-    },
-    {
-      "id": "609a106f44bd4f81a363",
-      "title": "Preben Elkjær stopper på Viaplay efter 29 år",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-21T13:23:40+00:00"
     }
   ]
 }
