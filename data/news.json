@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:42:42.346695+00:00",
+  "updated_at": "2026-12-27T15:40:12.729592+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 25,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "393d1392e4441ab81960",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T15:37:15+00:00"
+    },
+    {
+      "id": "907feaa92c76b645e686",
+      "title": "To kvinder dræbt af missilrester i Riyadh",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/kvinder-draebt-af-missilrester-i-riyadh",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-27T15:06:51+00:00"
+    },
+    {
+      "id": "f47567dab1f9744c4ebe",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-27T15:04:29+00:00"
+    },
+    {
+      "id": "1387593b217f615dd270",
+      "title": "Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself",
+      "summary": "Your smoke too tough. Your swag too different.",
+      "url": "https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-27T15:00:00+00:00"
+    },
+    {
+      "id": "cdc990571f2fbc018d07",
+      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+      "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups. Continue reading...",
+      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T14:46:18+00:00"
+    },
     {
       "id": "b1fb97f3e2b63d4e13f6",
       "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
@@ -237,7 +282,7 @@
     },
     {
       "id": "ec39457ddc85fd823d88",
-      "title": "Mindst ni dræbt i kaos ved koncert i Cameroun",
+      "title": "Mindst 21 dræbt i kaos ved koncert i Cameroun",
       "summary": "",
       "url": "https://www.dr.dk/nyheder/seneste/mindst-ni-draebt-i-kaos-ved-koncert-i-cameroun",
       "source": "DR",
@@ -270,15 +315,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-27T07:26:31+00:00"
-    },
-    {
-      "id": "393d1392e4441ab81960",
-      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T07:26:19+00:00"
     },
     {
       "id": "774cc7d0a85a2f3d6c35",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-21T20:43:50+00:00"
-    },
-    {
-      "id": "58c921c5fd99486f72ac",
-      "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
-      "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
-      "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-21T20:37:14+00:00"
-    },
-    {
-      "id": "6bd8d134b36516b1a812",
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T20:29:59+00:00"
-    },
-    {
-      "id": "3949b015f5d0fba34502",
-      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T19:11:18+00:00"
-    },
-    {
-      "id": "ca91afae2c586c19c11d",
-      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-21T19:08:04+00:00"
     }
   ]
 }
