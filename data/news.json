@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:14:30.847218+00:00",
+  "updated_at": "2026-12-28T06:09:15.361020+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 24,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -56,9 +56,36 @@
   ],
   "articles": [
     {
+      "id": "1a2262f520ec1bd47c22",
+      "title": "The 10 most anticipated video games of 2027",
+      "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the makers of the Yakuza/Like a Dragon series of beautifully produced crime-drama games, Stranger Than Heaven follows a Japanese-American orphan across 50 years and five Japanese cities, beginning in 1915. A lavish depiction of a life of crime in a long-gone era – featuring a somewhat uncomfortable posthumous cameo from Tupac Shakur. • 15 January Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-28T06:00:12+00:00"
+    },
+    {
+      "id": "8bf9444eb1356abbb606",
+      "title": "Japan henretter mand bag massedrab på bosted",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/japan-henretter-mand-bag-massedrab-paa-bosted",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T05:28:18+00:00"
+    },
+    {
+      "id": "65c71874636bfda492f2",
+      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email , free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. Concern over the extreme conditions forced the Beyond the Valley music festival in Victoria to cancel the first two days of the event just hours before it was scheduled to start. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T05:15:07+00:00"
+    },
+    {
       "id": "362be84d7ec7a7f270b3",
       "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
-      "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery An intense storm has come ashore in north Queensland but, despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hines said the tropical low crossed onto land from the east at about midday, Queensland time, 50km north of Cape Flattery. Continue reading...",
+      "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email , free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hines said the tropical low crossed on to land from the east at about midday Monday, Queensland time, 50km north of Cape Flattery. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
       "source": "The Guardian World",
       "category": "International politik",
@@ -81,15 +108,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-28T04:52:41+00:00"
-    },
-    {
-      "id": "65c71874636bfda492f2",
-      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. It comes as Beyond the Valley, a major music festival in Victoria, made the “difficult decision” not to proceed with the first two days of the festival just hours before it was scheduled to start, due to concern over the extreme conditions. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T04:38:04+00:00"
     },
     {
       "id": "c324f4808337d4d9c291",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T09:00:02+00:00"
-    },
-    {
-      "id": "e07fd2a8ab169c6e9ea0",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
-      "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T08:53:39+00:00"
-    },
-    {
-      "id": "6771c4018ca423182b04",
-      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-      "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? The UK’s tax office failed to inform 8.5 million people that their data had been stolen by hackers after they exploited a “high risk” vulnerability in the system. Millions of names and addresses were accessed by a “threat actor” in 2023, when an unpatched vulnerability in a server used by HM Revenue and Customs (HMRC) was exploited. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T08:35:26+00:00"
     }
   ]
 }
