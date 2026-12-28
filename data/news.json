@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:54:53.560955+00:00",
+  "updated_at": "2026-12-28T16:57:27.320498+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "827ca001ae2b6bb969c4",
+      "title": "Kælderbrand i Brønshøj er muligvis påsat",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/kaelderbrand-i-broenshoej-er-muligvis-paasat",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T16:40:41+00:00"
+    },
+    {
+      "id": "4b3bf4347b8fd6feb65e",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T16:36:02+00:00"
+    },
+    {
+      "id": "23bb837f7014d2690311",
+      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels. A group of people were in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T16:16:31+00:00"
+    },
+    {
+      "id": "ed6aa9968cbcaf832579",
+      "title": "Fem mænd varetægtsfængslet for stor mængde opioid-piller",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fem-maend-varetaegtsfaengslet-stor-maengde-opioid-piller",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T16:15:13+00:00"
+    },
+    {
+      "id": "68eb1eb74689aa119c6f",
+      "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
+      "summary": "A time which now seems quite distant.",
+      "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "id": "708fbd098815e87daff1",
+      "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
+      "summary": "I'm here for the tech if not fully for the mouse itself.",
+      "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "id": "7c945e3ea1190f6278ad",
+      "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
+      "summary": "People familiar tell the Guardian senior leaders in Congress weren’t notified despite White House claiming they were US attacks Cuba – live updates Multiple Democratic members of the “gang of eight”, the senior leaders in Congress who are typically briefed on the most sensitive intelligence and military operations, say they were not briefed or consulted before Donald Trump ’s strikes on Cuba, despite the White House claiming the group had been notified. An administration official told the Wall Street Journal that the “gang of eight” had been notified before the early morning strikes. At a press conference at Mar-a-Lago on Monday morning, Trump said “Marco [Rubio] called everyone last night, some were not there, some didn’t pick up their phone, some did”, referring to his secretary of state. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T15:54:02+00:00"
+    },
+    {
       "id": "4c954ec05b44a6aeb1d8",
       "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
       "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in Miami’s neighborhood known as Little Havana filled the streets early on Monday to celebrate the US strike on their homeland, with police forced to close roads to contain the crowds. Hundreds in the south Florida Cuban-American stronghold west of downtown Miami gathered at the Cafe Versailles, the Cuban restaurant on Calle Ocho, the district’s main thoroughfare. Residents have traditionally assembled at the popular watering hole to mark significant moments in Cuban history, such as the death of dictator Fidel Castro in 2016. Continue reading...",
@@ -63,6 +126,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-28T15:49:51+00:00"
+    },
+    {
+      "id": "2992ec5dd8ed2a065c90",
+      "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
+      "summary": "After days of reports of a large US military buildup, many in Havana did not notice their country had been bombed US attacks Cuba – live updates Why has the US attacked Cuba? Evelyn was at the gate of her mother’s house in Casablanca, a worn and less than prosperous neighbourhood on the eastern edge of Havana Bay. “There were six explosions,” she said. “It was terrifying. I have two children; I threw them under the bed, which is made of iron.” Nearby, a large crowd of people had formed; they too had been woken by the US military’s “precision” attack on a naval shipyard. “The lights flickered after the first hit,” said one man. “Then after the second they went out.” Another noted the risk to the population: “If there had been a slight mistake, the ones who would have suffered would have been the people.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T15:38:45+00:00"
     },
     {
       "id": "a8a5b10d9ee9313f471b",
@@ -119,15 +191,6 @@
       "published": "2026-12-28T14:35:19+00:00"
     },
     {
-      "id": "4b3bf4347b8fd6feb65e",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-28T14:23:43+00:00"
-    },
-    {
       "id": "a562a9fc46c6af53c8a2",
       "title": "Why has the US launched an attack on Cuba?",
       "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
@@ -162,15 +225,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-28T14:11:21+00:00"
-    },
-    {
-      "id": "7c945e3ea1190f6278ad",
-      "title": "Democratic and Republican lawmakers condemn ‘unprovoked’ US airstrikes on Cuba",
-      "summary": "US lawmakers respond with bipartisan dismay after the attack was launched without congressional authorization US attacks Cuba – live updates US lawmakers were reacting to US airstrikes on Cuba with initial bipartisan dismay as Democrats and some Republicans expressed condemnation that the attack in the early hours of Monday was launched without congressional authorization. Ruben Gallego, a Democratic congressman and military veteran who represents Arizona said on social media that Donald Trump “and his family won’t be the ones fighting this stupid war. It’ll be the poor kids from working-class communities. Same as Iraq. And same as Iran. The American people were clear: no more foreign wars.” Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T14:04:17+00:00"
     },
     {
       "id": "341679192bd1b8ebb838",
@@ -297,15 +351,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-28T12:15:53+00:00"
-    },
-    {
-      "id": "23bb837f7014d2690311",
-      "title": "Arrest made as man and girl die after being hit by jetski at Melbourne beach",
-      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels. A group of people were swimming in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T12:07:33+00:00"
     },
     {
       "id": "ec64a579361922cd5166",
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-22T17:24:08+00:00"
-    },
-    {
-      "id": "efa63e8ccad9d7475a04",
-      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T17:21:29+00:00"
-    },
-    {
-      "id": "71c683c4ef2f7c32c37b",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T17:20:26+00:00"
-    },
-    {
-      "id": "dfd84b20bf95e9d3d71f",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T17:11:51+00:00"
-    },
-    {
-      "id": "ef1d3e2f4e32db9b26d5",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T16:41:08+00:00"
-    },
-    {
-      "id": "f24cacbcf9b8dad316a0",
-      "title": "Microsoft has dropped two new Bliss-inspired wallpapers to thank Windows 11 Insiders, but you can download them as themes, too",
-      "summary": "A little end of year gift.",
-      "url": "https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-22T16:07:00+00:00"
     }
   ]
 }
