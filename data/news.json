@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:54:00.702637+00:00",
+  "updated_at": "2026-12-28T13:06:31.706143+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -50,19 +50,37 @@
     },
     {
       "source": "Smithsonian History",
-      "count": 20,
+      "count": 21,
       "status": "ok"
     }
   ],
   "articles": [
     {
-      "id": "d0a9908c00cb25bc2f94",
-      "title": "Why has the US attacked Cuba, and what might happen next?",
-      "summary": "News of a US military strike on a military facility in Havana follows year-long pressure campaign by Trump administration • US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what might come next. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T11:42:22+00:00"
+      "id": "0dedfcf6a7e464994fe2",
+      "title": "2026 was the year that AI changed security forever",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-28T13:00:38+00:00"
+    },
+    {
+      "id": "9d0096f6cb6e0d5264e9",
+      "title": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery",
+      "summary": "The magazine's most-read articles of the year included a feature about a French couple's failed plot to steal Cambodian antiquities, a book excerpt that reveals new truths about a founding father and a profile of a teenage inventor",
+      "url": "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056/",
+      "source": "Smithsonian History",
+      "category": "Historie og arkæologi",
+      "published": "2026-12-28T12:45:00+00:00"
+    },
+    {
+      "id": "22869cfdf36947d1a0b0",
+      "title": "31-årig mand tiltalt for drab på 77-årig",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/31-aarig-mand-tiltalt-drab-paa-77-aarig",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T12:43:12+00:00"
     },
     {
       "id": "4b3bf4347b8fd6feb65e",
@@ -71,25 +89,97 @@
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-28T11:41:32+00:00"
+      "published": "2026-12-28T12:28:29+00:00"
     },
     {
-      "id": "9bff6d4096db579cff51",
-      "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
-      "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961. And despite voters’ anger over the US war in Iran and ensuing economic fallout, the Trump administration’s attack signalled that the US president will double down on his aggressive foreign policy as he enters the lame duck era of his final term in the Oval Office. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T11:09:04+00:00"
+      "id": "2580ae1ab892be6a014b",
+      "title": "Fem mister kørekortet i op til ti år efter kap- og væddekørsel",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/fem-mister-koerekortet-i-op-til-ti-aar-efter-kap-og-vaeddekoersel",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T12:23:10+00:00"
     },
     {
       "id": "18dd5dc835cb6a18ca76",
       "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance with Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
+      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance, with the Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-28T11:06:54+00:00"
+      "published": "2026-12-28T12:18:18+00:00"
+    },
+    {
+      "id": "d0a9908c00cb25bc2f94",
+      "title": "Why has the US attacked Cuba, and what might happen next?",
+      "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what could come next. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T12:15:53+00:00"
+    },
+    {
+      "id": "23bb837f7014d2690311",
+      "title": "Arrest made as man and girl die after being hit by jetski at Melbourne beach",
+      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels. A group of people were swimming in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T12:07:33+00:00"
+    },
+    {
+      "id": "ec64a579361922cd5166",
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T12:07:00+00:00"
+    },
+    {
+      "id": "791e19611c71e66771ce",
+      "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
+      "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian leadership said on Monday. The briefing to US media claimed Vance and Bessent had on 5 December written a letter to the Iranian leadership, delivered through what the US described as multiple channels, seeking talks within days, but there had been no positive response from Iran. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T12:06:48+00:00"
+    },
+    {
+      "id": "c9301c9c463be68afd2e",
+      "title": "Bakers bemoan impossible cake designs inspired by AI",
+      "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wits’ end after being bombarded with impossible briefs thanks to customers using AI to mock up their dream cakes. Continue reading...",
+      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-28T12:00:19+00:00"
+    },
+    {
+      "id": "1265a94f1eed19cd23a2",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-28T12:00:05+00:00"
+    },
+    {
+      "id": "91b5714905214225669f",
+      "title": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE",
+      "summary": "The best of a bad year.",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "id": "9bff6d4096db579cff51",
+      "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961. And despite US voters’ anger over the war in Iran and ensuing economic fallout, the attack signalled that Trump will double down on his aggressive foreign policy as he enters the lame-duck era of his final term in the Oval Office. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T11:09:04+00:00"
     },
     {
       "id": "86927aa3d9988afa9590",
@@ -121,7 +211,7 @@
     {
       "id": "41459215a567a84fd125",
       "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-      "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. That is a conservative estimate and is certain to rise much higher. As scientists predict 2027 will be even hotter, the Guardian looks back at a year of droughts, fires and floods as a reminder that, unless the world takes urgent action to cut emissions, this disastrous year will be one of the best of the rest of our lives. Continue reading...",
+      "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. That is a conservative estimate and is certain to rise much higher. As scientists predict 2027 will be even hotter, the Guardian looks back at a year of droughts, fires and floods as a reminder that unless the world takes urgent action to cut emissions, this disastrous year will be one of the best of the rest of our lives. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
       "source": "The Guardian World",
       "category": "International politik",
@@ -144,15 +234,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-28T09:35:35+00:00"
-    },
-    {
-      "id": "23bb837f7014d2690311",
-      "title": "Arrest made as man and girl die after being hit by jetski at Melbourne beach, police say",
-      "summary": "A man has been arrested after two swimmers died at Altona after an incident involving a jetski, police say Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb. A group of people were swimming in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T09:32:08+00:00"
     },
     {
       "id": "c9d2c53a4de3acfe9cf1",
@@ -4473,87 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-22T14:23:40+00:00"
-    },
-    {
-      "id": "e327dcc84138612be25d",
-      "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
-      "summary": "Victor Manuel Rocha’s 2024 conviction revealed one of the longest-running betrayals in US foreign service history A former US ambassador who spent decades working for Cuba as a spy has agreed to be stripped of his citizenship – while also withdrawing a sworn admission that he began working for the Cuban government before he became an American citizen. Victor Manuel Rocha, 76, a former American ambassador to Bolivia, has been serving a 15-year federal prison sentence after admitting in 2024 that he had worked as an agent for Cuba while he was working at the US state department. The Associated Press contributed reporting Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T14:18:33+00:00"
-    },
-    {
-      "id": "47245b4c3d628f47ba29",
-      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T14:12:21+00:00"
-    },
-    {
-      "id": "5ec3e3cc62b349f4cb75",
-      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-      "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T14:00:07+00:00"
-    },
-    {
-      "id": "7730ade3648a21ea7580",
-      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-      "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-22T13:59:40+00:00"
-    },
-    {
-      "id": "1f7831371cf35e4966e8",
-      "title": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too",
-      "summary": "Just $5 to steal one of the Steam Machine's sweetest features.",
-      "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-22T13:44:09+00:00"
-    },
-    {
-      "id": "8ae3f8d100b2491b11e8",
-      "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-      "summary": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway. Iran also struck Ali Al Salem, a US airbase in Kuwait, on Tuesday using surface-to-surface missiles, but said the attack was in response to a separate US violation of airspace in the Jask region close to the strait of Hormuz. A near-daily naval battle is under way to prevent oil tankers not authorised by Iran from passing through the strait. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T13:27:25+00:00"
-    },
-    {
-      "id": "06014a6840954f1d7f4f",
-      "title": "Chinese spies thought to have targeted US news site reporting on national security",
-      "summary": "Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage threats to journalism. It emerged in July that an account on the encrypted messaging app Signal intended for use by confidential sources to contact the Intercept , a New York outlet, had been hijacked. It meant potentially highly sensitive messages intended for journalists could have been read by unknown recipients. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T13:13:07+00:00"
-    },
-    {
-      "id": "44da49031d57be6082d5",
-      "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
-      "summary": "Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs Get our daily political email , free app or daily news podcast Every politician in Australia’s parliament will be issued with mobile duress alarms registered with triple zero as security is ramped up following the alleged attack on Victorian MP Helen Haines . Two months after the alleged attack, the government has announced several new security measures for MPs, including mobile duress alarms, after some MPs expressed frustration that changes to security processes have not been updated fast enough, leaving them and their staff feeling vulnerable. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T13:01:04+00:00"
-    },
-    {
-      "id": "207c9bfbef89de57efd3",
-      "title": "Nearly one in 10 recently bought properties selling at a loss as Australia’s house price downturn hits",
-      "summary": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email , free app or daily news podcast Almost one in 10 recent property buyers who sold in the September quarter recorded a loss, as Australia’s largest housing downturn in 40 years puts the squeeze on new homeowners looking to sell. Of the properties bought within the past two years and sold during that quarter, 9.9% ended up in the red, nearly double the rate of the previous three-month period, data released by Cotality showed. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T13:01:03+00:00"
     }
   ]
 }
