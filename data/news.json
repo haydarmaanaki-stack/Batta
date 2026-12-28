@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:38:59.796814+00:00",
+  "updated_at": "2026-12-28T01:14:11.683940+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "cd0b26629de9e144238e",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-28T00:20:31+00:00"
+    },
+    {
+      "id": "362be84d7ec7a7f270b3",
+      "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+      "summary": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday A tropical low is now “unlikely” to form into Australia’s first cyclone of the season before crossing the Queensland coast on Monday, the Bureau of Meteorology says, but could still bring flash flooding alongside heavy rain and damaging wind. Sarah Scully from the BoM said it was “unlikely” for the storm to reach tropical cyclone strength before reaching the coast “but it is still going to be very wet and windy”. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-27T23:39:54+00:00"
+    },
+    {
       "id": "f47567dab1f9744c4ebe",
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
@@ -67,7 +85,7 @@
     {
       "id": "b33b5d6d167b9ad1d916",
       "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-      "summary": "Exit polls give student-backed chemistry professor 86.6% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The student movement said preliminary results on Sunday showed Saičić won 86.6% of the vote, avoiding the need for a run-off. Continue reading...",
+      "summary": "Early results give student-backed chemistry professor 80% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The student movement said preliminary results on Sunday showed Saičić won 86.6% of the vote, avoiding the need for a run-off. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-22T06:04:16+00:00"
-    },
-    {
-      "id": "1ca5eede96ba01348021",
-      "title": "TV drama based on Cachou the poisoned bear sparks row in rural Spain",
-      "summary": "Authorities in region where animal died have accused series of peddling rural stereotypes, but makers say it is fictional Authorities in a small region of the Spanish Pyrenees have accused the makers of a new TV drama based on the notorious poisoning of a brown bear of peddling urban-centric “stereotypes and distortions” that are damaging the reputation of the area and its inhabitants. The thriller Matar a un oso (The Killing of a Bear) is inspired by the death of Cachou, a six-year-old 140kg (310lb) bear that was found dead in a forest in the Val d’Aran region of north-east Spain in April 2020. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T06:00:56+00:00"
-    },
-    {
-      "id": "d7948fb4e4e216d53de0",
-      "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
-      "summary": "UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former Guantánamo prisoners to Yemen, saying it would put their lives at “grave risk”. The 11 Yemeni men have been living in Oman for two years after they were transferred there from the Guantánamo Bay prison camp by the US in the last days of the Biden administration in January 2025. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T06:00:55+00:00"
     }
   ]
 }
