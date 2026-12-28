@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:07:44.874825+00:00",
+  "updated_at": "2026-12-28T10:59:27.727453+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "af18e7a96cbde87812df",
+      "title": "US launches ‘precision strike’ against Cuba, Trump says",
+      "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest updates Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. The president declared the attack a success and warned the Cuban government that any retaliation would be met with a far greater show of force. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T10:49:45+00:00"
+    },
+    {
+      "id": "4b3bf4347b8fd6feb65e",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T10:28:26+00:00"
+    },
+    {
+      "id": "d6095d23970bae9f4ab6",
+      "title": "Russisk skibsfører påsejler Dronning Margrethes Bro",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/russisk-skibsfoerer-paasejler-dronning-margrethes-bro",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T10:12:21+00:00"
+    },
+    {
       "id": "41459215a567a84fd125",
       "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
       "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. That is a conservative estimate and is certain to rise much higher. As scientists predict 2027 will be even hotter, the Guardian looks back at a year of droughts, fires and floods as a reminder that, unless the world takes urgent action to cut emissions, this disastrous year will be one of the best of the rest of our lives. Continue reading...",
@@ -65,15 +92,6 @@
       "published": "2026-12-28T09:56:40+00:00"
     },
     {
-      "id": "4b3bf4347b8fd6feb65e",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-28T09:53:59+00:00"
-    },
-    {
       "id": "c40f2a63fa298c9d98f7",
       "title": "Extreme snowfall kills at least nine in Kashmir region",
       "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of both Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of deaths. Kashmir’s exceptional snowfall was caused by a western disturbance – a storm that begins in the Mediterranean before sweeping rain into the Indian subcontinent. Continue reading...",
@@ -81,6 +99,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-28T09:36:50+00:00"
+    },
+    {
+      "id": "3e32b5646a69330d0176",
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T09:35:35+00:00"
     },
     {
       "id": "23bb837f7014d2690311",
@@ -4527,33 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-22T12:31:09+00:00"
-    },
-    {
-      "id": "89225ff643ee415b10f0",
-      "title": "Tre mænd tilstår i Danmarks største lattergassag",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-22T12:27:53+00:00"
-    },
-    {
-      "id": "f211be909e473666a31e",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T12:25:25+00:00"
-    },
-    {
-      "id": "415280fbc8c553c7f54d",
-      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T11:56:42+00:00"
     }
   ]
 }
