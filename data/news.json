@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:57:27.320498+00:00",
+  "updated_at": "2026-12-28T17:52:02.801110+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,96 @@
     }
   ],
   "articles": [
+    {
+      "id": "8b7d0dd613ad2f769d47",
+      "title": "Slovakiets premierminister opfordrer Putin til flere våbenhviler",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/slovakiets-premierminister-opfordrer-putin-til-flere-vaabenhviler",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-28T17:33:54+00:00"
+    },
+    {
+      "id": "b372cacbe7f19b2780bc",
+      "title": "Magnus Carlsen misser guldet ved VM i hurtigskak",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-misser-guldet-ved-vm-i-hurtigskak",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T17:31:41+00:00"
+    },
+    {
+      "id": "af7c74a7919c5f63e460",
+      "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
+      "summary": "Sometimes a game can hit all the right notes in a single session.",
+      "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-28T17:29:20+00:00"
+    },
+    {
+      "id": "791e19611c71e66771ce",
+      "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+      "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian leadership said on Monday. The briefing to US media claimed Vance and Bessent had on 5 December written a letter to the Iranian leadership, delivered through what the US described as multiple channels, seeking talks within days, but there had been no positive response from Iran. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T17:16:46+00:00"
+    },
+    {
+      "id": "c2eaf17743cf78902df3",
+      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-28T17:07:57+00:00"
+    },
+    {
+      "id": "03a243751a206fe90f2c",
+      "title": "Why zombie-ant corpses linger longer",
+      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-28T17:05:07+00:00"
+    },
+    {
+      "id": "534950dbff8ae4cfa38b",
+      "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
+      "summary": "We've reviewed 205 different products this year. It was definitely not a fallow 12 months.",
+      "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-28T17:00:00+00:00"
+    },
+    {
+      "id": "d0a9908c00cb25bc2f94",
+      "title": "Why has the US attacked Cuba, and what might happen next?",
+      "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what could come next. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T16:58:45+00:00"
+    },
+    {
+      "id": "029b24c5c22c1e1d62ae",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-28T16:53:48+00:00"
+    },
+    {
+      "id": "2201e25c8141e1ffaa93",
+      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his officials were only prepared to talk to the regime in Havana for a short period of time. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T16:52:09+00:00"
+    },
     {
       "id": "827ca001ae2b6bb969c4",
       "title": "Kælderbrand i Brønshøj er muligvis påsat",
@@ -121,7 +211,7 @@
     {
       "id": "4c954ec05b44a6aeb1d8",
       "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in Miami’s neighborhood known as Little Havana filled the streets early on Monday to celebrate the US strike on their homeland, with police forced to close roads to contain the crowds. Hundreds in the south Florida Cuban-American stronghold west of downtown Miami gathered at the Cafe Versailles, the Cuban restaurant on Calle Ocho, the district’s main thoroughfare. Residents have traditionally assembled at the popular watering hole to mark significant moments in Cuban history, such as the death of dictator Fidel Castro in 2016. Continue reading...",
+      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in the Miami neighborhood known as Little Havana filled the streets early on Monday to celebrate the US strike on their homeland, with police forced to close roads to contain the crowds. Hundreds in the south Florida Cuban-American stronghold west of downtown Miami gathered at the Cafe Versailles, the Cuban restaurant on Calle Ocho, the district’s main thoroughfare. Residents have traditionally assembled at the popular watering hole to mark significant moments in Cuban history, such as the death of dictator Fidel Castro in 2016. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
       "source": "The Guardian World",
       "category": "International politik",
@@ -135,6 +225,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-28T15:38:45+00:00"
+    },
+    {
+      "id": "8d633bdd5a9e87413dbc",
+      "title": "A common mineral may hold the key to shutting down gut inflammation",
+      "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-28T15:23:23+00:00"
     },
     {
       "id": "a8a5b10d9ee9313f471b",
@@ -162,6 +261,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-28T15:00:00+00:00"
+    },
+    {
+      "id": "eb15689f0f40e0f7a152",
+      "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
+      "summary": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data suggests that correcting vitamin D deficiency could reduce cancer mortality by approximately 13% among people with insufficient levels.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-28T14:50:22+00:00"
     },
     {
       "id": "e0e31a33b9d63fc92823",
@@ -344,15 +452,6 @@
       "published": "2026-12-28T12:18:18+00:00"
     },
     {
-      "id": "d0a9908c00cb25bc2f94",
-      "title": "Why has the US attacked Cuba, and what might happen next?",
-      "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what could come next. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T12:15:53+00:00"
-    },
-    {
       "id": "ec64a579361922cd5166",
       "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
       "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
@@ -360,15 +459,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-28T12:07:00+00:00"
-    },
-    {
-      "id": "791e19611c71e66771ce",
-      "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
-      "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian leadership said on Monday. The briefing to US media claimed Vance and Bessent had on 5 December written a letter to the Iranian leadership, delivered through what the US described as multiple channels, seeking talks within days, but there had been no positive response from Iran. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T12:06:48+00:00"
     },
     {
       "id": "c9301c9c463be68afd2e",
@@ -425,6 +515,15 @@
       "published": "2026-12-28T10:49:45+00:00"
     },
     {
+      "id": "d26cb113bd7717624005",
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-28T10:42:26+00:00"
+    },
+    {
       "id": "d6095d23970bae9f4ab6",
       "title": "Russisk skibsfører påsejler Dronning Margrethe II’s Bro",
       "summary": "",
@@ -441,6 +540,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-28T09:56:40+00:00"
+    },
+    {
+      "id": "a092c02dc46fa2549f25",
+      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+      "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-28T09:53:23+00:00"
     },
     {
       "id": "c40f2a63fa298c9d98f7",
@@ -621,6 +729,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-28T03:10:33+00:00"
+    },
+    {
+      "id": "7aff4c39ee4255eff8da",
+      "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+      "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-28T01:38:02+00:00"
     },
     {
       "id": "24d399ff846e18a056af",
@@ -1075,7 +1192,7 @@
     {
       "id": "834e0721c92180515a67",
       "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
-      "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date In some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not. There have been heaps of masterful, under-seen examples of the genre in the 2020s alone: I’ve loved Paul B Preciado’s bewitching documentary-essay Orlando, A Political Biography , the cruisey and poetic A Prince and the Québécois drag romance Solo . Occasionally a bigger distributor will pick up an arthouse gem and help it to find the audience it deserves, like when Neon steered the Afghan-set animation Flee to three Oscar nominations or Mubi made a virtue of Passages getting slapped with an NC-17 rating and opted to release Ira Sachs’s film unrated in the US. In general, though, you’ve had to go looking for the best of recent queer cinema on niche streaming services or other nefarious corners of the internet, unless you live in one of the handful of cities in which they see a limited theatrical release. But this year started to feel different somewhere around April, when the Cannes film festival unveiled a lineup that included Jordan Firstma",
+      "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date In some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not. There have been heaps of masterful, underseen examples of the genre in the 2020s alone: I’ve loved Paul B Preciado’s bewitching documentary-essay Orlando, A Political Biography , the cruisey and poetic A Prince and the Québécois drag romance Solo . Occasionally a bigger distributor will pick up an arthouse gem and help it to find the audience it deserves, like when Neon steered the Afghan-set animation Flee to three Oscar nominations or Mubi made a virtue of Passages getting slapped with an NC-17 rating and opted to release Ira Sachs’s film unrated in the US. In general, though, you’ve had to go looking for the best of recent queer cinema on niche streaming services or other nefarious corners of the internet, unless you live in one of the handful of cities in which they see a limited theatrical release. But this year started to feel different somewhere around April, when the Cannes film festival unveiled a lineup that included Jordan Firstman",
       "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4437,123 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-22T19:30:18+00:00"
-    },
-    {
-      "id": "e7fd8ba43d6e1deca7e4",
-      "title": "Federal government joins states for first time in lawsuit against Roblox",
-      "summary": "Utah and Pennsylvania sue maker of online game, saying children have been exploited and parents deceived The federal government and two more states have sued the maker of the popular online game Roblox, saying children and teens have been exploited by adult predators while the game’s makers deceived parents about their ability to protect children who use the platform. The Federal Trade Commission, Utah and Pennsylvania filed the lawsuit on Monday in federal court in Utah. Thirteen states have now sued Roblox, with the federal government joining them for the first time in accusing the service of failing to protect children. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T19:24:37+00:00"
-    },
-    {
-      "id": "13b4e53f40a2d38522cf",
-      "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-      "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-22T19:08:51+00:00"
-    },
-    {
-      "id": "78d70d91caa39a644f28",
-      "title": "Eating less sugar early in life may protect your mental health for decades",
-      "summary": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restrictions throughout their first 1,000 days had substantially lower risks of both conditions and received their first recorded diagnoses years later.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-22T18:58:35+00:00"
-    },
-    {
-      "id": "026c5adf432dbd80c036",
-      "title": "A bizarre contagious cancer is spreading from fish to fish",
-      "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-22T18:40:30+00:00"
-    },
-    {
-      "id": "2dac566d8df7eafd11fa",
-      "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
-      "summary": "Indie dev, who also uses AI, says it was \"discouraging\" to watch the streamer attempt to copy their game with AI.",
-      "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-22T18:40:04+00:00"
-    },
-    {
-      "id": "9f39d0d565bf8b1a293e",
-      "title": "Former military officer loses challenge against Afghanistan killings inquiry",
-      "summary": "Soldier fails in high court legal case against decision to refuse him access to restricted evidence A former senior military officer who served in Afghanistan has lost a legal challenge against the inquiry looking into allegations of unlawful killings there by British special forces. The soldier, known only as witness IIA126, had challenged the Afghanistan inquiry at the high court over its decision to refuse him and his lawyers access to restricted evidence. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T18:17:04+00:00"
-    },
-    {
-      "id": "3cb2a57e2577b3251e37",
-      "title": "You're all being too nice in Exodus' demo",
-      "summary": "Where are my rotters at?",
-      "url": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-22T18:15:51+00:00"
-    },
-    {
-      "id": "b92e44493f5db599c6c5",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T18:05:19+00:00"
-    },
-    {
-      "id": "69b56e7dec2f9170e194",
-      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-      "summary": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied Cold weather inflicts more misery on Gaza - in pictures The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T18:01:51+00:00"
-    },
-    {
-      "id": "7b1def862e29212b8e11",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T17:58:06+00:00"
-    },
-    {
-      "id": "6b8cd4d02badc4eb0fdc",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T17:38:10+00:00"
-    },
-    {
-      "id": "851a89661e9bbf5b291a",
-      "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
-      "summary": "It all seems to have worked out for the best.",
-      "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-22T17:32:35+00:00"
-    },
-    {
-      "id": "20f1bf4d5af8a7b37095",
-      "title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
-      "summary": "\"Both arcs are adding to each other in a very important way.\"",
-      "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-22T17:24:08+00:00"
     }
   ]
 }
