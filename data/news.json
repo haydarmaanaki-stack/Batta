@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:59:42.262255+00:00",
+  "updated_at": "2026-12-28T15:54:53.560955+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "4c954ec05b44a6aeb1d8",
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in Miami’s neighborhood known as Little Havana filled the streets early on Monday to celebrate the US strike on their homeland, with police forced to close roads to contain the crowds. Hundreds in the south Florida Cuban-American stronghold west of downtown Miami gathered at the Cafe Versailles, the Cuban restaurant on Calle Ocho, the district’s main thoroughfare. Residents have traditionally assembled at the popular watering hole to mark significant moments in Cuban history, such as the death of dictator Fidel Castro in 2016. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T15:49:51+00:00"
+    },
+    {
+      "id": "a8a5b10d9ee9313f471b",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-28T15:13:05+00:00"
+    },
+    {
+      "id": "503b1f46462147eb7074",
+      "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+      "summary": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? Donald Trump’s justification for the overnight bombing of a naval shipyard in Cuba was, he posted, Havana’s “offensive drone and missile program”, which he described as posing a potential maritime and aerial threat to the US. A series of less than convincing images followed: a couple of missiles, a few dozen small sea drones of uncertain viability, and a handful of small, flimsy delta-winged drones that would do minimal damage on the battlefields of Ukraine. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T15:06:29+00:00"
+    },
+    {
+      "id": "adaea9f80a1d0bddc571",
+      "title": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart",
+      "summary": "Never underestimate Ao3.",
+      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-28T15:00:00+00:00"
+    },
+    {
       "id": "e0e31a33b9d63fc92823",
       "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
       "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
@@ -90,15 +126,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-28T14:23:43+00:00"
-    },
-    {
-      "id": "4c954ec05b44a6aeb1d8",
-      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-      "summary": "Cuban exile community in Miami takes to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in Miami’s neighborhood known as Little Havana filled the streets early on Monday to celebrate the US strike on their homeland, with police forced to close roads to contain the crowds. Many in the south Florida Cuban-American stronghold west of downtown Miami gathered at the Cafe Versailles, the Cuban restaurant on Calle Ocho, the district’s main thoroughfare. Residents have traditionally assembled at the popular watering hole to mark significant moments in Cuban history, such as the death of dictator Fidel Castro in 2016. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T14:22:05+00:00"
     },
     {
       "id": "a562a9fc46c6af53c8a2",
@@ -4527,33 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-22T16:07:00+00:00"
-    },
-    {
-      "id": "dd92f71873111fd7863c",
-      "title": "Long-running MMORPG Aion is shutting down in North America next year",
-      "summary": "The MMO first debuted in the States way back in 2009.",
-      "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-22T16:04:34+00:00"
-    },
-    {
-      "id": "fb383719255ada27b9db",
-      "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-      "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days overseeing artificial intelligence agents, he said. At his college internships, a single task or feature would take him all day . Now, at his first job, he’s constantly working “on multiple features at once”. And if he is stuck on a bug or has a question, “AI’s gotten so good that I can ask it rather than having to spend time finding a senior software engineer,” he said. The shift has made him more efficient, Wood said, and he enjoys “working on much larger problems than I would have imagined before AI”. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T16:00:07+00:00"
-    },
-    {
-      "id": "8732a79ea319d9c7b85d",
-      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead neurosurgeon overseeing Maradona’s treatment at the time, and three of negligent homicide for failing to act to prevent his death. Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T15:57:53+00:00"
     }
   ]
 }
