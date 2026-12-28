@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:06:31.706143+00:00",
+  "updated_at": "2026-12-28T14:15:29.398246+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,96 @@
   ],
   "articles": [
     {
+      "id": "0c4ef77b7e5c722b8dc9",
+      "title": "Rema 1000 og Netto tilbagekalder grønne bønner",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/rema-1000-og-netto-tilbagekalder-groenne-boenner",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T14:11:21+00:00"
+    },
+    {
+      "id": "7c945e3ea1190f6278ad",
+      "title": "Democratic and Republican lawmakers condemn ‘unprovoked’ US airstrikes on Cuba",
+      "summary": "US lawmakers respond with bipartisan dismay after the attack was launched without congressional authorization US attacks Cuba - live updates US lawmakers were reacting to US airstrikes on Cuba with initial bipartisan dismay as Democrats and some Republicans expressed condemnation that the attack in the early hours of Monday was launched without congressional authorization. Ruben Gallego, a Democratic congressman and military veteran who represents Arizona said on social media that Donald Trump “and his family won’t be the ones fighting this stupid war. It’ll be the poor kids from working-class communities. Same as Iraq. And same as Iran. The American people were clear: no more foreign wars.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T14:04:17+00:00"
+    },
+    {
+      "id": "341679192bd1b8ebb838",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-28T14:00:34+00:00"
+    },
+    {
+      "id": "4b3bf4347b8fd6feb65e",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T14:00:17+00:00"
+    },
+    {
+      "id": "e309a2200a75bbe197e8",
+      "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
+      "summary": "How many Fallout games are in development, and how far along is The Elder Scrolls 6: Sentinel?",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-28T14:00:00+00:00"
+    },
+    {
+      "id": "e94665f8d32a99a502d7",
+      "title": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
+      "summary": "Alienware's again driving down prices and driving up gaming monitor quality. I know. Alienware.",
+      "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-28T14:00:00+00:00"
+    },
+    {
+      "id": "c513b68a37b1bae2a8aa",
+      "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
+      "summary": "Miguel Díaz-Canel said his country would ‘do everything in its power to prevent a military escalation’ as he sought to defuse tensions US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? Cuba’s president has accused the US of launching a “treacherous” and unjustified attack on his country, but said the island would “do everything in its power” to prevent a military escalation as leaders around the world condemned Donald Trump’s unilateral military action. The US president said the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T13:51:09+00:00"
+    },
+    {
+      "id": "410e6163f77918a69545",
+      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+      "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was concerned about increasing cyber attacks. Jones, who was chief secretary to the prime minister under Keir Starmer, said he built the app within a few hours using an AI tool to help people build shopping lists and complete tasks to help prepare for natural disasters, cyberattacks or blackouts. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-28T13:41:11+00:00"
+    },
+    {
+      "id": "089ee569878f364abbf6",
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after completing departure formalities on the Indian side but had not entered Bangladeshi territory. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T13:06:30+00:00"
+    },
+    {
+      "id": "a7e8f89a4b7c9483585f",
+      "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+      "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him to remain detained without charges or trial in harsh conditions. The arrest last month of Tounsi, on suspicion of a connection to a terrorist act, triggered protests from civil society groups who said his detention was part of a nationwide anti-Arab crackdown. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T13:02:52+00:00"
+    },
+    {
       "id": "0dedfcf6a7e464994fe2",
       "title": "2026 was the year that AI changed security forever",
       "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
@@ -63,6 +153,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-28T13:00:38+00:00"
+    },
+    {
+      "id": "b90e791d3d85388214b8",
+      "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism. Continue reading...",
+      "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T13:00:20+00:00"
     },
     {
       "id": "9d0096f6cb6e0d5264e9",
@@ -81,15 +180,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-28T12:43:12+00:00"
-    },
-    {
-      "id": "4b3bf4347b8fd6feb65e",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-28T12:28:29+00:00"
     },
     {
       "id": "2580ae1ab892be6a014b",
@@ -279,15 +369,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-28T08:29:23+00:00"
-    },
-    {
-      "id": "089ee569878f364abbf6",
-      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-      "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s deposed prime minister Sheikh Hasina has been denied entry into the country as she attempted to return from exile in India . Hasina made her first public appearance since 2024, at the border with India ⁠on Monday as violence flared across Bangladesh, leaving at least one person dead and 20 injured. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T08:24:07+00:00"
     },
     {
       "id": "608b73744262a24f4793",
@@ -4473,87 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-22T15:02:18+00:00"
-    },
-    {
-      "id": "27c766ab67cc14cb1907",
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T15:02:11+00:00"
-    },
-    {
-      "id": "bedba2014f4278933bc5",
-      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-      "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Islands. The use of a British veto over Argentina’s application is being considered by ministers as they seek to force president Javier Milei to back down on recent threats. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T15:00:06+00:00"
-    },
-    {
-      "id": "509b1981b9bef610c3c2",
-      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-      "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions with Beijing, as well as with the European Union. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T14:55:11+00:00"
-    },
-    {
-      "id": "8ae9760aafa5f6005645",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T14:38:28+00:00"
-    },
-    {
-      "id": "71830c9c9fd9df7683bb",
-      "title": "AI changed work in 2026 – just not how most predicted",
-      "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the newsletter to look back at what 2026 meant for AI’s impact on work – the benefits, the consequences and the uncertainty that remains. Keep an eye out for the links throughout this piece that will lead to Reworked stories we published throughout the year. A four-week hunger strike in San Francisco, over AI safety standards, comes to an end Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown I’m resigning from Google DeepMind. We must slow AI development – now US commerce secretary faces furious bipartisan grilling over Nvidia chips in China Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips Over $200m worth of stolen Nvidia chips found in two trucks in California Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’ Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T14:33:22+00:00"
-    },
-    {
-      "id": "5c008e7e0e152509abcf",
-      "title": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good",
-      "summary": "\"You're all completely out of touch.\"",
-      "url": "https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-22T14:29:12+00:00"
-    },
-    {
-      "id": "9eb03a2c42118424b0b3",
-      "title": "Sjette mand dømt for overgreb på Joanne Young",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/sjette-mand-doemt-overgreb-paa-joanne-young",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-22T14:27:36+00:00"
-    },
-    {
-      "id": "a7ee7c6fcc36faecb7f4",
-      "title": "Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves'",
-      "summary": "Halo'd has a writer and a star, but no director confirmed yet.",
-      "url": "https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-22T14:27:19+00:00"
-    },
-    {
-      "id": "a252cb88b3fe6b99b929",
-      "title": "Grønland får adgang til europæisk finansiering",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/groenland-faar-adgang-til-europaeisk-finansiering",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-22T14:23:40+00:00"
     }
   ]
 }
