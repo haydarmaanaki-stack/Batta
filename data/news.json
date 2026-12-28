@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:56:59.705916+00:00",
+  "updated_at": "2026-12-28T04:01:41.738236+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -62,7 +62,34 @@
       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
-      "published": "2026-12-28T02:47:31+00:00"
+      "published": "2026-12-28T03:37:58+00:00"
+    },
+    {
+      "id": "7140721134389ab2acf9",
+      "title": "Singapore sigter selskab bag Nvidia-skandale for to lovovertrædelser",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/singapore-sigter-selskab-bag-nvidia-skandale-lovovertraedelser",
+      "source": "DR",
+      "category": "Teknologi og AI",
+      "published": "2026-12-28T03:24:15+00:00"
+    },
+    {
+      "id": "d90773ac9049bd5c761a",
+      "title": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
+      "summary": "Ombudsman received 295 complaints but found ‘attention given to One Nation reflected significance and newsworthiness of its result’ Get our breaking news email , free app or daily news podcast The ABC’s Victorian election night coverage was not biased against the Greens or the Labor party, but the national broadcaster’s watchdog has found it should have shown the speech of the now-opposition leader, Ellen Sandell. The ABC ombudsman’s report on the election night coverage was released last week after it initially received 88 complaints about the 28 November broadcast. Following media reports, the ombudsman received another 207 complaints. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T03:20:17+00:00"
+    },
+    {
+      "id": "3f73da3aab01ebd2a4c3",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T03:10:33+00:00"
     },
     {
       "id": "65c71874636bfda492f2",
@@ -76,7 +103,7 @@
     {
       "id": "24d399ff846e18a056af",
       "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
-      "summary": "New airline’s first plane arrives as it makes pitch of putting ‘fun’ back in air travel – but it needs regulatory approval The next challenger to Australia’s domestic airline duopoly has entered the gauntlet, with VietJet Australia’s first plane landing in the country on Christmas Eve and a second due to arrive in January. The new airline, backed by Vietnamese carrier VietJet Air, is hoping to pass regulatory hurdles in time to offer capital city flights in Australia in the new year. Continue reading...",
+      "summary": "New airline’s first plane arrives as it makes pitch of putting fun back in air travel – but it needs regulatory approval The next challenger to Australia’s domestic airline duopoly has entered the field, with VietJet Australia’s first plane landing in the country on Christmas Eve and a second due to arrive in January. The new airline, backed by Vietnamese carrier VietJet Air, is hoping to pass regulatory hurdles in time to offer capital city flights in Australia in the new year. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
       "source": "The Guardian World",
       "category": "International politik",
@@ -180,15 +207,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-27T21:43:43+00:00"
-    },
-    {
-      "id": "3f73da3aab01ebd2a4c3",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T21:08:48+00:00"
     },
     {
       "id": "34cd9df3b20d34997b2b",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T08:00:03+00:00"
-    },
-    {
-      "id": "30092d08d065c14aefc8",
-      "title": "India bans foreigners from joining anti-government protests",
-      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T07:46:08+00:00"
-    },
-    {
-      "id": "6203bef398dd6a11591d",
-      "title": "Inside the fight to stop Ebola spreading in DR Congo",
-      "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
-      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T07:35:32+00:00"
     }
   ]
 }
