@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:52:02.801110+00:00",
+  "updated_at": "2026-12-28T18:56:16.868632+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "f3a6c42cc0fa177a522d",
+      "title": "Arbejder natten igennem i kollapset bygning i Tyskland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/arbejder-natten-igennem-i-kollapset-bygning-i-tyskland",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T18:48:36+00:00"
+    },
+    {
+      "id": "4c954ec05b44a6aeb1d8",
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack Why has the US attacked Cuba, and what might happen next? US attacks Cuba – live updates Cuban Americans in Miami’s neighborhood known as Little Havana filled the streets on Monday to celebrate the US strike on the Caribbean nation, with many expressing confidence that the military action marked the beginning of the end for the island’s communist regime. A spontaneous street party that started in the south Florida Cuban American stronghold west of downtown Miami in the small hours swelled through the day. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T18:20:10+00:00"
+    },
+    {
+      "id": "ca26b53b2c63ff162b51",
+      "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+      "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s strikes on Cuba , with the region’s largest democracy, Brazil, denouncing what it called “a flagrant violation of international law”. “The Brazilian government condemns in the strongest terms the military attacks perpetrated by the United States against the Republic of Cuba,” the country’s foreign ministry said on Monday, as Latin America woke up to reports of the US president’s latest intervention in a region he hopes to dominate through his controversial “Donroe doctrine” . Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T18:00:26+00:00"
+    },
+    {
+      "id": "c513b68a37b1bae2a8aa",
+      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme, he refused to rule out further action should diplomatic solutions fail. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T17:40:38+00:00"
+    },
     {
       "id": "8b7d0dd613ad2f769d47",
       "title": "Slovakiets premierminister opfordrer Putin til flere våbenhviler",
@@ -139,7 +175,7 @@
     {
       "id": "2201e25c8141e1ffaa93",
       "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his officials were only prepared to talk to the regime in Havana for a short period of time. Continue reading...",
+      "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his officials were only prepared to talk to the regime in Havana for a short period of time. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
       "source": "The Guardian World",
       "category": "International politik",
@@ -207,15 +243,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-28T15:54:02+00:00"
-    },
-    {
-      "id": "4c954ec05b44a6aeb1d8",
-      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in the Miami neighborhood known as Little Havana filled the streets early on Monday to celebrate the US strike on their homeland, with police forced to close roads to contain the crowds. Hundreds in the south Florida Cuban-American stronghold west of downtown Miami gathered at the Cafe Versailles, the Cuban restaurant on Calle Ocho, the district’s main thoroughfare. Residents have traditionally assembled at the popular watering hole to mark significant moments in Cuban history, such as the death of dictator Fidel Castro in 2016. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T15:49:51+00:00"
     },
     {
       "id": "2992ec5dd8ed2a065c90",
@@ -360,15 +387,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-28T14:00:00+00:00"
-    },
-    {
-      "id": "c513b68a37b1bae2a8aa",
-      "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
-      "summary": "Miguel Díaz-Canel says Havana will ‘do everything in its power’ to prevent escalation as he seeks to defuse tensions US attacks Cuba – live updates Why has the US attacked Cuba? Cuba’s president has accused the US of launching a “treacherous” and unjustified attack on his country, but said the island would “do everything in its power” to prevent a military escalation as leaders around the world condemned Donald Trump’s unilateral military action. The US president said the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T13:51:09+00:00"
     },
     {
       "id": "410e6163f77918a69545",
@@ -4536,24 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-22T19:55:05+00:00"
-    },
-    {
-      "id": "5e8480f72e4a03358d9c",
-      "title": "Severe storm to cause major holiday disruption in the US",
-      "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
-      "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T19:30:55+00:00"
-    },
-    {
-      "id": "7aa50cd8b2bfff7d5c6e",
-      "title": "Live-action Legend of Zelda gets first trailer",
-      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T19:30:18+00:00"
     }
   ]
 }
