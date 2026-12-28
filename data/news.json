@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:09:15.361020+00:00",
+  "updated_at": "2026-12-28T07:33:38.428342+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 23,
+      "count": 22,
       "status": "ok"
     },
     {
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "608b73744262a24f4793",
+      "title": "Kvinde faldet over bord fra færge fundet død",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/kvinde-faldet-over-bord-fra-faerge-fundet-doed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T07:31:33+00:00"
+    },
+    {
+      "id": "6263e927d1d273a53b76",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T07:07:03+00:00"
+    },
+    {
+      "id": "8c69b77615c917a8d65e",
+      "title": "Mand stoppet med 500 ulovlige kanonslag i bilen",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-stoppet-med-500-ulovlige-kanonslag-i-bilen",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T06:47:27+00:00"
+    },
+    {
+      "id": "2ed42fcf413146e0f6da",
+      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+      "summary": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing has been damaged or destroyed. Its environment has been so polluted by heavy metals and asbestos released during bombardment, and by rivers of sewage caused by the destruction of its wastewater system, that a joint report by Oxfam and the Conflict and Environment Observatory recently described the Gaza Strip as a “toxic wasteland” . The quantity of rubble that covers much of the territory is estimated by the UN Development Programme to be 20 times that produced by all wars globally over the last 18 years. Images on Google Maps show rows and rows of tents, in which much of Gaza’s displaced population now live. Seham Tantesh , a 26-year-old journalist, is one such person. She’s worked on a number of pieces for the Guardian this year, including the series Gaza: a week in the life , which followed the daily routines of five people. For this morning’s newsletter, I’m stepping aside, and Seham",
+      "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T06:40:12+00:00"
+    },
+    {
+      "id": "dfc291330556e9c9a6b0",
+      "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+      "summary": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via the Benapole Land Port despite facing a death sentence. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T06:27:01+00:00"
+    },
+    {
+      "id": "65c71874636bfda492f2",
+      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email , free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. Concern over the extreme conditions forced the Beyond the Valley music festival in Victoria to cancel the first two days of the event just hours before it was scheduled to start. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T06:14:26+00:00"
+    },
+    {
       "id": "1a2262f520ec1bd47c22",
       "title": "The 10 most anticipated video games of 2027",
       "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the makers of the Yakuza/Like a Dragon series of beautifully produced crime-drama games, Stranger Than Heaven follows a Japanese-American orphan across 50 years and five Japanese cities, beginning in 1915. A lavish depiction of a life of crime in a long-gone era – featuring a somewhat uncomfortable posthumous cameo from Tupac Shakur. • 15 January Continue reading...",
@@ -74,15 +128,6 @@
       "published": "2026-12-28T05:28:18+00:00"
     },
     {
-      "id": "65c71874636bfda492f2",
-      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email , free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. Concern over the extreme conditions forced the Beyond the Valley music festival in Victoria to cancel the first two days of the event just hours before it was scheduled to start. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T05:15:07+00:00"
-    },
-    {
       "id": "362be84d7ec7a7f270b3",
       "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
       "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email , free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hines said the tropical low crossed on to land from the east at about midday Monday, Queensland time, 50km north of Cape Flattery. Continue reading...",
@@ -99,15 +144,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-28T05:00:10+00:00"
-    },
-    {
-      "id": "6263e927d1d273a53b76",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-28T04:52:41+00:00"
     },
     {
       "id": "c324f4808337d4d9c291",
@@ -4518,42 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-22T09:48:48+00:00"
-    },
-    {
-      "id": "973b7a34c8c957b1fc56",
-      "title": "Mette-Marit er fraværende på den norske kongefamilies julefoto",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mette-marit-er-fravaerende-paa-den-norske-kongefamilies-julefoto",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-22T09:40:42+00:00"
-    },
-    {
-      "id": "4d41d41001e87ce0d1ff",
-      "title": "Danske dopingsager får nyt uafhængigt system fra 2027",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/danske-dopingsager-faar-nyt-uafhaengigt-system-fra-2027",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-22T09:33:43+00:00"
-    },
-    {
-      "id": "bb9af46bc1c3c7b01c52",
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T09:11:43+00:00"
-    },
-    {
-      "id": "1a7c4389526e2cfeeaaf",
-      "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-      "summary": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found. NO 2 pollution can come from a wide range of sources, from wood-burning stoves to the industrial burning of fossil fuels. But the leading source is pollution from petrol and diesel vehicles. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T09:00:02+00:00"
     }
   ]
 }
