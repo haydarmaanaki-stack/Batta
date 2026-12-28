@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:33:38.428342+00:00",
+  "updated_at": "2026-12-28T09:09:30.372087+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "4b3bf4347b8fd6feb65e",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T08:56:46+00:00"
+    },
+    {
+      "id": "92632bc73da7b9781efd",
+      "title": "25-årig i grundlovsforhør efter trusler mod tog",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/25-aarig-i-grundlovsforhoer-efter-trusler-mod-tog",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T08:52:41+00:00"
+    },
+    {
+      "id": "986180d06f59753b7b08",
+      "title": "En død og flere savnet efter bygningskollaps i Tyskland",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/en-doed-og-flere-savnet-efter-bygningskollaps-i-tyskland",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T08:43:39+00:00"
+    },
+    {
+      "id": "6263e927d1d273a53b76",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T08:29:23+00:00"
+    },
+    {
+      "id": "089ee569878f364abbf6",
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s deposed prime minister Sheikh Hasina was denied entry into the country on Monday as she attempted to return from exile in India . Hasina made her first public appearance since 2024, at the border with India ⁠on Monday as violence flared across Bangladesh, leaving at least one person dead and 20 injured. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T08:24:07+00:00"
+    },
+    {
       "id": "608b73744262a24f4793",
       "title": "Kvinde faldet over bord fra færge fundet død",
       "summary": "",
@@ -65,13 +110,13 @@
       "published": "2026-12-28T07:31:33+00:00"
     },
     {
-      "id": "6263e927d1d273a53b76",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "id": "4dce5960e0102786f92a",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-28T07:07:03+00:00"
+      "published": "2026-12-28T07:15:27+00:00"
     },
     {
       "id": "8c69b77615c917a8d65e",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T10:56:13+00:00"
-    },
-    {
-      "id": "7bf38c6ad96c6e66f235",
-      "title": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-22T10:56:04+00:00"
-    },
-    {
-      "id": "7f133383978f215f99c8",
-      "title": "How to watch the Ursid meteor shower",
-      "summary": "The Ursid meteor shower runs between 17 to 26 December, peaking around 22 December.",
-      "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T10:47:39+00:00"
-    },
-    {
-      "id": "7897fa763b3e6ea7e0be",
-      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-      "summary": "Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T10:46:00+00:00"
-    },
-    {
-      "id": "da80776ece4e2baad836",
-      "title": "The 20 best video games of 2026",
-      "summary": "Racing through a galaxy far, far away, taking a delightful daily challenge to rival Wordle … along with a couple of decade-defining releases. Our critics on the year’s best games Share your top five games of the year​ on socials with our handy template More on the best culture of 2026 “Twin Peaks meets Resident Evil” is not a wildly unexpected pitch for an indie horror game, but Silver Pines developer Wych Elm does an impressive job of merging those two reference points into an engrossing and highly individual adventure. At the game’s core is a truly creepy town filled with bizarre and frightening inhabitants, and the lead character is a compelling pastiche of the troubled noir detective. Once I started playing, I couldn’t stop until I completed it about 15 hours later. Keith Stuart Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T10:00:49+00:00"
-    },
-    {
-      "id": "e06131b84acf54a2ebd4",
-      "title": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/maend-tiltalt-seks-drabsforsoeg-efter-skud-med-panservaernsraket",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-22T09:48:48+00:00"
     }
   ]
 }
