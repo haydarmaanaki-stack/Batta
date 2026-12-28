@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:59:27.727453+00:00",
+  "updated_at": "2026-12-28T11:54:00.702637+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 22,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "d0a9908c00cb25bc2f94",
+      "title": "Why has the US attacked Cuba, and what might happen next?",
+      "summary": "News of a US military strike on a military facility in Havana follows year-long pressure campaign by Trump administration • US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what might come next. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T11:42:22+00:00"
+    },
+    {
+      "id": "4b3bf4347b8fd6feb65e",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T11:41:32+00:00"
+    },
+    {
+      "id": "9bff6d4096db579cff51",
+      "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961. And despite voters’ anger over the US war in Iran and ensuing economic fallout, the Trump administration’s attack signalled that the US president will double down on his aggressive foreign policy as he enters the lame duck era of his final term in the Oval Office. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T11:09:04+00:00"
+    },
+    {
+      "id": "18dd5dc835cb6a18ca76",
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance with Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T11:06:54+00:00"
+    },
+    {
+      "id": "86927aa3d9988afa9590",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T10:58:53+00:00"
+    },
+    {
       "id": "af18e7a96cbde87812df",
       "title": "US launches ‘precision strike’ against Cuba, Trump says",
       "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest updates Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. The president declared the attack a success and warned the Cuban government that any retaliation would be met with a far greater show of force. Continue reading...",
@@ -65,17 +110,8 @@
       "published": "2026-12-28T10:49:45+00:00"
     },
     {
-      "id": "4b3bf4347b8fd6feb65e",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-28T10:28:26+00:00"
-    },
-    {
       "id": "d6095d23970bae9f4ab6",
-      "title": "Russisk skibsfører påsejler Dronning Margrethes Bro",
+      "title": "Russisk skibsfører påsejler Dronning Margrethe II’s Bro",
       "summary": "",
       "url": "https://www.dr.dk/nyheder/seneste/russisk-skibsfoerer-paasejler-dronning-margrethes-bro",
       "source": "DR",
@@ -94,7 +130,7 @@
     {
       "id": "c40f2a63fa298c9d98f7",
       "title": "Extreme snowfall kills at least nine in Kashmir region",
-      "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of both Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of deaths. Kashmir’s exceptional snowfall was caused by a western disturbance – a storm that begins in the Mediterranean before sweeping rain into the Indian subcontinent. Continue reading...",
+      "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of deaths. Kashmir’s exceptional snowfall was caused by a western disturbance – a storm that begins in the Mediterranean before sweeping rain into the Indian subcontinent. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-22T13:01:03+00:00"
-    },
-    {
-      "id": "44458a57837402f60405",
-      "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
-      "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing forward with electric cars, to the detriment of American drivers and the climate crisis. Last week, the US Congress passed legislation to ban Chinese cars until at least 2042 over national security and job concerns , with Donald Trump set to sign the law into effect. Bernie Moreno, a Republican senator and former car dealer who sponsored the bill, said that the ban would halt “predatory and massively subsidized Chinese state enterprises hellbent on the destruction of our economy” and prevent an attempt to “undermine our industries”. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T13:00:04+00:00"
-    },
-    {
-      "id": "9c4ed2d272b24054ff1a",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T12:57:35+00:00"
-    },
-    {
-      "id": "9b69f4a36feeff0e3132",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T12:47:13+00:00"
-    },
-    {
-      "id": "bec0d7014fcf517d235a",
-      "title": "To unge drenge sigtet for at have produceret syrebomber",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/unge-drenge-sigtet-have-produceret-syrebomber",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-22T12:31:09+00:00"
     }
   ]
 }
