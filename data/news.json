@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:48:21.039549+00:00",
+  "updated_at": "2026-12-28T23:48:06.330763+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "5c9719be6fcaf4e1f4f0",
+      "title": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
+      "summary": "Hawks confirm 31-year-old defender involved in ‘serious’ accident AFL working with club and relevant authorities to support family Hawthorn AFL footballer Jarman Impey is missing after a boating accident on the Murray River, the club has confirmed. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T23:14:29+00:00"
+    },
+    {
+      "id": "a5412ea7512f3d1295cc",
+      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+      "summary": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states Follow our Australia politics live blog for latest updates Victoria and South Australia are preparing for a day of catastrophic fire danger on Tuesday, as firefighting aircraft is deployed, national parks closed and transport services cancelled. The catastrophic conditions were expected along the SA-Victoria border, including the Riverland, Murraylands and upper and lower south-east in SA and the Mallee, Wimmera and south-west regions in Victoria. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T22:54:30+00:00"
+    },
+    {
       "id": "3c7a861f19bb0cd36748",
       "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
       "summary": "Berserk Games' AI statement attempts to address the community's biggest concerns about AI.",
@@ -65,13 +83,22 @@
       "published": "2026-12-28T22:42:48+00:00"
     },
     {
-      "id": "5c9719be6fcaf4e1f4f0",
-      "title": "Search for missing man after boat capsizes on Murray River on NSW-Victoria border",
-      "summary": "Search to resume for man in his 30s after three others rescued at Torrumbarry near Echuca on Monday evening Get our breaking news email , free app or daily news podcast A man is still missing after a boat he and three other men were in allegedly capsized on the Murray River. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "id": "23bb837f7014d2690311",
+      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels. A group of people were in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-28T22:29:52+00:00"
+      "published": "2026-12-28T22:36:53+00:00"
+    },
+    {
+      "id": "ab1af6ff4e26b57e3695",
+      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+      "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email , free app or daily news podcast Australia has opposed Donald Trump’s missile strikes on Cuba and urged the two countries to resolve the dispute diplomatically. The US president said an overnight assault on a naval shipyard in Havana was aimed at eliminating drone and missile programs – and had been a success. Trump said additional strikes weren’t planned but that could change if Cuba retaliated . Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T22:24:45+00:00"
     },
     {
       "id": "719a724605ad0271d3c9",
@@ -270,15 +297,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-28T16:40:41+00:00"
-    },
-    {
-      "id": "23bb837f7014d2690311",
-      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
-      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels. A group of people were in the ocean near Altona pier when two of them were struck at about 5.30pm on Monday, Victoria police said in a statement. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T16:16:31+00:00"
     },
     {
       "id": "ed6aa9968cbcaf832579",
@@ -705,7 +723,7 @@
     },
     {
       "id": "4dce5960e0102786f92a",
-      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
       "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
       "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4536,24 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-22T21:32:03+00:00"
-    },
-    {
-      "id": "4aea9bfcd38cb6db9156",
-      "title": "Lost Ark players, it's time to get ready for the big handover in January",
-      "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
-      "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-22T21:10:20+00:00"
-    },
-    {
-      "id": "a13fa100bb54b4081f29",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T20:54:28+00:00"
     }
   ]
 }
