@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:48:36.978577+00:00",
+  "updated_at": "2026-12-28T21:45:53.943239+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "719a724605ad0271d3c9",
+      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+      "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T21:19:55+00:00"
+    },
+    {
+      "id": "c513b68a37b1bae2a8aa",
+      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme, he refused to rule out further action should diplomatic solutions fail. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T21:19:24+00:00"
+    },
+    {
+      "id": "f348a95526f80240feff",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-28T21:06:04+00:00"
+    },
     {
       "id": "4b3bf4347b8fd6feb65e",
       "title": "Why has the US struck Cuba and what do we know so far?",
@@ -135,15 +162,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-28T18:00:26+00:00"
-    },
-    {
-      "id": "c513b68a37b1bae2a8aa",
-      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme, he refused to rule out further action should diplomatic solutions fail. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T17:40:38+00:00"
     },
     {
       "id": "8b7d0dd613ad2f769d47",
@@ -396,6 +414,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-28T14:00:34+00:00"
+    },
+    {
+      "id": "43d4f94dbd0e32ecb557",
+      "title": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
+      "summary": "Exclusive : Queensland Council of Unions general secretary, Jacqueline King, says state Labor needs ‘renewal’ ahead of 2028 election Get our breaking news email , free app or daily news podcast The head of Queensland’s powerful Council of Unions has called for “renewal” of the state Labor party in a move expected to inflame party leadership tensions and heap further pressure on former premier Steven Miles to stand aside. Amid a widening rift between elements of the union movement and the opposition leader, the Queensland Council of Unions general secretary, Jacqueline King, told Guardian Australia it was time for “a renewed team” to run the party, following Labor’s crushing defeat in Victoria’s state election last month. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T14:00:21+00:00"
     },
     {
       "id": "e309a2200a75bbe197e8",
@@ -4527,33 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-22T20:30:45+00:00"
-    },
-    {
-      "id": "e6d41fa48584164d1a1b",
-      "title": "I gave my 10-year-old a CD player. It made her see music in a different light",
-      "summary": "No touchscreen, podcasts or playlists: the Retradisc trades modern amenities for the musical focus of a bygone era Sign up for the Filter US newsletter, your weekly guide to buying fewer, better things As a kid in the 90s, a portable CD player wasn’t just audio equipment: it was a portal to other worlds, capable of setting the world around me to music in real time. I remember walking around my neighborhood as a teenager, listening to REM’s Reckoning (stolen from my older brother) over and over again; and the first time I visited New York City as a 20-year-old, setting out for my first full day in the city armed with a copy of Wasps’ Nests (the best Stephin Merritt album). The albums are impossible to separate from the experience. Now that I’m a dad, making physical media available for my own kid to consume – or steal – feels like a rite of passage. Anything to keep her away from screens for as long as possible, and to armor her adolescence with the protective shield of great music. Continue reading...",
-      "url": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T20:15:12+00:00"
-    },
-    {
-      "id": "51bbf9b791202b9469ba",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-22T20:13:34+00:00"
-    },
-    {
-      "id": "dbc9daa894462d63be31",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T20:04:03+00:00"
     }
   ]
 }
