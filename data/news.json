@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:53:07.192427+00:00",
+  "updated_at": "2026-12-28T20:48:36.978577+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "4b3bf4347b8fd6feb65e",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T20:28:25+00:00"
+    },
+    {
+      "id": "261698df9e2a3c407c14",
+      "title": "'Svinevalg' kom bag på Mette Frederiksen",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/svinevalg-kom-bag-paa-mette-frederiksen",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-28T20:15:58+00:00"
+    },
+    {
+      "id": "18dd5dc835cb6a18ca76",
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after the US president, Donald Trump, celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance, with the Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T20:02:43+00:00"
+    },
+    {
+      "id": "2201e25c8141e1ffaa93",
+      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his officials were only prepared to talk to the regime in Havana for a short period of time. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-28T19:50:09+00:00"
+    },
     {
       "id": "b6d56cd2c3f3a451dc1e",
       "title": "Scientists turned fish cells into lasers",
@@ -191,15 +227,6 @@
       "published": "2026-12-28T16:53:48+00:00"
     },
     {
-      "id": "2201e25c8141e1ffaa93",
-      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his officials were only prepared to talk to the regime in Havana for a short period of time. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T16:52:09+00:00"
-    },
-    {
       "id": "827ca001ae2b6bb969c4",
       "title": "Kælderbrand i Brønshøj er muligvis påsat",
       "summary": "",
@@ -207,15 +234,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-28T16:40:41+00:00"
-    },
-    {
-      "id": "4b3bf4347b8fd6feb65e",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-28T16:36:02+00:00"
     },
     {
       "id": "23bb837f7014d2690311",
@@ -468,15 +486,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-28T12:23:10+00:00"
-    },
-    {
-      "id": "18dd5dc835cb6a18ca76",
-      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance, with the Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T12:18:18+00:00"
     },
     {
       "id": "ec64a579361922cd5166",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-22T20:04:03+00:00"
-    },
-    {
-      "id": "a4f2c0f7644fdee362b8",
-      "title": "FTC sues Roblox over 'empty promises' about child safety",
-      "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
-      "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-22T19:57:44+00:00"
     }
   ]
 }
