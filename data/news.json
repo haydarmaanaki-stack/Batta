@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:57:10.589656+00:00",
+  "updated_at": "2026-12-29T10:57:09.657301+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "90ba294443ed6778eec1",
+      "title": "DSB lukker billetautomater over nytår",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/dsb-lukker-billetautomater-over-nytaar",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-29T10:19:41+00:00"
+    },
+    {
+      "id": "8ae73541b1f508c80141",
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company reported a near 80% drop in the number of graduate jobs advertised on its website over the past four years, from 180,000 to 40,000. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T10:09:46+00:00"
+    },
+    {
+      "id": "a7119b37bd2f0c20e35b",
+      "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+      "summary": "The president has unleashed three military campaigns this year despite popular rejection of ‘forever wars’ It doesn’t look like the foreign policy of a democracy renowned for checks and balances – and it surely is not what the US electorate voted for in last month’s midterms. In launching military attacks this year against three different countries – all under the guise of “freedom” – Donald Trump has driven a tank through the idea that America’s actions abroad should reflect the wider will of the people. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T10:00:48+00:00"
+    },
     {
       "id": "a5412ea7512f3d1295cc",
       "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T06:42:29+00:00"
-    },
-    {
-      "id": "d6c6a9bd2ca6dcac0b5d",
-      "title": "Christmas Eve supermoon set to light up sky",
-      "summary": "December’s full Moon, known as the Cold Moon, will reach peak fullness at 01:28 in the morning in the UK on Christmas Eve.",
-      "url": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-23T06:06:07+00:00"
-    },
-    {
-      "id": "4b3996da8c8c0f82e340",
-      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-      "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year-old Kalahari craton in eastern Botswana. Geologists have long considered these ancient continental cores too cold, too thick and too rigid to tear apart, so what is happening? Continue reading...",
-      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T06:00:25+00:00"
-    },
-    {
-      "id": "29db9554b965b84ad690",
-      "title": "Mistletoe claims world record for its super-sized genome",
-      "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-23T06:00:05+00:00"
     }
   ]
 }
