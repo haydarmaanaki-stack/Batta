@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:48:06.330763+00:00",
+  "updated_at": "2026-12-29T01:53:42.626634+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,49 @@
   ],
   "articles": [
     {
+      "id": "c6b098d3d3ffa2034f17",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T01:44:59+00:00"
+    },
+    {
+      "id": "3b396004e6f38fcb607a",
+      "title": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
+      "summary": "Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach Get our breaking news email , free app or daily news podcast A 66-year-old man who was killed alongside a 16-year-old girl by an out-of-control jetski at a Melbourne beach has been remembered as a humble and down-to-earth person. On social media, Islamic preacher Imam Abu Hamza led a tribute to Hajj Walid Akoumi after news broke that the Dallas man and a Melton West girl, who is yet to be identified, were struck and killed by a jetski at Altona beach on Monday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T01:33:04+00:00"
+    },
+    {
       "id": "5c9719be6fcaf4e1f4f0",
-      "title": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
-      "summary": "Hawks confirm 31-year-old defender involved in ‘serious’ accident AFL working with club and relevant authorities to support family Hawthorn AFL footballer Jarman Impey is missing after a boating accident on the Murray River, the club has confirmed. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
+      "title": "Body found in search for missing Hawthorn AFL player after boat capsizes on Murray River",
+      "summary": "NSW police locate body of man believed to be 31-year-old player AFL working with club and relevant authorities to support family Warning: This article contains references to an Indigenous Australian who has died A man’s body has been found in the search for AFL player Jarman Impey, who had been missing following a boating accident on the Murray River. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-28T23:14:29+00:00"
+      "published": "2026-12-29T01:20:43+00:00"
+    },
+    {
+      "id": "a83718efa9f562c6e618",
+      "title": "Mand er fløjet til hospital efter knivstikkeri i park i Skive",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-er-floejet-til-hospital-efter-knivstikkeri-i-park-i-skive",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-29T00:46:04+00:00"
+    },
+    {
+      "id": "c513b68a37b1bae2a8aa",
+      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba , signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme, he refused to rule out further action should diplomatic solutions fail. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T00:42:34+00:00"
     },
     {
       "id": "a5412ea7512f3d1295cc",
@@ -71,7 +107,25 @@
       "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-28T22:54:30+00:00"
+      "published": "2026-12-29T00:40:40+00:00"
+    },
+    {
+      "id": "6bb899dae7ab6626e083",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T00:08:40+00:00"
+    },
+    {
+      "id": "80787b264e9098e95305",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T00:02:30+00:00"
     },
     {
       "id": "3c7a861f19bb0cd36748",
@@ -108,15 +162,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-28T21:19:55+00:00"
-    },
-    {
-      "id": "c513b68a37b1bae2a8aa",
-      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme, he refused to rule out further action should diplomatic solutions fail. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T21:19:24+00:00"
     },
     {
       "id": "f348a95526f80240feff",
@@ -4509,51 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-22T23:14:44+00:00"
-    },
-    {
-      "id": "78918d02ea49290ccf79",
-      "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
-      "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email , free app or daily news podcast Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed miscarriage. The Pharmaceutical Benefits Advisory Committee recommended at its November meeting that MS-2 Step, a combination of mifepristone and misoprostol, be subsidised under the PBS. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-22T23:00:15+00:00"
-    },
-    {
-      "id": "944a8a55f993221baa0f",
-      "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/russiske-missilangreb-rammer-boliger-i-kyiv-og-draeber-mindst-en",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-22T22:54:07+00:00"
-    },
-    {
-      "id": "aac9ac2416e8adc2832f",
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T22:30:19+00:00"
-    },
-    {
-      "id": "673edea9ba5f3ab779bf",
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T22:17:03+00:00"
-    },
-    {
-      "id": "d716f44dbb2d0c9d81a3",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T21:32:03+00:00"
     }
   ]
 }
