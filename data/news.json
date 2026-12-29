@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:47:41.141589+00:00",
+  "updated_at": "2026-12-29T22:42:02.302135+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "bec81f185ab20152752c",
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by descendants of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T22:09:49+00:00"
+    },
+    {
+      "id": "86c2683b514381ac77d1",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-29T22:06:58+00:00"
+    },
+    {
+      "id": "c2d57aacef19be930f74",
+      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+      "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result of the test and that the tool ran on fewer than 10% of Free, Pro, Max and Ultra accounts. The company stated it did not run the test on team or enterprise accounts, which are more commonly associated with businesses and sensitive data. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T21:57:03+00:00"
+    },
+    {
+      "id": "a7ba407d7aabfd020870",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T21:44:29+00:00"
+    },
+    {
       "id": "a3cc4686b234d38edbfc",
       "title": "Cubans tell of anxiety and fears over what could follow US strikes",
       "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
@@ -81,15 +117,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-29T21:03:34+00:00"
-    },
-    {
-      "id": "a7ba407d7aabfd020870",
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T20:52:58+00:00"
     },
     {
       "id": "27fc28df53624caf404e",
@@ -171,15 +198,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-29T18:56:30+00:00"
-    },
-    {
-      "id": "86c2683b514381ac77d1",
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-29T18:33:55+00:00"
     },
     {
       "id": "998b0be08ccfddb04ee3",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T15:37:13+00:00"
-    },
-    {
-      "id": "de5f740acac3ef3d7257",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T15:34:47+00:00"
-    },
-    {
-      "id": "c7b994af807178ba0fff",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T15:30:14+00:00"
     }
   ]
 }
