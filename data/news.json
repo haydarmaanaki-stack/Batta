@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:00:10.797598+00:00",
+  "updated_at": "2026-12-29T09:57:10.589656+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "a5412ea7512f3d1295cc",
+      "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+      "summary": "Damaging winds usher in cool change as Victorian SES registers nearly 1,000 calls for assistance in just six hours Follow our Australia politics live blog for latest updates A cool change sweeping across southern Victoria has brought damaging winds of more than 100 km/h, toppling hundreds of trees and branches and cutting power to 37,000 homes and businesses across central and western parts of the state. The Victorian State Emergency Service (SES) said it had received 945 requests for assistance in the six hours to shortly before 8pm on Tuesday. Of those, 776 were calls to help with trees down and 144 were for building damage. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T09:24:16+00:00"
+    },
+    {
+      "id": "e5a7922554fce0f0805a",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T09:13:04+00:00"
+    },
+    {
+      "id": "b34702655012ac917121",
+      "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+      "summary": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attack on Cuba – live updates Ed Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen any evidence to “justify this military action in terms of international law”. The foreign secretary’s statement is far stronger than the UK’s previous position, which expressed “concern” and said it was “vital to uphold international law”. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T09:05:45+00:00"
+    },
+    {
+      "id": "96589fdbea9cf2c86e0b",
+      "title": "Kosmetiktyv rev vagt i skægget",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/kosmetiktyv-rev-vagt-i-skaegget",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-29T08:58:53+00:00"
+    },
+    {
+      "id": "3b396004e6f38fcb607a",
+      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone. A 66-year-old Dallas man, Walid Akoumi, and a 16-year-old girl from Melton West, who is yet to be identified, were struck by the jetski at Altona beach, in Melbourne’s south-west, on Monday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T08:56:50+00:00"
+    },
+    {
       "id": "1f79530f32e5b088b8d0",
       "title": "Finland anskaffer nyt radarsystem",
       "summary": "",
@@ -90,24 +135,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-29T08:03:08+00:00"
-    },
-    {
-      "id": "e5a7922554fce0f0805a",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-29T07:58:59+00:00"
-    },
-    {
-      "id": "a5412ea7512f3d1295cc",
-      "title": "Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test",
-      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have issued “watch and act” warnings to people in Drumborg and West Sinclair, Kiata east, Gerang Gerang and Kiata, and Corindhap and Rokewood Junction. In SA, the Country Fire Service advised people in the Riverland town of Swan Reach to seek shelter due to an uncontrolled grass fire in the area. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T07:27:41+00:00"
     },
     {
       "id": "0a87f028391a95503825",
@@ -148,7 +175,7 @@
     {
       "id": "5c9719be6fcaf4e1f4f0",
       "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-      "summary": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died AFL player Jarman Impey has been remembered as a “deeply loved husband and father” and one of the the footy world’s “very best” following his death in a boating accident on the Murray River. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
+      "summary": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died Sam Mitchell was close to tears as he paid tribute to Jarman Impey, saying he was in shock after the death of the popular AFL All-Australian player in a boating accident on the Murray River. “You can’t replace Jarman Impey. I’m not talking about football – it’s irrelevant. He’s a great man,” the devastated Hawthorn coach said. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
@@ -157,7 +184,7 @@
     {
       "id": "78134464029a92d10504",
       "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-      "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government. The UN security council was to hold an emergency meeting at the request of Russia and China as they and much of the world condemned the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
+      "summary": "China and EU among those condemning strikes as violation of international law as Trump leaves door open to further attacks US attack on Cuba – latest updates Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government. The UN security council was to hold an emergency meeting at the request of Russia and China as they and much of the world condemned the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
       "source": "The Guardian World",
       "category": "International politik",
@@ -182,6 +209,15 @@
       "published": "2026-12-29T05:11:42+00:00"
     },
     {
+      "id": "cbb7695def924f4c57c6",
+      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming over the internet through broadband. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T05:00:40+00:00"
+    },
+    {
       "id": "4154ba8c6fa5a36c023a",
       "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
       "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA Get our breaking news email , free app or daily news podcast A highly dangerous synthetic drug cocktail popular in south-east Asia has been seized for the first time by the Australian federal police (AFP), which has warned not to be fooled by its name. The powdered, crystalline or liquid substance known as “Happy Water” is typically dissolved in drinks and, in the seized batch, was found to contain up to eight times the common dose of psychoactive drug MDMA. Continue reading...",
@@ -189,15 +225,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-29T04:57:00+00:00"
-    },
-    {
-      "id": "3b396004e6f38fcb607a",
-      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-      "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone. A 66-year-old Dallas man, Walid Akoumi, and a 16-year-old girl from Melton West, who is yet to be identified, were struck by the jetski at Altona beach, in Melbourne’s south-west, on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T03:55:55+00:00"
     },
     {
       "id": "1749fdbcff83cb1b5628",
@@ -4527,33 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-23T06:00:05+00:00"
-    },
-    {
-      "id": "283682ccc5f6d6390e6d",
-      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-      "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry spokesperson said that Japan’s revisions “have provided a guarantee for turning Japan into a war state” and were “diversifying its capability for making a preemptive strike at neighboring countries”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T05:12:59+00:00"
-    },
-    {
-      "id": "071286c8449d375c33e7",
-      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-      "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December. It follows the first known incident this year in which people’s bank details were accessed in a government agency hack, at State Trustees Victoria . Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T04:42:33+00:00"
-    },
-    {
-      "id": "6a7e7d04290c02dda247",
-      "title": "My favorite game this year is a timely reminder about the importance of human connection",
-      "summary": "Art is an attempt to connect, and I'm thankful I answered Schrödinger's Call.",
-      "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T03:49:40+00:00"
     }
   ]
 }
