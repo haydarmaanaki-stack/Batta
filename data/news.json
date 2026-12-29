@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:57:09.657301+00:00",
+  "updated_at": "2026-12-29T11:51:34.058015+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 24,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "dc51141fde8b70469cc2",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T11:22:35+00:00"
+    },
+    {
+      "id": "1b86ecdae86d9f089fa6",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T11:19:52+00:00"
+    },
+    {
+      "id": "0c86370f8e816f709f02",
+      "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+      "summary": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident Good morning. On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-Canel, Cuba’s communist leader, struck a defiant tone as he addressed a crowd wearing military uniform. “Nobody here surrenders, damn it!” he said, as thousands of people took to the streets of Havana. What did Trump say yesterday? Trump said his administration was willing to talk with Cuba’s leaders to bring about what he called a “free future” for its people, and that secretary of state Marco Rubio had already done so. But he left the door open for additional attacks. “We’re not finished,” Trump said. “I’ll leave you with that. We’re not finished.” How was the US already pressuring Cuba? Since 3 January, when the US military abducted president Nicolás Maduro of Venezuela, Donald Trump has promised Cuba will fall. Washington has used sanctions to destroy Cuba’s industries. Foreign companies doing business on the island have been driven out, and Cuba has been hit with energy blackouts, water shortages and faltering services . This is a developing story. Follow our live",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T11:09:31+00:00"
+    },
+    {
+      "id": "d5445ab2f19c59434cfb",
+      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+      "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had entered Finnish airspace and expressed regret over the incident, blaming a technical malfunction. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T10:51:44+00:00"
+    },
     {
       "id": "90ba294443ed6778eec1",
       "title": "DSB lukker billetautomater over nytår",
@@ -225,15 +261,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-29T05:18:53+00:00"
-    },
-    {
-      "id": "dc51141fde8b70469cc2",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-29T05:11:42+00:00"
     },
     {
       "id": "cbb7695def924f4c57c6",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-23T08:03:46+00:00"
-    },
-    {
-      "id": "e489d3c4c9c170c90d3e",
-      "title": "Kenya er erklæret fri for ebola",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-23T07:25:04+00:00"
-    },
-    {
-      "id": "aeb5d6bb846273db2b18",
-      "title": "Christmas turkeys: the 11 worst films released in 2026",
-      "summary": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a sentence Vanity-project documentary about the Slovenian former model and current first lady. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T07:00:25+00:00"
-    },
-    {
-      "id": "b655fe2a4fcf2ba6b7ff",
-      "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
-      "summary": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C Get our breaking news email , free app or daily news podcast Sydney has been lashed with severe thunderstorms and damaging winds less than a day after heatwave temperatures were recorded across south-eastern Australia. The New South Wales State Emergency Service responded to 437 requests for help between midday and 5.30pm on Wednesday, with about 300 requests coming from Sydney. Almost all jobs related to storm damage, including fallen trees. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T06:42:29+00:00"
     }
   ]
 }
