@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:51:27.887018+00:00",
+  "updated_at": "2026-12-29T21:47:41.141589+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,8 +56,44 @@
   ],
   "articles": [
     {
+      "id": "a3cc4686b234d38edbfc",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T21:34:32+00:00"
+    },
+    {
+      "id": "71febc303c41dad98c00",
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December. The latest victim was a 10-year-old girl killed by gunfire in northern Gaza, health officials said on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T21:16:47+00:00"
+    },
+    {
+      "id": "ce64479b15388b2d014b",
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , completing work to restore full functionality to one of the space station’s two external cooling loops, according to a statement from the US space agency. Nasa astronaut Anil Menon and CSA astronaut Joshua Kutryk’s final spacewalk spanned six hours and 27 minutes. During that time, the duo connected four fluid lines to finish installing a spare pump module that would address the affected hardware, which helps regulate temperatures to keep station systems operating. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T21:03:34+00:00"
+    },
+    {
+      "id": "a7ba407d7aabfd020870",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T20:52:58+00:00"
+    },
+    {
       "id": "27fc28df53624caf404e",
-      "title": "RFK Jr. may have exacerbated partisan polarization on antidepressants",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
       "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
       "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
       "source": "Ars Technica",
@@ -117,15 +153,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-29T19:26:38+00:00"
-    },
-    {
-      "id": "a7ba407d7aabfd020870",
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T19:06:27+00:00"
     },
     {
       "id": "b34702655012ac917121",
@@ -234,15 +261,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-29T17:00:03+00:00"
-    },
-    {
-      "id": "71febc303c41dad98c00",
-      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-      "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December. The latest victim was a 10-year-old girl killed by gunfire in northern Gaza, health officials said on Tuesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T16:58:14+00:00"
     },
     {
       "id": "bf1d05f15d7d7363ba9e",
@@ -4536,24 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-23T15:30:14+00:00"
-    },
-    {
-      "id": "b2162dc6af7e965e18f3",
-      "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/unge-maend-stoppet-med-73-kilo-nytaarskrudt-i-bilen",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-23T15:28:27+00:00"
-    },
-    {
-      "id": "40feb4f72b6a9813709e",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T15:26:37+00:00"
     }
   ]
 }
