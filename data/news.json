@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:56:20.441097+00:00",
+  "updated_at": "2026-12-29T17:50:36.731530+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,60 @@
     }
   ],
   "articles": [
+    {
+      "id": "31a0fa3d3e88bd6110b5",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T17:48:33+00:00"
+    },
+    {
+      "id": "6fd9d9a1431e84cb9e13",
+      "title": "Anholdt for at opbevare over 1.000 kanonslag og krysantemumbomber i varebil",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/anholdt-opbevare-over-1-000-kanonslag-og-krysantemumbomber-i-varebil",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-29T17:34:26+00:00"
+    },
+    {
+      "id": "407a8290b8748d628bdf",
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "summary": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading, according to a report from analytics firm BetInt. The report says 61 newly created Polymarket accounts ‌placed bets worth a total of about $17,000 on a ‌US strike against Cuba, with many making their first and only wagers within an hour ‌of creating their accounts. The accounts stood to collect roughly $143,000 ​as of early Monday, the company said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T17:22:00+00:00"
+    },
+    {
+      "id": "86c2683b514381ac77d1",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-29T17:09:57+00:00"
+    },
+    {
+      "id": "65ef6a432b8974de896d",
+      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+      "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack. Inflammation damages the heart by destabilising blood vessel walls, stiffening cardiac muscle and disrupting normal blood flow. But it currently goes undetected in millions of people worldwide. Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T17:00:03+00:00"
+    },
+    {
+      "id": "71febc303c41dad98c00",
+      "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
+      "summary": "About 85 people have been killed in airstrikes and shootings since Gadi Eisenkot took power, with more than 75,000 Palestinians dead since 2023 More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December. The latest victim was a 10-year-old girl killed by gunfire in northern Gaza, health officials said on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T16:58:14+00:00"
+    },
     {
       "id": "bf1d05f15d7d7363ba9e",
       "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
@@ -4500,60 +4554,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-23T14:07:05+00:00"
-    },
-    {
-      "id": "afc9c391c0525e9abb11",
-      "title": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
-      "summary": "Exclusive: Almost 73,000 people on jobseeker payments for a decade or more as access to age and disability pensions restricted, Anglicare finds Get our breaking news email , free app or daily news podcast Almost 73,000 people have been receiving jobseeker payments, or its predecessor newstart, for a decade or longer – the highest level in a decade – according to new data. The rise in the number of long-term jobseeker recipients coincides with tightened access to the disability support pension (DSP) and raising eligibility for the age pension to 67, the Anglicare report shows. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T14:00:38+00:00"
-    },
-    {
-      "id": "b75db2ba9e8b92832b1b",
-      "title": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
-      "summary": "The first supermoon to fall on Christmas eve since 1787 will be an early treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical occurrence that occurs when a full moon is near its closest point to Earth, a supermoon sees the moon appear brighter and larger than normal. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T14:00:37+00:00"
-    },
-    {
-      "id": "09586c5da636667d0e19",
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America. The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T13:35:13+00:00"
-    },
-    {
-      "id": "2d09396def7b956960be",
-      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
-      "summary": "Ex-central bank governor Dejan Šoškić wins nomination as country grapples with aftermath of explosions Nearly two months after its historic election win, the Serbian student movement has nominated a former governor of the country’s central bank, Dejan Šoškić, to become prime minister. The vote, which took place in the early hours of Wednesday, was the latest development in the seismic political shift unfolding in Serbia after the student-led movement won a landslide victory in October’s parliamentary elections. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T13:32:58+00:00"
-    },
-    {
-      "id": "1dc923f17b80d7eba485",
-      "title": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You See It, Catch Up on the Cultural History of Werewolves",
-      "summary": "From Greek mythology to real-life werewolf trials, stories about the legendary creature are rife with violence, madness and fascination",
-      "url": "https://www.smithsonianmag.com/history/robert-eggers-werwulf-is-the-filmmakers-darkest-horror-movie-yet-before-you-see-it-catch-up-on-the-cultural-history-of-werewolves-180990077/",
-      "source": "Smithsonian History",
-      "category": "Historie og arkæologi",
-      "published": "2026-12-23T13:30:00+00:00"
-    },
-    {
-      "id": "6a77bcf91286b2f92ca6",
-      "title": "Spanien melder også fra til næste års Eurovision",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/spanien-melder-ogsaa-fra-til-naeste-aars-eurovision",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-23T13:01:18+00:00"
     }
   ]
 }
