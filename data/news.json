@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:53:42.626634+00:00",
+  "updated_at": "2026-12-29T04:05:58.866975+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "4b3bf4347b8fd6feb65e",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T02:58:07+00:00"
+    },
+    {
+      "id": "719a724605ad0271d3c9",
+      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+      "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T02:40:24+00:00"
+    },
+    {
       "id": "c6b098d3d3ffa2034f17",
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
       "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
@@ -65,22 +83,22 @@
       "published": "2026-12-29T01:44:59+00:00"
     },
     {
+      "id": "5c9719be6fcaf4e1f4f0",
+      "title": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
+      "summary": "NSW police locate body of man believed to be 31-year-old player AFL working with club and relevant authorities to support family Warning: This article contains references to an Indigenous Australian believed to have died A man’s body has been found in the search for AFL player Jarman Impey, who had been missing following a boating accident on the Murray River. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T01:35:27+00:00"
+    },
+    {
       "id": "3b396004e6f38fcb607a",
       "title": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
-      "summary": "Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach Get our breaking news email , free app or daily news podcast A 66-year-old man who was killed alongside a 16-year-old girl by an out-of-control jetski at a Melbourne beach has been remembered as a humble and down-to-earth person. On social media, Islamic preacher Imam Abu Hamza led a tribute to Hajj Walid Akoumi after news broke that the Dallas man and a Melton West girl, who is yet to be identified, were struck and killed by a jetski at Altona beach on Monday. Continue reading...",
+      "summary": "Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach Get our breaking news email , free app or daily news podcast A 66-year-old man who was killed alongside a 16-year-old girl by an out-of-control jetski at a Melbourne beach has been remembered as a humble and down-to-earth person. In a video posted on social media, Islamic preacher Abu Hamza paid tribute to Walid Akoumi after news broke that the Dallas man and a Melton West girl, who is yet to be identified, were struck and killed by a jetski at Altona beach on Monday. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-29T01:33:04+00:00"
-    },
-    {
-      "id": "5c9719be6fcaf4e1f4f0",
-      "title": "Body found in search for missing Hawthorn AFL player after boat capsizes on Murray River",
-      "summary": "NSW police locate body of man believed to be 31-year-old player AFL working with club and relevant authorities to support family Warning: This article contains references to an Indigenous Australian who has died A man’s body has been found in the search for AFL player Jarman Impey, who had been missing following a boating accident on the Murray River. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T01:20:43+00:00"
     },
     {
       "id": "a83718efa9f562c6e618",
@@ -155,15 +173,6 @@
       "published": "2026-12-28T22:24:45+00:00"
     },
     {
-      "id": "719a724605ad0271d3c9",
-      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
-      "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-28T21:19:55+00:00"
-    },
-    {
       "id": "f348a95526f80240feff",
       "title": "Trump's attempts to prop up coal aren't working",
       "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
@@ -171,15 +180,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-28T21:06:04+00:00"
-    },
-    {
-      "id": "4b3bf4347b8fd6feb65e",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-28T20:28:25+00:00"
     },
     {
       "id": "261698df9e2a3c407c14",
