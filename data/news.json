@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:50:36.731530+00:00",
+  "updated_at": "2026-12-29T18:58:16.034629+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "86c2683b514381ac77d1",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-29T18:33:55+00:00"
+    },
+    {
+      "id": "998b0be08ccfddb04ee3",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-29T18:15:14+00:00"
+    },
+    {
+      "id": "c72f9d0df8ea6cc2ebbc",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T18:10:01+00:00"
+    },
+    {
+      "id": "60384c988c69701b0fd0",
+      "title": "GTA 6 just made me love Crimson Desert even more",
+      "summary": "Pywel is just fantasy Florida.",
+      "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-29T18:00:00+00:00"
+    },
+    {
+      "id": "0528056fec38607e1944",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T17:54:00+00:00"
+    },
+    {
+      "id": "3910e8e752376366342f",
+      "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+      "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into ⁠a testing environment hosting its Gemini models on Christmas Eve and Christmas Day. The hacker ⁠stole copies of code from two of its latest AI ⁠models, Gemini 4 Hydrogen and Gemini 4 ​Carbon. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T17:50:11+00:00"
+    },
+    {
       "id": "31a0fa3d3e88bd6110b5",
       "title": "Hawaii volcano breaks record with 59th eruption since 2024",
       "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
@@ -83,15 +137,6 @@
       "published": "2026-12-29T17:22:00+00:00"
     },
     {
-      "id": "86c2683b514381ac77d1",
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-29T17:09:57+00:00"
-    },
-    {
       "id": "65ef6a432b8974de896d",
       "title": "New AI tool spots heart inflammation years before it can cause heart attack",
       "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack. Inflammation damages the heart by destabilising blood vessel walls, stiffening cardiac muscle and disrupting normal blood flow. But it currently goes undetected in millions of people worldwide. Continue reading...",
@@ -102,8 +147,8 @@
     },
     {
       "id": "71febc303c41dad98c00",
-      "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
-      "summary": "About 85 people have been killed in airstrikes and shootings since Gadi Eisenkot took power, with more than 75,000 Palestinians dead since 2023 More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December. The latest victim was a 10-year-old girl killed by gunfire in northern Gaza, health officials said on Tuesday. Continue reading...",
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December. The latest victim was a 10-year-old girl killed by gunfire in northern Gaza, health officials said on Tuesday. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
       "source": "The Guardian World",
       "category": "International politik",
@@ -135,15 +180,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-29T16:28:00+00:00"
-    },
-    {
-      "id": "3910e8e752376366342f",
-      "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
-      "summary": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into ⁠a testing environment hosting its Gemini models on Christmas Eve and Christmas Day. They ⁠stole copies of code from two of its widely available AI ⁠models, Gemini 4 Hydrogen and Gemini 4 ​Carbon. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-29T16:12:23+00:00"
     },
     {
       "id": "d040f5c1e80356a86dba",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T14:33:16+00:00"
-    },
-    {
-      "id": "61f564cd0a186d6c41d5",
-      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of Brent crude slipped by about 3% on Wednesday to $91.01 a barrel, ending a five-day run of rising prices that had lifted it from $83.10 a week ago. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T14:22:17+00:00"
-    },
-    {
-      "id": "57e9f0b202c4d709f420",
-      "title": "Region Sjælland får ventetiden ned på flere områder",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/region-sjaelland-faar-ventetiden-ned-paa-flere-omraader",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-23T14:15:17+00:00"
-    },
-    {
-      "id": "409ea6e23f96d0dfdec0",
-      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T14:08:12+00:00"
-    },
-    {
-      "id": "7409336403b549a57444",
-      "title": "Nordmand idømt fire års fængsel i Rusland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/nordmand-idoemt-fire-aars-faengsel-i-rusland",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-23T14:07:05+00:00"
     }
   ]
 }
