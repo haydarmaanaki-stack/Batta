@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:42:02.302135+00:00",
+  "updated_at": "2026-12-29T23:43:21.351368+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "fa898cfc1d1f641022cb",
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-29T23:18:10+00:00"
+    },
+    {
+      "id": "0e3c0fe9d3f563f938e7",
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2026-12-29T23:07:29+00:00"
+    },
+    {
+      "id": "5305f95dbec52d82b98a",
+      "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+      "summary": "Patrick Gibson talks being Bond in videogame form.",
+      "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-29T23:07:14+00:00"
+    },
+    {
+      "id": "87469aebba577cb64617",
+      "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+      "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police investigating the incident. Emergency services were called to the northbound lanes of the bridge following reports of a car fire at about 7.40am on Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T23:05:41+00:00"
+    },
     {
       "id": "bec81f185ab20152752c",
       "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T16:12:28+00:00"
-    },
-    {
-      "id": "cf0c95b50ee39154d602",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T16:02:19+00:00"
-    },
-    {
-      "id": "427fda9871f4f408903b",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T16:01:07+00:00"
-    },
-    {
-      "id": "efc48b66e8efc2207e59",
-      "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
-      "summary": "\"It's here, it's happening. There's gonna be a ton of sh*t.\"",
-      "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T15:57:53+00:00"
-    },
-    {
-      "id": "f7bcbda7918ef9d015f6",
-      "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-      "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of what he calls “the worst water contamination disaster in the history of the capital”. Claudio Orrego said the people of his city felt “sadness and anger” towards the London-listed mining company after repeated, massive spills of toxic chemicals from the Los Bronces copper mine into the Mapocho River, which flows through the Chilean capital of 8 million people. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T15:37:13+00:00"
     }
   ]
 }
