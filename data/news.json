@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:55:39.594672+00:00",
+  "updated_at": "2026-12-29T20:51:27.887018+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 27,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "27fc28df53624caf404e",
+      "title": "RFK Jr. may have exacerbated partisan polarization on antidepressants",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T20:41:40+00:00"
+    },
+    {
+      "id": "3451b9868d5dd89e9d6e",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T20:40:58+00:00"
+    },
+    {
+      "id": "a21c293310493f3d268d",
+      "title": "Tech Life",
+      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T20:30:00+00:00"
+    },
+    {
+      "id": "ce527113c4a16177e2fb",
+      "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+      "summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of the party taking control of both chambers of Congress on 3 January. During a House Democratic caucus call on Monday, held by party leaders – including the incoming speaker, Hakeem Jeffries – members were “resolute” that they would “need a strong response” moving forward, according to one House Democrat on the call, who spoke on the condition of anonymity. “[The strikes] pissed people off. I know I was pissed off,” the member said. “It’s really, really pretty indefensible.” The representative noted that in the new Congress, Democrats will use the power of their committees to pursue specific issues concurrently. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T20:16:21+00:00"
+    },
+    {
+      "id": "728e5282e6d81925166e",
+      "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+      "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
+      "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-29T20:00:00+00:00"
+    },
+    {
       "id": "91a633982fa14fbe9c41",
       "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
       "summary": "",
@@ -76,7 +121,7 @@
     {
       "id": "a7ba407d7aabfd020870",
       "title": "US isolated as UN security council members condemn attack on Cuba",
-      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
       "source": "The Guardian World",
       "category": "International politik",
@@ -85,7 +130,7 @@
     {
       "id": "b34702655012ac917121",
       "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-      "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has said, as ministers urged the US to de-escalate the growing crisis. The prime minister gave his first statement on Cuba more than 24 hours after Washington launched missile attacks on Havana , saying the UK had seen no evidence to justify the US president’s actions. Continue reading...",
+      "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has said, as ministers urged the US to de-escalate the growing crisis. The prime minister gave his first statement on Cuba more than 24 hours after Washington launched missile attacks on Havana , saying the UK had seen no evidence to justify the US president’s actions. Continue reading...",
       "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4509,51 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-23T15:26:37+00:00"
-    },
-    {
-      "id": "e9bd5497676aa064c7b4",
-      "title": "Offentligt toilet sprængt i småstykker",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-23T15:21:09+00:00"
-    },
-    {
-      "id": "41596bce166ee22fa9a9",
-      "title": "‘Felt like a benevolent sun’: the best Sad therapy lamps in the UK to beat the winter blues – tested",
-      "summary": "Looking to ease seasonal affective disorder, sleep better or lift your mood? We spent months putting daylight lamps – and even a pair of glasses – to the test • The best sunrise alarm clocks A friend of mine was once told something illuminating by a visitor from Venezuela: Britons act like entirely different people in summer and in winter – effervescing in the light, then turning inward in the gloom. If such a difference exists, it might have something to do with our distance from the equator. Research has linked spending more time in outdoor daylight to fewer depressive symptoms, better sleep and reduced tiredness. The British Isles receive radically different durations of daylight through the year. Even in southerly Cornwall, there are about eight hours of daylight on the winter solstice, while parts of the Shetland Islands see less than six hours of the sun as it traces a low arc across the sky. Continue reading...",
-      "url": "https://www.theguardian.com/thefilter/2026/dec/23/best-sad-light-lamp-therapy-lamp-tested-uk",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T15:00:36+00:00"
-    },
-    {
-      "id": "0eb36e1572bbe5712175",
-      "title": "Hidden gems and unexpected favourites: ​the best games of 2026 according to you",
-      "summary": "This wonderfully eclectic collection from our readers proves that not every great gaming experience shows up on the best-of lists • Don’t get Pushing Buttons delivered to your inbox? Sign up here Over the past few weeks, you have been sending in your favourite games of 2026 – and as ever it’s an eclectic selection, including plenty that didn’t make it on to our own top 20 . Some of these recommendations came out before this year, but I’m always more interested in hearing about what you’ve played over the last 12 months, rather than policing the criteria. I hope you’ll find something below to entertain you over the Christmas break. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/22/hidden-gems-and-unexpected-favourites-the-best-games-of-2026-according-to-you",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T15:00:35+00:00"
-    },
-    {
-      "id": "e3a6409598bbd2d67c07",
-      "title": "Steam is a strip mall now",
-      "summary": "It's bad out there.",
-      "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T15:00:00+00:00"
-    },
-    {
-      "id": "5d9973871c17ca2d5b70",
-      "title": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
-      "summary": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in what prosecutors claim was a “gigantic hoax” to advance his academic career is to go on trial for alleged forgery and fraud. Florent Montaclair, 56, is accused of creating the seemingly prestigious but fake award likened to a Nobel prize, and inventing a doctorate from an American university that did not exist. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T14:53:08+00:00"
     }
   ]
 }
