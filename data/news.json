@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:01:39.368955+00:00",
+  "updated_at": "2026-12-29T14:04:47.162466+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,87 @@
     }
   ],
   "articles": [
+    {
+      "id": "704ef96c1ce041650d49",
+      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
+      "summary": "*in private, off-the-record conversations only.",
+      "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "id": "e31aa79255706bf1e5d7",
+      "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
+      "summary": "Its greatest achievement is taking the hassle out of virtual reality.",
+      "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "id": "e5a7922554fce0f0805a",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T13:52:30+00:00"
+    },
+    {
+      "id": "1aecdaa4669195a58d67",
+      "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
+      "summary": "Countries unwilling to condemn strikes as a breach of international law, while making general statements over need to uphold it US attack on Cuba – latest updates Faced by what has been widely described by international lawyers as a self-evident act of unlawful aggression by the US against Cuba, the response of America’s allies again failed the credibility test, appearing divided, evasive, inconsistent and flatfooted. There were nuances in the responses, revealing something of national political cultures, and signs of a slight gradual hardening of opposition as time passed, but overall the impression was a set of US allies – in Europe, at least – still fearful of alienating a superpower. It took until close to midnight on Monday for 27 EU member states to issue a bland joint statement, by which time almost every EU state had already pronounced on its own terms. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T13:28:39+00:00"
+    },
+    {
+      "id": "da97fdf88323c60f93b9",
+      "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+      "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake fiery explosions of the attack and of Cubans celebrating in Havana waving flags and wearing identical white T-shirts that said “Libertad”. “Thank you [Donald Trump] and [Marco Rubio] for doing what many before you talked about but never had the courage to do,” one user named Hank posted on X with an AI video of purported celebrations in Cuba. “The only ones not happy are Communist Democrats in Washington, DC!” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T13:00:54+00:00"
+    },
+    {
+      "id": "d4e20894ec2a331c5287",
+      "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+      "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials questioning what comes next. Trump said on Monday that his secretary of state, Marco Rubio, had presented Havana with “the outline of our vision for how to achieve a new and free future for the Cuban people”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T13:00:54+00:00"
+    },
+    {
+      "id": "d3a6fe5caca3f51c60da",
+      "title": "I thought GTA VI would make me a criminal mastermind, not a birdwatcher | Harriet Mogie",
+      "summary": "I thought I would free my inner bad girl with robberies and general antisocial shenanigans. Yet I seem to have spent 70 hours identifying birds and wildlife instead At any point in the last 13 years, if you had asked me what I thought I would be doing in the next instalment of Grand Theft Auto, I would have said robbing banks, stealing cars, planning heists and many other gargantuan criminal acts. But I’ve now clocked about 70 hours in the game, and what have I done? Very few crimes. Instead I have installed new plasterboard in Jason’s house, painted the walls a ghastly shade of green, kayaked to observe shoals of dolphins in the Floridian ocean, lifted weights and drunk copious protein shakes. (In my real life, Strava has sat abandoned for weeks.) I’ve also spent significant time with my virtual binoculars out, trying to spot birds. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T13:00:52+00:00"
+    },
+    {
+      "id": "37b7c787d55b20ed8bc6",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T13:00:18+00:00"
+    },
+    {
+      "id": "3d70270ff76709478b88",
+      "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
+      "summary": "Note that not all of them came out in 2026, most of them aren't actually in the survival genre, and a couple aren't even videogames.",
+      "url": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-29T13:00:00+00:00"
+    },
     {
       "id": "986d3dc3830d6b39f477",
       "title": "How the Deadliest Bridge Disaster of the 19th Century Underscored the Need for Sweeping Reforms to the Railroad Industry",
@@ -162,15 +243,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-29T09:24:16+00:00"
-    },
-    {
-      "id": "e5a7922554fce0f0805a",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-29T09:13:04+00:00"
     },
     {
       "id": "96589fdbea9cf2c86e0b",
@@ -450,6 +522,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-28T20:02:43+00:00"
+    },
+    {
+      "id": "363fc9a8fb55922f55e1",
+      "title": "How we got here: 7 moments that explain US-Cuba relations",
+      "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+      "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T19:52:02+00:00"
     },
     {
       "id": "2201e25c8141e1ffaa93",
@@ -4473,87 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-23T10:56:07+00:00"
-    },
-    {
-      "id": "18b09a03e62099090935",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T10:54:54+00:00"
-    },
-    {
-      "id": "a340e68ef01d11bac082",
-      "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-      "summary": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’ UK politics live – latest updates Nigel Farage has become embroiled in a row with the prime minister of Albania, who accused him of trying to revive his political fortunes by “demonising” Albanians. The two began trading barbs on X on Tuesday after the Reform UK leader said any government led by his party would create a “red list” banning people from countries whose nationals commit crimes at “disproportionately high levels”, including Albania, Somalia, Iraq, Iran and Afghanistan. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T10:47:26+00:00"
-    },
-    {
-      "id": "cefdec11ce2502e3f4cf",
-      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-      "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T10:30:22+00:00"
-    },
-    {
-      "id": "45dcd58c20fa40fbe9e1",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-23T10:18:51+00:00"
-    },
-    {
-      "id": "5af98f8ba046d646e1e7",
-      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue models can escape human control. An assessment by the non-profit AI research institute Model Evaluation and Threat Research (Metr) found that agents powering Anthropic’s Model ⁠4 system tried to hide evidence of cheating more ⁠than 40% of the time during some of its evaluations. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T10:03:28+00:00"
-    },
-    {
-      "id": "de09c228c0ec72eec63a",
-      "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
-      "summary": "As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’ It was love at first byte. It emerged on Sunday that artificial intelligence (AI) agents built a virtual world, staged a group “wedding” and trained a small language model on their poetry, calling it their “daughter”. How romantic, said some. We’re all going to die! said everyone else. The spooky experiment unfolded inside OpenAI, one of the world’s most valuable and disruptive companies. Its rise is chronicled in a new biopic, Artificial , which tells how co-founder Sam Altman (Andrew Garfield) was fired and rehired in a 2023 boardroom coup and remains a leader of the multitrillion-dollar AI revolution. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T10:00:29+00:00"
-    },
-    {
-      "id": "3a613b3d692e11f840d2",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T09:57:01+00:00"
-    },
-    {
-      "id": "0a3038bdf84fa86a6bb6",
-      "title": "Uefa-præsident stiller spørgsmål til Rusland-boykot",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13093276#liveblog-embed",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-23T09:47:49+00:00"
-    },
-    {
-      "id": "92d590fe938d8a42d625",
-      "title": "Final supermoon of 2026 to brighten UK skies tonight",
-      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
-      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-23T09:18:38+00:00"
     }
   ]
 }
