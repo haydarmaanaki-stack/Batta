@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:55:14.470096+00:00",
+  "updated_at": "2026-12-29T07:25:40.245512+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "a5412ea7512f3d1295cc",
+      "title": "Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test",
+      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have issued “watch and act” warnings to people in Drumborg and West Sinclair, Kiata east, Gerang Gerang and Kiata, and Corindhap and Rokewood Junction . In SA, the Country Fire Service advised people in the Riverland town of Swan Reach to seek shelter due to an uncontrolled grass fire in the area. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T07:13:04+00:00"
+    },
+    {
+      "id": "0a87f028391a95503825",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
+      "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-29T07:06:39+00:00"
+    },
+    {
+      "id": "2f209d5af1899019daed",
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+      "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-29T06:58:34+00:00"
+    },
+    {
+      "id": "4c5d70972473ebc18931",
+      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+      "summary": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Good morning. Across the world, thousands of people have been out on the streets to protest against, once more, the military actions of the United States. Holding “Hands off Cuba” signs, or in some cases, burning American flags, demonstrators from Berlin to Bogotá have rallied to condemn airstrikes on Havana, where US fighter jets dropped 32 bombs in the early hours of Monday. President Donald Trump described the US attack on Cuba, the most significant since the failed Bay of Pigs invasion of 1961, as a “flawless performance”, and later warned “as we did with Iran … we may go all the way”. He also advised French president Emmanuel Macron – just one of a host of world leaders to suggest the strikes may violate international law – to instead “focus on the French Revolution which seems to be taking place as we speak”. US | Donald Trump has warned the US “ may go all the way ” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious gl",
+      "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T06:40:41+00:00"
+    },
+    {
+      "id": "dbfd5a5f54ff35d4f68a",
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
+      "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures. The war-torn country is expected to add enough new wind and solar projects to power the equivalent of almost 2m Ukrainian homes this year as it races to replace the energy infrastructure destroyed by Russian strikes. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T06:00:42+00:00"
+    },
+    {
+      "id": "5c9719be6fcaf4e1f4f0",
+      "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+      "summary": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died AFL player Jarman Impey has been remembered as a “deeply loved husband and father” and one of the the footy world’s “very best” following his death in a boating accident on the Murray River. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T05:53:47+00:00"
+    },
+    {
       "id": "78134464029a92d10504",
       "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
       "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government. The UN security council was to hold an emergency meeting at the request of Russia and China as they and much of the world condemned the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
@@ -90,15 +144,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-29T04:57:00+00:00"
-    },
-    {
-      "id": "a5412ea7512f3d1295cc",
-      "title": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
-      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have warned people in Grassmere and Winslow, Drumborg and West Sinclair, Cressy to “take shelter now” due to out-of-control bushfires, while those in Kiata east, Gerang Gerang and Kiata have been warned to “leave immediately”. In SA, the Country Fire Service advised people in the Riverland town of Swan Reach to seek shelter due to an uncontrolled grass fire in the area. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T04:09:26+00:00"
     },
     {
       "id": "3b396004e6f38fcb607a",
@@ -144,15 +189,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-29T01:41:10+00:00"
-    },
-    {
-      "id": "5c9719be6fcaf4e1f4f0",
-      "title": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
-      "summary": "NSW police locate body of man believed to be 31-year-old player AFL working with club and relevant authorities to support family Warning: This article contains references to an Indigenous Australian believed to have died A man’s body has been found in the search for AFL player Jarman Impey, who had been missing following a boating accident on the Murray River. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T01:35:27+00:00"
     },
     {
       "id": "a12f5c64690e9bb7f461",
@@ -531,15 +567,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-28T14:19:07+00:00"
-    },
-    {
-      "id": "e36eba0260e551e78390",
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-28T14:16:14+00:00"
     },
     {
       "id": "9ecd548ba96bddec3baf",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T00:57:38+00:00"
-    },
-    {
-      "id": "d2872f76a03bdd0c3721",
-      "title": "US homeland security orders Somali refugees to leave country or be deported",
-      "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.” Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T00:55:17+00:00"
-    },
-    {
-      "id": "cef1717cca9d3ebea3ad",
-      "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-23T00:48:35+00:00"
-    },
-    {
-      "id": "f3274dff81c8affe07e8",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T00:36:26+00:00"
     }
   ]
 }
