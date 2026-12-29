@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:25:40.245512+00:00",
+  "updated_at": "2026-12-29T09:00:10.797598+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 23,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -56,13 +56,58 @@
   ],
   "articles": [
     {
+      "id": "1f79530f32e5b088b8d0",
+      "title": "Finland anskaffer nyt radarsystem",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/finland-anskaffer-nyt-radarsystem",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-29T08:23:30+00:00"
+    },
+    {
+      "id": "a82cf93f6ce7d77421af",
+      "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+      "summary": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action Get our breaking news email , free app or daily news podcast As in cities around the globe, Australia hosted rallies across the country in support of Cuba after the US launched military strikes against the Caribbean nation. More than 200 people gathered outside Sydney town hall on Tuesday evening for a snap rally calling for an end to US military action and its long-running economic blockade against Cuba. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T08:19:45+00:00"
+    },
+    {
+      "id": "9f3e89c58ceda8a3052e",
+      "title": "Wildlife shelter to honour farmer",
+      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-29T08:11:52+00:00"
+    },
+    {
+      "id": "a2d0d1034cce887a1c18",
+      "title": "Politi overvåger igen torv i Aarhus til nytår",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/politi-overvaager-igen-torv-i-aarhus-til-nytaar",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-29T08:03:08+00:00"
+    },
+    {
+      "id": "e5a7922554fce0f0805a",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T07:58:59+00:00"
+    },
+    {
       "id": "a5412ea7512f3d1295cc",
       "title": "Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test",
-      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have issued “watch and act” warnings to people in Drumborg and West Sinclair, Kiata east, Gerang Gerang and Kiata, and Corindhap and Rokewood Junction . In SA, the Country Fire Service advised people in the Riverland town of Swan Reach to seek shelter due to an uncontrolled grass fire in the area. Continue reading...",
+      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have issued “watch and act” warnings to people in Drumborg and West Sinclair, Kiata east, Gerang Gerang and Kiata, and Corindhap and Rokewood Junction. In SA, the Country Fire Service advised people in the Riverland town of Swan Reach to seek shelter due to an uncontrolled grass fire in the area. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-29T07:13:04+00:00"
+      "published": "2026-12-29T07:27:41+00:00"
     },
     {
       "id": "0a87f028391a95503825",
@@ -130,7 +175,7 @@
     {
       "id": "dc51141fde8b70469cc2",
       "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
       "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4509,51 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-23T03:49:40+00:00"
-    },
-    {
-      "id": "2be8b14d47b92e167e72",
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T03:03:02+00:00"
-    },
-    {
-      "id": "f986b35e19cc0516dcf3",
-      "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-      "summary": "Debate on move-on laws delayed as Coalition plan to ram through six pieces of legislation before Christmas falters Get our breaking news email , free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day rally on 26 January has been derailed after the Greens, Labor and One Nation joined forces to delay debate on the bill until February. The summary offences amendment (move-on powers and exclusion orders) bill was one of six pieces of legislation the new government introduced to parliament this week, with plans to sit through Christmas Eve to pass them. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T02:50:06+00:00"
-    },
-    {
-      "id": "25bc8c6ca45985ef2874",
-      "title": "SpaceX completes first full recovery of Starship rocket",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-23T01:19:18+00:00"
-    },
-    {
-      "id": "ff5eba56c99a149714e3",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T01:18:57+00:00"
-    },
-    {
-      "id": "578268a8d14aa9a37de0",
-      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-      "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank. In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, indicating they had not seriously discussed an escalation of combat operations against Tehran. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T00:57:38+00:00"
     }
   ]
 }
