@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:05:58.866975+00:00",
+  "updated_at": "2026-12-29T05:55:14.470096+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,17 +56,71 @@
   ],
   "articles": [
     {
+      "id": "78134464029a92d10504",
+      "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+      "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government. The UN security council was to hold an emergency meeting at the request of Russia and China as they and much of the world condemned the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T05:34:15+00:00"
+    },
+    {
       "id": "4b3bf4347b8fd6feb65e",
       "title": "Why has the US struck Cuba and what do we know so far?",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-29T02:58:07+00:00"
+      "published": "2026-12-29T05:18:53+00:00"
+    },
+    {
+      "id": "dc51141fde8b70469cc2",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T05:11:42+00:00"
+    },
+    {
+      "id": "4154ba8c6fa5a36c023a",
+      "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+      "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA Get our breaking news email , free app or daily news podcast A highly dangerous synthetic drug cocktail popular in south-east Asia has been seized for the first time by the Australian federal police (AFP), which has warned not to be fooled by its name. The powdered, crystalline or liquid substance known as “Happy Water” is typically dissolved in drinks and, in the seized batch, was found to contain up to eight times the common dose of psychoactive drug MDMA. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T04:57:00+00:00"
+    },
+    {
+      "id": "a5412ea7512f3d1295cc",
+      "title": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
+      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have warned people in Grassmere and Winslow, Drumborg and West Sinclair, Cressy to “take shelter now” due to out-of-control bushfires, while those in Kiata east, Gerang Gerang and Kiata have been warned to “leave immediately”. In SA, the Country Fire Service advised people in the Riverland town of Swan Reach to seek shelter due to an uncontrolled grass fire in the area. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T04:09:26+00:00"
+    },
+    {
+      "id": "3b396004e6f38fcb607a",
+      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone. A 66-year-old Dallas man, Walid Akoumi, and a 16-year-old girl from Melton West, who is yet to be identified, were struck by the jetski at Altona beach, in Melbourne’s south-west, on Monday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T03:55:55+00:00"
+    },
+    {
+      "id": "1749fdbcff83cb1b5628",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T02:49:28+00:00"
     },
     {
       "id": "719a724605ad0271d3c9",
-      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+      "title": "Steven Rogers-Irvine, 52, charged with murder after 92-year-old’s body found in freezer in NSW Snowy Mountains",
       "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
       "source": "The Guardian World",
@@ -83,6 +137,15 @@
       "published": "2026-12-29T01:44:59+00:00"
     },
     {
+      "id": "a247bfb63603bdb32522",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T01:41:10+00:00"
+    },
+    {
       "id": "5c9719be6fcaf4e1f4f0",
       "title": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
       "summary": "NSW police locate body of man believed to be 31-year-old player AFL working with club and relevant authorities to support family Warning: This article contains references to an Indigenous Australian believed to have died A man’s body has been found in the search for AFL player Jarman Impey, who had been missing following a boating accident on the Murray River. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
@@ -92,13 +155,13 @@
       "published": "2026-12-29T01:35:27+00:00"
     },
     {
-      "id": "3b396004e6f38fcb607a",
-      "title": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
-      "summary": "Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach Get our breaking news email , free app or daily news podcast A 66-year-old man who was killed alongside a 16-year-old girl by an out-of-control jetski at a Melbourne beach has been remembered as a humble and down-to-earth person. In a video posted on social media, Islamic preacher Abu Hamza paid tribute to Walid Akoumi after news broke that the Dallas man and a Melton West girl, who is yet to be identified, were struck and killed by a jetski at Altona beach on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "source": "The Guardian World",
+      "id": "a12f5c64690e9bb7f461",
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-29T01:33:04+00:00"
+      "published": "2026-12-29T01:01:47+00:00"
     },
     {
       "id": "a83718efa9f562c6e618",
@@ -117,15 +180,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-29T00:42:34+00:00"
-    },
-    {
-      "id": "a5412ea7512f3d1295cc",
-      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
-      "summary": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states Follow our Australia politics live blog for latest updates Victoria and South Australia are preparing for a day of catastrophic fire danger on Tuesday, as firefighting aircraft is deployed, national parks closed and transport services cancelled. The catastrophic conditions were expected along the SA-Victoria border, including the Riverland, Murraylands and upper and lower south-east in SA and the Mallee, Wimmera and south-west regions in Victoria. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T00:40:40+00:00"
     },
     {
       "id": "6bb899dae7ab6626e083",
@@ -191,6 +245,15 @@
       "published": "2026-12-28T20:15:58+00:00"
     },
     {
+      "id": "5b2342bdcf9f7eeb48c9",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T20:03:17+00:00"
+    },
+    {
       "id": "18dd5dc835cb6a18ca76",
       "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
       "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Protest rallies are planned in several Australian cities after the US president, Donald Trump, celebrated “precision strikes” on Havana to “eliminate” Cuba’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance, with the Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
@@ -225,6 +288,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-28T19:30:29+00:00"
+    },
+    {
+      "id": "28d1fc357e9e74a70f3d",
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-28T19:00:14+00:00"
     },
     {
       "id": "f3a6c42cc0fa177a522d",
@@ -4482,78 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-23T00:36:26+00:00"
-    },
-    {
-      "id": "f6f369623f81ddbc17db",
-      "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
-      "summary": "The sort of casual FPS that's become far too rare.",
-      "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T00:27:32+00:00"
-    },
-    {
-      "id": "e54b0d3481dfe9a63f39",
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T00:24:28+00:00"
-    },
-    {
-      "id": "546623d2ce7b0b5715f0",
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T00:23:56+00:00"
-    },
-    {
-      "id": "4f97a64e31e93b3dc7df",
-      "title": "The 6 things we want most from GTA 6 Online",
-      "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T00:18:56+00:00"
-    },
-    {
-      "id": "151326d51d33ba2832b2",
-      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-      "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-      "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-23T00:10:34+00:00"
-    },
-    {
-      "id": "024544b0386d51d902db",
-      "title": "Why TV prices are beating inflation",
-      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T00:01:37+00:00"
-    },
-    {
-      "id": "7cc90ea7a0d81ce48c84",
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
-      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-22T23:17:10+00:00"
-    },
-    {
-      "id": "ddbbdc7122db77e09dcb",
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-22T23:14:44+00:00"
     }
   ]
 }
