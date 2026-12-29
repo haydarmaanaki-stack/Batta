@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:56:27.812653+00:00",
+  "updated_at": "2026-12-29T15:55:00.599809+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "877a4a97533eddf55f32",
+      "title": "2026 was an all-timer year for classic games, including some that seemed totally dead",
+      "summary": "What's old is new again.",
+      "url": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "id": "c382f6061ef8634b088f",
+      "title": "Trump: 1.400 krigsfanger bliver udvekslet inden nytår",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/trump-1-400-krigsfanger-bliver-udvekslet-inden-nytaar",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-29T14:59:31+00:00"
+    },
+    {
+      "id": "1d24b478896a07c07039",
+      "title": "Systemkritiker meldes tilbageholdt i Cuba efter USA's angreb",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/systemkritiker-meldes-tilbageholdt-i-cuba-efter-usa-s-angreb",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-29T14:58:31+00:00"
+    },
+    {
+      "id": "b34702655012ac917121",
+      "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
+      "summary": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a clear breach of international law. The prime minister gave his first statement on Cuba 24 hours after the US launched missile attacks on Havana , saying the UK had seen no evidence to justify the American president’s actions. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T14:57:07+00:00"
+    },
     {
       "id": "2f8d9ab6c42dad84053f",
       "title": "Spaniens konge udpeger formelt Feijóo som premierministerkandidat",
@@ -171,15 +207,6 @@
       "source": "Smithsonian History",
       "category": "Historie og arkæologi",
       "published": "2026-12-29T12:45:00+00:00"
-    },
-    {
-      "id": "b34702655012ac917121",
-      "title": "Andy Burnham says UK cannot support US strikes against Cuba",
-      "summary": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch with the US and partners US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba and has seen no evidence to justify the US president’s actions. A day after the American operation on Havana began, the prime minister said Britain did not back the US intervention, posting on social media: “We are focusing on de-escalation and diplomacy and are in touch with the US and partners.” Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T12:12:57+00:00"
     },
     {
       "id": "d5445ab2f19c59434cfb",
@@ -4527,33 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-23T11:51:31+00:00"
-    },
-    {
-      "id": "a19db5696398512f603a",
-      "title": "Best cheap PC controller deals",
-      "summary": "Kick back and ditch the mouse and keyboard with these gamepad deals.",
-      "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T11:23:38+00:00"
-    },
-    {
-      "id": "2949164339e3bc14b964",
-      "title": "Gaming keyboard deals",
-      "summary": "We test a lot of gaming keyboards, so let's find you a good deal on one.",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T11:22:47+00:00"
-    },
-    {
-      "id": "e5f89c675babe467cfab",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T11:09:01+00:00"
     }
   ]
 }
