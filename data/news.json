@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:04:47.162466+00:00",
+  "updated_at": "2026-12-29T14:56:27.812653+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 25,
+      "count": 26,
       "status": "ok"
     },
     {
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "2f8d9ab6c42dad84053f",
+      "title": "Spaniens konge udpeger formelt Feijóo som premierministerkandidat",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/spaniens-konge-udpeger-formelt-feijoo-som-premierministerkandidat",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-29T14:34:34+00:00"
+    },
+    {
+      "id": "e0bd4df9d5595a2e6dad",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T14:27:41+00:00"
+    },
+    {
+      "id": "219ac42a94c6f51fcf86",
+      "title": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
+      "summary": "A Guardian investigation over the past year shows that millions of Americans are being squeezed by tricks, traps and overcharges This story was supported and co-published by the journalism non-profit the Economic Hardship Reporting Project Last December, a mom in Virginia visited JetBlue.com to buy tickets to Puerto Rico for herself and her son. Her transaction was delayed, a lawsuit says, while she called JetBlue’s hotline for some info. By the time she returned to the website, the suit claims , the price for their flights had more than doubled. This February, another lawsuit claims, a resident of New York’s Rockaway Beach paid $30 for a one-month subscription to Grok, an AI assistant that is a showpiece in the business empire of Elon Musk, the world’s first trillionaire . The subscriber tried to cancel, but the service kept deducting monthly charges, the suit alleges, as part of a scheme that uses online “dark patterns” to trick consumers into paying for “unwanted, pricey subscriptions”. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T14:00:54+00:00"
+    },
+    {
       "id": "704ef96c1ce041650d49",
       "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
       "summary": "*in private, off-the-record conversations only.",
@@ -84,8 +111,8 @@
     },
     {
       "id": "1aecdaa4669195a58d67",
-      "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
-      "summary": "Countries unwilling to condemn strikes as a breach of international law, while making general statements over need to uphold it US attack on Cuba – latest updates Faced by what has been widely described by international lawyers as a self-evident act of unlawful aggression by the US against Cuba, the response of America’s allies again failed the credibility test, appearing divided, evasive, inconsistent and flatfooted. There were nuances in the responses, revealing something of national political cultures, and signs of a slight gradual hardening of opposition as time passed, but overall the impression was a set of US allies – in Europe, at least – still fearful of alienating a superpower. It took until close to midnight on Monday for 27 EU member states to issue a bland joint statement, by which time almost every EU state had already pronounced on its own terms. Continue reading...",
+      "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+      "summary": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by the Trump administration against Cuba, the response of US allies has again failed the credibility test, appearing divided, evasive, inconsistent and flatfooted. There were nuances in the responses, revealing something of national political cultures, and signs of a slight gradual hardening of opposition as time passed, but overall the impression was of a set of US allies – in Europe, at least – still fearful of alienating a superpower. It took more than 20 hours for 27 EU member states to issue a bland joint statement, by which time almost every EU state had already pronounced on its own terms. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-23T11:09:01+00:00"
-    },
-    {
-      "id": "8e86ac915f9119576b66",
-      "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
-      "summary": "Don't underestimate how much more immersive a good headset can make your games.",
-      "url": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T11:00:59+00:00"
-    },
-    {
-      "id": "8df9413bad0edef76c3e",
-      "title": "After Ace Combat 8, all I want is more time in the cockpit",
-      "summary": "It's better up there.",
-      "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T11:00:00+00:00"
-    },
-    {
-      "id": "7db99995bc4b53e0f34d",
-      "title": "Gaming mouse deals 2026",
-      "summary": "A new squeaker makes a big difference to your gaming setup.",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T10:56:07+00:00"
     }
   ]
 }
