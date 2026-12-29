@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:58:16.034629+00:00",
+  "updated_at": "2026-12-29T19:55:39.594672+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "91a633982fa14fbe9c41",
+      "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/apoteker-og-matas-stopper-salg-af-oejendraaber-med-pfas-stof",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-29T19:31:31+00:00"
+    },
+    {
+      "id": "4b3bf4347b8fd6feb65e",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T19:26:38+00:00"
+    },
+    {
+      "id": "a7ba407d7aabfd020870",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T19:06:27+00:00"
+    },
+    {
+      "id": "b34702655012ac917121",
+      "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+      "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has said, as ministers urged the US to de-escalate the growing crisis. The prime minister gave his first statement on Cuba more than 24 hours after Washington launched missile attacks on Havana , saying the UK had seen no evidence to justify the US president’s actions. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-29T18:57:39+00:00"
+    },
+    {
+      "id": "9b191b191d2996a6b715",
+      "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+      "summary": "I am altering the deal, pray I don't alter it any further.",
+      "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-29T18:56:30+00:00"
+    },
     {
       "id": "86c2683b514381ac77d1",
       "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
@@ -234,15 +279,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-29T14:58:31+00:00"
-    },
-    {
-      "id": "b34702655012ac917121",
-      "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
-      "summary": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a clear breach of international law. The prime minister gave his first statement on Cuba 24 hours after the US launched missile attacks on Havana , saying the UK had seen no evidence to justify the American president’s actions. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T14:57:07+00:00"
     },
     {
       "id": "2f8d9ab6c42dad84053f",
@@ -612,15 +648,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-29T05:34:15+00:00"
-    },
-    {
-      "id": "4b3bf4347b8fd6feb65e",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-29T05:18:53+00:00"
     },
     {
       "id": "cbb7695def924f4c57c6",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T14:53:08+00:00"
-    },
-    {
-      "id": "a207e584566699e83c3c",
-      "title": "Slate starts truck production, says deliveries will start in 2026",
-      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T14:41:35+00:00"
-    },
-    {
-      "id": "a0b0538801174e927323",
-      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-      "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy. The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US’s Bureau of Industry and Security putting new export controls in force , designed to stop Chinese companies from accessing or buying the latest Nvidia chips. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T14:38:20+00:00"
-    },
-    {
-      "id": "3101232ead7b642a6e55",
-      "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
-      "summary": "Felix Cassel’s reported role is latest in series of controversial hires by far-right state government in Germany The justice minister in Saxony-Anhalt has hired a convicted criminal as his head of office, according to German media. It is the latest controversial appointment to the first German state government to be led by a far-right party since the second world war. Felix Cassel, 30, was convicted of causing grievous bodily harm and carrying out a hit and run after ramming his car into a protester at a leftwing rally in 2019. He was given a suspended prison sentence in 2024 of seven months and ordered to pay a fine. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T14:33:16+00:00"
     }
   ]
 }
