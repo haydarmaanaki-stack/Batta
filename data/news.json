@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:50:28.008798+00:00",
+  "updated_at": "2026-12-30T21:46:41.231872+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,49 @@
   ],
   "articles": [
     {
+      "id": "0841aa9900a9e2409d39",
+      "title": "Crystal Palace skuffer på hjemmebane",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-30T21:35:48+00:00"
+    },
+    {
+      "id": "f7fa45b5fa6f0d80d308",
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-30T21:31:57+00:00"
+    },
+    {
+      "id": "4eaa315f1edc2f78f4c1",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T21:07:58+00:00"
+    },
+    {
+      "id": "4ac98e53006750fd798b",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T21:03:27+00:00"
+    },
+    {
       "id": "8da0d2a459c00bef7254",
       "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
       "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-30T20:25:54+00:00"
+      "published": "2026-12-30T20:52:23+00:00"
     },
     {
       "id": "868c8629587b9d9c32af",
@@ -75,7 +111,7 @@
     },
     {
       "id": "fd057906df80ded8063f",
-      "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
       "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or there will be more attacks.” The deal would be Cuba opening up economically to the US and a rearranging of the positions at the top of the Cuban government. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
       "source": "The Guardian World",
@@ -4518,42 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-24T15:31:12+00:00"
-    },
-    {
-      "id": "9ababe55a91bc533575c",
-      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-      "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T15:23:55+00:00"
-    },
-    {
-      "id": "62cd0ef20a4f04e9df07",
-      "title": "Macron giver Irans præsident røffel over køle- og frysediske",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-24T15:07:10+00:00"
-    },
-    {
-      "id": "57b6119322c91891dd57",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T15:00:23+00:00"
-    },
-    {
-      "id": "abc6ce23d96df4b81fd3",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-24T14:53:43+00:00"
     }
   ]
 }
