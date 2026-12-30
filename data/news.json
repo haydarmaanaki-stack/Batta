@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30T02:05:27.276885+00:00",
-  "feeds_ok": 9,
+  "updated_at": "2026-12-30T02:56:36.857977+00:00",
+  "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 0,
-      "status": "empty_or_unavailable"
+      "count": 20,
+      "status": "ok"
     },
     {
       "source": "BBC World",
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "86c2683b514381ac77d1",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-30T02:28:36+00:00"
+    },
+    {
+      "id": "ca8471ef906928b7e30b",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T02:07:18+00:00"
+    },
+    {
+      "id": "0528056fec38607e1944",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T02:07:07+00:00"
+    },
+    {
       "id": "74acf5842a4d07f83efe",
       "title": "Cuba backlash puts distance between US and European allies",
       "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
@@ -72,15 +99,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-30T01:21:28+00:00"
-    },
-    {
-      "id": "ca8471ef906928b7e30b",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-30T01:21:01+00:00"
     },
     {
       "id": "c695a92080892ec72554",
@@ -117,15 +135,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-30T00:05:50+00:00"
-    },
-    {
-      "id": "86c2683b514381ac77d1",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-29T23:46:29+00:00"
     },
     {
       "id": "fa898cfc1d1f641022cb",
@@ -315,15 +324,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-29T18:00:00+00:00"
-    },
-    {
-      "id": "0528056fec38607e1944",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-29T17:54:00+00:00"
     },
     {
       "id": "3910e8e752376366342f",
