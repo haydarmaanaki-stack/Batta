@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:54:45.967058+00:00",
+  "updated_at": "2026-12-30T20:50:28.008798+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "8da0d2a459c00bef7254",
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+      "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T20:25:54+00:00"
+    },
+    {
+      "id": "868c8629587b9d9c32af",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T20:12:33+00:00"
+    },
+    {
+      "id": "fd057906df80ded8063f",
+      "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+      "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or there will be more attacks.” The deal would be Cuba opening up economically to the US and a rearranging of the positions at the top of the Cuban government. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T19:58:33+00:00"
+    },
+    {
+      "id": "8a03f3365657102c4f3a",
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”. “I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me,” Wang posted on X . “I also understand people might see these statements as confirming all of their worst opinions of me and AI.” Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T19:53:28+00:00"
+    },
+    {
+      "id": "e2209e6fc4af68260cc3",
+      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T19:50:05+00:00"
+    },
+    {
       "id": "f1fd041d46c5c4d50521",
       "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
       "summary": "",
@@ -63,15 +108,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-30T19:34:39+00:00"
-    },
-    {
-      "id": "8da0d2a459c00bef7254",
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
-      "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T19:23:55+00:00"
     },
     {
       "id": "90bdb4520c54efc90ab7",
@@ -111,7 +147,7 @@
     },
     {
       "id": "a053e5130f9e1346d13c",
-      "title": "Færdselsuheld forstyrrer togtrafikken mellem Varde og Nr. Nebel",
+      "title": "Nu kører der igen tog mellem Varde og Nr. Nebel",
       "summary": "",
       "url": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
       "source": "DR",
@@ -254,15 +290,6 @@
       "published": "2026-12-30T16:02:46+00:00"
     },
     {
-      "id": "e2209e6fc4af68260cc3",
-      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-      "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T16:02:15+00:00"
-    },
-    {
       "id": "29c71bfd27250cccd235",
       "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
       "summary": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for more than a century; dramatically changed entire professions; carried out autonomous cyber-attacks that brought digital infrastructure to its knees; and even replicated themselves . AI today would baffle even a time traveler from January. At the same time, the year saw incredibly stupid behavior that threatened an industry in which hundreds of billions of dollars have been invested and on which the US stock market heavily depends. Some of what 2026 witnessed in the AI field would give credence to the weak pun of even human beings’ intelligence becoming artificial in the current day and age. It’s a young industry populated by people who wield stunning genius and basic ignorance with equal confidence. People are still trying things out and making mistakes, some of them huge. Continue reading...",
@@ -400,7 +427,7 @@
     {
       "id": "ed184b236ab1969a5546",
       "title": "Everything everywhere not all at once: why scientists are working to redefine the second",
-      "summary": "In 2030 the world will decide on the new definition of a second using new super-accurate optical atomic clocks. But why does that matter? Time, it is theorised, began with the big bang, 13.8bn years ago, as space and time expanded out from an infinitely dense singularity. Human measurement of time , in relative terms, is quite new. We watched the stars, then sundials and shadow sticks. We tracked it with the burning of a candle or the movement of water or sand. Continue reading...",
+      "summary": "In 2030 the world will decide on the new definition of a second using new super-accurate optical atomic clocks. But why does that matter? Sign up for a weekly email featuring our best reads Time, it is theorised, began with the big bang, 13.8bn years ago, as space and time expanded out from an infinitely dense singularity. Human measurement of time , in relative terms, is quite new. We watched the stars, then sundials and shadow sticks. We tracked it with the burning of a candle or the movement of water or sand. Continue reading...",
       "url": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -4527,33 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-24T14:53:43+00:00"
-    },
-    {
-      "id": "8b29a8cb9400fba08d12",
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T14:25:11+00:00"
-    },
-    {
-      "id": "6608b62d487de61958b7",
-      "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-      "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-24T14:22:59+00:00"
-    },
-    {
-      "id": "c3485574c9b7bab6e8ba",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-24T14:22:48+00:00"
     }
   ]
 }
