@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:53:47.276435+00:00",
+  "updated_at": "2026-12-30T10:52:06.882382+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -56,13 +56,58 @@
   ],
   "articles": [
     {
+      "id": "ca8471ef906928b7e30b",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T10:47:35+00:00"
+    },
+    {
+      "id": "3f0b3505df540b722b0d",
+      "title": "Emiraterne stiller pilot for retten i sag om flykapring",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/emiraterne-stiller-pilot-retten-i-sag-om-flykapring",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-30T10:40:19+00:00"
+    },
+    {
       "id": "8da0d2a459c00bef7254",
       "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-      "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Donald Trump has told an audience of Latin American leaders that Washington’s patience with ⁠ Cuba ​is not ‌unlimited, while saying the US secretary of state, Marco ‌Rubio , was in continual contact with Cuban ​officials to deliver the US terms. At a Tuesday night dinner with Latin American leaders at his Mar-a-Lago estate in Florida, Trump said Rubio had held “extremely good talks” with unnamed figures in Havana. “[He] has been dispatched to deliver our terms and he’s been speaking to them on a daily basis, an hourly basis.” Continue reading...",
+      "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba It was the pope’s first reaction since the US attack on Havana on Monday. The Vatican ⁠has maintained diplomatic relations with Cuba since before the ​1959 revolution ​and has long opposed US ​economic sanctions against the island. The pope’s predecessor, Pope Francis, ​and the Vatican played key roles in the US-Cuba thaw in 2014. It is more urgent than ever that the authorities of the United States of America and Cuba engage in sincere and constructive dialogue to avert any initiative that could further worsen the difficult conditions of a people already severely affected by a grave economic crisis. The ​welfare of the Cuban ‌people must be ‌at the heart of every consideration and guide every decision. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2026-12-30T09:04:28+00:00"
+      "published": "2026-12-30T10:32:14+00:00"
+    },
+    {
+      "id": "3089f8c7e3e9069ed8b5",
+      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T10:28:38+00:00"
+    },
+    {
+      "id": "8541aed9bbc423455f61",
+      "title": "New woodland on course for half a million trees",
+      "summary": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
+      "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-30T10:19:59+00:00"
+    },
+    {
+      "id": "c94bac1ba151f8258701",
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T09:54:11+00:00"
     },
     {
       "id": "6cc44bfcea6df29578d4",
@@ -121,7 +166,7 @@
     {
       "id": "3451b9868d5dd89e9d6e",
       "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+      "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -202,7 +247,7 @@
     {
       "id": "c6df518e258da0e4b80f",
       "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-      "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East. Despite the US-Israeli war on Iran triggering the biggest energy price shock of the modern age , an AI-driven investment boom and resilience in consumer spending eased the impact. Continue reading...",
+      "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Larry Elliott: 2027 looks like a straight choice between boom and bust Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East. Despite the US-Israeli war on Iran triggering the biggest energy price shock of the modern age , an AI-driven investment boom and resilience in consumer spending eased the impact. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -216,15 +261,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-30T05:40:44+00:00"
-    },
-    {
-      "id": "c94bac1ba151f8258701",
-      "title": "Adoption rights campaigner Philomena Lee dies",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T05:07:00+00:00"
     },
     {
       "id": "6f29d70550c840a5ab0e",
@@ -254,15 +290,6 @@
       "published": "2026-12-30T04:00:10+00:00"
     },
     {
-      "id": "ca8471ef906928b7e30b",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-30T03:43:45+00:00"
-    },
-    {
       "id": "4407e32cb5d9ba0a25d4",
       "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
       "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
@@ -288,6 +315,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-30T02:07:07+00:00"
+    },
+    {
+      "id": "8d33de1e93dd8e5df4a8",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T01:40:10+00:00"
     },
     {
       "id": "74acf5842a4d07f83efe",
@@ -468,6 +504,15 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-29T18:56:30+00:00"
+    },
+    {
+      "id": "42f59d8a087cbf27408f",
+      "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+      "summary": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.",
+      "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-29T18:35:25+00:00"
     },
     {
       "id": "998b0be08ccfddb04ee3",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T22:46:32+00:00"
-    },
-    {
-      "id": "48aa3a61bb19605f0800",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T21:00:50+00:00"
-    },
-    {
-      "id": "74eb272a4751495be7cf",
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T20:55:41+00:00"
-    },
-    {
-      "id": "8850b68e664077a5472f",
-      "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-23T20:50:16+00:00"
-    },
-    {
-      "id": "8c23a6ec2ac10274148a",
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T19:55:03+00:00"
-    },
-    {
-      "id": "b7686d51a1fd0fc3f78f",
-      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
-      "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
-      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T19:48:39+00:00"
     }
   ]
 }
