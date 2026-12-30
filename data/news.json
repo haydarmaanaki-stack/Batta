@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:00:39.238145+00:00",
+  "updated_at": "2026-12-30T09:53:47.276435+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,15 @@
   ],
   "articles": [
     {
+      "id": "8da0d2a459c00bef7254",
+      "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+      "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Donald Trump has told an audience of Latin American leaders that Washington’s patience with ⁠ Cuba ​is not ‌unlimited, while saying the US secretary of state, Marco ‌Rubio , was in continual contact with Cuban ​officials to deliver the US terms. At a Tuesday night dinner with Latin American leaders at his Mar-a-Lago estate in Florida, Trump said Rubio had held “extremely good talks” with unnamed figures in Havana. “[He] has been dispatched to deliver our terms and he’s been speaking to them on a daily basis, an hourly basis.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T09:04:28+00:00"
+    },
+    {
       "id": "6cc44bfcea6df29578d4",
       "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
       "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
@@ -85,7 +94,7 @@
     {
       "id": "4700bfc9facf80a6bcbf",
       "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
-      "summary": "John Feeley and others say profoundly different structure and history make prospect of a ‘Cuban Delcy’ unlikely Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted. The US president captured Venezuela’s leader, Nicolás Maduro, and took control of its oil reserves in his brief invasion of the South American country on 3 January 2026. Continue reading...",
+      "summary": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikely Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted. The US president captured Venezuela’s leader, Nicolás Maduro, and took control of its oil reserves in his brief invasion of the South American country on 3 January 2026. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
       "source": "The Guardian World",
       "category": "International politik",
@@ -346,7 +355,7 @@
     {
       "id": "bec81f185ab20152752c",
       "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by descendants of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Continue reading...",
+      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by relatives of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -2856,7 +2865,7 @@
     },
     {
       "id": "5248b9c0a44a36e07c87",
-      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
       "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code. AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be performed faster and often better by large language models. Almost 60% of computer and mathematical occupations are exposed. Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter Being There on Substack Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
       "source": "The Guardian Technology",
@@ -4545,15 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-23T19:48:39+00:00"
-    },
-    {
-      "id": "3737efefb877c98f3a37",
-      "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-23T19:24:28+00:00"
     }
   ]
 }
