@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:04:49.826795+00:00",
+  "updated_at": "2026-12-30T14:57:37.944681+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "b8a6f79d53479c827042",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T14:53:49+00:00"
+    },
+    {
+      "id": "34cb81062ff1ce7f5ee5",
+      "title": "Mand idømt retspsykiatrisk behandling for trusler ved svensk kongeslot",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-idoemt-retspsykiatrisk-behandling-trusler-ved-svensk-kongeslot",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-30T14:53:40+00:00"
+    },
+    {
+      "id": "7df0ee718230543881c3",
+      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar, long notorious for its history of anti-Arab abuse, and Bnei Sakhnin, the most successful Israeli Arab team, featured chants calling for the burning of Palestinian villages and invoking the death of Ahmad Tibi, a prominent Israeli Arab politician. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T14:36:14+00:00"
+    },
+    {
+      "id": "8da0d2a459c00bef7254",
+      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T14:30:22+00:00"
+    },
+    {
+      "id": "dafe3c7263f0a86236f7",
+      "title": "Butterfly numbers booming in an 'unlikely spot'",
+      "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-30T14:14:11+00:00"
+    },
+    {
+      "id": "4da558a5c7e3c3a91f2a",
+      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "summary": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US couple Campaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated film, and who has died aged 93. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, who sold him to a wealthy American couple . Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T14:12:45+00:00"
+    },
+    {
+      "id": "ed184b236ab1969a5546",
+      "title": "Everything everywhere not all at once: why scientists are working to redefine the second",
+      "summary": "In 2030 the world will decide on the new definition of a second using new super-accurate optical atomic clocks. But why does that matter? Time, it is theorised, began with the big bang, 13.8bn years ago, as space and time expanded out from an infinitely dense singularity. Human measurement of time , in relative terms, is quite new. We watched the stars, then sundials and shadow sticks. We tracked it with the burning of a candle or the movement of water or sand. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T14:00:26+00:00"
+    },
+    {
+      "id": "8cba79047037a0f2a39e",
+      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+      "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged changes to copyright ahead of a suite of artificial intelligence reforms in the new year. Addressing a group of creatives in mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing outlining the government’s approach to ensuring “AI the Australian way”. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T14:00:25+00:00"
+    },
+    {
+      "id": "7202a489822e49110bfe",
+      "title": "Woman who was Tasered at high school aged 16 secures secret settlement from state of Queensland",
+      "summary": "Disabled Indigenous woman Alice was Tasered at school in 2020 after being interviewed alone by police about alleged sexual abuse Get our breaking news email , free app or daily news podcast Queensland police and the state’s education department have agreed to pay a settlement to an Indigenous woman with intellectual and other disabilities who was Tasered by an officer at her school in 2020, when she was aged 16. Alice* was Tasered after being interviewed alone by police officers about alleged sexual abuse of which she was the victim, according to a federal court judgment published last week. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/woman-tasered-high-school-aged-16-secures-secret-settlement-state-queensland-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T14:00:22+00:00"
+    },
+    {
       "id": "6398082fad6496c40527",
       "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
       "summary": "A classic reborn and better than ever.",
@@ -83,24 +164,6 @@
       "published": "2026-12-30T13:42:41+00:00"
     },
     {
-      "id": "8da0d2a459c00bef7254",
-      "title": "Cuba’s drones never posed threat to US, says Cuban president – live updates",
-      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T13:38:32+00:00"
-    },
-    {
-      "id": "b8a6f79d53479c827042",
-      "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T13:27:36+00:00"
-    },
-    {
       "id": "e9bc3d9cf9163b30d4b2",
       "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
       "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
@@ -120,8 +183,8 @@
     },
     {
       "id": "5f0822eec591d8dc98c5",
-      "title": "Pope raises concern over welfare of Cuban people after US attack",
-      "summary": "Leo urges Washington and Havana to peacefully resolve confrontation in first public response to strike on naval shipyard US attack on Cuba – latest updates Pope Leo has expressed concern at the welfare of Cuban people in the aftermath of the US attack on the island and called for urgent diplomacy between the two countries. Leo urged Washington and Havana to peacefully resolve the confrontation and to prioritise the wellbeing of Cubans. Continue reading...",
+      "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+      "summary": "First US pope says wellbeing of Cuban people should be prioritised, in first public response to strike on naval shipyard US attack on Cuba – latest updates Pope Leo has expressed concern over the welfare of Cuban people in the aftermath of the US attack on the island and called for urgent diplomacy between the two countries. Leo urged Washington and Havana to peacefully resolve the confrontation and to prioritise the wellbeing of Cubans. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
       "source": "The Guardian World",
       "category": "International politik",
@@ -148,7 +211,7 @@
     {
       "id": "5e9aefe069ab6dba3934",
       "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
-      "summary": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Aldi’s festive takings flatlined this December despite making a record number of transactions, as heavy price cuts to draw in budget-conscious shoppers ate into the supermarket’s revenue. The UK arm of the German discount chain – the first supermarket to report festive figures – said sales of £1.65bn were similar to last year in the four weeks to Christmas Eve despite making a record 65m transactions, with 23 December its busiest day in stores. Continue reading...",
+      "summary": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Aldi’s festive takings flatlined this December in Great Britain despite making a record number of transactions, as heavy price cuts to draw in budget-conscious shoppers ate into the supermarket’s revenue. The UK arm of the German discount chain – the first supermarket to report festive figures – said sales of £1.65bn were similar to last year in the four weeks to Christmas Eve despite making a record 65m transactions, with 23 December its busiest day in stores. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
       "source": "The Guardian World",
       "category": "International politik",
@@ -171,15 +234,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-30T12:45:42+00:00"
-    },
-    {
-      "id": "7df0ee718230543881c3",
-      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-      "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar, long notorious for its history of anti-Arab abuse, and Bnei Sakhnin, the most successful Israeli Arab team, featured chants calling for the burning of Palestinian villages and invoking the death of Ahmad Tibi, a prominent Israeli Arab politician. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T12:13:37+00:00"
     },
     {
       "id": "2585d960b38c867e4a3f",
@@ -270,15 +324,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-30T11:30:30+00:00"
-    },
-    {
-      "id": "4da558a5c7e3c3a91f2a",
-      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-      "summary": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US couple Campaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated film, and who has died aged 93. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, who sold him to a wealthy American couple . Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T11:08:50+00:00"
     },
     {
       "id": "88644a5109f0c35d2057",
@@ -492,8 +537,8 @@
       "title": "Lebanon’s video game developers on a quest to remake their country",
       "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut. In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam, laughs while roadblocks, burning tyres and careening delivery drivers clog the streets. The sun is shining as crowds of protesters face off with the police. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
+      "source": "The Guardian World",
+      "category": "International politik",
       "published": "2026-12-30T05:00:11+00:00"
     },
     {
@@ -4509,51 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-24T07:55:50+00:00"
-    },
-    {
-      "id": "769478dc8c533c7e96a5",
-      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-      "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different. The huge amount of traffic appeared not to be the work of a bad actor deliberately attempting to crash the site. Instead, it seemed more like an accident: a side-effect of an AI bot hungrily scraping the archive for data. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T07:00:54+00:00"
-    },
-    {
-      "id": "01fa3e3a7b19f800ed59",
-      "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
-      "summary": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli In one Woolworths store, crates of milk are crammed into the cool rooms. In another, trolleys full of watermelons threaten to roll across the shop floor and dozens of bottles of vanilla custard have been marked down to $2 on handwritten signs. These are the scenes at a number of the major supermarket’s stores this week, after a cyber-attack earlier this month affected many of its computer systems – including those that underpin its stock distribution systems. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T06:59:34+00:00"
-    },
-    {
-      "id": "07be282725adda61fd13",
-      "title": "Beavers return to valley after 500-year absence",
-      "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
-      "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-24T06:17:34+00:00"
-    },
-    {
-      "id": "bfde0fd998bb4acaf055",
-      "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
-      "summary": "Prime minister also thanks emergency services, military, healthcare and charity workers Get our breaking news email , free app or daily news podcast Anthony Albanese has acknowledged people will be doing it tough this festive season, as the federal government finishes a difficult year. In his Christmas message to the nation, the prime minister urged people to keep safe and look out for one another. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T06:17:25+00:00"
-    },
-    {
-      "id": "fac5817ae40335aec92f",
-      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-      "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions , said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T06:00:54+00:00"
     }
   ]
 }
