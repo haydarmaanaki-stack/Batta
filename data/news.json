@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:57:37.944681+00:00",
+  "updated_at": "2026-12-30T15:55:14.328426+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 29,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,13 +56,85 @@
   ],
   "articles": [
     {
+      "id": "2585d960b38c867e4a3f",
+      "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+      "summary": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefires marking the Christmas and new year holidays, which was due to start later on Wednesday. The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had spoken to Vladimir Putin earlier on Wednesday and had come away with a “the strong feeling” that Russia’s president would like “peace.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T15:46:36+00:00"
+    },
+    {
+      "id": "8da0d2a459c00bef7254",
+      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T15:41:22+00:00"
+    },
+    {
+      "id": "5c9c63d2a002073069dd",
+      "title": "Houthi-ministerium melder om 12 dræbte i saudisk angreb",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/houthi-ministerium-melder-om-12-draebte-i-saudisk-angreb",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-30T15:40:25+00:00"
+    },
+    {
+      "id": "aff016e001b6f316ef60",
+      "title": "DSA statement praising Cuban regime draws criticism from some Democrats",
+      "summary": "Democratic socialist group extolled the Cuban government as an ‘example of an alternative to US capitalism’ A statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s communist government as an alternative to “US capitalism and imperialism” is drawing criticism from centrist Democrats, days before six DSA members elected in November’s midterm elections are sworn in to Congress. The organization said that while the US strike on Cuba was illegal under international and US law, the Cuban government was an “example of an alternative to US capitalism, imperialism and neocolonialism”. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T15:37:27+00:00"
+    },
+    {
+      "id": "2ab9f93400bc54ef332b",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T15:35:16+00:00"
+    },
+    {
+      "id": "22fd0c9c006e0e74e018",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T15:32:19+00:00"
+    },
+    {
       "id": "b8a6f79d53479c827042",
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-30T14:53:49+00:00"
+      "published": "2026-12-30T15:10:12+00:00"
+    },
+    {
+      "id": "87ca1822494f9f48e0b7",
+      "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
+      "summary": "​The gaming stories that captured your imagination in 2026 were often as surprising as the games themselves • Don’t get Pushing Buttons delivered to your inbox? Sign up here Happy new year, Pushing Buttons readers! As is tradition, we’re rounding out the year by rounding up the Guardian’s most-read gaming stories of 2026. Before I joined the Guardian in 2018, I edited the UK arm of a couple of specialist games websites (IGN and Kotaku), and it was always pretty easy to predict which stories would do well: big games, big controversies, and guides. By contrast, even after many years, I still can’t divine which Guardian games stories will take off. Some of our weirdest, most apparently niche articles end up in this list every year, along with the obvious ones. I like to put this down to the curiosity and excellent taste of our readers. Please enjoy this rundown – maybe there’s an article or two that you’ve missed in here – and I’ll see you in 2027. Continue reading...",
+      "url": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T15:00:24+00:00"
+    },
+    {
+      "id": "7e2c75f4bf1445d95f72",
+      "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
+      "summary": "It's 9 cozy games and one RPG that may be one of the least cozy things of the entire year.",
+      "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-30T15:00:00+00:00"
     },
     {
       "id": "34cb81062ff1ce7f5ee5",
@@ -81,15 +153,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-30T14:36:14+00:00"
-    },
-    {
-      "id": "8da0d2a459c00bef7254",
-      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T14:30:22+00:00"
     },
     {
       "id": "dafe3c7263f0a86236f7",
@@ -234,15 +297,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-30T12:45:42+00:00"
-    },
-    {
-      "id": "2585d960b38c867e4a3f",
-      "title": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
-      "summary": "Kyiv says Moscow targeted energy, heating and water infrastructure in attack involving more than 50 missiles and 350 drones Russia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefires marking the Christmas and new year holidays, which was due to start later on Wednesday. According to Ukraine’s president, Volodymyr Zelenskyy, Moscow launched more than 50 missiles and about 350 drones to pummel Ukraine’s key infrastructure hours before a new year truce, with new cruise missile launches detected on Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T12:12:35+00:00"
     },
     {
       "id": "86c2683b514381ac77d1",
@@ -537,8 +591,8 @@
       "title": "Lebanon’s video game developers on a quest to remake their country",
       "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut. In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam, laughs while roadblocks, burning tyres and careening delivery drivers clog the streets. The sun is shining as crowds of protesters face off with the police. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
-      "source": "The Guardian World",
-      "category": "International politik",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
       "published": "2026-12-30T05:00:11+00:00"
     },
     {
@@ -4500,60 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-24T10:24:55+00:00"
-    },
-    {
-      "id": "5bf7b375d5a2b8d704be",
-      "title": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested",
-      "summary": "Whether you’re looking to cut energy bills or simply cosy up on the sofa, we put 36 warming blankets to the test • The best heated clothes airers Aside from hugging a fluffy hot-water bottle , sipping the Christmas whisky and ramping up the thermostat, an electric blanket or heated throw is the best way to ward off the winter chill. When you consider that more than half of a typical household’s energy bills go on heating and hot water , using electric blankets and heated throws to help reduce household energy consumption seems like a good idea. Continue reading...",
-      "url": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T10:00:15+00:00"
-    },
-    {
-      "id": "c2cfb0ad329376618d6f",
-      "title": "40 video games you may have missed in 2026",
-      "summary": "In the year of that big release, plenty of fantastic video games flew under the radar. Our games critics pick this year’s hidden gems • More on the best culture of 2026 PC Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T10:00:04+00:00"
-    },
-    {
-      "id": "513b41bda928366b3805",
-      "title": "Strømafbrydelser flere steder i hovedstadsområdet",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/stroemafbrydelser-flere-steder-i-hovedstadsomraadet",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-24T09:09:31+00:00"
-    },
-    {
-      "id": "81e22ca4d0bc62249f3a",
-      "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
-      "summary": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcast The bodies of three children have been found during a major search operation for a group of five people after a boat failed to return from checking cray pots off Tasmania’s east coast. Two men, along with three children aged 11, 12 and 14, were on board when the boat left Bicheno at about 6.45am on Wednesday, Tasmania police commander Jason Elmer said. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T08:50:31+00:00"
-    },
-    {
-      "id": "95b1e193f1cfa7f62a1d",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T08:44:03+00:00"
-    },
-    {
-      "id": "92efc213943d4d3abd58",
-      "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
-      "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco, in a deal that values the cigarette maker at £30.2bn. The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, had already rebuffed four earlier offers as part of an escalating takeover campaign from the two companies. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T07:55:50+00:00"
     }
   ]
 }
