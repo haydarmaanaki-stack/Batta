@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:57:32.503947+00:00",
+  "updated_at": "2026-12-30T07:12:29.588672+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "49186fd809468ac6e226",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T07:09:20+00:00"
+    },
+    {
+      "id": "dac730c139c1a1a8d701",
+      "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-30T06:50:06+00:00"
+    },
+    {
+      "id": "fbbd7ee39181240572a9",
+      "title": "What is the state of wildlife and nature in the West?",
+      "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
+      "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-30T06:20:43+00:00"
+    },
+    {
+      "id": "3451b9868d5dd89e9d6e",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T06:20:15+00:00"
+    },
+    {
+      "id": "679ad0282bbca6f0164a",
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T06:10:02+00:00"
+    },
+    {
+      "id": "027be2666c45aa4ce872",
+      "title": "Astronauter færdige med reparation på rumstation",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-30T06:06:29+00:00"
+    },
+    {
+      "id": "957574ad63e8308f12ae",
+      "title": "'The space mission that's kept me awake at night'",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-30T06:05:25+00:00"
+    },
+    {
+      "id": "a7ba407d7aabfd020870",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T06:05:02+00:00"
+    },
+    {
+      "id": "c6df518e258da0e4b80f",
+      "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+      "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East. Despite the US-Israeli war on Iran triggering the biggest energy price shock of the modern age , an AI-driven investment boom and resilience in consumer spending eased the impact. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T06:00:13+00:00"
+    },
+    {
       "id": "82597549ff4ccaef8a3f",
       "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
       "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was quoted as saying that a robe worn by lead actor Timothée Chalamet, who plays Paul Atreides, was inspired by a garment worn by the Tibetan spiritual leader. Continue reading...",
@@ -65,15 +146,6 @@
       "published": "2026-12-30T05:40:44+00:00"
     },
     {
-      "id": "3451b9868d5dd89e9d6e",
-      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T05:08:30+00:00"
-    },
-    {
       "id": "c94bac1ba151f8258701",
       "title": "Adoption rights campaigner Philomena Lee dies",
       "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
@@ -81,6 +153,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-30T05:07:00+00:00"
+    },
+    {
+      "id": "6f29d70550c840a5ab0e",
+      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+      "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T05:02:01+00:00"
     },
     {
       "id": "fcc63fc064844b24da71",
@@ -147,7 +228,7 @@
     },
     {
       "id": "74acf5842a4d07f83efe",
-      "title": "Cuba backlash puts distance between US and European allies",
+      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
       "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
       "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -225,15 +306,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-29T21:57:03+00:00"
-    },
-    {
-      "id": "a7ba407d7aabfd020870",
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-29T21:44:29+00:00"
     },
     {
       "id": "a3cc4686b234d38edbfc",
@@ -4482,78 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-23T18:30:32+00:00"
-    },
-    {
-      "id": "8317cb0e48ef73f087c9",
-      "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
-      "summary": "Steelslayer, like Sea of Sorrow before it, will be free for all players.",
-      "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T18:29:09+00:00"
-    },
-    {
-      "id": "a592139f22047a61df94",
-      "title": "Røde Kors uddeler julehjælp til rekordmange",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/roede-kors-uddeler-julehjaelp-til-rekordmange",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-23T18:19:26+00:00"
-    },
-    {
-      "id": "a7021bb8f8f2d65bc569",
-      "title": "Hundreds of papers include randomly generated data",
-      "summary": "Only a subset of cases present the random data as genuine, though.",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T17:50:51+00:00"
-    },
-    {
-      "id": "b7d106dde6796d18d9f1",
-      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
-      "summary": "There's been a lot of talk about the potential of AI this year, but talk is cheap.",
-      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T17:42:30+00:00"
-    },
-    {
-      "id": "90e114f9c1d155a5b191",
-      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-      "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-23T17:27:40+00:00"
-    },
-    {
-      "id": "fbf7199e4e05253462a1",
-      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
-      "summary": "The first update since Project GG was announced nearly seven years ago may also be its last.",
-      "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T17:23:59+00:00"
-    },
-    {
-      "id": "f3dfeb78785951eb6d0c",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T17:22:03+00:00"
-    },
-    {
-      "id": "c511a092aed534bdb0b9",
-      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by several barrages of ballistic missiles. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T17:21:09+00:00"
     }
   ]
 }
