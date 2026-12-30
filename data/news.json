@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:56:39.410822+00:00",
+  "updated_at": "2026-12-30T19:54:45.967058+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 29,
       "status": "ok"
     },
     {
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "f1fd041d46c5c4d50521",
+      "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-30T19:34:39+00:00"
+    },
+    {
+      "id": "8da0d2a459c00bef7254",
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+      "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T19:23:55+00:00"
+    },
+    {
+      "id": "90bdb4520c54efc90ab7",
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba crisis – latest updates Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T19:22:49+00:00"
+    },
+    {
+      "id": "88aa0a374d2076340d4f",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T19:17:46+00:00"
+    },
+    {
       "id": "227353d98591a2fc2895",
       "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
       "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
@@ -72,15 +108,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-30T18:33:47+00:00"
-    },
-    {
-      "id": "8da0d2a459c00bef7254",
-      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T18:23:24+00:00"
     },
     {
       "id": "a053e5130f9e1346d13c",
@@ -4527,33 +4554,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-24T14:22:48+00:00"
-    },
-    {
-      "id": "d4244829f29363e7a835",
-      "title": "Lynnedslag dræber seks under fodboldkamp i Sydafrika",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/lynnedslag-draeber-seks-under-fodboldkamp-i-sydafrika",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-24T14:17:22+00:00"
-    },
-    {
-      "id": "50765c4a973766445ceb",
-      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-      "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war . Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T14:06:53+00:00"
-    },
-    {
-      "id": "ac09e840ac40826f9c3b",
-      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year. Meta also makes smart glasses in partnership with Oakley. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T14:01:14+00:00"
     }
   ]
 }
