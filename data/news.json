@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:49:49.706243+00:00",
+  "updated_at": "2026-12-30T18:56:39.410822+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 32,
+      "count": 28,
       "status": "ok"
     },
     {
@@ -56,6 +56,96 @@
   ],
   "articles": [
     {
+      "id": "227353d98591a2fc2895",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T18:49:24+00:00"
+    },
+    {
+      "id": "dc2ae66d24accc4d79bc",
+      "title": "Ukrainians hope for respite ahead of new year ceasefire",
+      "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T18:33:47+00:00"
+    },
+    {
+      "id": "8da0d2a459c00bef7254",
+      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T18:23:24+00:00"
+    },
+    {
+      "id": "a053e5130f9e1346d13c",
+      "title": "Færdselsuheld forstyrrer togtrafikken mellem Varde og Nr. Nebel",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-30T18:12:12+00:00"
+    },
+    {
+      "id": "f07a8e33ca9e605fd6bb",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-30T18:09:22+00:00"
+    },
+    {
+      "id": "0ff38052c510a7178c4e",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T18:02:06+00:00"
+    },
+    {
+      "id": "7a42da0d700cea2e19a6",
+      "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+      "summary": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering When the French billionaire François-Henri Pinault was looking for a new chief executive to address slumping sales at its star brand Gucci, he turned to a fashion outsider. Luca de Meo, a long-serving car industry leader, was selected to run Kering, the listed company which owns Gucci and a stable of other luxury brands, for his reputation as a turnaround expert after his five years at the helm of Renault and previous stints leading SEAT and Fiat. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T18:02:05+00:00"
+    },
+    {
+      "id": "6954fd3d6bc2cb6ee029",
+      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+      "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen to “milk like cows”. In a leaked video filmed at a recent employee meeting, Luca de Meo, the chief executive of Gucci’s owner, Kering, also said the company’s most valuable clients, who spend tens of thousands of euros a year on luxury goods, “must have some kind of illness”. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T17:57:32+00:00"
+    },
+    {
+      "id": "35901248d873d09085fc",
+      "title": "Magnus Carlsen vinder VM i lynskak for tiende gang",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-vinder-vm-i-lynskak-tiende-gang",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-30T17:52:41+00:00"
+    },
+    {
+      "id": "c94bac1ba151f8258701",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T17:50:01+00:00"
+    },
+    {
       "id": "e9bc3d9cf9163b30d4b2",
       "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
       "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
@@ -65,24 +155,6 @@
       "published": "2026-12-30T17:46:28+00:00"
     },
     {
-      "id": "227353d98591a2fc2895",
-      "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T17:35:51+00:00"
-    },
-    {
-      "id": "c94bac1ba151f8258701",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T17:24:18+00:00"
-    },
-    {
       "id": "5173282c819d35ac8354",
       "title": "Car leaves path of destruction in Colorado craft store crash",
       "summary": "Local police released footage showing the vehicle inside the damaged store.",
@@ -90,24 +162,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-30T17:22:24+00:00"
-    },
-    {
-      "id": "8da0d2a459c00bef7254",
-      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T17:17:26+00:00"
-    },
-    {
-      "id": "0ff38052c510a7178c4e",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-30T17:04:41+00:00"
     },
     {
       "id": "e3d7cc27399d4b9eec23",
@@ -4500,60 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-24T14:01:14+00:00"
-    },
-    {
-      "id": "57541b2a3759ee0c2a51",
-      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-      "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a glimpse of what Rockstar could do, should the company ever decide to set a game in Australia. The latest edition of the long-running Grand Theft Auto series sets the open-world game in the fictional state of Leonida, which is modelled on Florida, and its capital city, Vice City as the fictional Miami. Continue reading...",
-      "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T14:00:27+00:00"
-    },
-    {
-      "id": "79dfe8d5121e52e5843b",
-      "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
-      "summary": "As property prices in Australia’s capital cities and elsewhere continue dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email , free app or daily news podcast Australia’s biggest property price drop in decades is set to deepen in 2027, according to forecasts, giving first home buyers hope of entering the market but providing little relief for owners and renters. Prices are expected to keep falling in most capital cities, before an anticipated mid-year interest rate cut from the Reserve Bank halts the downturn. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T14:00:26+00:00"
-    },
-    {
-      "id": "44d8ac44de8128a311e9",
-      "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
-      "summary": "With the software and hardware sewn up it looked like a done deal, but the only pieces of Valve tech you can buy today are the ones you really shouldn't.",
-      "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-24T14:00:00+00:00"
-    },
-    {
-      "id": "6ea0d364d2d4f8e38acd",
-      "title": "Bevæbnede mænd på motorcykler dræber mindst 30 civile i Burkina Faso",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/bevaebnede-maend-paa-motorcykler-draeber-mindst-30-civile-i-burkina-faso",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-24T13:55:47+00:00"
-    },
-    {
-      "id": "f316c6655d03c28490f0",
-      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-      "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T13:22:27+00:00"
-    },
-    {
-      "id": "32b34391a61465e3f879",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T13:07:54+00:00"
     }
   ]
 }
