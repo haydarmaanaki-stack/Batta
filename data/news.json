@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:58:21.403507+00:00",
+  "updated_at": "2026-12-30T05:00:38.213671+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "f8d4a6f604fcb387e134",
+      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+      "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our breaking news email , free app or daily news podcast Residents along Australia’s east coast are bracing for severe storms, driven by hot and humid air, that is providing “ample energy needed for thunderstorms”. A cool change arrived in Sydney’s CBD about midday on Wednesday after temperatures had soared into the 30s. In far northern New South Wales, temperatures topped 40C, while they reached the mid-40s across much of Queensland. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T04:36:50+00:00"
+    },
+    {
+      "id": "892db5d79067c4f79d37",
+      "title": "China nearing completion of new military runway in disputed South China Sea",
+      "summary": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam, as Beijing cements control over one of the world’s most strategic waterways and projects power across south-east Asia. Recent satellite images show steady construction of a Chinese base on Antelope Reef, less than 200 miles from Vietnam’s coast, which analysts say would strengthen its footprint in an area filled with military bases and outposts. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T04:00:10+00:00"
+    },
     {
       "id": "ca8471ef906928b7e30b",
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -117,15 +135,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-30T01:03:49+00:00"
-    },
-    {
-      "id": "f8d4a6f604fcb387e134",
-      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-      "summary": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Get our breaking news email , free app or daily news podcast Temperatures are expected to soar past 40C in parts of New South Wales as firefighters prepare for high to extreme conditions, with no relief from “brutal” heat in western Sydney until later in the afternoon. It was hot in Sydney by mid-morning on Wednesday, with the Bureau of Meteorology recording 35C at the Observatory Hill weather station at 10.50am. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T00:59:01+00:00"
     },
     {
       "id": "c94bac1ba151f8258701",
@@ -202,7 +211,7 @@
     {
       "id": "a7ba407d7aabfd020870",
       "title": "US isolated as UN security council members condemn attack on Cuba",
-      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4545,15 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-23T17:14:57+00:00"
-    },
-    {
-      "id": "1c27be735308a14caec1",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T17:14:53+00:00"
     }
   ]
 }
