@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:15:49.039017+00:00",
+  "updated_at": "2026-12-30T09:00:39.238145+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,9 +56,36 @@
   ],
   "articles": [
     {
+      "id": "6cc44bfcea6df29578d4",
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T08:25:19+00:00"
+    },
+    {
+      "id": "3a2dc8feb79ff566cb94",
+      "title": "AI agents could be tasked with running disinformation drives, experts warn",
+      "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored disinformation drives, according to the UK’s leading AI research institute, amid evidence automation is already being deployed in deception campaigns. Anthropic, the company behind the chatbot Claude, has revealed in recent months that its agents – software systems that carry out tasks autonomously – were used in an influence operation run by the Iranian opposition and in a sophisticated scam to lure African men to the Russian frontline in Ukraine . Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T08:00:16+00:00"
+    },
+    {
+      "id": "a4351f0aeb3e9b15ef9b",
+      "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+      "summary": "Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nation AI agents could be tasked with running disinformation drives, experts warn At first glance, Yesterday UK looks like a mundane Facebook account dedicated to posting AI videos of mid-century Britain. There’s a video of a “1960s British cafe” evoking a rainy morning, a “blast of warmth”, the “crackle of bacon” and the “hiss of steam”. Another video, narrated in an AI voice of the historian David Starkey, talks about the “silent rules” of working-class British families in the 1960s. The account has 13,000 followers and is run out of Sacramento, California. Nothing it posts is particularly political. But like dozens of similar pages its content is systematically shared by other accounts that have a far more political message, many pushing an overtly ethno-nationalist agenda. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T08:00:16+00:00"
+    },
+    {
       "id": "4700bfc9facf80a6bcbf",
-      "title": "Trump’s ‘fever dream’ plans in Cuba will fail, US former Latin America expert says",
-      "summary": "John Feeney says president fails to understand Cuban regime in pursuit of turning island into second Venezuela Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted. The US president captured Venezuela’s leader, Nicolás Maduro, and took control of its oil reserves in his brief invasion of the South American country on 3 January 2026. Continue reading...",
+      "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+      "summary": "John Feeley and others say profoundly different structure and history make prospect of a ‘Cuban Delcy’ unlikely Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted. The US president captured Venezuela’s leader, Nicolás Maduro, and took control of its oil reserves in his brief invasion of the South American country on 3 January 2026. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
       "source": "The Guardian World",
       "category": "International politik",
@@ -76,7 +103,7 @@
     {
       "id": "f8d4a6f604fcb387e134",
       "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-      "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast have been warned to brace for severe storms driven by hot, humid air that is providing “ample energy needed for thunderstorms”. The alert comes as a southerly change moves up the coast and an inland, bringing potentially severe thunderstorms. Continue reading...",
+      "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast have been warned to brace for severe storms driven by hot, humid air that is providing “ample energy needed for thunderstorms”. The alert came as a southerly change moved up the coast and inland, bringing potentially severe thunderstorms. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
       "source": "The Guardian World",
       "category": "International politik",
@@ -228,7 +255,7 @@
     },
     {
       "id": "4407e32cb5d9ba0a25d4",
-      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
       "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
       "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -4527,33 +4554,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-23T19:24:28+00:00"
-    },
-    {
-      "id": "b08ab36c6ff4b9203634",
-      "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-23T19:15:37+00:00"
-    },
-    {
-      "id": "00c25e07155cb8e23e8d",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T19:00:10+00:00"
-    },
-    {
-      "id": "70e0d368e931e55e6be2",
-      "title": "Flere end 50 døde efter mudderskred i Peru",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-23T18:43:20+00:00"
     }
   ]
 }
