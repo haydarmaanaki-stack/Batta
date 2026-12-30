@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30T01:05:19.850349+00:00",
-  "feeds_ok": 10,
+  "updated_at": "2026-12-30T02:05:27.276885+00:00",
+  "feeds_ok": 9,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 20,
-      "status": "ok"
+      "count": 0,
+      "status": "empty_or_unavailable"
     },
     {
       "source": "BBC World",
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "74acf5842a4d07f83efe",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T01:33:11+00:00"
+    },
+    {
+      "id": "3451b9868d5dd89e9d6e",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T01:21:28+00:00"
+    },
+    {
+      "id": "ca8471ef906928b7e30b",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T01:21:01+00:00"
+    },
+    {
+      "id": "c695a92080892ec72554",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T01:03:49+00:00"
+    },
+    {
+      "id": "f8d4a6f604fcb387e134",
+      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+      "summary": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Get our breaking news email , free app or daily news podcast Temperatures are expected to soar past 40C in parts of New South Wales as firefighters prepare for high to extreme conditions, with no relief from “brutal” heat in western Sydney until later in the afternoon. It was hot in Sydney by mid-morning on Wednesday, with the Bureau of Meteorology recording 35C at the Observatory Hill weather station at 10.50am. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T00:59:01+00:00"
+    },
+    {
+      "id": "c94bac1ba151f8258701",
+      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T00:47:02+00:00"
+    },
+    {
       "id": "4da558a5c7e3c3a91f2a",
       "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
       "summary": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s Law Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, who sold him to a wealthy American couple . Continue reading...",
@@ -102,7 +156,7 @@
     },
     {
       "id": "87469aebba577cb64617",
-      "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+      "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
       "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police investigating the incident. Emergency services were called to the northbound lanes of the bridge following reports of a car fire at about 7.40am on Wednesday. In Australia, the crisis support service Lifeline is 13 11 14 Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
       "source": "The Guardian World",
@@ -171,15 +225,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-29T20:41:40+00:00"
-    },
-    {
-      "id": "3451b9868d5dd89e9d6e",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-29T20:40:58+00:00"
     },
     {
       "id": "a21c293310493f3d268d",
@@ -4509,51 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-23T17:09:57+00:00"
-    },
-    {
-      "id": "2506ea03c00fa9f29c0c",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T16:56:28+00:00"
-    },
-    {
-      "id": "9498ada475d6057c0e83",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T16:54:36+00:00"
-    },
-    {
-      "id": "bbe06dc150bf19ef00fe",
-      "title": "Frankrig rykker præsidentvalg for at undgå 1. maj-uro",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/frankrig-rykker-praesidentvalg-undgaa-1-maj-uro",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-23T16:53:30+00:00"
-    },
-    {
-      "id": "394b4244cd361b4e744a",
-      "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
-      "summary": "Grigoris Dimitriadis, who lost his job over the scandal in 2022, refused to testify on grounds of national security A Greek court ordered the detention of a former aide to the prime minister on Wednesday for refusing to answer questions as a witness during a trial over a wiretapping scandal that has roiled the country’s government. The detention order for Grigoris Dimitriadis, who lost his job as general secretary of the office of Kyriakos Mitsotakis over the spyware scandal in 2022, is the latest twist in a long-running court case that has riveted Greeks and turned up the heat on Mitsotakis’s conservative government as it heads toward a general election next year. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T16:32:16+00:00"
-    },
-    {
-      "id": "a077209aa29e442760ff",
-      "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
-      "summary": "James ‘Fergie’ Chambers, a donor to Palestinian causes who is fighting extradition, petitions high court Lawyers for James “Fergie” Chambers have petitioned the Irish high court to rule that last month’s raid of the US citizen’s Dublin house at the request of the Trump administration was illegal, having violated the Irish constitution and the European convention on human rights. The petition also asks that any items seized be returned to the leftwing US donor and activist. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T16:23:09+00:00"
     }
   ]
 }
