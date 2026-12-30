@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:53:19.177953+00:00",
+  "updated_at": "2026-12-30T17:49:49.706243+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 32,
       "status": "ok"
     },
     {
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "e9bc3d9cf9163b30d4b2",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T17:46:28+00:00"
+    },
+    {
+      "id": "227353d98591a2fc2895",
+      "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T17:35:51+00:00"
+    },
+    {
+      "id": "c94bac1ba151f8258701",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T17:24:18+00:00"
+    },
+    {
+      "id": "5173282c819d35ac8354",
+      "title": "Car leaves path of destruction in Colorado craft store crash",
+      "summary": "Local police released footage showing the vehicle inside the damaged store.",
+      "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T17:22:24+00:00"
+    },
+    {
+      "id": "8da0d2a459c00bef7254",
+      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T17:17:26+00:00"
+    },
+    {
+      "id": "0ff38052c510a7178c4e",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T17:04:41+00:00"
+    },
+    {
+      "id": "e3d7cc27399d4b9eec23",
+      "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+      "summary": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is having “extremely good talks” with unnamed officials in Cuba , after the airstrikes on a military facility in Havana on Monday. “We want to see a free Cuba, and I think it’s going to happen. Hopefully, quickly,” Trump said. He added that Rubio was speaking to Cuban officials on a “daily basis, on an hourly basis”. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T16:48:18+00:00"
+    },
+    {
       "id": "e657565f55076d781375",
       "title": "Større mængde ulovligt fyrværkeri beslaglagt i Tønder",
       "summary": "",
@@ -74,15 +137,6 @@
       "published": "2026-12-30T16:27:31+00:00"
     },
     {
-      "id": "e9bc3d9cf9163b30d4b2",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T16:25:19+00:00"
-    },
-    {
       "id": "72a7effc57e13aec032c",
       "title": "My favorite game of 2026 looks like it comes from 1996",
       "summary": "Underkeep brings the feeling of classic dungeon crawlers into the 21st century.",
@@ -99,15 +153,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-30T16:19:01+00:00"
-    },
-    {
-      "id": "8da0d2a459c00bef7254",
-      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T16:15:11+00:00"
     },
     {
       "id": "e8a826c17cd72eb7e7ff",
@@ -333,15 +378,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-30T13:40:21+00:00"
-    },
-    {
-      "id": "c94bac1ba151f8258701",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T13:03:45+00:00"
     },
     {
       "id": "5f0822eec591d8dc98c5",
@@ -4518,42 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-24T13:07:54+00:00"
-    },
-    {
-      "id": "b674bae6cf69338374d4",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T13:00:41+00:00"
-    },
-    {
-      "id": "d4103f1083f655b70151",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T12:52:12+00:00"
-    },
-    {
-      "id": "f02dad2aeddceb129f76",
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T12:46:02+00:00"
-    },
-    {
-      "id": "ff72cc7bca685daa4710",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T12:35:23+00:00"
     }
   ]
 }
