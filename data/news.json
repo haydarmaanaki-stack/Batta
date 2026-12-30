@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30T22:47:14.403840+00:00",
-  "feeds_ok": 9,
+  "updated_at": "2026-12-30T23:42:53.390171+00:00",
+  "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
     {
       "source": "DR",
-      "count": 0,
-      "status": "empty_or_unavailable"
+      "count": 20,
+      "status": "ok"
     },
     {
       "source": "BBC World",
@@ -56,13 +56,67 @@
   ],
   "articles": [
     {
+      "id": "2585d960b38c867e4a3f",
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "summary": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday. The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had spoken to Vladimir Putin earlier on Wednesday and had come away with a “the strong feeling” that Russia’s president would like “peace”. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T23:18:16+00:00"
+    },
+    {
+      "id": "7f8d4ffb3e6e1cf988c6",
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T23:17:53+00:00"
+    },
+    {
+      "id": "f3173297ebfaccb3274f",
+      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+      "summary": "The mod recreates gig work in Azeroth.",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-30T23:15:21+00:00"
+    },
+    {
+      "id": "620f20b16ba43e95b40f",
+      "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-30T22:56:14+00:00"
+    },
+    {
+      "id": "3c41c81c0ca4caeba189",
+      "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+      "summary": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reported a tanker had been struck by an unidentified projectile at a refinery on the ⁠Red Sea coast. The Houthis said they had also attacked Abha airport and a power station in ​the Saudi capital, Riyadh. There was no immediate Saudi confirmation ‌of the group’s claims. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T22:30:00+00:00"
+    },
+    {
       "id": "8da0d2a459c00bef7254",
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
-      "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+      "summary": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
       "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-30T22:27:55+00:00"
+    },
+    {
+      "id": "a040df0e222a821c169e",
+      "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-30T22:18:12+00:00"
     },
     {
       "id": "0841aa9900a9e2409d39",
@@ -157,7 +211,7 @@
     {
       "id": "90bdb4520c54efc90ab7",
       "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba crisis – latest updates Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
       "source": "The Guardian World",
       "category": "International politik",
@@ -324,15 +378,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-30T16:12:12+00:00"
-    },
-    {
-      "id": "2585d960b38c867e4a3f",
-      "title": "Ukraine hit by huge missile and drone attack shortly before ceasefire with Russia began",
-      "summary": "Attacks came as Trump said fresh call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday. The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had spoken to Vladimir Putin earlier on Wednesday and had come away with a “the strong feeling” that Russia’s president would like “peace”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T16:02:46+00:00"
     },
     {
       "id": "29c71bfd27250cccd235",
@@ -4509,51 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-24T17:14:35+00:00"
-    },
-    {
-      "id": "02121c2cbe8f3e292408",
-      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-      "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest ways to use them. Dr Sarah Hughes, the chief executive of the mental health charity Mind, said vulnerable people were increasingly turning to chatbots, often because professional help was scarce, while others put themselves at risk by building relationships with the programs instead of people. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T17:00:28+00:00"
-    },
-    {
-      "id": "926254fc58b9e31fb90b",
-      "title": "2026 was the year I got into MOBAs, but only one managed to stick",
-      "summary": "Deadlock is overcomplicated and confusing. It's also the only MOBA I've ever enjoyed.",
-      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-24T17:00:00+00:00"
-    },
-    {
-      "id": "68601bb01536e7c5f3fd",
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T16:58:08+00:00"
-    },
-    {
-      "id": "e27dca1367a77838f7d1",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T16:40:54+00:00"
-    },
-    {
-      "id": "994689b55b7f7126e5cc",
-      "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
-      "summary": "Consider this our apology for 2025.",
-      "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-24T16:00:00+00:00"
     }
   ]
 }
