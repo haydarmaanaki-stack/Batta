@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:00:38.213671+00:00",
+  "updated_at": "2026-12-30T05:57:32.503947+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,45 @@
   ],
   "articles": [
     {
+      "id": "82597549ff4ccaef8a3f",
+      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+      "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was quoted as saying that a robe worn by lead actor Timothée Chalamet, who plays Paul Atreides, was inspired by a garment worn by the Tibetan spiritual leader. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T05:40:44+00:00"
+    },
+    {
+      "id": "3451b9868d5dd89e9d6e",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T05:08:30+00:00"
+    },
+    {
+      "id": "c94bac1ba151f8258701",
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T05:07:00+00:00"
+    },
+    {
+      "id": "fcc63fc064844b24da71",
+      "title": "Lebanon’s video game developers on a quest to remake their country",
+      "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut. In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam, laughs while roadblocks, burning tyres and careening delivery drivers clog the streets. The sun is shining as crowds of protesters face off with the police. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T05:00:11+00:00"
+    },
+    {
       "id": "f8d4a6f604fcb387e134",
       "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-      "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our breaking news email , free app or daily news podcast Residents along Australia’s east coast are bracing for severe storms, driven by hot and humid air, that is providing “ample energy needed for thunderstorms”. A cool change arrived in Sydney’s CBD about midday on Wednesday after temperatures had soared into the 30s. In far northern New South Wales, temperatures topped 40C, while they reached the mid-40s across much of Queensland. Continue reading...",
+      "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast are bracing for severe storms, driven by hot and humid air, that is providing “ample energy needed for thunderstorms”. A cool change arrived in Sydney’s CBD about midday on Wednesday after temperatures had soared into the 30s. In far northern New South Wales, temperatures topped 40C, while they reached the mid-40s across much of Queensland. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
       "source": "The Guardian World",
       "category": "International politik",
@@ -119,15 +155,6 @@
       "published": "2026-12-30T01:33:11+00:00"
     },
     {
-      "id": "3451b9868d5dd89e9d6e",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T01:21:28+00:00"
-    },
-    {
       "id": "c695a92080892ec72554",
       "title": "The end of the world? Why some experts are worried - and others aren't",
       "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
@@ -135,15 +162,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-30T01:03:49+00:00"
-    },
-    {
-      "id": "c94bac1ba151f8258701",
-      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T00:47:02+00:00"
     },
     {
       "id": "4da558a5c7e3c3a91f2a",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T17:21:09+00:00"
-    },
-    {
-      "id": "6cb7df4943869e6cd080",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "summary": "Users can opt out of recommendations.",
-      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T17:20:38+00:00"
-    },
-    {
-      "id": "e9bdda35c7f5a960e0f8",
-      "title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
-      "summary": "The creature known as \".\" now has an official T-shirt.",
-      "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T17:14:57+00:00"
     }
   ]
 }
