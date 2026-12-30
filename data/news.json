@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:52:06.882382+00:00",
+  "updated_at": "2026-12-30T11:47:16.554331+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 32,
       "status": "ok"
     },
     {
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "3ce67dbff0207809be93",
+      "title": "Resident investigated after eight killed in German building collapse",
+      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T11:30:30+00:00"
+    },
+    {
+      "id": "e9bc3d9cf9163b30d4b2",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T11:29:11+00:00"
+    },
+    {
+      "id": "8da0d2a459c00bef7254",
+      "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+      "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US The North Korean leader, Kim Jong-un , condemned the US attack on Cuba, calling it the most severe violation of its sovereignty, even as he reported having “excellent” personal relations with Donald Trump, AFP reported. “We condemn in the strongest terms the US military attack on Cuba … as the gravest form of violation of sovereignty,” Kim said in a speech yesterday, according to Pyongyang’s official Korean Central News Agency (KCNA). Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T11:20:22+00:00"
+    },
+    {
+      "id": "4da558a5c7e3c3a91f2a",
+      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "summary": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US couple Campaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated film, and who has died aged 93. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, who sold him to a wealthy American couple . Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T11:08:50+00:00"
+    },
+    {
+      "id": "88644a5109f0c35d2057",
+      "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
+      "summary": "Home Office says French unit will monitor wider stretches of Channel being used to smuggle people to UK A new French police unit is being set up in Normandy to try to stop people smugglers moving small boat crossings west along the Channel coast. The Home Office said the unit, which will be funded through a migration agreement between the UK and France, would focus on intercepting “ taxi boats ” using wider stretches of the Channel to smuggle people to southern England. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T10:58:37+00:00"
+    },
+    {
       "id": "ca8471ef906928b7e30b",
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
@@ -72,15 +117,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-30T10:40:19+00:00"
-    },
-    {
-      "id": "8da0d2a459c00bef7254",
-      "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-      "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba It was the pope’s first reaction since the US attack on Havana on Monday. The Vatican ⁠has maintained diplomatic relations with Cuba since before the ​1959 revolution ​and has long opposed US ​economic sanctions against the island. The pope’s predecessor, Pope Francis, ​and the Vatican played key roles in the US-Cuba thaw in 2014. It is more urgent than ever that the authorities of the United States of America and Cuba engage in sincere and constructive dialogue to avert any initiative that could further worsen the difficult conditions of a people already severely affected by a grave economic crisis. The ​welfare of the Cuban ‌people must be ‌at the heart of every consideration and guide every decision. Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T10:32:14+00:00"
     },
     {
       "id": "3089f8c7e3e9069ed8b5",
@@ -342,15 +378,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-30T01:03:49+00:00"
-    },
-    {
-      "id": "4da558a5c7e3c3a91f2a",
-      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-      "summary": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s Law Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, who sold him to a wealthy American couple . Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T00:05:50+00:00"
     },
     {
       "id": "fa898cfc1d1f641022cb",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-23T23:00:52+00:00"
-    },
-    {
-      "id": "0c3d5fe2c556a6b58e65",
-      "title": "The complicated politics of Clint Eastwood",
-      "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-      "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T22:56:45+00:00"
-    },
-    {
-      "id": "3ead73366c77e38386ed",
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T22:54:43+00:00"
-    },
-    {
-      "id": "510de7b768af02803520",
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño. In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-23T22:46:32+00:00"
     }
   ]
 }
