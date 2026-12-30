@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:56:36.857977+00:00",
+  "updated_at": "2026-12-30T03:58:21.403507+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "ca8471ef906928b7e30b",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T03:43:45+00:00"
+    },
+    {
+      "id": "4407e32cb5d9ba0a25d4",
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T03:31:51+00:00"
+    },
+    {
       "id": "86c2683b514381ac77d1",
       "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
       "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
@@ -63,15 +81,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-30T02:28:36+00:00"
-    },
-    {
-      "id": "ca8471ef906928b7e30b",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-30T02:07:18+00:00"
     },
     {
       "id": "0528056fec38607e1944",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-23T17:14:53+00:00"
-    },
-    {
-      "id": "0fff755a35aea9e0f503",
-      "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-      "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-23T17:09:57+00:00"
     }
   ]
 }
