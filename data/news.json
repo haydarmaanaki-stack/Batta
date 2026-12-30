@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:47:16.554331+00:00",
+  "updated_at": "2026-12-30T13:00:07.925787+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 32,
+      "count": 34,
       "status": "ok"
     },
     {
@@ -56,6 +56,105 @@
   ],
   "articles": [
     {
+      "id": "9de8fa994057bfe306a3",
+      "title": "Glasgow police investigate assault on woman at protest over US attack on Cuba",
+      "summary": "Scuffles broke out in Glasgow between pro-Cuba demonstrators and masked counter-protesters after US strikes on Havana Police are investigating the suspected assault of a woman in Glasgow following disorder during protests over the US’s attack on Cuba. Scuffles broke out between pro-Cuba demonstrators and masked counter-protesters outside Buchanan Galleries shopping centre at about 5pm on Tuesday, footage on social media shows. Officers were restraining the two groups, while the pro-Cuba protesters chanted: “Nazi scum, off our streets.” Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/30/glasgow-police-investigate-assault-woman-protest-us-attack-on-cuba",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T12:45:42+00:00"
+    },
+    {
+      "id": "8da0d2a459c00bef7254",
+      "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+      "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T12:45:20+00:00"
+    },
+    {
+      "id": "7df0ee718230543881c3",
+      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar, long notorious for its history of anti-Arab abuse, and Bnei Sakhnin, the most successful Israeli Arab team, featured chants calling for the burning of Palestinian villages and invoking the death of Ahmad Tibi, a prominent Israeli Arab politician. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-30T12:13:37+00:00"
+    },
+    {
+      "id": "86c2683b514381ac77d1",
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-30T12:01:59+00:00"
+    },
+    {
+      "id": "d0c8f193b4b42c449427",
+      "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+      "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to have a robot do my makeup for $50, but was canceled on when a software update caused it to glitch. I passed on another listing to walk a robot dog because I didn’t feel like commuting. This is what the job hunt in San Francisco looks like in 2026. When I left the city and my full-time reporting job for a master’s program in Paris in 2024, I didn’t realize I’d picked one of the most consequential stretches in history to step out of the US job market, and San Francisco. I came back to billboards I can’t decipher , apartment hunters vibe coding AI tools to quickly snag the increasingly limited one-bedrooms, and a median rent 25% higher than last year’s . Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T12:00:20+00:00"
+    },
+    {
+      "id": "da75935d44115504efcc",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T12:00:04+00:00"
+    },
+    {
+      "id": "f508df3f9fa73c58af78",
+      "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3",
+      "summary": "A webcam you could easily shoot a video on.",
+      "url": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-30T12:00:00+00:00"
+    },
+    {
+      "id": "0173cf46ed369237efd5",
+      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T11:56:25+00:00"
+    },
+    {
+      "id": "778be0e5044e225cbad1",
+      "title": "Corsican crime figure shot dead in French Riviera",
+      "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T11:50:23+00:00"
+    },
+    {
+      "id": "5c312da4843bc0b61a35",
+      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+      "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of control incident”, one of the world’s leading technologists has said. Mustafa Suleyman, the chief executive of Microsoft AI and the co-founder of Deepmind, who has worked in AI for 17 years, said he was feeling “deeply shaken by what we’re seeing” as AI capabilities advanced more rapidly than humans’ ability to contain them. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-30T11:46:55+00:00"
+    },
+    {
+      "id": "4b3bf4347b8fd6feb65e",
+      "title": "What reasons are US leaders giving for Cuba strikes?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-30T11:43:44+00:00"
+    },
+    {
       "id": "3ce67dbff0207809be93",
       "title": "Resident investigated after eight killed in German building collapse",
       "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
@@ -72,15 +171,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-30T11:29:11+00:00"
-    },
-    {
-      "id": "8da0d2a459c00bef7254",
-      "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-      "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US The North Korean leader, Kim Jong-un , condemned the US attack on Cuba, calling it the most severe violation of its sovereignty, even as he reported having “excellent” personal relations with Donald Trump, AFP reported. “We condemn in the strongest terms the US military attack on Cuba … as the gravest form of violation of sovereignty,” Kim said in a speech yesterday, according to Pyongyang’s official Korean Central News Agency (KCNA). Continue reading...",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T11:20:22+00:00"
     },
     {
       "id": "4da558a5c7e3c3a91f2a",
@@ -335,15 +425,6 @@
       "published": "2026-12-30T03:31:51+00:00"
     },
     {
-      "id": "86c2683b514381ac77d1",
-      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-30T02:28:36+00:00"
-    },
-    {
       "id": "0528056fec38607e1944",
       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
       "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
@@ -506,15 +587,6 @@
       "published": "2026-12-29T19:31:31+00:00"
     },
     {
-      "id": "4b3bf4347b8fd6feb65e",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-29T19:26:38+00:00"
-    },
-    {
       "id": "b34702655012ac917121",
       "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
       "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has said, as ministers urged the US to de-escalate the growing crisis. The prime minister gave his first statement on Cuba more than 24 hours after Washington launched missile attacks on Havana , saying the UK had seen no evidence to justify the US president’s actions. Continue reading...",
@@ -549,6 +621,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-29T18:15:14+00:00"
+    },
+    {
+      "id": "fc4705c04a0fc5b753d6",
+      "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+      "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence . The incoming House energy and commerce committee chair, Frank Pallone, announced on Tuesday that the 9 February hearing would bring together leaders of companies at the forefront of AI development. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-29T18:11:47+00:00"
     },
     {
       "id": "c72f9d0df8ea6cc2ebbc",
@@ -4473,87 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-24T02:57:57+00:00"
-    },
-    {
-      "id": "439e391ba4439c74d05b",
-      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-      "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-24T02:24:17+00:00"
-    },
-    {
-      "id": "4ff3c139b3ce2272ae7c",
-      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-      "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her political aide has said. Despite facing a death sentence, Hasina has “expressed her determination and outlined plans” for a “homecoming” via the Benapole-Petrapole land crossing, the aide, Abu Obaidha Arin, told AFP on Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T02:00:38+00:00"
-    },
-    {
-      "id": "c26828e45430fbf1c10e",
-      "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
-      "summary": "This is my boomstick. No, trust me.",
-      "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-24T01:58:48+00:00"
-    },
-    {
-      "id": "fb18b1c4141357f15928",
-      "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-      "summary": "The Wilson government says it will allow more gas exploration but experts say that won’t address the shortage and household bills will be higher Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The newly elected Victorian government has wasted little time in following through on its promise to cancel bans on installing gas-fired appliances in homes. The Wilson Coalition government this week confirmed it would instead require that every new home has the ability to be gas-connected. It said this was “backing gas and delivering energy choice” as part of a plan to lower costs. The state’s new planning minister, Richard Riordan, said it was “great news for households”. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T01:07:00+00:00"
-    },
-    {
-      "id": "182934857bec5a600f3c",
-      "title": "Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death",
-      "summary": "Marat Ganiev, 55, pleaded guilty to attempting to pervert course of justice after initially telling police 19-year-old had run off from his car in 2024 Get our breaking news email , free app or daily news podcast A man previously charged with murdering teenager Isla Bell has admitted to concealing her remains and lying to police about her death. Marat Ganiev, 55, faced the Victorian supreme court on Thursday and pleaded guilty to attempting to pervert the course of justice. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-24T00:40:01+00:00"
-    },
-    {
-      "id": "5b7856b3f6f8eb084c2c",
-      "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-      "summary": "It had 87% positive user reviews, so it was probably one of the good ones.",
-      "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-23T23:59:30+00:00"
-    },
-    {
-      "id": "270f131a59078133a113",
-      "title": "USA og Kina forlænger handelsvåbenhvile",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/usa-og-kina-forlaenger-handelsvaabenhvile",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-23T23:45:30+00:00"
-    },
-    {
-      "id": "75f7637f734c04543247",
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-23T23:10:59+00:00"
-    },
-    {
-      "id": "4f15e726888d972e0725",
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-23T23:00:52+00:00"
     }
   ]
 }
