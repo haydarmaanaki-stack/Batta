@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:49:22.820869+00:00",
+  "updated_at": "2026-12-31T12:58:42.430049+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 32,
+      "count": 33,
       "status": "ok"
     },
     {
@@ -56,6 +56,87 @@
   ],
   "articles": [
     {
+      "id": "cb2a6a9cba5817976e76",
+      "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
+      "summary": "Early display paying tribute to First Nations history lights up city while 500,000 are expected in Melbourne Crowds have gathered around Sydney Harbour to see the early New Year’s Eve fireworks display ahead of the main event at midnight. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia counted down to their own celebrations. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T12:37:22+00:00"
+    },
+    {
+      "id": "fea5adb0b3b4c43b9d54",
+      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T12:34:04+00:00"
+    },
+    {
+      "id": "8dd6e856996f492c7734",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T12:33:17+00:00"
+    },
+    {
+      "id": "e1dde2b0ecbd379d461b",
+      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+      "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them. “How many times did we think it was our last breath?” says Rodrigo Noriega, the gaucho pilot with a beret and probably a broken foot. An hour ago, he limped to the tarmac, wincing from a recent motorcycle accident. Now he cannot stop beaming as he points out a volcano and repeats with gallows humour over the Cessna 206 ’s radio: “How many times, Kris?” “Too many,” replies Kris Tompkins, the 76-year-old American woman sitting a row behind him. Continue reading...",
+      "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-31T12:00:50+00:00"
+    },
+    {
+      "id": "b14433f1632619f4e62b",
+      "title": "European memorial for the victims of totalitarianism moves closer to reality",
+      "summary": "Final letter of executed Czech dissident to her teenage daughter to form part of remembrance of millions of victims On a bright winter morning, a steady stream of people cross Esplanade Solidarność in Brussels, reading phones, pulling suitcases or walking purposefully across the blank pedestrian area alongside the European parliament. It seems unlikely, but this workaday corner of Brussels could one day evoke the darkest pages of European history: a memorial to the millions of victims of totalitarianism from across the continent. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/never-break-love-into-crumbs-an-extraordinary-letter-from-a-mother-to-her-daughter-on-the-eve-of-her-execution",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T12:00:49+00:00"
+    },
+    {
+      "id": "bb1429515c277ff4fa3e",
+      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+      "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used Google’s education apps. To juice Gemini’s growth, Google decided it was time to “go big” on AI for kids “to get to the top of mind early” for this population of future users, according to internal company communications. Executives would allegedly go on to fast-track the launch of a version of Gemini for kids under 13, in some cases explicitly denying employees’ attempts to add safety features. Central to the launch strategy was reducing the barriers between kids and Gemini, which included taking away parents and teachers’ ability to initially consent to their children and students using the new technology. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-31T12:00:49+00:00"
+    },
+    {
+      "id": "2d49ece9193f64c555aa",
+      "title": "The best cars Ars Technica drove in 2026",
+      "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2026-12-31T12:00:03+00:00"
+    },
+    {
+      "id": "40f17f166c5e556d484f",
+      "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+      "summary": "There's no sugar-coating it, 2026 has been a tough one for PC gaming hardware and most especially PC gamers. But there have been some outstanding hardware releases over the past 12 months.",
+      "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "id": "2f4eed8274e40be083f3",
+      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "summary": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington. The foreign minister, Abbas Araghchi, said Iranian forces were more prepared for war than at any time since the conflict started, in response to reports in the US media that Trump has been in discussions over a fresh offensive. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T11:43:09+00:00"
+    },
+    {
       "id": "4ac98e53006750fd798b",
       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
       "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
@@ -94,7 +175,7 @@
     {
       "id": "4a73ef52ba5c08bb02bf",
       "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
-      "summary": "Rescue teams working at Indian Kashmiri village Gund Gul Sheikh have so far recovered 28 bodies At least 60 people are feared to have been killed in a massive avalanche that engulfed a village in Indian Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered so far. Continue reading...",
+      "summary": "Rescue teams working in Indian Kashmiri village of Gund Gul Sheikh have so far recovered 28 bodies At least 60 people are feared to have been killed in a massive avalanche that engulfed a village in Indian Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered so far. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
       "source": "The Guardian World",
       "category": "International politik",
@@ -119,6 +200,15 @@
       "published": "2026-12-31T11:05:31+00:00"
     },
     {
+      "id": "c8994dbf511e9e8e1dae",
+      "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+      "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban government equivalent to interim president Delcy Rodríguez who would be willing to follow Washington’s instructions. In a phone interview with the Guardian, Mario Díaz-Balart, a pro-intervention Cuban American congressman who spoke at Trump’s press conference at Mar-a-Lago on Monday following the US strikes on Havana, said this week he was “absolutely convinced” that Cuba’s communist government would not survive the remaining two years of Trump’s presidency. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T11:00:49+00:00"
+    },
+    {
       "id": "8bea8b8d3f09a65d942e",
       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
       "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
@@ -126,15 +216,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-31T10:52:37+00:00"
-    },
-    {
-      "id": "cb2a6a9cba5817976e76",
-      "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
-      "summary": "Early display paying tribute to First Nations history lights up city while 500,000 are expected in Melbourne Crowds have gathered around Sydney Harbour to see the early New Year’s Eve fireworks display ahead of the main event at midnight. A dazzling display lit up the Harbour Bridge as other wowns and cities across Australia counted down to their own celebrations. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-31T10:45:23+00:00"
     },
     {
       "id": "aab87a9478a559b3bdd2",
@@ -378,15 +459,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-31T03:06:04+00:00"
-    },
-    {
-      "id": "2f4eed8274e40be083f3",
-      "title": "Trump reportedly mulling new attacks on Iran",
-      "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on Cuba. The New York Times, Axios and Reuters reported that Trump was convening a meeting on Iran with his national security team on Wednesday at his Mar-a-Lago residence in Florida, a day after US officials led by Vice-president JD Vance met in Ohio with an Israeli national security delegation. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-31T02:29:02+00:00"
     },
     {
       "id": "7da6b0ecd14f748f740e",
@@ -4482,78 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-25T09:03:01+00:00"
-    },
-    {
-      "id": "0c3097b62fdc95fbf6e4",
-      "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-25T08:58:42+00:00"
-    },
-    {
-      "id": "4ec8539c8a4a6e3cb527",
-      "title": "Ozempic may become less effective every time you stop and restart it",
-      "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the drug intermittently remained 20% heavier than those treated continuously.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-25T08:56:25+00:00"
-    },
-    {
-      "id": "24b246529fbaf9b2e544",
-      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent earlier this week, sweeping away heatwave conditions. Over two days, maximum temperatures across much of low-lying south-eastern Australia fell from the high 30sC -low 40sC on Tuesday to about 20-25C on Christmas Eve, 5-15C below average. Sydney is forecast to reach just 21C on Friday, which would be its coolest Christmas Day for 14 years. Over the higher ground of New South Wales, temperatures fell below zero on the morning of Christmas Eve, turning rain to snow above about 1,700m, which settled on peaks and villages. While further rain and cool conditions are expected on Christmas Day, strengthening and increasingly easterly winds are likely to bring less cold maritime air to the highest ground, reducing the chances of snow. Mainland Australia last had significant Christmas Day snow in 2006. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T08:50:57+00:00"
-    },
-    {
-      "id": "0339a7afb41ad3a3238b",
-      "title": "How the West's new animal arrivals are settling in",
-      "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-25T08:32:25+00:00"
-    },
-    {
-      "id": "a1f03d2eb57742c4beb2",
-      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-      "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services. Even Italy, which for years has courted the wealthy with a generous flat tax regime on overseas income, has debated an “exit tax” on high-net-worth individuals leaving the country this year. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T08:00:47+00:00"
-    },
-    {
-      "id": "e6af169f394ae5113dc8",
-      "title": "Sydkorea undersøger muligt datalæk",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-25T07:13:02+00:00"
-    },
-    {
-      "id": "d1972b06f4c3c040c55f",
-      "title": "Sådan kan dit juletræ blive til fjernvarme",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/saadan-kan-dit-juletrae-blive-til-fjernvarme",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-25T07:11:05+00:00"
-    },
-    {
-      "id": "377307680777c8b86451",
-      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
-      "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-25T06:00:45+00:00"
     }
   ]
 }
