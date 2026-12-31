@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:57:54.367914+00:00",
+  "updated_at": "2026-12-31T07:15:37.210141+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,105 @@
     }
   ],
   "articles": [
+    {
+      "id": "5764553f72589880f815",
+      "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+      "summary": "Crash occurred as coach bound for George to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives and 25 others have been injured,” the interior minister, Mustafa Ciftci, said on X of the accident, which occurred in wintry conditions. Continue reading...",
+      "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T06:57:46+00:00"
+    },
+    {
+      "id": "c78c912be601f971baa6",
+      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+      "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T06:52:41+00:00"
+    },
+    {
+      "id": "4ac98e53006750fd798b",
+      "title": "New year ceasefire between Russia and Ukraine appears to hold",
+      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T06:49:42+00:00"
+    },
+    {
+      "id": "8bea8b8d3f09a65d942e",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T06:32:41+00:00"
+    },
+    {
+      "id": "d90c24f43735bab32a3e",
+      "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+      "summary": "Australian leader Joel Jammal denies claims it was never an official chapter of US organisation founded by the late Charlie Kirk, as accusations fly over Israel Get our breaking news email , free app or daily news podcast The Australian chapter of the rightwing activist group Turning Point has been disavowed by its new US leader, who claims there was never “any real communication or relationship” with the Australian offshoot and that it has “zero interest” in Australia. The claims have been rejected by Turning Point Australia, which says it is now rebranding to Vote Right Australia, describing the claims there was never a formal relationship as “completely and provably false”. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T06:18:30+00:00"
+    },
+    {
+      "id": "ed76e7b805b7f5170c0a",
+      "title": "Astronaut wants to inspire more girls into space",
+      "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
+      "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T06:14:43+00:00"
+    },
+    {
+      "id": "1d4c34d1ac221656d072",
+      "title": "What hit the headlines in Sussex this year?",
+      "summary": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T06:13:34+00:00"
+    },
+    {
+      "id": "489c0d4e00810c227b90",
+      "title": "Why could more hot weather hurt our fish?",
+      "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
+      "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T06:10:39+00:00"
+    },
+    {
+      "id": "a3f852c57337ff690beb",
+      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipalities , from water and power cuts to potholes and uncollected rubbish. That is on top of some of the world’s highest crime and unemployment rates and a drumbeat of corruption allegations involving top police officers and politicians. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T06:00:44+00:00"
+    },
+    {
+      "id": "a0922d12180f622ce974",
+      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+      "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections. Ministers were due to give evidence from 15 January, but the government barred their testimony on Wednesday, citing 1976, 1985 and 2019 laws against disclosing information potentially harmful to Greece’s interests and national security. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T06:00:43+00:00"
+    },
+    {
+      "id": "54ad91618bc9eefc5dca",
+      "title": "Mindst 23 er dræbt i busulykke i Tyrkiet",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-23-er-draebt-i-busulykke-i-tyrkiet",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-31T06:00:39+00:00"
+    },
     {
       "id": "89776f88334c24e9612f",
       "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
@@ -128,15 +227,6 @@
       "published": "2026-12-31T04:49:39+00:00"
     },
     {
-      "id": "8bea8b8d3f09a65d942e",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-31T04:03:45+00:00"
-    },
-    {
       "id": "0724952958ab39926e4c",
       "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
       "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta, with police alleging ‘there was premeditation’ Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcyclist was treated by paramedics but died at the scene. Continue reading...",
@@ -192,7 +282,7 @@
     },
     {
       "id": "2439b1307edcd9846891",
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
@@ -315,15 +405,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-30T21:07:58+00:00"
-    },
-    {
-      "id": "4ac98e53006750fd798b",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T21:03:27+00:00"
     },
     {
       "id": "868c8629587b9d9c32af",
@@ -4473,87 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-25T00:09:13+00:00"
-    },
-    {
-      "id": "3fcff874eb77be044cfd",
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T00:02:53+00:00"
-    },
-    {
-      "id": "efb3091fe550a148802c",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T23:45:25+00:00"
-    },
-    {
-      "id": "08b3d7fc9fd06275795b",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-24T23:14:26+00:00"
-    },
-    {
-      "id": "dda00d0cfad5eb95984e",
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T22:55:49+00:00"
-    },
-    {
-      "id": "82184089e9b9ff2ff8c9",
-      "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-      "summary": "What could possibly go wrong?",
-      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-24T22:17:16+00:00"
-    },
-    {
-      "id": "cbaaa4285bd3ef944668",
-      "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
-      "summary": "That sounds like a challenge.",
-      "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-24T22:02:10+00:00"
-    },
-    {
-      "id": "07a62bb7943f4f7a038e",
-      "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-      "summary": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
-      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-24T21:55:31+00:00"
-    },
-    {
-      "id": "1e7fd736e8537c9006c5",
-      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
-      "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
-      "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-24T21:34:42+00:00"
-    },
-    {
-      "id": "33e154471c26a3fbc6cb",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T20:56:02+00:00"
     }
   ]
 }
