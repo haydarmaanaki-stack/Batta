@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:54:57.311979+00:00",
+  "updated_at": "2026-12-31T10:53:30.629967+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 30,
+      "count": 31,
       "status": "ok"
     },
     {
@@ -56,17 +56,71 @@
   ],
   "articles": [
     {
+      "id": "8bea8b8d3f09a65d942e",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T10:52:37+00:00"
+    },
+    {
+      "id": "cb2a6a9cba5817976e76",
+      "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
+      "summary": "Early display paying tribute to First Nations history lights up city while 500,000 are expected in Melbourne Crowds have gathered around Sydney Harbour to see the early New Year’s Eve fireworks display ahead of the main event at midnight. A dazzling display lit up the Harbour Bridge as other wowns and cities across Australia counted down to their own celebrations. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T10:45:23+00:00"
+    },
+    {
       "id": "ada96f44d1c571ea7cf8",
       "title": "Dozens feared dead after avalanche buries Kashmir village",
-      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+      "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "Videnskab",
-      "published": "2026-12-31T09:34:08+00:00"
+      "published": "2026-12-31T10:33:42+00:00"
+    },
+    {
+      "id": "aab87a9478a559b3bdd2",
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the manufacture, sale or import of vehicles and certain automotive parts and software linked to China, Russia, Iran or North Korea . Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T10:27:05+00:00"
+    },
+    {
+      "id": "0173cf46ed369237efd5",
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T10:26:02+00:00"
+    },
+    {
+      "id": "a3023d75828d083c9e79",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "summary": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T10:11:44+00:00"
+    },
+    {
+      "id": "380b569218ae60f6857b",
+      "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+      "summary": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war The Oceania is swaying gently on the Baltic Sea, off the Danish island of Bornholm. The crew and scientists onboard are preparing to study chemical weapons dumped at sea after the second world war and their long-term impact on the ecosystem. A probe stands ready to be submerged, as does a sediment tray swaying from a crane. Then someone spots two white contrails cutting across the sky. “Jamming is under way,” a distorted voice announces from the bridge through a loudspeaker. The ship’s GPS malfunctions and the Institute of Oceanology of the Polish Academy of Sciences’ plans are put on hold. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-31T10:00:48+00:00"
     },
     {
       "id": "eec815fe9f6faaf0eb1c",
-      "title": "Omfattende bilbrand: Flere biler udbrændt",
+      "title": "Omfattende brand: Flere biler udbrændt",
       "summary": "",
       "url": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
       "source": "DR",
@@ -90,15 +144,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-31T08:35:33+00:00"
-    },
-    {
-      "id": "0173cf46ed369237efd5",
-      "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-31T08:27:19+00:00"
     },
     {
       "id": "d67f178c42aef0d961f6",
@@ -144,15 +189,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-31T06:48:52+00:00"
-    },
-    {
-      "id": "8bea8b8d3f09a65d942e",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-31T06:32:41+00:00"
     },
     {
       "id": "d90c24f43735bab32a3e",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-25T05:00:45+00:00"
-    },
-    {
-      "id": "ccd187cca5587375c9fd",
-      "title": "Experience: I turned myself into a human chatbot",
-      "summary": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for the city – nowadays, it’s a sort of a playground for tech bros and their backers. It declared: “ChatTJB.org: The leading chat interface powered by AI”. But if you looked a bit closer, you’d notice an asterisk, which explained in fine print that the AI here stood not for “artificial intelligence” but for “average intelligence” – as in my&nbsp; very average intelligence. ChatTJB – my “AI” service, named after my initials – started as a joke between me, my partner and some friends. We wondered whether, instead of a robot, a random guy could answer people’s questions. Continue reading...",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-25T05:00:44+00:00"
-    },
-    {
-      "id": "bca24db14b7e565d32a9",
-      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-      "summary": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at the government mounts over the slow pace of reconstruction. The floods that struck Nepal in late August were one of the deadliest natural disasters ever to hit the small Himalayan country, and it has struggled to deal with the unprecedented scale and cost of the destruction. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T05:00:43+00:00"
-    },
-    {
-      "id": "45580a9cf3c23b7ca267",
-      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast shivered through a wet – if not white – Christmas morning, in Western Australia the day was likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T04:15:30+00:00"
-    },
-    {
-      "id": "5fc518ea4262e746ad3f",
-      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-      "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T02:59:32+00:00"
     }
   ]
 }
