@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:57:21.058730+00:00",
+  "updated_at": "2026-12-31T05:00:15.372080+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "90bdb4520c54efc90ab7",
+      "title": "Cuban president vows never to surrender as US urges Americans to leave island",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island nation. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T04:49:39+00:00"
+    },
+    {
+      "id": "d67f178c42aef0d961f6",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure is one of the most significant motor industry actions by Washington in decades.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-31T04:30:42+00:00"
+    },
+    {
+      "id": "8bea8b8d3f09a65d942e",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T04:03:45+00:00"
+    },
+    {
+      "id": "0724952958ab39926e4c",
+      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta, with police alleging ‘there was premeditation’ Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcyclist was treated by paramedics but died at the scene. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T03:56:28+00:00"
+    },
     {
       "id": "ef36099655dc5c8ff390",
       "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
@@ -117,15 +153,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-31T01:52:39+00:00"
-    },
-    {
-      "id": "0724952958ab39926e4c",
-      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcyclist was treated by paramedics but died at the scene. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-31T01:31:06+00:00"
     },
     {
       "id": "2ab9f93400bc54ef332b",
@@ -306,15 +333,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-30T19:34:39+00:00"
-    },
-    {
-      "id": "90bdb4520c54efc90ab7",
-      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-30T19:22:49+00:00"
     },
     {
       "id": "88aa0a374d2076340d4f",
@@ -4536,24 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-24T19:16:27+00:00"
-    },
-    {
-      "id": "58c1e28a8f75012a8e61",
-      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-      "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T18:55:21+00:00"
-    },
-    {
-      "id": "de8b1ed54f509748d661",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "source": "Ars Technica",
-      "category": "Teknologi og AI",
-      "published": "2026-12-24T18:44:38+00:00"
     }
   ]
 }
