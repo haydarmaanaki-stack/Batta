@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:43:11.617890+00:00",
+  "updated_at": "2026-12-31T22:44:23.957541+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "09cd5a3f829a0eda92c9",
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T22:01:34+00:00"
+    },
+    {
+      "id": "2670ee71c2074a54f3c0",
+      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+      "summary": "Thick as Thieves will live on through the community.",
+      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-31T22:00:00+00:00"
+    },
+    {
+      "id": "90b08aefee434c4cab65",
+      "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-31T21:47:34+00:00"
+    },
     {
       "id": "3461cff3f5e5c4508760",
       "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-25T21:01:04+00:00"
-    },
-    {
-      "id": "d35854b4f43c8f52ea07",
-      "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-25T20:31:53+00:00"
-    },
-    {
-      "id": "3029356618f00f442e29",
-      "title": "Boxing Day PC gaming deals 2026",
-      "summary": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
-      "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-25T20:00:00+00:00"
-    },
-    {
-      "id": "86480ea59d3cd727e216",
-      "title": "Ny regering på Cypern går ind for genforening",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/ny-regering-paa-cypern-gaar-ind-genforening",
-      "source": "DR",
-      "category": "International politik",
-      "published": "2026-12-25T19:52:59+00:00"
     }
   ]
 }
