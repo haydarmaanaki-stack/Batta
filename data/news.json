@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:18:49.703456+00:00",
+  "updated_at": "2026-12-31T09:54:57.311979+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 28,
+      "count": 30,
       "status": "ok"
     },
     {
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "ada96f44d1c571ea7cf8",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T09:34:08+00:00"
+    },
+    {
+      "id": "eec815fe9f6faaf0eb1c",
+      "title": "Omfattende bilbrand: Flere biler udbrændt",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-31T09:18:27+00:00"
+    },
+    {
+      "id": "4a73ef52ba5c08bb02bf",
+      "title": "About 60 feared dead in Kashmir avalanche amid heaviest snowfall in decades",
+      "summary": "Official says many houses in Indian Kashmiri village Gund Gul Sheikh, cut off for a week, likely to have been buried About 60 people are believed to have ⁠been killed in an avalanche in Indian Kashmir, a senior official said, as the heaviest snowfall in decades ⁠battered the Himalayan ⁠region where ​at least 25 people have already died in weather-related incidents. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche ⁠which struck early on Thursday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T09:08:50+00:00"
+    },
+    {
+      "id": "3461cff3f5e5c4508760",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T08:35:33+00:00"
+    },
+    {
+      "id": "0173cf46ed369237efd5",
+      "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T08:27:19+00:00"
+    },
+    {
       "id": "d67f178c42aef0d961f6",
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
@@ -90,6 +135,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-31T06:49:42+00:00"
+    },
+    {
+      "id": "4f400812df89e81c8678",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T06:48:52+00:00"
     },
     {
       "id": "8bea8b8d3f09a65d942e",
@@ -900,15 +954,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-30T12:00:00+00:00"
-    },
-    {
-      "id": "0173cf46ed369237efd5",
-      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T11:56:25+00:00"
     },
     {
       "id": "778be0e5044e225cbad1",
@@ -4509,51 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-25T02:59:32+00:00"
-    },
-    {
-      "id": "d9561ec468b3c19c6615",
-      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
-      "summary": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email , free app or daily news podcast Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s east coast, following an extensive search. Five people in total, including three children whose bodies were found by emergency services workers on Christmas Eve, are now confirmed dead after their boat failed to return to the town of Bicheno, about two-and-a-half hours north of Hobart. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T02:23:50+00:00"
-    },
-    {
-      "id": "63d119cc4b0c11c8ae71",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-25T01:21:15+00:00"
-    },
-    {
-      "id": "b7f51a0ae53a44132149",
-      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-      "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-25T00:33:24+00:00"
-    },
-    {
-      "id": "4a003715848de2c56789",
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T00:22:28+00:00"
-    },
-    {
-      "id": "2413644003ad6924f90f",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T00:09:13+00:00"
     }
   ]
 }
