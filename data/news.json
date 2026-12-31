@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:42:53.390171+00:00",
+  "updated_at": "2026-12-31T01:01:44.988905+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "f07a8e33ca9e605fd6bb",
+      "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
+      "summary": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T01:00:16+00:00"
+    },
+    {
+      "id": "dbb453fa41b03c6fa44d",
+      "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-31T00:56:59+00:00"
+    },
+    {
+      "id": "0ea77d47264d4f2a20e1",
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T00:10:50+00:00"
+    },
     {
       "id": "2585d960b38c867e4a3f",
       "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
@@ -254,15 +281,6 @@
       "published": "2026-12-30T18:12:12+00:00"
     },
     {
-      "id": "f07a8e33ca9e605fd6bb",
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-30T18:09:22+00:00"
-    },
-    {
       "id": "0ff38052c510a7178c4e",
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
@@ -274,7 +292,7 @@
     {
       "id": "7a42da0d700cea2e19a6",
       "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
-      "summary": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering When the French billionaire François-Henri Pinault was looking for a new chief executive to address slumping sales at its star brand Gucci, he turned to a fashion outsider. Luca de Meo, a long-serving car industry leader, was selected to run Kering, the listed company which owns Gucci and a stable of other luxury brands, for his reputation as a turnaround expert after his five years at the helm of Renault and previous stints leading SEAT and Fiat. Continue reading...",
+      "summary": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering When the French billionaire François-Henri Pinault was looking for a new chief executive to address slumping sales at its star brand Gucci, he turned to a fashion outsider. Luca de Meo, a long-serving car industry leader, was selected to run Kering, the listed company which owns Gucci and a stable of other luxury brands, for his reputation as a turnaround expert after his five years at the helm of Renault and previous stints leading Seat and Fiat. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-24T17:36:08+00:00"
-    },
-    {
-      "id": "1e16c98ee57fbfa101b9",
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T17:33:06+00:00"
-    },
-    {
-      "id": "5a5f096f126efeaa9f20",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-24T17:14:35+00:00"
     }
   ]
 }
