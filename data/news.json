@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:15:37.210141+00:00",
+  "updated_at": "2026-12-31T08:18:49.703456+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,18 @@
   ],
   "articles": [
     {
+      "id": "d67f178c42aef0d961f6",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-31T07:20:23+00:00"
+    },
+    {
       "id": "5764553f72589880f815",
       "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-      "summary": "Crash occurred as coach bound for George to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives and 25 others have been injured,” the interior minister, Mustafa Ciftci, said on X of the accident, which occurred in wintry conditions. Continue reading...",
+      "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives and 25 others have been injured,” the interior minister, Mustafa Ciftci, said on X of the accident, which occurred in wintry conditions. Continue reading...",
       "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
       "source": "The Guardian World",
       "category": "International politik",
@@ -75,7 +84,7 @@
     },
     {
       "id": "4ac98e53006750fd798b",
-      "title": "New year ceasefire between Russia and Ukraine appears to hold",
+      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
       "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -120,7 +129,7 @@
     },
     {
       "id": "489c0d4e00810c227b90",
-      "title": "Why could more hot weather hurt our fish?",
+      "title": "How heatwaves are causing mass fish deaths",
       "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
       "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -162,15 +171,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-31T05:37:00+00:00"
-    },
-    {
-      "id": "d67f178c42aef0d961f6",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-31T05:26:06+00:00"
     },
     {
       "id": "eb12247ffbd516d96deb",
