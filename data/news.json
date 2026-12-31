@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:53:30.629967+00:00",
+  "updated_at": "2026-12-31T11:49:22.820869+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 31,
+      "count": 32,
       "status": "ok"
     },
     {
@@ -56,6 +56,69 @@
   ],
   "articles": [
     {
+      "id": "4ac98e53006750fd798b",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T11:25:36+00:00"
+    },
+    {
+      "id": "9d2b31e7e452a2f88500",
+      "title": "Yellow weather warning for icy surfaces across NI on NYE",
+      "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T11:20:21+00:00"
+    },
+    {
+      "id": "ada96f44d1c571ea7cf8",
+      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T11:19:18+00:00"
+    },
+    {
+      "id": "7a8abfc19421e774259a",
+      "title": "870 krysantemumbomber beslaglagt",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/870-krysantemumbomber-beslaglagt",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-31T11:14:00+00:00"
+    },
+    {
+      "id": "4a73ef52ba5c08bb02bf",
+      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+      "summary": "Rescue teams working at Indian Kashmiri village Gund Gul Sheikh have so far recovered 28 bodies At least 60 people are feared to have been killed in a massive avalanche that engulfed a village in Indian Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered so far. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T11:12:01+00:00"
+    },
+    {
+      "id": "26086b128fc0d05d4ffa",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T11:08:35+00:00"
+    },
+    {
+      "id": "945bcf71fc003dd814d4",
+      "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+      "summary": "Prime minister, Péter Magyar, returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats on social media shot and killed a nine-year-old Roma girl in Hungary, the country’s prime minister has said. The man walked to a neighbour’s house in the village of Zalaszentbalázs at about 6.30pm and shot the girl in the head with a shotgun that he possessed illegally, Péter Magyar said on social media late on Wednesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T11:05:31+00:00"
+    },
+    {
       "id": "8bea8b8d3f09a65d942e",
       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
       "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
@@ -72,15 +135,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-31T10:45:23+00:00"
-    },
-    {
-      "id": "ada96f44d1c571ea7cf8",
-      "title": "Dozens feared dead after avalanche buries Kashmir village",
-      "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-31T10:33:42+00:00"
     },
     {
       "id": "aab87a9478a559b3bdd2",
@@ -103,7 +157,7 @@
     {
       "id": "a3023d75828d083c9e79",
       "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "summary": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
       "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -126,15 +180,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-31T09:18:27+00:00"
-    },
-    {
-      "id": "4a73ef52ba5c08bb02bf",
-      "title": "About 60 feared dead in Kashmir avalanche amid heaviest snowfall in decades",
-      "summary": "Official says many houses in Indian Kashmiri village Gund Gul Sheikh, cut off for a week, likely to have been buried About 60 people are believed to have ⁠been killed in an avalanche in Indian Kashmir, a senior official said, as the heaviest snowfall in decades ⁠battered the Himalayan ⁠region where ​at least 25 people have already died in weather-related incidents. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche ⁠which struck early on Thursday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-31T09:08:50+00:00"
     },
     {
       "id": "3461cff3f5e5c4508760",
@@ -171,15 +216,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-31T06:52:41+00:00"
-    },
-    {
-      "id": "4ac98e53006750fd798b",
-      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-31T06:49:42+00:00"
     },
     {
       "id": "4f400812df89e81c8678",
@@ -4518,42 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-25T06:00:45+00:00"
-    },
-    {
-      "id": "dedb4e2ab477afc897db",
-      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
-      "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration of the US’s endorsement of that policy than Washington now building its embassy in East Jerusalem on land that was taken from some of the city’s most prominent Palestinian families. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T06:00:44+00:00"
-    },
-    {
-      "id": "7cce7f5606612de89938",
-      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-      "summary": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are stuck in police station cells, waiting on judges in cyberspace to decide their fates. The New South Wales bail division courts are some of the only institutions in Australia that continue operating on Christmas Day. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T05:24:13+00:00"
-    },
-    {
-      "id": "1ed5138446e48263a622",
-      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-      "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur. It was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T05:00:46+00:00"
-    },
-    {
-      "id": "49903a62ef179a749601",
-      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-      "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said. Gus O’Donnell, now a crossbench peer, told the Guardian that there must be a “sustained focus” on using AI to deal with outdated IT systems “in the light of growing cyber threats”. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-25T05:00:45+00:00"
     }
   ]
 }
