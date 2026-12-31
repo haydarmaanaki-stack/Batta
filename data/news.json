@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:56:52.456774+00:00",
+  "updated_at": "2026-12-31T03:57:21.058730+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "ef36099655dc5c8ff390",
+      "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
+      "source": "DR",
+      "category": "International politik",
+      "published": "2026-12-31T03:17:56+00:00"
+    },
+    {
+      "id": "a8babe802965c98704cb",
+      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
+      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-31T03:06:04+00:00"
+    },
+    {
       "id": "2f4eed8274e40be083f3",
       "title": "Trump reportedly mulling new attacks on Iran",
       "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on Cuba. The New York Times, Axios and Reuters reported that Trump was convening a meeting on Iran with his national security team on Wednesday at his Mar-a-Lago residence in Florida, a day after US officials led by Vice-president JD Vance met in Ohio with an Israeli national security delegation. Continue reading...",
@@ -84,8 +102,8 @@
     },
     {
       "id": "89776f88334c24e9612f",
-      "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
-      "summary": "Embattled retailer David Jones pauses gift card and reward point redemption after ‘suspected fraudulent activity’ on New Year’s Eve Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December, announcing that figure in an ASX update on New Year’s Eve. The Woolworths announcement came as embattled retailer David Jones confirmed on Thursday it had temporarily paused gift card and reward point redemption after “suspected fraudulent activity”. Continue reading...",
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+      "summary": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December. The Woolworths announcement to the ASX on New Year’s eve came as embattled retailer David Jones confirmed on Thursday it had temporarily paused gift card and reward point redemption after “suspected fraudulent activity”. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-24T18:44:38+00:00"
-    },
-    {
-      "id": "854b1b48a24207018155",
-      "title": "Couple told to move caravan parked outside their flood-wrecked home",
-      "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-24T18:33:42+00:00"
-    },
-    {
-      "id": "3a0d488cf511a403fe3c",
-      "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
-      "summary": "A staggering achievement in the loot-driven genre that feels years ahead of its contemporaries.",
-      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-24T18:03:33+00:00"
     }
   ]
 }
