@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:53:34.723819+00:00",
+  "updated_at": "2026-12-31T16:54:44.049260+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,33 @@
   ],
   "articles": [
     {
+      "id": "60afe9b4a72e4cdf0dae",
+      "title": "Wildcats breed in England for first time in a century",
+      "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T16:30:59+00:00"
+    },
+    {
+      "id": "4c455d99ee49bea36d61",
+      "title": "Mindst 65 menes at være døde efter lavine i indisk landsby",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-65-menes-vaere-doede-efter-lavine-i-indisk-landsby",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-31T16:09:56+00:00"
+    },
+    {
+      "id": "dfc8886c0a07b38686e8",
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. Despite the pause, Ukraine reported that Russian drones struck Kharkiv twice in a violation of the ceasefire, killing one child in a car, said Ihor Terekhov, the mayor of Ukraine’s second-largest city. Another strike wounded the child’s sibling and their father. Moscow also claimed violations. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T15:55:50+00:00"
+    },
+    {
       "id": "1d2f7f1267390e4ccf7c",
       "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
       "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%. Continue reading...",
@@ -102,8 +129,8 @@
     },
     {
       "id": "99215305c48a4421e8ec",
-      "title": "Indian farmers threaten to take their own lives as El Niño ruins crops",
-      "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing weather extremities globally, has had an impact on weather and climate across the world. Continue reading...",
+      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+      "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing weather extremes globally, has had an impact around the world. The UN has previously predicted it could push 50 million people into acute hunger before the end of 2027. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
       "source": "The Guardian World",
       "category": "International politik",
@@ -139,7 +166,7 @@
     {
       "id": "514271ffce2e02bbecbb",
       "title": "China accused of crackdown on unofficial Christian groups in 2026",
-      "summary": "Guardian review of data from church and rights groups reveals raids and arrests across nine provinces China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained. As early as 6 January, Early Rain Covenant Church in south-western Sichuan province said its leaders had been detained in a coordinated operation. Every month this year there have been incidents that resulted in at least one detention, a Guardian review of rights groups’ reports suggests. Continue reading...",
+      "summary": "Guardian review of data from church and rights groups reveals raids and arrests across the country China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained. As early as 6 January, Early Rain Covenant Church in south-western Sichuan province said its leaders had been detained in a coordinated operation. Every month this year there have been incidents that resulted in at least one detention, a Guardian review of rights groups’ reports suggests. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
       "source": "The Guardian World",
       "category": "International politik",
@@ -189,15 +216,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-31T13:24:24+00:00"
-    },
-    {
-      "id": "dfc8886c0a07b38686e8",
-      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "summary": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. Despite the pause, Ukraine reported that Russian drones struck Kharkiv twice in a violation of the ceasefire, killing one child in a car, said Ihor Terekhov, the mayor of Ukraine’s second-largest city. Another strike wounded the child’s sibling and their father. Moscow also claimed violations. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-31T13:13:28+00:00"
     },
     {
       "id": "22aae91d0be7ed70c29c",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-25T14:57:53+00:00"
-    },
-    {
-      "id": "f78c0cd60d3e28d426b4",
-      "title": "Anklagemyndigheden anker dom mod to chauffører",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-anker-dom-mod-chauffoerer",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-25T14:13:47+00:00"
-    },
-    {
-      "id": "6e48c1f1e40fa63475ff",
-      "title": "China warns of global economic chaos over US chip law",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-25T14:01:20+00:00"
     }
   ]
 }
