@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:03:43.891432+00:00",
+  "updated_at": "2026-12-31T02:56:52.456774+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "2f4eed8274e40be083f3",
+      "title": "Trump reportedly mulling new attacks on Iran",
+      "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on Cuba. The New York Times, Axios and Reuters reported that Trump was convening a meeting on Iran with his national security team on Wednesday at his Mar-a-Lago residence in Florida, a day after US officials led by Vice-president JD Vance met in Ohio with an Israeli national security delegation. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T02:29:02+00:00"
+    },
+    {
+      "id": "7da6b0ecd14f748f740e",
+      "title": "Monkey see, monkey tee: how internet memes become merch ‘within minutes’",
+      "summary": "Whichever viral animal captured your heart this year – be it Punch the monkey or Neil the seal – you could buy the T-shirt, sticker or mug almost instantly Get our weekend culture and lifestyle email In 2026, by the time a viral story surfaced in most group chats, someone was likely already selling a T-shirt of it. The meme-to-merch pipeline has shortened to “minutes”. Thanks to a combination of print-on-demand services, which allow people to sell designs to consumers before any physical products are made, and generative AI, monetising viral momentum has never been easier, or faster. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
+      "url": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-31T02:25:54+00:00"
+    },
+    {
+      "id": "f07a8e33ca9e605fd6bb",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T02:19:56+00:00"
+    },
+    {
+      "id": "89776f88334c24e9612f",
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
+      "summary": "Embattled retailer David Jones pauses gift card and reward point redemption after ‘suspected fraudulent activity’ on New Year’s Eve Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December, announcing that figure in an ASX update on New Year’s Eve. The Woolworths announcement came as embattled retailer David Jones confirmed on Thursday it had temporarily paused gift card and reward point redemption after “suspected fraudulent activity”. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T02:08:58+00:00"
+    },
+    {
       "id": "2439b1307edcd9846891",
       "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
       "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
@@ -63,15 +99,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-31T01:52:39+00:00"
-    },
-    {
-      "id": "f07a8e33ca9e605fd6bb",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-31T01:34:18+00:00"
     },
     {
       "id": "0724952958ab39926e4c",
@@ -4527,33 +4554,6 @@
       "source": "PC Gamer",
       "category": "Gaming",
       "published": "2026-12-24T18:03:33+00:00"
-    },
-    {
-      "id": "488254c2bba5332e6fa4",
-      "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
-      "summary": "Scrib that one doon.",
-      "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-24T18:00:00+00:00"
-    },
-    {
-      "id": "fefb07e0042f2496445e",
-      "title": "Politiet efterlyser 83-årig kvinde i Sorø",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-24T17:50:46+00:00"
-    },
-    {
-      "id": "4efd073787a10b56c172",
-      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-      "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-24T17:40:53+00:00"
     }
   ]
 }
