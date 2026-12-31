@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:44:23.957541+00:00",
+  "updated_at": "2026-12-31T23:41:23.675663+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "15372f75db46864ebf1d",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T23:26:28+00:00"
+    },
+    {
+      "id": "848f7901c6796c7a898f",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T23:20:27+00:00"
+    },
+    {
+      "id": "dfc8886c0a07b38686e8",
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. Despite the pause, Ukraine reported that Russian drones struck Kharkiv twice in a violation of the ceasefire. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T22:45:18+00:00"
+    },
     {
       "id": "09cd5a3f829a0eda92c9",
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
@@ -130,7 +157,7 @@
     {
       "id": "1fbcc85ed780b60cf7fb",
       "title": "Trump says US working to get stranded Americans out of Cuba",
-      "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following the US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
+      "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
       "source": "The Guardian World",
       "category": "International politik",
@@ -252,15 +279,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-31T16:09:56+00:00"
-    },
-    {
-      "id": "dfc8886c0a07b38686e8",
-      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. Despite the pause, Ukraine reported that Russian drones struck Kharkiv twice in a violation of the ceasefire, killing one child in a car, said Ihor Terekhov, the mayor of Ukraine’s second-largest city. Another strike wounded the child’s sibling and their father. Moscow also claimed violations. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-31T15:55:50+00:00"
     },
     {
       "id": "1d2f7f1267390e4ccf7c",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-25T22:54:57+00:00"
-    },
-    {
-      "id": "c8248402922eebc8b6bc",
-      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T21:54:32+00:00"
-    },
-    {
-      "id": "274d21c865fa8953e5ab",
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T21:01:04+00:00"
     }
   ]
 }
