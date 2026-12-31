@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:46:43.756815+00:00",
+  "updated_at": "2026-12-31T21:43:11.617890+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 34,
+      "count": 35,
       "status": "ok"
     },
     {
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "3461cff3f5e5c4508760",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T21:12:28+00:00"
+    },
+    {
+      "id": "697d6de0c0f970055aaf",
+      "title": "Kvinde i 80'erne død i lejlighedsbrand i Risskov",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/kvinde-i-80-erne-doed-i-lejlighedsbrand-i-risskov",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2026-12-31T21:10:33+00:00"
+    },
+    {
+      "id": "7f0306afe8793d1ce55b",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T21:09:02+00:00"
+    },
+    {
+      "id": "89c3123e9896e81d0a37",
+      "title": "BBC Inside Science",
+      "summary": "What does 2027 have in store for science?",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T21:00:00+00:00"
+    },
+    {
       "id": "02d7ef1398d89c55fa6d",
       "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
       "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
@@ -75,8 +111,8 @@
     },
     {
       "id": "4ac98e53006750fd798b",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -126,6 +162,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-31T17:53:40+00:00"
+    },
+    {
+      "id": "341cd2756d5e523bc205",
+      "title": "'This is no way to live': Cubans call for change after US strikes",
+      "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T17:51:20+00:00"
     },
     {
       "id": "72a978e3636087514e8e",
@@ -531,15 +576,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-31T09:07:41+00:00"
-    },
-    {
-      "id": "3461cff3f5e5c4508760",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-31T08:35:33+00:00"
     },
     {
       "id": "d67f178c42aef0d961f6",
@@ -4518,42 +4554,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-25T19:52:59+00:00"
-    },
-    {
-      "id": "75e52bf72b46c7325e56",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T19:26:38+00:00"
-    },
-    {
-      "id": "df542359ec519c542553",
-      "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/soloulykke-paa-sydfyn-bil-vaeltet-om-paa-taget",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-25T18:42:58+00:00"
-    },
-    {
-      "id": "e39d40aac5c2c7a8283c",
-      "title": "Genuine question: does anyone really care about DLSS 5 now?",
-      "summary": "From an AI pariah to a graphics feature most will never think about again.",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-25T18:00:00+00:00"
-    },
-    {
-      "id": "09ec0c3f118190f52249",
-      "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
-      "summary": "I was totally captivated by this game's warmth and charm this year.",
-      "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-25T18:00:00+00:00"
     }
   ]
 }
