@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:01:44.988905+00:00",
+  "updated_at": "2026-12-31T02:03:43.891432+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,40 @@
   ],
   "articles": [
     {
+      "id": "2439b1307edcd9846891",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-31T01:52:39+00:00"
+    },
+    {
       "id": "f07a8e33ca9e605fd6bb",
-      "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
-      "summary": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "Videnskab",
-      "published": "2026-12-31T01:00:16+00:00"
+      "published": "2026-12-31T01:34:18+00:00"
+    },
+    {
+      "id": "0724952958ab39926e4c",
+      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcyclist was treated by paramedics but died at the scene. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T01:31:06+00:00"
+    },
+    {
+      "id": "2ab9f93400bc54ef332b",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T01:16:09+00:00"
     },
     {
       "id": "dbb453fa41b03c6fa44d",
@@ -441,15 +468,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-30T15:37:27+00:00"
-    },
-    {
-      "id": "2ab9f93400bc54ef332b",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-30T15:35:16+00:00"
     },
     {
       "id": "22fd0c9c006e0e74e018",
@@ -4536,24 +4554,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2026-12-24T17:40:53+00:00"
-    },
-    {
-      "id": "3528c7bdb62a5dc64275",
-      "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
-      "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
-      "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-24T17:36:37+00:00"
-    },
-    {
-      "id": "9e4e83d83bf1dce1e7ac",
-      "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-24T17:36:08+00:00"
     }
   ]
 }
