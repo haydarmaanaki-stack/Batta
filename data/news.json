@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:50:48.302343+00:00",
+  "updated_at": "2026-12-31T18:52:20.902970+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -10,7 +10,7 @@
     },
     {
       "source": "BBC World",
-      "count": 33,
+      "count": 34,
       "status": "ok"
     },
     {
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "b03e81faba1c0a97e092",
+      "title": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
+      "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba, an opposition group, said on Thursday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T18:24:38+00:00"
+    },
+    {
+      "id": "ada96f44d1c571ea7cf8",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T17:53:40+00:00"
+    },
+    {
       "id": "cb2a6a9cba5817976e76",
       "title": "One million brave the rain for Sydney’s New Year celebrations",
       "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied some grim weather to gather around Sydney Harbour to celebrate the New Year and see the traditional fireworks display. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations. Continue reading...",
@@ -72,6 +90,15 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-31T17:10:20+00:00"
+    },
+    {
+      "id": "11e47b53d3cb96ba70a0",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T17:09:13+00:00"
     },
     {
       "id": "ff1cccc66ffdeeb8cd35",
@@ -121,7 +148,7 @@
     {
       "id": "1d2f7f1267390e4ccf7c",
       "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-      "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%. Continue reading...",
+      "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
@@ -234,15 +261,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-31T13:31:27+00:00"
-    },
-    {
-      "id": "ada96f44d1c571ea7cf8",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-31T13:29:33+00:00"
     },
     {
       "id": "2b9bef37900f69a9c9b5",
@@ -427,7 +445,7 @@
     {
       "id": "aab87a9478a559b3bdd2",
       "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the manufacture, sale or import of vehicles and certain automotive parts and software linked to China, Russia, Iran or North Korea . Continue reading...",
+      "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the manufacture, sale or import of vehicles and certain automotive parts and software linked to China, Russia, Iran or North Korea . Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-25T17:30:01+00:00"
-    },
-    {
-      "id": "65f7b853e8cf2c490f9b",
-      "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-      "summary": "Big Walk would not have hit the same if it went all-in on replay value.",
-      "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-25T17:00:00+00:00"
-    },
-    {
-      "id": "39140c06f8a928d34f76",
-      "title": "Teleselskab: Vi ringer mindre til jul, men bruger meget mere data",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-25T16:17:17+00:00"
     }
   ]
 }
