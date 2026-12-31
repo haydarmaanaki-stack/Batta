@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:52:20.902970+00:00",
+  "updated_at": "2026-12-31T19:48:51.610492+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,36 @@
   ],
   "articles": [
     {
+      "id": "0218f56f5b7d9da67849",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T19:11:20+00:00"
+    },
+    {
+      "id": "cb2a6a9cba5817976e76",
+      "title": "Huge crowds brave the rain for Sydney’s New Year celebrations",
+      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied some grim weather to gather around Sydney Harbour to celebrate the New Year and see the traditional fireworks display. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T19:04:51+00:00"
+    },
+    {
+      "id": "f07a8e33ca9e605fd6bb",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T18:59:27+00:00"
+    },
+    {
       "id": "b03e81faba1c0a97e092",
-      "title": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
-      "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba, an opposition group, said on Thursday. Continue reading...",
+      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
       "source": "The Guardian World",
       "category": "International politik",
@@ -72,15 +99,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2026-12-31T17:53:40+00:00"
-    },
-    {
-      "id": "cb2a6a9cba5817976e76",
-      "title": "One million brave the rain for Sydney’s New Year celebrations",
-      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied some grim weather to gather around Sydney Harbour to celebrate the New Year and see the traditional fireworks display. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-31T17:28:39+00:00"
     },
     {
       "id": "72a978e3636087514e8e",
@@ -200,15 +218,6 @@
       "published": "2026-12-31T14:49:08+00:00"
     },
     {
-      "id": "f07a8e33ca9e605fd6bb",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-31T14:48:18+00:00"
-    },
-    {
       "id": "4a73ef52ba5c08bb02bf",
       "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
       "summary": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered. Continue reading...",
@@ -272,6 +281,15 @@
       "published": "2026-12-31T13:24:24+00:00"
     },
     {
+      "id": "c180b058b972e6715722",
+      "title": "Australian military were authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+      "summary": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Get our daily political email , free app or daily news podcast Coalition ministers authorised military commanders to intercept or shoot down unauthorised or hijacked aircraft approaching the Melbourne Cricket Ground during the 2006 Commonwealth Games, amid fears of a catastrophic terrorist attack. The 2006 cabinet papers, made public on Friday, show the Howard government agreed such an attack would cause “significant collateral damage, death and major casualties” and require military officials to make a decision within minutes to eliminate the threat. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T13:05:52+00:00"
+    },
+    {
       "id": "22aae91d0be7ed70c29c",
       "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
       "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Get our breaking news email , free app or daily news podcast The Howard government lobbied the UN for Australia to lead military and policing operations in Timor-Leste during its 2006 political crisis , despite opposition from the country’s prime minister, as Asia’s youngest democracy struggled with a looming civil war. The unfolding crisis during John Howard’s final years in office came just months after Australia signed a contentious deal with the impoverished nation, securing a 50–50 split of revenue generated from the Greater Sunrise gasfields , estimated to be worth more than A$70bn. Continue reading...",
@@ -292,7 +310,7 @@
     {
       "id": "9f91f878ea3ffc85644a",
       "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
-      "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Get our daily political email , free app or daily news podcast Nick Minchin has revealed he confronted John Howard and Peter Costello over the Liberal leadership crisis in a fiery 2006 cabinet meeting, furious the pair had not discussed sensational leaks about a secret succession deal. Claims Howard had secretly agreed to step down as prime minister and hand over to Costello, the treasurer, after one and a half terms in office plunged the government into turmoil in July 2006. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
+      "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Get our daily political email , free app or daily news podcast Nick Minchin has revealed he confronted John Howard and Peter Costello over the Liberal leadership crisis in a fiery 2006 cabinet meeting, furious the pair had not discussed sensational leaks about a secret succession deal. Claims Howard had secretly agreed to step down as prime minister and hand over to Costello, the treasurer, after one-and-a-half terms in office plunged the government into turmoil in July 2006. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4536,24 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-25T17:42:42+00:00"
-    },
-    {
-      "id": "c40e8214bde6135e52e6",
-      "title": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-25T17:33:37+00:00"
-    },
-    {
-      "id": "2e90022e7fe4e8d3564d",
-      "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-      "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026, editors noted the rising use of compounds such as human-written and human-made. Once, such attribution would have been unnecessary; how else would a particular novel have been written, or a piece of music composed? But when Anthropic’s CEO, Dario Amodei, is named Time magazine’s person of the year, it underlines that the pace of AI development is demolishing old&nbsp;assumptions. Amid rising alarm at the potential for superintelligent AI to slip loose from human control, the debate over the industry’s future is belatedly generating a political response. The prime minister, Andy Burnham, has spoken of the need for countries to come together and “draw a line in the sand”, establishing guardrails on frontier research. The Dumfries House principles , agreed with some AI companies in the presence of Mr&nbsp;Burnham and King Charles this month, enshrine that aspiration. Agree",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-25T17:30:01+00:00"
     }
   ]
 }
