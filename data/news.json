@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:03:28.739266+00:00",
+  "updated_at": "2026-12-31T14:57:12.656768+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "4ac98e53006750fd798b",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "summary": "A teenager was killed by a Russian drone in Ukraine's Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T14:55:56+00:00"
+    },
+    {
+      "id": "99215305c48a4421e8ec",
+      "title": "Indian farmers threaten to take their own lives as El Niño ruins crops",
+      "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing weather extremities globally, has had an impact on weather and climate across the world. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T14:49:08+00:00"
+    },
+    {
+      "id": "f07a8e33ca9e605fd6bb",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2026-12-31T14:48:18+00:00"
+    },
+    {
+      "id": "4a73ef52ba5c08bb02bf",
+      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+      "summary": "Rescue teams working in Indian Kashmiri village of Gund Gul Sheikh have so far recovered 28 bodies At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T14:46:28+00:00"
+    },
+    {
+      "id": "cb2a6a9cba5817976e76",
+      "title": "One million brave the rain for Sydney’s New Year celebrations",
+      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Around one million people have gathered around Sydney Harbour to celebrate the New Year and see the traditional fireworks display. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T14:36:48+00:00"
+    },
+    {
+      "id": "514271ffce2e02bbecbb",
+      "title": "China accused of crackdown on unofficial Christian groups in 2026",
+      "summary": "Guardian review of data from church and rights groups reveals raids and arrests across nine provinces China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained. As early as 6 January, Early Rain Covenant Church in south-western Sichuan province said its leaders had been detained in a coordinated operation. Every month this year there have been incidents that resulted in at least one detention, a Guardian review of rights groups’ reports suggests. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T14:18:30+00:00"
+    },
+    {
       "id": "0ef6f9dd450f28309128",
       "title": "USA forbyder salg af kinesiske biler",
       "summary": "",
@@ -67,7 +121,7 @@
     {
       "id": "945bcf71fc003dd814d4",
       "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-      "summary": "Prime minister, Péter Magyar, returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching TV, officials and local media have said. The country’s prime minister, Péter Magyar, urged calm and promised a thorough investigation on Thursday, saying police would probe any potential racist motive behind the “horrific, unacceptable, inexplicable, and incomprehensible” crime. Continue reading...",
+      "summary": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching TV, officials and local media have said. The country’s prime minister, Péter Magyar, urged calm and promised a thorough investigation on Thursday, saying police would examine any potential racist motive behind the “horrific, unacceptable, inexplicable, and incomprehensible” crime. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
       "source": "The Guardian World",
       "category": "International politik",
@@ -92,31 +146,13 @@
       "published": "2026-12-31T13:29:33+00:00"
     },
     {
-      "id": "514271ffce2e02bbecbb",
-      "title": "Reports highlight Chinese clampdown on unofficial Christian groups in 2026",
-      "summary": "Guardian review of data from church and rights organisations reveals string of raids and arrests across country over past year China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained. As early as 6 January, Early Rain Covenant Church in south-western Sichuan province said its leaders had been detained in a coordinated operation. Every month this year there have been incidents that resulted in at least one detention, a Guardian review of rights groups’ reports suggests. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-31T13:26:34+00:00"
-    },
-    {
       "id": "2b9bef37900f69a9c9b5",
       "title": "Palestinian-American goes on hunger strike in Israeli detention",
-      "summary": "Hatem al-Mohtasib being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in prison, his lawyer has said. Hatem al-Mohtasib, a Palestinian community leader and solar project manager from California, was returning to the US from East Jerusalem on Sunday when Israeli forces detained him at the Allenby Bridge border crossing. Continue reading...",
+      "summary": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in prison, his lawyer has said. Hatem Mohtaseb, a Palestinian community leader and solar project manager from California, was returning to the US from East Jerusalem on Sunday when Israeli forces detained him at the Allenby Bridge border crossing. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-31T13:24:24+00:00"
-    },
-    {
-      "id": "cb2a6a9cba5817976e76",
-      "title": "One million brave the rain for Sydney’s New Year celebrations",
-      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Around one million people have gathered around Sydney Harbour to celebrate the New Year and see the traditional fireworks display. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-31T13:17:08+00:00"
     },
     {
       "id": "dfc8886c0a07b38686e8",
@@ -245,15 +281,6 @@
       "published": "2026-12-31T11:43:09+00:00"
     },
     {
-      "id": "4ac98e53006750fd798b",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-31T11:25:36+00:00"
-    },
-    {
       "id": "9d2b31e7e452a2f88500",
       "title": "Yellow weather warning for icy surfaces across NI on NYE",
       "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
@@ -270,15 +297,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-31T11:14:00+00:00"
-    },
-    {
-      "id": "4a73ef52ba5c08bb02bf",
-      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
-      "summary": "Rescue teams working in Indian Kashmiri village of Gund Gul Sheikh have so far recovered 28 bodies At least 60 people are feared to have been killed in a massive avalanche that engulfed a village in Indian Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered so far. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-31T11:12:01+00:00"
     },
     {
       "id": "26086b128fc0d05d4ffa",
@@ -558,15 +576,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-31T02:25:54+00:00"
-    },
-    {
-      "id": "f07a8e33ca9e605fd6bb",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-31T02:19:56+00:00"
     },
     {
       "id": "2439b1307edcd9846891",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-25T13:03:48+00:00"
-    },
-    {
-      "id": "db89917ae89b42d140a9",
-      "title": "Sveriges konge opfordrer svenskerne til 'mere spontanitet'",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/sveriges-konge-opfordrer-svenskerne-til-mere-spontanitet",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-25T12:40:26+00:00"
     }
   ]
 }
