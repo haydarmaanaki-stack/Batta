@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:57:12.656768+00:00",
+  "updated_at": "2026-12-31T15:53:34.723819+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,49 @@
   ],
   "articles": [
     {
+      "id": "1d2f7f1267390e4ccf7c",
+      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+      "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-31T15:45:21+00:00"
+    },
+    {
+      "id": "1efde4b1d6e9783e202a",
+      "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+      "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2026-12-31T15:38:06+00:00"
+    },
+    {
+      "id": "6cc16fc44870869276cb",
+      "title": "Why has the US banned Chinese cars?",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2026-12-31T15:16:36+00:00"
+    },
+    {
       "id": "4ac98e53006750fd798b",
       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "summary": "A teenager was killed by a Russian drone in Ukraine's Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-31T14:55:56+00:00"
+    },
+    {
+      "id": "c1aab194f16e307989d3",
+      "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
+      "summary": "We do the weird stuff.",
+      "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-31T14:55:00+00:00"
     },
     {
       "id": "99215305c48a4421e8ec",
@@ -84,8 +120,8 @@
     },
     {
       "id": "4a73ef52ba5c08bb02bf",
-      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
-      "summary": "Rescue teams working in Indian Kashmiri village of Gund Gul Sheikh have so far recovered 28 bodies At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered. Continue reading...",
+      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+      "summary": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
       "source": "The Guardian World",
       "category": "International politik",
@@ -157,7 +193,7 @@
     {
       "id": "dfc8886c0a07b38686e8",
       "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "summary": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. As Kyiv and Moscow made the latest prisoners of war exchange, part of the largest one since Russia’s full-scale invasion began almost five years ago, there appeared to be little evidence that the conflict is any closer to ending, despite claims by Donald Trump. Continue reading...",
+      "summary": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. Despite the pause, Ukraine reported that Russian drones struck Kharkiv twice in a violation of the ceasefire, killing one child in a car, said Ihor Terekhov, the mayor of Ukraine’s second-largest city. Another strike wounded the child’s sibling and their father. Moscow also claimed violations. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4518,42 +4554,6 @@
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-25T14:01:20+00:00"
-    },
-    {
-      "id": "173d62e089afedbb1b62",
-      "title": "Italian town votes on granting rights to bees as sentient beings in European first",
-      "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading around the world. Sant’Angelo Limosano is a small commune in southern Italy, with just a few hundred people. But its radical ordinance will make it the first place on the continent to recognise bees as sentient beings. Protection and restoration of natural habitats and nesting sites. Creation of flowering ecological corridors connecting urban, agricultural and natural areas. Ecological management of municipal green spaces, favouring native plants and extended flowering periods. Promotion of biological and environmentally sustainable agricultural practices. Installation of bee hotels specifically designed for wild bees. Continue reading...",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T14:00:56+00:00"
-    },
-    {
-      "id": "c1754c2e0a5ead83d8a4",
-      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-      "summary": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social media ban, but the end of the year being dominated by cyber-attacks fuelled by AI suggests there will be much more to be done in 2027. After much fanfare and celebration from the Australian government, campaigners and sections of the media in bringing in the ban in December 2025, it quickly became apparent in early 2026 that many teens were evading the ban . Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T14:00:54+00:00"
-    },
-    {
-      "id": "15e7917f5af4db1ddb40",
-      "title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
-      "summary": "A win for budget gear.",
-      "url": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "id": "523362927da6fdee61e8",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-25T13:03:48+00:00"
     }
   ]
 }
