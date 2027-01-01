@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:00:15.342101+00:00",
+  "updated_at": "2027-01-01T07:17:08.873616+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "1cb010cc809bbe50594f",
+      "title": "Trust hopes to return wild beavers to county in 2027",
+      "summary": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.",
+      "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T07:14:50+00:00"
+    },
+    {
+      "id": "d3ba4f41e893c433c775",
+      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+      "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their personal information illegally accessed in a data breach. In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, customer personal information, and “the last four digits and expiry dates of the credit cards used in the declined payments”. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T06:58:16+00:00"
+    },
+    {
+      "id": "fea5adb0b3b4c43b9d54",
+      "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T06:56:01+00:00"
+    },
+    {
+      "id": "31c0d81c44e2184c84c9",
+      "title": "Meteor shower to light up sky",
+      "summary": "Meteor shower lights up sky",
+      "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T06:39:03+00:00"
+    },
+    {
+      "id": "d7cba276b8b54524360a",
+      "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Toby Perkins, the chair of a cross-party committee scrutinising the government’s policy on hyperscale datacentres in England, urged the government not to allow them to be built without first designing careful safeguards. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T06:00:11+00:00"
+    },
+    {
       "id": "7de81585574ac6032e56",
       "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
       "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher regulations on the use of the water craft, but says she forgives the men arrested over the incident . Latoya Fulupualasi Tonuia and Hajj Walid Akoumi, 66, died and two others were injured after the jetski collided into them at Altona Beach on Monday. Continue reading...",
@@ -83,15 +128,6 @@
       "published": "2027-01-01T04:55:18+00:00"
     },
     {
-      "id": "d3ba4f41e893c433c775",
-      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
-      "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their personal information illegally accessed in a data breach. In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, customer personal information, and “the last four digits and expiry dates of the credit cards used in the declined payments”. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2027-01-01T04:54:27+00:00"
-    },
-    {
       "id": "4e2dfe631b018cc61aec",
       "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
       "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near homes in a pitch to voters ahead of the March state election. Mike Newman said the party would not support datacentres “on prime agricultural land, near residential areas, or where they would consume large volumes of groundwater”, in a statement reported by the Sydney Morning Herald on Friday. Continue reading...",
@@ -108,15 +144,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2027-01-01T04:10:27+00:00"
-    },
-    {
-      "id": "fea5adb0b3b4c43b9d54",
-      "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
-      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T04:01:24+00:00"
     },
     {
       "id": "8b578f75cf3c4ecdcace",
@@ -211,7 +238,7 @@
     {
       "id": "09cd5a3f829a0eda92c9",
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-      "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
       "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4527,33 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-26T08:08:26+00:00"
-    },
-    {
-      "id": "4d4023a51b58a7a9c9f2",
-      "title": "Western public opinion towards AI defined by distrust, survey finds",
-      "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consensus, with public views of AI largely defined by pessimism and alarm rather than enthusiasm, despite the sharply differing regulatory approaches of Washington and European capitals. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-26T08:08:11+00:00"
-    },
-    {
-      "id": "d2cf81e061b086dbb135",
-      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-      "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swamp, leaving him “messed up” and alone in pitch darkness at the mercy of the howling storm. Shane, a 37-year-old fisher, was left badly injured. His hip bone was knocked out of place and he now struggles to walk. He is one of many victims of Melissa , which demolished parts of Jamaica in October 2025. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T08:00:17+00:00"
-    },
-    {
-      "id": "bbca304173468f5f31e2",
-      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-      "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-26T08:00:16+00:00"
     }
   ]
 }
