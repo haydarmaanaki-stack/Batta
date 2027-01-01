@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:59:35.902702+00:00",
+  "updated_at": "2027-01-01T14:54:35.104012+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,9 +56,72 @@
   ],
   "articles": [
     {
+      "id": "fb5deeab8b8fd1a62da6",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+      "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T14:39:55+00:00"
+    },
+    {
+      "id": "75c77e50ae18f584946f",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T14:11:33+00:00"
+    },
+    {
+      "id": "c661db02f408c7a173c8",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T14:11:07+00:00"
+    },
+    {
+      "id": "cf1b098d41075c2dbee8",
+      "title": "Black Box: The Chatbots | The Line | Episode 5",
+      "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Continue reading...",
+      "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T14:00:22+00:00"
+    },
+    {
+      "id": "c600ca6bb2c3fa974db4",
+      "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
+      "summary": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use its movement as an extension of her body. She can glide across a stage and appear to hover, or tilt backwards before sweeping upright again. Pushing against the chair to stand, she stretches her body into long lines that would be the envy of an able-bodied ballet dancer. Continue reading...",
+      "url": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T14:00:20+00:00"
+    },
+    {
+      "id": "6ad148afff3ea7eea153",
+      "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+      "summary": "Josh is going off on one about MUDs again, lads.",
+      "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2027-01-01T14:00:00+00:00"
+    },
+    {
+      "id": "538e1dae69c95b206ae2",
+      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+      "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2027-01-01T14:00:00+00:00"
+    },
+    {
       "id": "297d89977fb5a8f1b01d",
       "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
-      "summary": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a deadly new year fire that swept through a crowded ski resort bar, killing 41 mainly young partygoers. As a criminal investigation into the blaze at Le Constellation bar in Crans-Montana continues, Ignazio Cassis told the several hundred people attending Friday’s ceremony that authorities’ duty to them went beyond remembrance and solidarity. Continue reading...",
+      "summary": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept through a crowded ski resort bar, killing 41 mainly young partygoers. As a criminal investigation into the blaze at Le Constellation bar in Crans-Montana continues, Ignazio Cassis told the several hundred people attending Friday’s ceremony that authorities’ duty to them went beyond remembrance and solidarity. Continue reading...",
       "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
       "source": "The Guardian World",
       "category": "International politik",
@@ -66,8 +129,8 @@
     },
     {
       "id": "48e395a5ec3617ac1c56",
-      "title": "Russia violated New Year ceasefire killing six people, says Ukraine",
-      "summary": "Army reports local attacks across frontline, as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in Russia according to the Orthodox calendar. Continue reading...",
+      "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "summary": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in Russia according to the Orthodox calendar. Continue reading...",
       "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
       "source": "The Guardian World",
       "category": "International politik",
@@ -156,7 +219,7 @@
     },
     {
       "id": "9a66245596a7060839b8",
-      "title": "Genåbnet på motorvej mod Esbjerg - højre spor stadig spærret",
+      "title": "Esbjergmotorvejen er helt åben igen efter uheld",
       "summary": "",
       "url": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
       "source": "DR",
@@ -202,7 +265,7 @@
     {
       "id": "e683747af9ea2d330d02",
       "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+      "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -625,7 +688,7 @@
     {
       "id": "1efde4b1d6e9783e202a",
       "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-      "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis. Continue reading...",
+      "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent more than 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4491,69 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-26T16:23:08+00:00"
-    },
-    {
-      "id": "458577b4eab5d0f276e0",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T16:14:23+00:00"
-    },
-    {
-      "id": "cfc83055cb3237569d07",
-      "title": "The year the big tech backlash got real",
-      "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its laissez-faire view on regulation. Plans to carpet the US with trillions of dollars of datacenters were in full swing. “This is the single largest infrastructure buildout in human history. Get involved,” Jensen Huang, Nvidia’s CEO, told the World Economic Forum in January. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-26T16:00:26+00:00"
-    },
-    {
-      "id": "2323172c684a712dcb7e",
-      "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
-      "summary": "My old V3 Pro is nervous, put it that way.",
-      "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "id": "141235bbb7802a140685",
-      "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-      "summary": "\"But actually Stardew Valley was based on Harves—\" shhhhhhh.",
-      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "id": "fa9a80dae9c5fcbde55b",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T15:19:58+00:00"
-    },
-    {
-      "id": "1c664f2b5312d48287ef",
-      "title": "US storm continues to disrupt holiday travel",
-      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-26T15:12:08+00:00"
-    },
-    {
-      "id": "495c1108cfb790616dc5",
-      "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
-      "summary": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream A humanitarian charity run by the former foreign secretary David Miliband has claimed that the changes to the government’s immigration policy will leave Britain outside the political mainstream in Europe. Reforms led by the home secretary, Shabana Mahmood, including a review every 30 months of the right for a refugee to stay in the UK, are said to make the UK an outlier in immigration policy. Continue reading...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T15:00:25+00:00"
     }
   ]
 }
