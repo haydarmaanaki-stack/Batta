@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:12:45.194202+00:00",
+  "updated_at": "2027-01-01T02:56:33.252540+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "8b578f75cf3c4ecdcace",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T02:52:11+00:00"
+    },
+    {
+      "id": "f07a8e33ca9e605fd6bb",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T02:43:08+00:00"
+    },
+    {
+      "id": "a2cac0e3ca8f4607e214",
+      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+      "summary": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident on the Murray River after Christmas. The investigation will examine the circumstances leading up to his death, a police spokesperson said on Friday. Continue reading...",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T02:26:31+00:00"
+    },
+    {
+      "id": "4636305e78834b1f7d76",
+      "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+      "summary": "Adam Forde swore repeatedly at referee Ruben Woolcock Taipans go down 104-83 to New Zealand Breakers Cairns head coach Adam Forde has been stood down by the club and is facing a lengthy NBL ban after being charged over his expletive-laden tirade against a referee. Forde lost the plot in the dying stages of the Taipans’ shock 104-83 loss to the last-placed New Zealand Breakers on Thursday night, in a disturbing incident that left players and fans stunned. Continue reading...",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T02:11:14+00:00"
+    },
     {
       "id": "174385392d9621a8f14d",
       "title": "At least 60 dead after avalanche buries Kashmir village",
@@ -225,15 +261,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-31T19:04:51+00:00"
-    },
-    {
-      "id": "f07a8e33ca9e605fd6bb",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-31T18:59:27+00:00"
     },
     {
       "id": "b03e81faba1c0a97e092",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-26T05:10:00+00:00"
-    },
-    {
-      "id": "fa66d17af348224ba195",
-      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-      "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season. A cyclone watch was in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bureau of Meteorology said. The developing tropical low was expected to make landfall on Sunday or Monday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T04:12:09+00:00"
-    },
-    {
-      "id": "f87ae7335213cf90d98e",
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T03:50:18+00:00"
-    },
-    {
-      "id": "b4b7d56e693152fe1227",
-      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T02:46:24+00:00"
     }
   ]
 }
