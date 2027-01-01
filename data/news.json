@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:20:08.034245+00:00",
+  "updated_at": "2027-01-01T09:54:24.409003+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,24 @@
   ],
   "articles": [
     {
+      "id": "fea5adb0b3b4c43b9d54",
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T09:03:55+00:00"
+    },
+    {
+      "id": "b3b26a58a7c0e1dcc2e3",
+      "title": "The iPhone is turning 20: share your memories",
+      "summary": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold since its launch – and it’s not unlikely that you’re using one to read this. To mark 20 years of the iPhone, we’d like to hear your memories. When did you get your first one? What impact did it have on you? Has your relationship with your phone changed over time? Share your pictures and stories below. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T09:00:16+00:00"
+    },
+    {
       "id": "757bf979323215f67786",
       "title": "Ung pige i kritisk tilstand efter påkørsel i nat",
       "summary": "",
@@ -101,15 +119,6 @@
       "published": "2027-01-01T06:58:16+00:00"
     },
     {
-      "id": "fea5adb0b3b4c43b9d54",
-      "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
-      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T06:56:01+00:00"
-    },
-    {
       "id": "31c0d81c44e2184c84c9",
       "title": "Meteor shower to light up sky",
       "summary": "Meteor shower lights up sky",
@@ -117,6 +126,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2027-01-01T06:39:03+00:00"
+    },
+    {
+      "id": "759557194f5026d313be",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T06:13:43+00:00"
     },
     {
       "id": "d7cba276b8b54524360a",
@@ -369,6 +387,15 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-31T18:24:38+00:00"
+    },
+    {
+      "id": "4943a2829c97a6f50da4",
+      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+      "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2026-12-31T18:09:38+00:00"
     },
     {
       "id": "ada96f44d1c571ea7cf8",
@@ -2000,10 +2027,10 @@
       "published": "2026-12-29T20:41:40+00:00"
     },
     {
-      "id": "a21c293310493f3d268d",
+      "id": "ceda5e9044ee88aefd31",
       "title": "Tech Life",
       "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-29T20:30:00+00:00"
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-26T12:10:29+00:00"
-    },
-    {
-      "id": "ceea365937a921de0d16",
-      "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
-      "summary": "Yes, the new Intel handheld chips are really that good right now.",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-26T12:00:00+00:00"
-    },
-    {
-      "id": "c9ab3a397220e284a67e",
-      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-      "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The imminent arrival in cinemas of Artificial , Luca Guadagnino’s film about Sam Altman’s 2023 firing and rehiring at OpenAI, kicks off a year in which Silicon Valley style will be in the spotlight. Costume design is by Jonathan Anderson , who, as creative director of Dior, is a powerful arbiter of taste. Fashion’s sharpest eye has been hired to dress its least promising subject. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-26T11:00:22+00:00"
-    },
-    {
-      "id": "e39e7ca92adf2dbcff8f",
-      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T11:00:21+00:00"
     }
   ]
 }
