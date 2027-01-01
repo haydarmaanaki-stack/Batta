@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:52:54.964736+00:00",
+  "updated_at": "2027-01-01T11:48:14.019401+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "9a66245596a7060839b8",
+      "title": "Uheld spærrer strækning på motorvej mod Esbjerg",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2027-01-01T11:43:48+00:00"
+    },
+    {
+      "id": "0f1d1b94c6bded7bab47",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T11:03:29+00:00"
+    },
+    {
+      "id": "589e78a97a41c46c987a",
+      "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+      "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email , free app or daily news podcast A major manhunt is under way after an alleged attack left one woman dead and another seriously injured. Western Australian police are searching for Tristan Lemuel Archer, 37, following the “serious incident” about 11am on Friday on a section of road between the Wheatbelt towns of Wagin and Dumbleyung, southeast of Perth. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T10:56:01+00:00"
+    },
+    {
+      "id": "774992197c58c0e587a1",
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T10:45:20+00:00"
+    },
+    {
       "id": "e683747af9ea2d330d02",
       "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
@@ -67,7 +103,7 @@
     {
       "id": "19b5a6ab3344eea7aadf",
       "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
-      "summary": "Drivers are being urged to consider whether their journeys are necessary before setting off.",
+      "summary": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
       "category": "Videnskab",
@@ -117,15 +153,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2027-01-01T07:53:00+00:00"
-    },
-    {
-      "id": "589e78a97a41c46c987a",
-      "title": "‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies",
-      "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in Wagin and Dumbleyung south of Perth Get our breaking news email , free app or daily news podcast An urgent police operation is under way to find an armed man suspected of assaulting two people, leaving one dead. Significant police resources are being sent to the regional Western Australian towns of Wagin and Dumbleyung, about 230km south-east of Perth. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2027-01-01T07:48:50+00:00"
     },
     {
       "id": "1cb010cc809bbe50594f",
@@ -4527,33 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-26T13:05:14+00:00"
-    },
-    {
-      "id": "5248b9c0a44a36e07c87",
-      "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
-      "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code. AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be performed faster and often better by large language models. Almost 60% of computer and mathematical occupations are exposed. Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter Being There on Substack Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-26T13:00:23+00:00"
-    },
-    {
-      "id": "4ac29e6a150094bc2c5d",
-      "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mand-i-kritisk-tilstand-efter-skyderi-i-tysk-kurbad",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-26T12:54:50+00:00"
-    },
-    {
-      "id": "8f087fef580a8d13a44f",
-      "title": "Boko Haram har dræbt 56 soldater i Tchad",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-26T12:43:30+00:00"
     }
   ]
 }
