@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:58:37.652247+00:00",
+  "updated_at": "2027-01-01T05:04:20.531804+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "4e2dfe631b018cc61aec",
+      "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+      "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near homes in a pitch to voters ahead of the March state election. Mike Newman said the party would not support datacentres “on prime agricultural land, near residential areas, or where they would consume large volumes of groundwater”, in a statement reported by the Sydney Morning Herald on Friday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T04:49:47+00:00"
+    },
+    {
+      "id": "15372f75db46864ebf1d",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T04:10:27+00:00"
+    },
+    {
+      "id": "fea5adb0b3b4c43b9d54",
+      "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T04:01:24+00:00"
+    },
     {
       "id": "8b578f75cf3c4ecdcace",
       "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
@@ -126,15 +153,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2027-01-01T00:38:44+00:00"
-    },
-    {
-      "id": "15372f75db46864ebf1d",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-31T23:49:15+00:00"
     },
     {
       "id": "848f7901c6796c7a898f",
@@ -504,15 +522,6 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2026-12-31T13:00:55+00:00"
-    },
-    {
-      "id": "fea5adb0b3b4c43b9d54",
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-31T12:34:04+00:00"
     },
     {
       "id": "8dd6e856996f492c7734",
@@ -4545,15 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-26T05:27:33+00:00"
-    },
-    {
-      "id": "cfb81bea2bb9a5d50327",
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T05:10:00+00:00"
     }
   ]
 }
