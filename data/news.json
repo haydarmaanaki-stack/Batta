@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:41:23.675663+00:00",
+  "updated_at": "2027-01-01T01:12:33.166916+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,13 +56,22 @@
   ],
   "articles": [
     {
+      "id": "6b22340fbec0d0804688",
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendment unlikely to withstand legal scrutiny. On Thursday, Trump invoked the 1954 Communist Control Act, which opens the door to federal prosecution of anyone affiliated with that party who tries to overthrow the government of the United States. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T01:02:27+00:00"
+    },
+    {
       "id": "15372f75db46864ebf1d",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
-      "published": "2026-12-31T23:26:28+00:00"
+      "published": "2026-12-31T23:49:15+00:00"
     },
     {
       "id": "848f7901c6796c7a898f",
@@ -85,7 +94,7 @@
     {
       "id": "09cd5a3f829a0eda92c9",
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-      "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+      "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
       "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "International politik",
@@ -4545,15 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-26T00:02:20+00:00"
-    },
-    {
-      "id": "ec23cea6c004c10bd7c2",
-      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-25T22:54:57+00:00"
     }
   ]
 }
