@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:41:14.044350+00:00",
+  "updated_at": "2027-01-01T18:53:35.854889+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,60 @@
   ],
   "articles": [
     {
+      "id": "174385392d9621a8f14d",
+      "title": "Kashmir avalanches kill at least 72 people",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T18:29:39+00:00"
+    },
+    {
+      "id": "cd8cabc2f9ebe7b5588b",
+      "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T18:28:40+00:00"
+    },
+    {
+      "id": "4761c0f5fb6e0cceeb96",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T18:18:02+00:00"
+    },
+    {
+      "id": "7a9554f483ff727b2277",
+      "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
+      "summary": "Place your bets.",
+      "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2027-01-01T18:00:00+00:00"
+    },
+    {
+      "id": "f81a1d8e0cfd752d7d60",
+      "title": "It's happening! Skyblivion finally has a release date",
+      "summary": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at.",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2027-01-01T17:50:25+00:00"
+    },
+    {
+      "id": "ada96f44d1c571ea7cf8",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are taking place after avalanches struck a valley.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T17:44:05+00:00"
+    },
+    {
       "id": "6dd555cc3a30172dc721",
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
@@ -63,6 +117,15 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2027-01-01T17:37:50+00:00"
+    },
+    {
+      "id": "0f6c73c345781c3ec062",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T17:12:38+00:00"
     },
     {
       "id": "4f8e4f7bf4bd086e6e53",
@@ -144,15 +207,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2027-01-01T15:21:46+00:00"
-    },
-    {
-      "id": "ada96f44d1c571ea7cf8",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T15:17:33+00:00"
     },
     {
       "id": "2603d688092f125e24d3",
@@ -333,24 +387,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2027-01-01T12:00:19+00:00"
-    },
-    {
-      "id": "174385392d9621a8f14d",
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T11:53:42+00:00"
-    },
-    {
-      "id": "cd8cabc2f9ebe7b5588b",
-      "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
-      "summary": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official has said. At least 65 people have been ⁠killed by the avalanche that ​buried Gund Gul Sheikh village, in the Gurez valley in the Himalayas, the federal minister, Jitendra Singh, said on Thursday. The disaster was reported three days after it occurred when survivors managed to reach a network signal and call ⁠for help. Continue reading...",
-      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2027-01-01T11:52:54+00:00"
     },
     {
       "id": "794e4c354d445ab7aad7",
@@ -571,7 +607,7 @@
     {
       "id": "848f7901c6796c7a898f",
       "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading...",
+      "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
       "source": "The Guardian World",
       "category": "International politik",
@@ -4518,42 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-26T22:02:45+00:00"
-    },
-    {
-      "id": "a0c3d31fea72fdaaeff8",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T20:45:16+00:00"
-    },
-    {
-      "id": "173c2179f3844891ccfb",
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T20:33:37+00:00"
-    },
-    {
-      "id": "aecd87fc250c872cb5c5",
-      "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
-      "summary": "Be still, my speeding kart: Jak X: Combat Racing is free from its console prison.",
-      "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-26T19:44:26+00:00"
-    },
-    {
-      "id": "ca00577a794f4e339845",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T19:03:59+00:00"
     }
   ]
 }
