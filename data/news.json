@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:54:24.409003+00:00",
+  "updated_at": "2027-01-01T10:52:54.964736+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,42 @@
   ],
   "articles": [
     {
+      "id": "e683747af9ea2d330d02",
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T10:41:37+00:00"
+    },
+    {
+      "id": "19b5a6ab3344eea7aadf",
+      "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+      "summary": "Drivers are being urged to consider whether their journeys are necessary before setting off.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T10:15:18+00:00"
+    },
+    {
+      "id": "174385392d9621a8f14d",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T10:06:43+00:00"
+    },
+    {
+      "id": "6bfefc7eb2e5c786fa88",
+      "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+      "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tucked into the Downing Street declaration , a joint statement by the British and Irish governments that was announced to the world in December 1993 with a particular audience in mind: the Provisional IRA . Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T10:00:15+00:00"
+    },
+    {
       "id": "fea5adb0b3b4c43b9d54",
       "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
       "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
@@ -81,15 +117,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2027-01-01T07:53:00+00:00"
-    },
-    {
-      "id": "174385392d9621a8f14d",
-      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T07:50:49+00:00"
     },
     {
       "id": "589e78a97a41c46c987a",
@@ -4527,33 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-26T12:43:30+00:00"
-    },
-    {
-      "id": "256bfe1a03988be75c7c",
-      "title": "Best deals on gaming laptops",
-      "summary": "Our regularly curated list of all the best gaming laptop deals you'll find today.",
-      "url": "https://www.pcgamer.com/gaming-laptop-deals/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-26T12:15:06+00:00"
-    },
-    {
-      "id": "c37c2843792dd81c5143",
-      "title": "Over 7.000 er døde af ebola i DR Congo",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-26T12:12:17+00:00"
-    },
-    {
-      "id": "46fd93d8e7105cd8c395",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T12:10:29+00:00"
     }
   ]
 }
