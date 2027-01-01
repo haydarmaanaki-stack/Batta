@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:48:14.019401+00:00",
+  "updated_at": "2027-01-01T12:57:55.468490+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,8 +56,62 @@
   ],
   "articles": [
     {
+      "id": "19b5a6ab3344eea7aadf",
+      "title": "Storm Eric brings snow and ice warnings for parts of UK",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T12:47:33+00:00"
+    },
+    {
+      "id": "e0429e562a7255438988",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T12:16:53+00:00"
+    },
+    {
+      "id": "edf7b9567d1f17402936",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T12:00:59+00:00"
+    },
+    {
+      "id": "174385392d9621a8f14d",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T11:53:42+00:00"
+    },
+    {
+      "id": "cd8cabc2f9ebe7b5588b",
+      "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+      "summary": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official has said. At least 65 people have been ⁠killed by the avalanche that ​buried Gund Gul Sheikh village, in the Gurez valley in the Himalayas, the federal minister, Jitendra Singh, said on Thursday. The disaster was reported three days after it occurred when survivors managed to reach a network signal and call ⁠for help. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T11:52:54+00:00"
+    },
+    {
+      "id": "794e4c354d445ab7aad7",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T11:47:07+00:00"
+    },
+    {
       "id": "9a66245596a7060839b8",
-      "title": "Uheld spærrer strækning på motorvej mod Esbjerg",
+      "title": "Uheld spærrer strækning på motorvej mod Esbjerg - pas på, det er glat",
       "summary": "",
       "url": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
       "source": "DR",
@@ -72,6 +126,15 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2027-01-01T11:03:29+00:00"
+    },
+    {
+      "id": "2f5662b0c3b1515ded1b",
+      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+      "summary": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time. As a result, marketplaces for refurbished or used electronics reported rapid, huge growth in 2026. And the trend is only expected to continue in 2027, according to industry analysts and the companies that operate those marketplaces. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T11:00:17+00:00"
     },
     {
       "id": "589e78a97a41c46c987a",
@@ -99,24 +162,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2027-01-01T10:41:37+00:00"
-    },
-    {
-      "id": "19b5a6ab3344eea7aadf",
-      "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
-      "summary": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T10:15:18+00:00"
-    },
-    {
-      "id": "174385392d9621a8f14d",
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T10:06:43+00:00"
     },
     {
       "id": "6bfefc7eb2e5c786fa88",
@@ -4509,51 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-26T14:35:46+00:00"
-    },
-    {
-      "id": "c80af41e0ac1ee049bdf",
-      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
-      "summary": "Yes, really, an Intel chip.",
-      "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-26T14:00:00+00:00"
-    },
-    {
-      "id": "e1a99a5197effe6026f5",
-      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
-      "summary": "Rise of the Machine.",
-      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-26T14:00:00+00:00"
-    },
-    {
-      "id": "7daf4610eadb4a1442d6",
-      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
-      "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-26T13:54:53+00:00"
-    },
-    {
-      "id": "96d888f2413f3977f8a5",
-      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-      "summary": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist attack. The government announced the ban on Friday, and Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T13:45:26+00:00"
-    },
-    {
-      "id": "1a50a51f4c0107d9313b",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T13:05:14+00:00"
     }
   ]
 }
