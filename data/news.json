@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:53:26.867645+00:00",
+  "updated_at": "2027-01-01T16:52:18.758616+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,51 @@
   ],
   "articles": [
     {
+      "id": "8b578f75cf3c4ecdcace",
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T16:37:30+00:00"
+    },
+    {
+      "id": "0f1d1b94c6bded7bab47",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T16:22:45+00:00"
+    },
+    {
+      "id": "8631616d2d3d0e846131",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T16:21:15+00:00"
+    },
+    {
+      "id": "1d1857f8d61da8b0f2d1",
+      "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
+      "summary": "Number six will ASTONISH you. Just kidding, it's Bloodborne.",
+      "url": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2027-01-01T15:57:33+00:00"
+    },
+    {
+      "id": "22d724466b2c34d3e2e4",
+      "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+      "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T15:56:35+00:00"
+    },
+    {
       "id": "774992197c58c0e587a1",
       "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
       "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. Continue reading...",
@@ -72,15 +117,6 @@
       "source": "BBC Science",
       "category": "Videnskab",
       "published": "2027-01-01T15:42:07+00:00"
-    },
-    {
-      "id": "0f1d1b94c6bded7bab47",
-      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2027-01-01T15:39:51+00:00"
     },
     {
       "id": "6f7ab794be5b8f72239a",
@@ -101,13 +137,22 @@
       "published": "2027-01-01T15:17:33+00:00"
     },
     {
-      "id": "22d724466b2c34d3e2e4",
-      "title": "Israeli strikes in Gaza kill at least 14",
-      "summary": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 14 Palestinians in one of the bloodiest single days since the new government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading...",
-      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2027-01-01T15:01:43+00:00"
+      "id": "2603d688092f125e24d3",
+      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "summary": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree. Everyday commuters in New York and San Francisco are bombarded with spell-like incantations such as “auth for agents”, or “always-on agents for finally launching pentesters,” or, simply, “that’s so agentic”. Such inscrutable advertising copy has left many of us grappling with existential questions. Who are these for? What are the rest of us supposed to glean from them? And, do words have meaning any more? Continue reading...",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T15:00:23+00:00"
+    },
+    {
+      "id": "acf4378e6ca041ae43ec",
+      "title": "Inside the lobbying war over the US AI laws",
+      "summary": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt my business &amp; my customers. We can’t afford it,” said one of Gavin Newsom. Dozens of these billboards blanketed Interstate 80, between the Bay Area and Sacramento, during the summer of 2025. They had been paid for by Chamber of Progress, a tech trade group that counts companies such as Amazon, Uber and DoorDash, among its members. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T15:00:22+00:00"
     },
     {
       "id": "2fa4a72dc5f3732db1ee",
@@ -459,15 +504,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2027-01-01T04:10:27+00:00"
-    },
-    {
-      "id": "8b578f75cf3c4ecdcace",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T02:52:11+00:00"
     },
     {
       "id": "f07a8e33ca9e605fd6bb",
@@ -4518,42 +4554,6 @@
       "source": "DR",
       "category": "International politik",
       "published": "2026-12-26T18:59:56+00:00"
-    },
-    {
-      "id": "9b68cabdbcb964c626a0",
-      "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganronpa 2x2 footage and 'pursue further legal action' in the most serious cases",
-      "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
-      "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-26T18:29:55+00:00"
-    },
-    {
-      "id": "ddada1803b38728e84e3",
-      "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
-      "summary": "We've got ours, let us know what your favourites were.",
-      "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-26T18:00:00+00:00"
-    },
-    {
-      "id": "7e83074bf7c2d73bae7c",
-      "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-      "summary": "Total fan mission victory.",
-      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-26T18:00:00+00:00"
-    },
-    {
-      "id": "5b5c43363a9debaa5c88",
-      "title": "Mand er kommet alvorligt til skade på skib i Esbjerg Havn",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mand-er-kommet-alvorligt-til-skade-paa-skib-i-esbjerg-havn",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-26T17:59:53+00:00"
     }
   ]
 }
