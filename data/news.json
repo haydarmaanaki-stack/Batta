@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:54:35.104012+00:00",
+  "updated_at": "2027-01-01T15:53:26.867645+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,78 @@
     }
   ],
   "articles": [
+    {
+      "id": "774992197c58c0e587a1",
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T15:49:49+00:00"
+    },
+    {
+      "id": "fea5adb0b3b4c43b9d54",
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T15:42:07+00:00"
+    },
+    {
+      "id": "0f1d1b94c6bded7bab47",
+      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T15:39:51+00:00"
+    },
+    {
+      "id": "6f7ab794be5b8f72239a",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T15:21:46+00:00"
+    },
+    {
+      "id": "ada96f44d1c571ea7cf8",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T15:17:33+00:00"
+    },
+    {
+      "id": "22d724466b2c34d3e2e4",
+      "title": "Israeli strikes in Gaza kill at least 14",
+      "summary": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 14 Palestinians in one of the bloodiest single days since the new government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T15:01:43+00:00"
+    },
+    {
+      "id": "2fa4a72dc5f3732db1ee",
+      "title": "The cozy game launches in January are bringing all the flavors of simulation from godly prophecies to animal villages",
+      "summary": "Run a restaurant, become a priestess, and restore ships from the bottom of the sea. It's sims all the way down this month.",
+      "url": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+      "source": "PC Gamer",
+      "category": "Gaming",
+      "published": "2027-01-01T15:00:00+00:00"
+    },
+    {
+      "id": "cf59c6b2997b53d1964f",
+      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+      "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for everyone. Come and see for yourself,” said a voiceover from Khan, whose office is spending £7m on a campaign to challenge disinformation about the capital promoted by the US president and others. Continue reading...",
+      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T14:59:02+00:00"
+    },
     {
       "id": "fb5deeab8b8fd1a62da6",
       "title": "As war drags on, what are Russians' hopes and fears for 2027?",
@@ -164,6 +236,15 @@
       "published": "2027-01-01T13:00:00+00:00"
     },
     {
+      "id": "c1f2329de8e6b94fb058",
+      "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "source": "ScienceDaily",
+      "category": "Videnskab",
+      "published": "2027-01-01T12:53:41+00:00"
+    },
+    {
       "id": "19b5a6ab3344eea7aadf",
       "title": "Storm Eric brings snow and ice warnings for parts of UK",
       "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
@@ -189,6 +270,15 @@
       "source": "Ars Technica",
       "category": "Teknologi og AI",
       "published": "2027-01-01T12:00:59+00:00"
+    },
+    {
+      "id": "3a6165930d96738809de",
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation. Continue reading...",
+      "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T12:00:19+00:00"
     },
     {
       "id": "174385392d9621a8f14d",
@@ -227,15 +317,6 @@
       "published": "2027-01-01T11:43:48+00:00"
     },
     {
-      "id": "0f1d1b94c6bded7bab47",
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2027-01-01T11:03:29+00:00"
-    },
-    {
       "id": "2f5662b0c3b1515ded1b",
       "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
       "summary": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time. As a result, marketplaces for refurbished or used electronics reported rapid, huge growth in 2026. And the trend is only expected to continue in 2027, according to industry analysts and the companies that operate those marketplaces. Continue reading...",
@@ -254,15 +335,6 @@
       "published": "2027-01-01T10:56:01+00:00"
     },
     {
-      "id": "774992197c58c0e587a1",
-      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-      "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. Continue reading...",
-      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2027-01-01T10:45:20+00:00"
-    },
-    {
       "id": "e683747af9ea2d330d02",
       "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
@@ -279,15 +351,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2027-01-01T10:00:15+00:00"
-    },
-    {
-      "id": "fea5adb0b3b4c43b9d54",
-      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T09:03:55+00:00"
     },
     {
       "id": "b3b26a58a7c0e1dcc2e3",
@@ -603,15 +666,6 @@
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2026-12-31T18:09:38+00:00"
-    },
-    {
-      "id": "ada96f44d1c571ea7cf8",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-31T17:53:40+00:00"
     },
     {
       "id": "341cd2756d5e523bc205",
@@ -4500,60 +4554,6 @@
       "source": "DR",
       "category": "Danmark og samfund",
       "published": "2026-12-26T17:59:53+00:00"
-    },
-    {
-      "id": "e5804e63ca0202c8a374",
-      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-      "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-26T17:47:54+00:00"
-    },
-    {
-      "id": "898bbb4544b9be5be75e",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T17:10:46+00:00"
-    },
-    {
-      "id": "bb715f36427ef4ba8781",
-      "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
-      "summary": "Featuring not as many shooters as you might assume.",
-      "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
-      "source": "PC Gamer",
-      "category": "Gaming",
-      "published": "2026-12-26T17:00:00+00:00"
-    },
-    {
-      "id": "b9d3c1a7bf0f99011272",
-      "title": "Opfordring efter husbrand: Opbevar fyrværkeri forsvarligt",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/opfordring-efter-husbrand-opbevar-fyrvaerkeri-forsvarligt",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-26T16:58:37+00:00"
-    },
-    {
-      "id": "41a07f670976962d3c52",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T16:48:08+00:00"
-    },
-    {
-      "id": "b548e10f6f860923cda3",
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said the Houthis were carrying out “crimes against civilians in Taiz,” and that they had shelled residential areas on Saturday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T16:23:08+00:00"
     }
   ]
 }
