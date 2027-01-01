@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:17:08.873616+00:00",
+  "updated_at": "2027-01-01T08:20:08.034245+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -55,6 +55,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "757bf979323215f67786",
+      "title": "Ung pige i kritisk tilstand efter påkørsel i nat",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/ung-pige-i-kritisk-tilstand-efter-paakoersel-i-nat",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2027-01-01T07:53:00+00:00"
+    },
+    {
+      "id": "174385392d9621a8f14d",
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T07:50:49+00:00"
+    },
+    {
+      "id": "589e78a97a41c46c987a",
+      "title": "‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies",
+      "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in Wagin and Dumbleyung south of Perth Get our breaking news email , free app or daily news podcast An urgent police operation is under way to find an armed man suspected of assaulting two people, leaving one dead. Significant police resources are being sent to the regional Western Australian towns of Wagin and Dumbleyung, about 230km south-east of Perth. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T07:48:50+00:00"
+    },
     {
       "id": "1cb010cc809bbe50594f",
       "title": "Trust hopes to return wild beavers to county in 2027",
@@ -180,15 +207,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2027-01-01T02:11:14+00:00"
-    },
-    {
-      "id": "174385392d9621a8f14d",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T01:43:18+00:00"
     },
     {
       "id": "f5c3bd0675389c9ed805",
@@ -4536,24 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-26T11:00:21+00:00"
-    },
-    {
-      "id": "cc2d5732fbbe0d6a3af3",
-      "title": "China hopes boosting childcare will address looming demographic crisis",
-      "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals. It is a showcase of the type of support China’s government hopes will persuade would-be parents to boost a plummeting birthrate, though such institutions are still fairly rare. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T10:00:18+00:00"
-    },
-    {
-      "id": "d4cc3af3bb6147a17c07",
-      "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
-      "summary": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of oak barrels, their contents slowly ageing. The setting is serene, much like an art gallery. But Renzo Cotarella, the chief executive of Marchesi Antinori, a family-owned business founded in the late 1300s and best known for its prestigious Tignanello and Solaia reds, is feeling anything but. More than two months have passed since Antinori was targeted in the biggest wine heist in Italy’s recent history . The theft followed two smaller ones at high-end Italian wineries this summer and underscored that thieves were becoming more daring in their quest to get their hands on a product whose growing value has made it as appealing to criminals as artworks. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-26T08:08:26+00:00"
     }
   ]
 }
