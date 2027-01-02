@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:53:35.854889+00:00",
+  "updated_at": "2027-01-02T00:40:56.257750+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,6 +56,123 @@
   ],
   "articles": [
     {
+      "id": "19b5a6ab3344eea7aadf",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-02T00:36:58+00:00"
+    },
+    {
+      "id": "1892d19e19364faf63df",
+      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-02T00:30:33+00:00"
+    },
+    {
+      "id": "e537754688db1c0e1193",
+      "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+      "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on social media. Explosions were reported in Tehran, Mashhad and other major cities in the region. “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” Trump wrote on his Truth Social platform. “PLEASE LET THIS STATEMENT SERVE TO REPRESENT THE FACT THAT IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF THE IRANIAN INFASTRUCTURE [sic] AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED!” Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T23:53:12+00:00"
+    },
+    {
+      "id": "157a93b234be8f32d60e",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T23:42:46+00:00"
+    },
+    {
+      "id": "5694595192a53d21720f",
+      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+      "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry of diplomatic moves unfurled amid rising fears about renewed military action by the US. Axios reported earlier on Friday on Trump’s plans to convene another meeting on Iran, two days after he met with advisers to discuss potential strikes. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T22:48:52+00:00"
+    },
+    {
+      "id": "0ced48333e83941734b1",
+      "title": "Iranske statsmedier melder om eksplosioner i Teheran",
+      "summary": "",
+      "url": "https://www.dr.dk/nyheder/seneste/iranske-statsmedier-melder-om-eksplosioner-i-teheran",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2027-01-01T22:45:28+00:00"
+    },
+    {
+      "id": "89d391a8ffe648768e51",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+      "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T22:23:24+00:00"
+    },
+    {
+      "id": "0f1d1b94c6bded7bab47",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T22:20:53+00:00"
+    },
+    {
+      "id": "f774d2a99ccc693eabc2",
+      "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+      "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”. Western Australian police were searching for Tristan Lemuel Archer , 37, after an alleged attack at about 11am, local time, on Friday on a section of road between the Wheatbelt towns of Wagin and Dumbleyung, south-east of Perth. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-01T21:59:00+00:00"
+    },
+    {
+      "id": "8b578f75cf3c4ecdcace",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-01T21:48:47+00:00"
+    },
+    {
+      "id": "4af59a20ddcbb37e9951",
+      "title": "Truck explosion in New York City injures eight people",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T20:38:39+00:00"
+    },
+    {
+      "id": "f0985852d136cd9e2151",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-01T19:52:32+00:00"
+    },
+    {
+      "id": "d69c4eb4108d94bdc43b",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "Ars Technica",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T19:01:50+00:00"
+    },
+    {
       "id": "174385392d9621a8f14d",
       "title": "Kashmir avalanches kill at least 72 people",
       "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
@@ -67,7 +184,7 @@
     {
       "id": "cd8cabc2f9ebe7b5588b",
       "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-      "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing. Continue reading...",
+      "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing. Continue reading...",
       "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
       "source": "The Guardian World",
       "category": "International politik",
@@ -137,24 +254,6 @@
       "published": "2027-01-01T17:01:02+00:00"
     },
     {
-      "id": "8b578f75cf3c4ecdcace",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T16:37:30+00:00"
-    },
-    {
-      "id": "0f1d1b94c6bded7bab47",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2027-01-01T16:22:45+00:00"
-    },
-    {
       "id": "8631616d2d3d0e846131",
       "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
       "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
@@ -174,8 +273,8 @@
     },
     {
       "id": "22d724466b2c34d3e2e4",
-      "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
-      "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading...",
+      "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+      "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading...",
       "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
       "source": "The Guardian World",
       "category": "International politik",
@@ -242,7 +341,7 @@
       "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2027-01-01T14:59:02+00:00"
+      "published": "2027-01-01T14:59:01+00:00"
     },
     {
       "id": "fb5deeab8b8fd1a62da6",
@@ -351,15 +450,6 @@
       "source": "ScienceDaily",
       "category": "Videnskab",
       "published": "2027-01-01T12:53:41+00:00"
-    },
-    {
-      "id": "19b5a6ab3344eea7aadf",
-      "title": "Storm Eric brings snow and ice warnings for parts of UK",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-01T12:47:33+00:00"
     },
     {
       "id": "e0429e562a7255438988",
@@ -4464,96 +4554,6 @@
       "source": "The Guardian World",
       "category": "International politik",
       "published": "2026-12-27T05:40:00+00:00"
-    },
-    {
-      "id": "f038cab3a00bbf608e0e",
-      "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
-      "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the threat of permanent closure, just as Royal Life Saving Australia launched a national plan to save the nation’s swimming infrastructure. The regional council of Loddon Shire, north of Bendigo, voted this month to accept the recommendations of an external review giving a bleak outlook on the viability of public pools in the small goldfield communities of Boort, Inglewood, Mitiamo, Pyramid Hill and Wedderburn. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T05:12:28+00:00"
-    },
-    {
-      "id": "33f1da88f9ea04de62bc",
-      "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
-      "summary": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about 18,000 customers could have been compromised. Electrolux discovered a “potential breach” and shut down its e-commerce operations on Christmas Day, telling customers malicious code had been on its retail websites for months. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T04:26:39+00:00"
-    },
-    {
-      "id": "89f5771e7db4a1131cdd",
-      "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
-      "summary": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham dresses for sale. For Sister Ranit and her fellow nuns, this small clothing enterprise is not simply a hobby; it signifies survival and resistance. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T04:00:40+00:00"
-    },
-    {
-      "id": "9882a4ec23955eb25eca",
-      "title": "Blocking just one protein supercharges the immune system against cancer",
-      "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-27T01:41:20+00:00"
-    },
-    {
-      "id": "731a121603ceb4e0b551",
-      "title": "Autism’s many genetic causes may share a surprising biological connection",
-      "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
-      "source": "ScienceDaily",
-      "category": "Videnskab",
-      "published": "2026-12-27T00:46:06+00:00"
-    },
-    {
-      "id": "6df4c9ea2c04903b7bf0",
-      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T00:03:03+00:00"
-    },
-    {
-      "id": "0893733163d2873a7605",
-      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-      "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
-      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T23:06:43+00:00"
-    },
-    {
-      "id": "8201378f02f68fa476fa",
-      "title": "Korean food is having a global moment - but is struggling at home",
-      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-26T23:05:52+00:00"
-    },
-    {
-      "id": "0d9dce91c7657755c5b6",
-      "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-26T22:33:14+00:00"
-    },
-    {
-      "id": "fff2369aba00b7bf0674",
-      "title": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
-      "summary": "",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105360#liveblog-embed",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-26T22:02:45+00:00"
     }
   ]
 }
