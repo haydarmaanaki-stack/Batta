@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:40:56.257750+00:00",
+  "updated_at": "2027-01-02T07:41:55.324312+00:00",
   "feeds_ok": 10,
   "feeds_total": 10,
   "feed_report": [
@@ -56,31 +56,166 @@
   ],
   "articles": [
     {
-      "id": "19b5a6ab3344eea7aadf",
-      "title": "Storm Eric brings snow and ice for parts of the UK",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2027-01-02T00:36:58+00:00"
-    },
-    {
       "id": "1892d19e19364faf63df",
-      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
-      "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+      "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2027-01-02T00:30:33+00:00"
+      "published": "2027-01-02T07:27:53+00:00"
+    },
+    {
+      "id": "dade052841e17870d622",
+      "title": "Four new year wildlife walks in Lincolnshire",
+      "summary": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-02T07:25:34+00:00"
+    },
+    {
+      "id": "0c5681c962db15ac494a",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-02T07:20:17+00:00"
+    },
+    {
+      "id": "19b5a6ab3344eea7aadf",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-02T07:05:48+00:00"
+    },
+    {
+      "id": "e60b0ab2184261ce7d30",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-02T06:53:12+00:00"
+    },
+    {
+      "id": "89c51589fb7cfa7e0afd",
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "summary": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-02T06:50:25+00:00"
+    },
+    {
+      "id": "18a07f5c2553bbdeb70b",
+      "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+      "summary": "In a call with the US president, the prime minister reiterated the need for ‘meaningful diplomacy’, a Downing Street spokesperson said Middle East crisis live Full report: US and Israel launch airstrikes against Iran as Trump reignites conflict Andy Burnham urged Donald Trump to consider “all alternatives to military action” in a call on Friday night, as the US president and his allies in Israel renewed airstrikes on Iran . Giving a readout of the prime minister’s call with Trump, a Downing Street spokesperson said: “The Prime Minister pressed for all alternatives to military action in the region to be considered and reiterated the need for Iran to engage in meaningful diplomacy.” Continue reading...",
+      "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-02T06:48:47+00:00"
+    },
+    {
+      "id": "51ea2b9fb6925cfc45f1",
+      "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+      "summary": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre. Ten months after launching a war that he believed would herald the downfall of Tehran’s Islamic theocracy by killing off its leaders, Donald Trump is apparently taking a second stab at the same goal. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-02T06:02:31+00:00"
+    },
+    {
+      "id": "122094f2ccda8e71ae26",
+      "title": "Dartstjernen Luke Littler stormer videre mod VM-hattrick",
+      "summary": "",
+      "url": "https://www.dr.dk/sporten/seneste-sport/dartstjernen-luke-littler-stormer-videre-mod-vm-hattrick",
+      "source": "DR",
+      "category": "Danmark og samfund",
+      "published": "2027-01-02T05:15:15+00:00"
+    },
+    {
+      "id": "9763a877420db5034d9d",
+      "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+      "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 44C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Queensland. The Bureau of Meteorology (BoM) has issued an extreme heatwave warning extending into Monday for the Kimberley in northern WA, and a severe warning for the Pilbara, where temperatures were forecast to reach the high 40s inland. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-02T04:42:53+00:00"
+    },
+    {
+      "id": "1dfb4703b3d4d4f971ec",
+      "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+      "summary": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Iran to “immediately halt their continued attacks on commercial shipping and infrastructure”. The United States president, Donald Trump, announced the latest strikes – a joint attack with Israel – on Saturday morning, Australian time, re-escalating the ongoing war. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-02T03:52:06+00:00"
+    },
+    {
+      "id": "6f7d3211d5f6c543bf0f",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-02T03:28:53+00:00"
+    },
+    {
+      "id": "6ec283347ebeb2b335d3",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-02T02:33:52+00:00"
+    },
+    {
+      "id": "475c8d830b044a29829f",
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words – 56 of which were entirely in capital letters – and three exclamation marks. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-02T02:24:40+00:00"
     },
     {
       "id": "e537754688db1c0e1193",
-      "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
-      "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on social media. Explosions were reported in Tehran, Mashhad and other major cities in the region. “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” Trump wrote on his Truth Social platform. “PLEASE LET THIS STATEMENT SERVE TO REPRESENT THE FACT THAT IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF THE IRANIAN INFASTRUCTURE [sic] AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED!” Continue reading...",
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting reprisal attacks launched by Tehran at Israel and America’s gulf allies. Donald Trump confirmed the new offensive on social media. Continue reading...",
       "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
       "source": "The Guardian World",
       "category": "International politik",
-      "published": "2027-01-01T23:53:12+00:00"
+      "published": "2027-01-02T02:14:50+00:00"
+    },
+    {
+      "id": "86680e51964ad84fdc09",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "International politik",
+      "published": "2027-01-02T01:47:25+00:00"
+    },
+    {
+      "id": "fb9634bd7b9aea13c304",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+      "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "category": "Videnskab",
+      "published": "2027-01-02T01:17:07+00:00"
+    },
+    {
+      "id": "1899df86b0560094c242",
+      "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+      "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations after a months-long pause in the 10-month-old conflict. Hakeem Jeffries, the incoming House speaker, vowed that congressional Democrats “will advance binding legislation to end the reckless and costly war of choice in Iran” early next week, as Democrats take control of both the US House and Senate. Continue reading...",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+      "source": "The Guardian World",
+      "category": "International politik",
+      "published": "2027-01-02T00:30:16+00:00"
     },
     {
       "id": "157a93b234be8f32d60e",
@@ -474,6 +609,15 @@
       "title": "US school group that educates children using AI prepares to open London branch",
       "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation. Continue reading...",
       "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "source": "The Guardian Technology",
+      "category": "Teknologi og AI",
+      "published": "2027-01-01T12:00:19+00:00"
+    },
+    {
+      "id": "24f133e1bd314f2e7c78",
+      "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+      "summary": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in ChatGPT, asking it for advice on gardening, children’s activities and her marital life. The 43-year-old vented about her husband being “controlling” and the chatbot responded with praise, calling her “brilliant”. The conversations then veered into research on poisoning, according to a lawsuit filed against the chatbot maker OpenAI. “Is oleander plant poisonous?” Gates asked. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
       "source": "The Guardian Technology",
       "category": "Teknologi og AI",
       "published": "2027-01-01T12:00:19+00:00"
@@ -4410,150 +4554,6 @@
       "source": "BBC World",
       "category": "International politik",
       "published": "2026-12-27T08:33:11+00:00"
-    },
-    {
-      "id": "ec39457ddc85fd823d88",
-      "title": "Mindst 21 dræbt i kaos ved koncert i Cameroun",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/mindst-ni-draebt-i-kaos-ved-koncert-i-cameroun",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-27T08:08:22+00:00"
-    },
-    {
-      "id": "1a2405c304544cb4c6ea",
-      "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-      "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
-      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "International politik",
-      "published": "2026-12-27T07:58:57+00:00"
-    },
-    {
-      "id": "f434fcf7e120fb8f72f4",
-      "title": "Dansker åbner NHL-mestrenes målfest",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/dansker-aabner-nhl-mestrenes-maalfest",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-27T07:32:46+00:00"
-    },
-    {
-      "id": "362adb974f3d279aa6e7",
-      "title": "To dræbt i skyderi i Stockholm",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/draebt-i-skyderi-i-stockholm",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-27T07:26:31+00:00"
-    },
-    {
-      "id": "774cc7d0a85a2f3d6c35",
-      "title": "New Manx scheme could pay landowners to help nature",
-      "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
-      "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-27T07:17:44+00:00"
-    },
-    {
-      "id": "762ab81402f159238083",
-      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-      "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, her Awami League party said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T07:15:17+00:00"
-    },
-    {
-      "id": "69ae052cc3a0fc58fe71",
-      "title": "Beavers and their baby create new wetland habitat",
-      "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
-      "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-27T07:14:48+00:00"
-    },
-    {
-      "id": "7a3e06257f5a023ea52c",
-      "title": "Rise in rare bird sightings part of climate change",
-      "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-27T07:08:19+00:00"
-    },
-    {
-      "id": "e6951cec9b172fe30bcf",
-      "title": "Israelsk militær varsler evakueringer i Libanon",
-      "summary": "",
-      "url": "https://www.dr.dk/nyheder/seneste/israelsk-militaer-varsler-evakueringer-i-libanon",
-      "source": "DR",
-      "category": "Danmark og samfund",
-      "published": "2026-12-27T07:06:07+00:00"
-    },
-    {
-      "id": "2399d0c318ba03b80c5b",
-      "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
-      "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out under a forthcoming EU law, in response to a public outcry over animals in cages. The European commissioner responsible for animal welfare, Olivér Várhelyi, confirmed in early December he would table long-awaited draft legislation on pig welfare in the second quarter of 2027. This law would bring “a transition from crate to pen systems”, a European Commission spokesperson said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T07:00:46+00:00"
-    },
-    {
-      "id": "dbd6ca4bb5eb6aaac4de",
-      "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
-      "summary": "We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselves It has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon” , driving up the cost of crucial components amid dramatic memory and chip shortages. But even with that backdrop there were a few silver linings and more than a few standout new products. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
-      "source": "The Guardian Technology",
-      "category": "Teknologi og AI",
-      "published": "2026-12-27T07:00:45+00:00"
-    },
-    {
-      "id": "8070f852a8449d41cd13",
-      "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
-      "summary": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on ministers’ desks next month. Martin Rolfe, the chief executive of National Air Traffic Services (Nats) and self-described “most disliked man” in Britain, said there was no guarantee against repeats of the events that had disrupted the flights of hundreds of thousands of passengers in September, saying: “Something else will happen at some point.”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T07:00:44+00:00"
-    },
-    {
-      "id": "91f90098d1e3f2decab9",
-      "title": "Can putting away digital screens make for a happier life?",
-      "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "category": "Videnskab",
-      "published": "2026-12-27T06:38:24+00:00"
-    },
-    {
-      "id": "aa4c2e1fe144b7beeb83",
-      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-      "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for next week. Meteorologist Jonathan How said a tropical low developing off the Cape York peninsula was expected to form a tropical cyclone later on Sunday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T06:21:25+00:00"
-    },
-    {
-      "id": "52dfdcb8c61ebca15c9e",
-      "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-      "summary": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint. It was the year when the US secretary of state, Marco Rubio, could declare the law was irrelevant when confronted by the powerful by saying : “Stop quoting laws to men with swords.” Majid al-Ansari, an adviser to the unofficial global mediator in chief , Qatar’s prime minister, has enjoyed a unique vantage point observing a world on the hinge of history. For him, 2026 has been the year that many have reaped the whirlwind of others’ seeming impunity. Al-Ansari – who took part in Qatar’s mediation between Israel and Hamas – said the main lesson the world had learned collectively this year “is that the effect of allowing breaches of international law and allowing the international rules-based order to decay will not be limited to any geography in the world”. Continue reading...",
-      "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T06:00:43+00:00"
-    },
-    {
-      "id": "e31d59641e03b1ba53b1",
-      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-      "summary": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s ⁠strike in the Mount ⁠Lebanon area ​was the closest to the capital, Beirut, since Israel and Lebanon agreed to a US-brokered ceasefire in June. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-      "source": "The Guardian World",
-      "category": "International politik",
-      "published": "2026-12-27T05:40:00+00:00"
     }
   ]
 }
